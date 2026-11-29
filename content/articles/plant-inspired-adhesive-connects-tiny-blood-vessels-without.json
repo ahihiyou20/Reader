@@ -1,0 +1,245 @@
+{
+  "slug": "plant-inspired-adhesive-connects-tiny-blood-vessels-without",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=plant-inspired-adhesive-connects-tiny-blood-vessels-without",
+  "category": "health",
+  "tags": [
+    "biomedical",
+    "surgery",
+    "materials",
+    "sensors"
+  ],
+  "title": {
+    "en": "Plant-Inspired Adhesive Connects Tiny Blood Vessels Without Stitches",
+    "vi": "Keo dính lấy cảm hứng từ thực vật nối mạch máu nhỏ mà không cần khâu",
+    "fr": "Un adhésif inspiré des plantes relie de minuscules vaisseaux sanguins sans sutures",
+    "de": "Pflanzeninspiriertlicher Klebstoff verbindet kleine Blutgefäße ohne Nähte",
+    "es": "Un adhesivo inspirado en plantas conecta diminutos vasos sanguíneos sin suturas"
+  },
+  "hook": {
+    "en": "Connecting blood vessels measuring only one millimeter wide is delicate work. A new silicone-based adhesive inspired by plant roots offers an alternative to traditional stitching by cutting procedure times and limiting damage to inner tissue. Published in Science by researchers including Wen Zeng and Malcolm Xing, the system also features a wireless sensor to monitor repairs {source}.",
+    "vi": "Việc nối các mạch máu chỉ rộng một milimet là công việc tinh vi. Một loại keo silicone mới lấy cảm hứng từ rễ cây mang đến giải pháp thay thế cho việc khâu truyền thống bằng cách rút ngắn thời gian thực hiện và hạn chế tổn thương mô bên trong. Được công bố trên tạp chí Science bởi các nhà nghiên cứu gồm Wen Zeng và Malcolm Xing, hệ thống này còn tích hợp cảm biến không dây để theo dõi các mối nối {source}.",
+    "fr": "Relier des vaisseaux sanguins de seulement un millimètre de largeur est un travail délicat. Un nouvel adhésif à base de silicone inspiré des racines des plantes offre une alternative aux sutures traditionnelles en réduisant le temps d'intervention et en limitant les dommages aux tissus internes. Publié dans Science par des chercheurs dont Wen Zeng et Malcolm Xing, le système comprend également un capteur sans fil pour surveiller les réparations {source}.",
+    "de": "Das Verbinden von nur einen Millimeter breiten Blutgefäßen ist eine filigrane Arbeit. Ein neuer Silikonklebstoff, der von Pflanzenwurzeln inspiriert ist, bietet eine Alternative zum herkömmlichen Nähen, indem er die Eingriffszeiten verkürzt und Schäden am inneren Gewebe begrenzt. Das in Science von Forschern wie Wen Zeng und Malcolm Xing veröffentlichte System verfügt zudem über einen Funksensor zur Überwachung von Reparaturen {source}.",
+    "es": "Conectar vasos sanguíneos de apenas un milímetro de ancho es una labor delicada. Un nuevo adhesivo a base de silicona inspirado en las raíces de las plantas ofrece una alternativa a la sutura tradicional al reducir los tiempos del procedimiento y limitar el daño al tejido interno. Publicado en Science por investigadores entre los que se encuentran Wen Zeng y Malcolm Xing, el sistema también incluye un sensor inalámbrico para monitorizar las reparaciones {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "Anchoring in wet tissue",
+      "heading_vi": "Bám dính trên mô ẩm ướt",
+      "body_en": "Previous adhesives failed in wet surgical settings because water blocks strong bonds. The new silicone material displaces surface water while microscopic anchors with four needlelike arms interlock with the vessel wall. A temporary cuff supports the ends during joining. Tests on rat carotid arteries showed the procedure cut joining time from about 39 minutes to less than nine.",
+      "body_vi": "Các loại keo trước đây thất bại trong môi trường phẫu thuật ẩm ướt vì nước ngăn cản liên kết mạnh. Vật liệu silicone mới đánh bật nước trên bề mặt trong khi các mỏ neo kính hiển vi với bốn nhánh dạng kim khóa chặt vào thành mạch. Một vòng bít tạm thời hỗ trợ các đầu mạch trong quá trình nối. Các thử nghiệm trên động mạch cảnh của chuột cho thấy quy trình này cắt giảm thời gian từ khoảng 39 phút xuống dưới chín phút.",
+      "heading_fr": "Ancrage dans les tissus humides",
+      "body_fr": "Les adhésifs précédents échouaient en milieu chirurgical humide car l'eau bloque les liaisons fortes. Le nouveau matériau en silicone déplace l'eau de surface tandis que des ancrages microscopiques dotés de quatre bras en forme d'aiguille s'imbriquent dans la paroi du vaisseau. Un manchon temporaire soutient les extrémités pendant la jonction. Des tests sur des artères carotides de rat ont montré que la procédure a réduit le temps de jonction d'environ 39 minutes à moins de neuf.",
+      "heading_de": "Verankerung in feuchtem Gewebe",
+      "body_de": "Bisherige Klebstoffe versagten in feuchter chirurgischer Umgebung, da Wasser starke Bindungen blockiert. Das neue Silikonmaterial verdrängt Oberflächenwasser, während mikroskopische Anker mit vier nadelartigen Armen sich mit der Gefäßwand verzahnen. Eine temporäre Manschette stützt die Enden während der Verbindung. Tests an Rattenkarotiden zeigten, dass das Verfahren die Verbindungszeit von etwa 39 Minuten auf unter neun verkürzte.",
+      "heading_es": "Anclaje en tejido húmedo",
+      "body_es": "Los adhesivos anteriores fallaban en entornos quirúrgicos húmedos porque el agua bloquea los enlaces fuertes. El nuevo material de silicona desplaza el agua superficial mientras que anclajes microscópicos con cuatro brazos en forma de aguja se entrelazan con la pared del vaso. Un manguito temporal sostiene los extremos durante la unión. Las pruebas en arterias carótidas de rata demostraron que el procedimiento redujo el tiempo de unión de unos 39 minutos a menos de nueve."
+    },
+    {
+      "heading_en": "Monitoring with sensors",
+      "heading_vi": "Theo dõi bằng cảm biến",
+      "body_en": "An embedded wireless sensor adds a way to check the repair after surgery. Secured around a vessel, it responds to wall movements with each pulse. Those movements change its electrical response, which an external reader detects without an implanted battery. Machine-learning analysis used those signals to identify deliberately narrowed rat arteries.",
+      "body_vi": "Một cảm biến không dây tích hợp bổ sung phương pháp kiểm tra mối nối sau phẫu thuật. Được cố định quanh mạch máu, nó phản ứng với chuyển động của thành mạch theo từng nhịp đập. Những chuyển động đó làm thay đổi phản ứng điện, được một thiết bị đọc bên ngoài phát hiện mà không cần pin cấy ghép. Phân tích học máy (*machine-learning*) đã sử dụng các tín hiệu đó để xác định động mạch chuột bị thu hẹp có chủ đích.",
+      "heading_fr": "Surveillance par capteurs",
+      "body_fr": "Un capteur sans fil intégré ajoute un moyen de vérifier la réparation après la chirurgie. Fixé autour d'un vaisseau, il réagit aux mouvements de la paroi à chaque pouls. Ces mouvements modifient sa réponse électrique, qu'un lecteur externe détecte sans pile implantée. L'analyse par apprentissage automatique a utilisé ces signaux pour identifier des artères de rat délibérément rétrécies.",
+      "heading_de": "Überwachung mit Sensoren",
+      "body_de": "Ein eingebetteter Funksensor bietet eine Möglichkeit, die Reparatur nach der Operation zu überprüfen. Um ein Gefäß gesichert, reagiert er auf Wandbewegungen bei jedem Puls. Diese Bewegungen verändern seine elektrische Reaktion, die ein externes Lesegerät ohne implantierte Batterie erfasst. Eine Analyse mittels maschinellen Lernens nutzte diese Signale, um absichtlich verengte Rattenarterien zu identifizieren.",
+      "heading_es": "Monitorización con sensores",
+      "body_es": "Un sensor inalámbrico integrado añade una forma de comprobar la reparación después de la cirugía. Asegurado alrededor de un vaso, responde a los movimientos de la pared con cada pulso. Esos movimientos alteran su respuesta eléctrica, que un lector externo detecta sin necesidad de una batería implantada. El análisis de aprendizaje automático utilizó esas señales para identificar arterias de rata estrechadas deliberadamente."
+    },
+    {
+      "heading_en": "Future applications",
+      "heading_vi": "Ứng dụng trong tương lai",
+      "body_en": "Ten months after surgery, tests found less inner wall thickening and more even blood flow at adhesive joins compared to stitched ones. The system has so far been used in animals. Further tests must establish how reliably it works across various sizes and whether it can warn of complications early. Researchers propose the adhesive might eventually repair nerves or seal leaks around the brain.",
+      "body_vi": "Mười tháng sau phẫu thuật, các thử nghiệm ghi nhận ít tình trạng dày thành mạch trong hơn và lưu lượng máu đều hơn ở các mối nối bằng keo so với mối khâu. Hệ thống cho đến nay mới chỉ được sử dụng trên động vật. Các thử nghiệm tiếp theo phải xác định độ tin cậy trên nhiều kích thước khác nhau và khả năng cảnh báo biến sớm. Các nhà nghiên cứu đề xuất loại keo này cuối cùng có thể sửa chữa thần kinh hoặc bịt kín rò rỉ quanh não.",
+      "heading_fr": "Applications futures",
+      "body_fr": "Dix mois après la chirurgie, des tests ont révélé un moindre épaississement de la paroi interne et un flux sanguin plus régulier au niveau des jonctions adhésives par rapport à celles cousues. Le système a été utilisé jusqu'à présent chez les animaux. D'autres tests doivent établir sa fiabilité à travers diverses tailles et s'il peut avertir des complications de manière précoce. Les chercheurs suggèrent que l'adhésif pourrait éventuellement réparer les nerfs ou sceller des fuites autour du cerveau.",
+      "heading_de": "Zukünftige Anwendungen",
+      "body_de": "Zehn Monate nach der Operation ergaben Tests eine geringere Verdickung der Innenwand und einen gleichmäßigeren Blutfluss an Klebeverbindungen im Vergleich zu genähten. Das System wurde bisher bei Tieren eingesetzt. Weitere Tests müssen belegen, wie zuverlässig es bei verschiedenen Größen funktioniert und ob es frühzeitig vor Komplikationen warnen kann. Forscher schlagen vor, dass der Klebstoff möglicherweise eines Tages Nerven reparieren oder Lecks um das Gehirn abdichten könnte.",
+      "heading_es": "Aplicaciones futuras",
+      "body_es": "Diez meses después de la cirugía, las pruebas revelaron un menor engrosamiento de la pared interna y un flujo sanguíneo más uniforme en las uniones adhesivas en comparación con las suturadas. Hasta ahora, el sistema se ha utilizado en animales. Nuevas pruebas deben determinar su fiabilidad en diversos tamaños y si puede advertir sobre complicaciones de forma temprana. Los investigadores sugieren que el adhesivo podría llegar a reparar nervios o sellar fugas alrededor del cerebro."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "Phys.org (2026)",
+      "url": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1604762525950-13c07ecdab8b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1604762525950-13c07ecdab8b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Annie Spratt",
+    "authorUrl": "https://unsplash.com/@anniespratt?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/IcxBbmxecEM",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/IcxBbmxecEM/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1795924731/pagemoor/covers/plant-inspired-adhesive-connects-tiny-blood-vessels-without-57691.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1795924732/pagemoor/covers/plant-inspired-adhesive-connects-tiny-blood-vessels-without-57691-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-57691/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Andrew Zinin"
+    ],
+    "originalTitle": "Plant-inspired adhesive joins tiny blood vessels without stitches",
+    "originalUrl": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html",
+    "publisher": "Phys.org",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review the original study details published in Science.",
+      "Examine the microvascular repair mechanism using plant-root principles.",
+      "Monitor future clinical trials for human surgical applications."
+    ],
+    "vi": [
+      "Xem xét chi tiết nghiên cứu gốc được công bố trên tạp chí Science.",
+      "Khảo sát cơ chế sửa chữa vi mạch sử dụng nguyên lý rễ thực vật.",
+      "Theo dõi các thử nghiệm lâm sàng trong tương lai đối với ứng dụng phẫu thuật trên người."
+    ],
+    "fr": [
+      "Examiner les détails de l'étude originale publiée dans Science.",
+      "Analyser le mécanisme de réparation microvasculaire basé sur les principes des racines de plantes.",
+      "Suivre les futurs essais cliniques pour les applications chirurgicales humaines."
+    ],
+    "de": [
+      "Überprüfe die Details der in Science veröffentlichten Originalstudie.",
+      "Untersuche den mikrovaskulären Reparaturmechanismus anhand von Pflanzenwurzelprinzipien.",
+      "Beobachte zukünftige klinische Studien für chirurgische Anwendungen am Menschen."
+    ],
+    "es": [
+      "Revisar los detalles del estudio original publicados en Science.",
+      "Examinar el mecanismo de reparación microvascular utilizando principios de raíces de plantas.",
+      "Monitorizar futuros ensayos clínicos para aplicaciones quirúrgicas en humanos."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1604762525950-13c07ecdab8b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1604762525950-13c07ecdab8b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Annie Spratt",
+      "authorUrl": "https://unsplash.com/@anniespratt?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/IcxBbmxecEM",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/IcxBbmxecEM/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1474221444520-e40f4d4d365f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1474221444520-e40f4d4d365f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Annie Spratt",
+      "authorUrl": "https://unsplash.com/@anniespratt?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/3ru30g-1l2M",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/3ru30g-1l2M/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1631891607843-2533fabb1c34?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1631891607843-2533fabb1c34?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Annie Spratt",
+      "authorUrl": "https://unsplash.com/@anniespratt?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/-q126lPWGO4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/-q126lPWGO4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1617122823297-5d390e6074b3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1617122823297-5d390e6074b3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Marina Helena Muller",
+      "authorUrl": "https://unsplash.com/@marinahmuller?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/9qt0QKk_N3M",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/9qt0QKk_N3M/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8UGxhbnQlMjBoZWFsdGh8ZW58MXwxfHx8MTc5NTkyNDA5MHww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JQBlAMXnWruLHk+9ymlLXbGAAAP782DvtH7vA5Sc1nUYptF9wlZWd8nUBd230mrWVX78VyzUucKT3r0uVNOSI7dVYkdAj9kEcjvKSpcW93Gw8Kh1jLgK/beLlVn7GqX/JGTzGCNjeC268RJkgAA==",
+  "dominant": "#8e8a86",
+  "glossary": {
+    "en": {
+      "silicone-based adhesive": "A sticky material derived from silicone used to bond tissues together.",
+      "wen zeng": "One of the researchers involved in publishing the study in Science.",
+      "malcolm xing": "A researcher who co-authored the published study.",
+      "science": "The academic journal where the research was published.",
+      "rat carotid arteries": "Blood vessels in rats used for testing the new adhesive procedure.",
+      "wireless sensor": "An embedded device used to monitor vessel repairs without batteries.",
+      "machine-learning analysis": "Computer algorithms used to interpret signals from the vessel sensor.",
+      "microvascular": "Relating to microscopic blood vessels."
+    },
+    "vi": {
+      "keo silicone": "Vật liệu kết dính tổng hợp có độ đàn hồi cao được sử dụng trong y tế.",
+      "mỏ neo kính hiển vi": "Cấu trúc vi mô siêu nhỏ giúp bám chắc vào các mô sinh học.",
+      "vòng bít": "Bộ phận tạm thời dùng để giữ và hỗ trợ các đầu mạch máu.",
+      "động mạch cảnh": "Mạch máu chính nằm ở vùng cổ cung cấp máu cho đầu và não.",
+      "cảm biến không dây": "Thiết bị điện tử ghi nhận và truyền thông tin mà không cần dây dẫn.",
+      "phản ứng điện": "Sự thay đổi tín hiệu điện phát sinh do chuyển động sinh học.",
+      "pin cấy ghép": "Nguồn năng lượng nhỏ được đặt bên trong cơ thể sinh vật.",
+      "học máy": "Công nghệ trí tuệ nhân tạo phân tích dữ liệu để tìm ra quy luật.",
+      "thành mạch": "Lớp màng cấu tạo nên thành của mạch máu.",
+      "lưu lượng máu": "Thể tích máu chảy qua một đoạn mạch trong một đơn vị thời gian."
+    },
+    "fr": {
+      "sutures": "Fils chirurgicaux traditionnellement utilisés pour recoudre les tissus.",
+      "silicone": "Matériau polymère flexible utilisé pour fabriquer le nouvel adhésif.",
+      "science": "Revue scientifique internationale où les recherches ont été publiées.",
+      "wen zeng": "Chercheur ayant participé à l'étude sur l'adhésif chirurgical.",
+      "malcolm xing": "Co-auteur de la recherche publiée dans la revue Science.",
+      "artères carotides": "Principaux vaisseaux sanguins transportant le sang vers le cerveau.",
+      "apprentissage automatique": "Technique d'intelligence artificielle utilisée pour analyser les signaux des capteurs.",
+      "jonctions": "Points de raccordement entre deux extrémités de vaisseaux sanguins."
+    },
+    "de": {
+      "silikonklebstoff": "Ein auf Silikon basierender Klebstoff für medizinische Anwendungen.",
+      "funksensor": "Ein kabelloses elektronisches Messgerät zur drahtlosen Datenübertragung.",
+      "rattenkarotiden": "Die Halsschlagadern von Laborratten, die häufig für Gefäßversuche genutzt werden.",
+      "maschinellen lernens": "Ein Teilbereich der künstlichen Intelligenz zur Mustererkennung in Daten.",
+      "mikroskopische anker": "Winzige Halteelemente zur mechanischen Fixierung im Gewebe.",
+      "implantierte batterie": "Eine in den Körper eingesetzt Energiequelle für elektronische Geräte.",
+      "gefäßwand": "Die biologische Schicht, die Blutgefäße nach innen und außen begrenzt.",
+      "klinische studien": "Wissenschaftliche Untersuchungen zur Erprobung an Menschen."
+    },
+    "es": {
+      "science": "Revista científica internacional donde se publicó la investigación.",
+      "wen zeng": "Uno de los investigadores participantes en el estudio.",
+      "malcolm xing": "Investigador coautor del artículo publicado.",
+      "arterias carótidas": "Vasos sanguíneos principales utilizados para las pruebas en ratas.",
+      "aprendizaje automático": "Tecnología utilizada para analizar las señales eléctricas del sensor.",
+      "sutura": "Método tradicional de costura quirúrgica para unir tejidos.",
+      "silicona": "Material base utilizado para fabricar el nuevo adhesivo.",
+      "sensor inalámbrico": "Dispositivo sin batería para monitorizar la reparación."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-11-29T03:37:14.811Z"
+}

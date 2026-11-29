@@ -1,0 +1,246 @@
+{
+  "slug": "ai-may-not-process-visual-information-like-the-human-brain",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=ai-may-not-process-visual-information-like-the-human-brain",
+  "category": "technology",
+  "tags": [
+    "artificial intelligence",
+    "neuroscience",
+    "vision"
+  ],
+  "title": {
+    "en": "AI May Not Process Visual Information Like the Human Brain",
+    "vi": "Trí tuệ nhân tạo có thể không xử lý hình ảnh giống bộ não người",
+    "fr": "L'IA pourrait ne pas traiter l'information visuelle comme le cerveau humain",
+    "de": "KI verarbeitet visuelle Informationen möglicherweise anders als das menschliche Gehirn",
+    "es": "La IA puede no procesar la información visual como el cerebro humano"
+  },
+  "hook": {
+    "en": "Artificial intelligence models are widely used to study how the human brain processes visual information. A new study reveals a surprising weakness in these systems, suggesting they may rely on internal strategies that biological brains do not use.",
+    "vi": "Các mô hình trí tuệ nhân tạo được sử dụng rộng rãi để nghiên cứu cách bộ não người xử lý thông tin thị giác. Một nghiên cứu mới phát hiện ra điểm yếu bất ngờ trong các hệ thống này, cho thấy chúng có thể dựa trên các chiến lược nội bộ mà não bộ sinh học không sử dụng.",
+    "fr": "Les modèles d'intelligence artificielle sont largement utilisés pour étudier comment le cerveau humain traite l'information visuelle. Une nouvelle étude révèle une faiblesse surprenante dans ces systèmes, suggérant qu'ils pourraient s'appuyer sur des stratégies internes que les cerveaux biologiques n'utilisent pas.",
+    "de": "Künstliche Intelligenz wird häufig genutzt, um zu untersuchen, wie das menschliche Gehirn visuelle Informationen verarbeitet. Eine neue Studie offenbart eine überraschende Schwäche dieser Systeme und legt nahe, dass sie auf interne Strategien zurückgreifen, die biologische Gehirne nicht nutzen.",
+    "es": "Los modelos de inteligencia artificial se utilizan ampliamente para estudiar cómo el cerebro humano procesa la información visual. Un nuevo estudio revela una debilidad sorprendente en estos sistemas, lo que sugiere que podrían depender de estrategias internas que los cerebros biológicos no emplean."
+  },
+  "sections": [
+    {
+      "heading_en": "Testing the Brain-Like Assumption",
+      "heading_vi": "Kiểm tra giả định giống bộ não",
+      "body_en": "For years, researchers have relied on artificial neural networks to investigate vision. These computer systems can predict patterns of brain activity during object recognition {source}. Assistant Professor Kohitij Kar and postdoctoral fellow Sabine Muzellec at York University decided to test whether the reverse is also true.",
+      "body_vi": "Trong nhiều năm, các nhà nghiên cứu đã dựa vào mạng lưới thần kinh nhân tạo (*artificial neural networks*) để nghiên cứu thị giác. Các hệ thống máy tính này có thể dự đoán các mô hình hoạt động của não bộ trong quá trình nhận dạng vật thể {source}. Trợ lý giáo sư Kohitij Kar và nghiên cứu sinh sau tiến sĩ Sabine Muzellec tại Đại học York đã quyết định kiểm tra xem chiều ngược lại có đúng hay không.",
+      "heading_fr": "Tester l'hypothèse de la ressemblance cérébrale",
+      "body_fr": "Pendant des années, les chercheurs se sont appuyés sur des réseaux de neurones artificiels pour étudier la vision. Ces systèmes informatiques peuvent prédire des schémas d'activité cérébrale lors de la reconnaissance d'objets {source}. Le professeur adjoint Kohitij Kar et la boursière post-doctorale Sabine Muzellec de l'Université York ont décidé de tester si l'inverse est également vrai.",
+      "heading_de": "Die Überprüfung der gehirnähnlichen Annahme",
+      "body_de": "Seit Jahren stützen sich Forschende auf künstliche neuronale Netze, um das Sehvermögen zu erforschen. Diese Computersysteme können Muster der Gehirnaktivität bei der Objekterkennung vorhersagen {source}. Assistenzprofessor Kohitij Kar und die Postdoktorandin Sabine Muzellec an der York University beschlossen zu testen, ob das Umgekehrte ebenfalls gilt.",
+      "heading_es": "Poniendo a prueba la suposición similar al cerebro",
+      "body_es": "Durante años, los investigadores han confiado en las redes neuronales artificiales para investigar la visión. Estos sistemas informáticos pueden predecir patrones de actividad cerebral durante el reconocimiento de objetos {source}. El profesor asistente Kohitij Kar y la investigadora posdoctoral Sabine Muzellec de la Universidad York decidieron comprobar si lo inverso también es cierto."
+    },
+    {
+      "heading_en": "A Hidden Disconnect",
+      "heading_vi": "Sự khác biệt ẩn giấu",
+      "body_en": "The team used reverse predictivity testing on 1,620 images featuring ten familiar subjects across various backgrounds and artistic styles. While models successfully predicted recorded neural responses, those same neurons could not effectively predict internal features of the models.",
+      "body_vi": "Nhóm nghiên cứu đã sử dụng phương pháp kiểm tra khả năng dự đoán ngược (*reverse predictivity testing*) trên 1.620 hình ảnh gồm mười chủ thể quen thuộc trong nhiều bối cảnh và phong cách nghệ thuật khác nhau. Mặc dù các mô hình dự đoán thành công các phản ứng thần kinh được ghi lại, chính các tế bào thần kinh đó lại không thể dự đoán hiệu quả các đặc điểm bên trong của mô hình.",
+      "heading_fr": "Une divergence cachée",
+      "body_fr": "L'équipe a utilisé des tests de prédictivité inverse sur 1 620 images représentant dix sujets familiers sur divers arrière-plans et styles artistiques. Bien que les modèles aient prédit avec succès les réponses neuronales enregistrées, ces mêmes neurones ne pouvaient pas prédire efficacement les caractéristiques internes des modèles.",
+      "heading_de": "Eine versteckte Diskrepanz",
+      "body_de": "Das Team nutzte Reverse-Predictivity-Tests bei 1.620 Bildern mit zehn bekannten Motiven vor verschiedenen Hintergründen und in unterschiedlichen künstlerischen Stilen. Während Modelle aufgezeichnete neuronale Reaktionen erfolgreich vorhersagten, konnten ebenjene Neuronen interne Merkmale der Modelle nicht effektiv vorhersagen.",
+      "heading_es": "Una desconexión oculta",
+      "body_es": "El equipo utilizó pruebas de predictividad inversa en 1.620 imágenes que presentaban diez sujetos familiares en varios fondos y estilos artísticos. Si bien los modelos predijeron con éxito las respuestas neuronales registradas, esas mismas neuronas no pudieron predecir eficazmente las características internas de los modelos."
+    },
+    {
+      "heading_en": "Implications for Future Research",
+      "heading_vi": "Ý nghĩa đối với nghiên cứu tương lai",
+      "body_en": "Matching the brain's final outputs does not mean the underlying processes are identical. If scientists continue refining models based only on task accuracy, differences between artificial and biological systems could grow. The team released a testing toolkit to help developers build more reliable models.",
+      "body_vi": "Việc khớp với kết quả cuối cùng của bộ não không đồng nghĩa với việc các quá trình bên dưới là giống hệt nhau. Nếu các nhà khoa học tiếp tục cải tiến các mô hình chỉ dựa trên độ chính xác của nhiệm vụ, sự khác biệt giữa hệ thống nhân tạo và sinh học có thể tăng lên. Nhóm nghiên cứu đã phát hành một bộ công cụ kiểm tra để giúp các nhà phát triển xây dựng các mô hình đáng tin cậy hơn.",
+      "heading_fr": "Implications pour la recherche future",
+      "body_fr": "Faire correspondre les résultats finaux du cerveau ne signifie pas que les processus sous-jacents sont identiques. Si les scientifiques continuent d'affiner les modèles en se basant uniquement sur la précision des tâches, les différences entre les systèmes artificiels et biologiques pourraient croître. L'équipe a publié une trousse d'outils de test pour aider les développeurs à créer des modèles plus fiables.",
+      "heading_de": "Auswirkungen auf die zukünftige Forschung",
+      "body_de": "Die Übereinstimmung der finalen Ausgaben des Gehirns bedeutet nicht, dass die zugrundeliegenden Prozesse identisch sind. Wenn Wissenschaftler Modelle weiterhin nur auf Basis der Aufgabenpräzision verfeinern, könnten die Unterschiede zwischen künstlichen und biologischen Systemen wachsen. Das Team hat ein Test-Toolkit veröffentlicht, um Entwicklern zu helfen, zuverlässigere Modelle zu bauen.",
+      "heading_es": "Implicaciones para futuras investigaciones",
+      "body_es": "Igualar los resultados finales del cerebro no significa que los procesos subyacentes sean idénticos. Si los científicos siguen perfeccionando los modelos basándose únicamente en la precisión de las tareas, las diferencias entre los sistemas artificiales y biológicos podrían crecer. El equipo lanzó un kit de herramientas de prueba para ayudar a los desarrolladores a construir modelos más confiables."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1679978880855-fb35585ce343?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwTWF5JTIwTm90JTIwUHJvY2VzcyUyMFZpc3VhbCUyMEluZm9ybWF0aW9uJTIwTGlrZSUyMHRoZSUyMEh1bWFuJTIwQnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTU5MjQwODV8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1679978880855-fb35585ce343?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwTWF5JTIwTm90JTIwUHJvY2VzcyUyMFZpc3VhbCUyMEluZm9ybWF0aW9uJTIwTGlrZSUyMHRoZSUyMEh1bWFuJTIwQnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTU5MjQwODV8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Resource Database",
+    "authorUrl": "https://unsplash.com/@resourcedatabase?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/3STd9EKdgmw",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/3STd9EKdgmw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwTWF5JTIwTm90JTIwUHJvY2VzcyUyMFZpc3VhbCUyMEluZm9ybWF0aW9uJTIwTGlrZSUyMHRoZSUyMEh1bWFuJTIwQnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTU5MjQwODV8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1795924500/pagemoor/covers/ai-may-not-process-visual-information-like-the-human-brain-172170.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1795924501/pagemoor/covers/ai-may-not-process-visual-information-like-the-human-brain-172170-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-172170/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "AI may not work like the human brain after all, scientists discover",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review current artificial intelligence models used in your research for hidden algorithmic assumptions.",
+      "Access the publicly available testing toolkit released by the York University research team.",
+      "Evaluate internal model features using reverse predictivity testing to check biological alignment."
+    ],
+    "vi": [
+      "Xem lại các mô hình trí tuệ nhân tạo hiện tại được sử dụng trong nghiên cứu của bạn để tìm các giả định thuật toán ẩn.",
+      "Truy cập bộ công cụ kiểm tra được phát hành công khai bởi nhóm nghiên cứu Đại học York.",
+      "Đánh giá các đặc điểm mô hình bên trong bằng phương pháp kiểm tra khả năng dự đoán ngược để kiểm tra sự tương đồng sinh học."
+    ],
+    "fr": [
+      "Examinez les modèles d'intelligence artificielle actuels utilisés dans vos recherches pour détecter les hypothèses algorithmiques cachées.",
+      "Accédez à la trousse d'outils de test accessible au public publiée par l'équipe de recherche de l'Université York.",
+      "Évaluez les caractéristiques internes des modèles à l'aide de tests de prédictivité inverse pour vérifier l'alignement biologique."
+    ],
+    "de": [
+      "Überprüfe aktuelle Modelle der künstlichen Intelligenz in deiner Forschung auf versteckte algorithmische Annahmen.",
+      "Greife auf das öffentlich zugängliche Test-Toolkit zu, das vom Forschungsteam der York University veröffentlicht wurde.",
+      "Evaluiere interne Merkmale von Modellen mithilfe von Reverse-Predictivity-Tests, um die biologische Übereinstimmung zu prüfen."
+    ],
+    "es": [
+      "Revise los modelos actuales de inteligencia artificial utilizados en su investigación en busca de suposiciones algorítmicas ocultas.",
+      "Acceda al kit de herramientas de prueba de disponibilidad pública lanzado por el equipo de investigación de la Universidad York.",
+      "Evalúe las características internas del modelo utilizando pruebas de predictividad inversa para comprobar la alineación biológica."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1679978880855-fb35585ce343?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwTWF5JTIwTm90JTIwUHJvY2VzcyUyMFZpc3VhbCUyMEluZm9ybWF0aW9uJTIwTGlrZSUyMHRoZSUyMEh1bWFuJTIwQnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTU5MjQwODV8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1679978880855-fb35585ce343?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwTWF5JTIwTm90JTIwUHJvY2VzcyUyMFZpc3VhbCUyMEluZm9ybWF0aW9uJTIwTGlrZSUyMHRoZSUyMEh1bWFuJTIwQnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTU5MjQwODV8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Resource Database",
+      "authorUrl": "https://unsplash.com/@resourcedatabase?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/3STd9EKdgmw",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/3STd9EKdgmw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwTWF5JTIwTm90JTIwUHJvY2VzcyUyMFZpc3VhbCUyMEluZm9ybWF0aW9uJTIwTGlrZSUyMHRoZSUyMEh1bWFuJTIwQnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTU5MjQwODV8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1635321856029-68a8cbae50fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8QUklMjBNYXklMjBOb3QlMjBQcm9jZXNzJTIwVmlzdWFsJTIwSW5mb3JtYXRpb24lMjBMaWtlJTIwdGhlJTIwSHVtYW4lMjBCcmFpbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NTkyNDA4NXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1635321856029-68a8cbae50fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8QUklMjBNYXklMjBOb3QlMjBQcm9jZXNzJTIwVmlzdWFsJTIwSW5mb3JtYXRpb24lMjBMaWtlJTIwdGhlJTIwSHVtYW4lMjBCcmFpbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NTkyNDA4NXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "OMK",
+      "authorUrl": "https://unsplash.com/@whyomywhy?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/YQkT1zNMSWw",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/YQkT1zNMSWw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8QUklMjBNYXklMjBOb3QlMjBQcm9jZXNzJTIwVmlzdWFsJTIwSW5mb3JtYXRpb24lMjBMaWtlJTIwdGhlJTIwSHVtYW4lMjBCcmFpbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NTkyNDA4NXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1581595219315-a187dd40c322?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEFJJTIwTWF5JTIwTm90JTIwUHJvY2VzcyUyMFZpc3VhbCUyMEluZm9ybWF0aW9uJTIwTGlrZSUyMHRoZSUyMEh1bWFuJTIwQnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTU5MjQwODV8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1581595219315-a187dd40c322?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEFJJTIwTWF5JTIwTm90JTIwUHJvY2VzcyUyMFZpc3VhbCUyMEluZm9ybWF0aW9uJTIwTGlrZSUyMHRoZSUyMEh1bWFuJTIwQnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTU5MjQwODV8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "National Cancer Institute",
+      "authorUrl": "https://unsplash.com/@nci?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/xcN1taJ2y0M",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/xcN1taJ2y0M/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEFJJTIwTWF5JTIwTm90JTIwUHJvY2VzcyUyMFZpc3VhbCUyMEluZm9ybWF0aW9uJTIwTGlrZSUyMHRoZSUyMEh1bWFuJTIwQnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTU5MjQwODV8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1716637644831-e046c73be197?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QUklMjBNYXklMjBOb3QlMjBQcm9jZXNzJTIwVmlzdWFsJTIwSW5mb3JtYXRpb24lMjBMaWtlJTIwdGhlJTIwSHVtYW4lMjBCcmFpbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NTkyNDA4NXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1716637644831-e046c73be197?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QUklMjBNYXklMjBOb3QlMjBQcm9jZXNzJTIwVmlzdWFsJTIwSW5mb3JtYXRpb24lMjBMaWtlJTIwdGhlJTIwSHVtYW4lMjBCcmFpbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NTkyNDA4NXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Aidin Geranrekab",
+      "authorUrl": "https://unsplash.com/@aidingeranrekab?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/bV_P23FXxhI",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/bV_P23FXxhI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QUklMjBNYXklMjBOb3QlMjBQcm9jZXNzJTIwVmlzdWFsJTIwSW5mb3JtYXRpb24lMjBMaWtlJTIwdGhlJTIwSHVtYW4lMjBCcmFpbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NTkyNDA4NXww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoQABwAPu1kqk4ppaQiMAgBMB2JaQABGsgKazekkSgBgodu5gAA4Stm+WrFxNPcw/wb0fJEW/WDktcxdvo+oc2Af7hX4j213IR9Mp9spysyvh2rr6g1WwuAV/MmfHgKmm0ApftfxXNk6jSLg8QqVxE26rjKoAAA",
+  "dominant": "#393939",
+  "glossary": {
+    "en": {
+      "artificial intelligence": "Computer systems designed to perform tasks that typically require human intellect.",
+      "human brain": "The biological organ responsible for processing sensory information and thoughts.",
+      "artificial neural networks": "Computer systems inspired by biological neural networks to recognize patterns.",
+      "object recognition": "The ability to identify and categorize objects within visual inputs.",
+      "assistant professor": "An academic rank below associate professor at a university.",
+      "postdoctoral fellow": "A person conducting research after completing their doctoral degree.",
+      "york university": "A public research university located in Toronto, Canada.",
+      "reverse predictivity testing": "A method used to test if neural responses can predict internal model features.",
+      "neural responses": "Activity patterns produced by neurons in response to stimuli.",
+      "biological systems": "Living organisms or networks like the human visual system."
+    },
+    "vi": {
+      "trí tuệ nhân tạo": "Hệ thống máy tính mô phỏng trí thông minh của con người để thực hiện các nhiệm vụ phức tạp.",
+      "thông tin thị giác": "Dữ liệu hình ảnh mà các sinh vật hoặc máy móc thu nhận và xử lý qua thị giác.",
+      "mạng lưới thần kinh nhân tạo": "Mô hình tính toán lấy cảm hứng từ cấu trúc mạng lưới thần kinh sinh học của não bộ.",
+      "nhận dạng vật thể": "Khả năng phát hiện và xác định các đối tượng xuất hiện trong hình ảnh hoặc video.",
+      "phương pháp kiểm tra khả năng dự đoán ngược": "Kỹ thuật dùng phản ứng thần kinh sinh học để dự đoán lại các đặc điểm bên trong mô hình.",
+      "phản ứng thần kinh": "Sự kích hoạt điện sinh học của các tế bào não khi tiếp nhận thông tin.",
+      "tế bào thần kinh": "Đơn vị cơ bản của hệ thần kinh chịu trách nhiệm truyền tín hiệu điện và hóa học.",
+      "quá trình bên dưới": "Các cơ chế xử lý nội bộ ẩn giấu tạo ra kết quả cuối cùng của hệ thống.",
+      "giả định thuật toán": "Các phỏng đoán cơ bản về cách một thuật toán hoạt động và giải quyết vấn đề.",
+      "tương đồng sinh học": "Mức độ giống nhau về cấu trúc hoặc cách hoạt động so với các cơ chế sinh học."
+    },
+    "fr": {
+      "réseaux de neurones artificiels": "Systèmes informatiques inspirés du cerveau biologique.",
+      "activité cérébrale": "Fonctionnement électrique et chimique des neurones.",
+      "université york": "Institution universitaire où travaille l'équipe de recherche.",
+      "prédictivité inverse": "Méthode de test pour analyser les caractéristiques internes.",
+      "réponses neuronales": "Réactions électriques enregistrées dans les cellules nerveuses.",
+      "processus sous-jacents": "Mécanismes internes cachés qui produisent un résultat.",
+      "systèmes artificiels": "Technologies créées par l'humain comme les intelligences artificielles.",
+      "trousse d'outils": "Ensemble de programmes mis à disposition des développeurs."
+    },
+    "de": {
+      "künstliche neuronale netze": "Computersysteme, die der biologischen Informationsverarbeitung nachempfunden sind.",
+      "kohitij kar": "Assistenzprofessor an der York University und Mitautor der Studie.",
+      "sabine muzellec": "Postdoktorandin an der York University und beteiligte Forschende.",
+      "york university": "Die Universität, an der die genannte Forschungsarbeit durchgeführt wurde.",
+      "reverse-predictivity-tests": "Testmethode zur Überprüfung, ob neuronale Reaktionen interne Modellmerkmale vorhersagen können.",
+      "visuelle informationen": "Visuelle Daten, die von Menschen oder Systemen verarbeitet werden.",
+      "menschliche gehirn": "Das biologische Organ des Menschen für Wahrnehmung und Denken.",
+      "künstliche intelligenz": "Von Maschinen simulierte Intelligenz zur Problemlösung."
+    },
+    "es": {
+      "inteligencia artificial": "Sistemas informáticos diseñados para imitar funciones cognitivas humanas.",
+      "redes neuronales artificiales": "Modelos computacionales inspirados en la estructura del cerebro biológico.",
+      "actividad cerebral": "Patrones de señales eléctricas y químicas entre las neuronas.",
+      "reconocimiento de objetos": "Capacidad de identificar y clasificar elementos visuales.",
+      "respuestas neuronales": "Reacciones eléctricas de las neuronas ante estímulos visuales.",
+      "predictividad inversa": "Método para comprobar si la actividad cerebral predice características internas del modelo.",
+      "algorítmicas": "Relacionadas con conjuntos de reglas para resolver problemas computacionales.",
+      "alineación biológica": "Grado en que un sistema artificial coincide con los procesos biológicos."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-11-29T03:38:14.811Z"
+}
