@@ -1,0 +1,241 @@
+{
+  "slug": "new-viruses-reveal-evolutionary-link-to-cellular-compartment",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=new-viruses-reveal-evolutionary-link-to-cellular-compartment",
+  "category": "science",
+  "tags": [
+    "evolution",
+    "viruses",
+    "artificial intelligence",
+    "biology"
+  ],
+  "title": {
+    "en": "New Viruses Reveal Evolutionary Link to Cellular Compartments",
+    "vi": "Virus mới tiết lộ mối liên kết tiến hóa với các khoang tế bào",
+    "fr": "De nouveaux virus révèlent un lien évolutif avec les compartiments cellulaires",
+    "de": "Neue Viren enthüllen evolutionäre Verbindung zu zellulären Kompartimenten",
+    "es": "Nuevos Virus Revelan un Vínculo Evolutivo con Compartimentos Celulares"
+  },
+  "hook": {
+    "en": "Researchers at the University of Miami discovered a previously unknown group of viruses that challenges current ideas about the origins of cellular structures. Published in Nature Communications, the finding suggests that viruses and tiny protein compartments evolved from each other repeatedly over millions of years.",
+    "vi": "Các nhà nghiên cứu tại Đại học Miami đã phát hiện ra một nhóm virus chưa từng được biết đến trước đây, thách thức các quan điểm hiện tại về nguồn gốc cấu trúc tế bào. Được công bố trên tạp chí Nature Communications, phát hiện cho thấy virus và các khoang protein nhỏ bé đã tiến hóa qua lại lẫn nhau trong hàng triệu năm.",
+    "fr": "Des chercheurs de l'Université de Miami ont découvert un groupe de virus jusqu'alors inconnu qui remet en question les idées actuelles sur les origines des structures cellulaires. Publiée dans Nature Communications, cette découverte suggère que les virus et les minuscules compartiments protéiques ont évolué mutuellement et à plusieurs reprises sur des millions d'années.",
+    "de": "Forscher der University of Miami haben eine bisher unbekannte Gruppe von Viren entdeckt, die gängige Vorstellungen über den Ursprung zellulärer Strukturen herausfordert. Die in Nature Communications veröffentlichte Entdeckung legt nahe, dass Viren und winzige Proteinkompartimente sich über Millionen von Jahren hinweg wiederholt auseinander entwickelt haben.",
+    "es": "Investigadores de la Universidad de Miami descubrieron un grupo de virus previamente desconocido que desafía las ideas actuales sobre los orígenes de las estructuras celulares. Publicado en Nature Communications, el hallazgo sugiere que los virus y los diminutos compartimentos proteicos evolucionaron mutuamente de forma repetida durante millones de años."
+  },
+  "sections": [
+    {
+      "heading_en": "Shared Proteins",
+      "heading_vi": "Protein chung",
+      "body_en": "At the center of the discovery are proteins folding into a distinctive three-dimensional structure named the HK97-fold {source}. These proteins assemble into protective shells found in both viruses and encapsulins. The newly identified viruses possess smaller genomes than other shell-producing viruses. They also carry characteristics of both groups, acting as possible evolutionary intermediates between them.",
+      "body_vi": "Tâm điểm của khám phá là các protein gấp thành cấu trúc ba chiều đặc trưng có tên là nếp gấp HK97 {source}. Các protein này tự lắp ráp thành lớp vỏ bảo vệ có ở cả virus lẫn cấu trúc bao bọc (*encapsulins*). Các virus mới được xác định sở hữu bộ gen nhỏ hơn các virus tạo vỏ khác. Chúng cũng mang đặc điểm của cả hai nhóm, đóng vai trò là các thể trung gian tiến hóa khả dĩ giữa chúng.",
+      "heading_fr": "Protéines partagées",
+      "body_fr": "Au centre de cette découverte se trouvent des protéines se repliant en une structure tridimensionnelle distincte nommée pli HK97 {source}. Ces protéines s'assemblent pour former des enveloppes protectrices présentes à la fois chez les virus et les encapsulines. Les virus nouvellement identifiés possèdent des génomes plus petits que les autres virus producteurs d'enveloppes. Ils portent également des caractéristiques des deux groupes, agissant comme d'éventuels intermédiaires évolutifs entre eux.",
+      "heading_de": "Geteilte Proteine",
+      "body_de": "Im Zentrum der Entdeckung stehen Proteine, die sich zu einer unverwechselbaren dreidimensionalen Struktur falten, dem sogenannten HK97-Fold {source}. Diese Proteine lagern sich zu Schutzhüllen zusammen, die sowohl in Viren als auch in Encapsulinen vorkommen. Die neu identifizierten Viren besitzen kleinere Genome als andere hüllenproduzierende Viren. Zudem tragen sie Merkmale beider Gruppen und fungieren als mögliche evolutionäre Zwischenstufen zwischen ihnen.",
+      "heading_es": "Proteínas Compartidas",
+      "body_es": "En el centro del descubrimiento se encuentran proteínas que se pliegan en una estructura tridimensional distintiva llamada plegamiento HK97 {source}. Estas proteínas se ensamblan en cubiertas protectoras que se encuentran tanto en virus como en encapsulinas. Los virus recién identificados poseen genomas más pequeños que otros virus productores de cubiertas. También portan características de ambos grupos, actuando como posibles intermediarios evolutivos entre ellos."
+    },
+    {
+      "heading_en": "Mining DNA Databases",
+      "heading_vi": "Khai thác cơ sở dữ liệu DNA",
+      "body_en": "Rather than growing viruses in the laboratory, Abelardo Aguilar and Antoni Luque searched genetic databases containing billions of DNA sequences. They combined bioinformatics, protein behavior models, and artificial intelligence tools like AlphaFold. The databases included IMG/M from the U.S. Department of Energy, containing environmental samples from soil, seawater, and the human gut.",
+      "body_vi": "Thay vì nuôi cấy virus trong phòng thí nghiệm, Abelardo Aguilar và Antoni Luque đã tìm kiếm trong các cơ sở dữ liệu di truyền chứa hàng tỷ trình tự DNA. Họ kết hợp tin sinh học (*bioinformatics*), mô hình hành vi protein và các công cụ trí tuệ nhân tạo như AlphaFold. Các cơ sở dữ liệu bao gồm IMG/M từ Bộ Năng lượng Hoa Kỳ, chứa các mẫu môi trường từ đất, nước biển và ruột người.",
+      "heading_fr": "Exploration des bases de données d'ADN",
+      "body_fr": "Plutôt que de cultiver des virus en laboratoire, Abelardo Aguilar et Antoni Luque ont fouillé des bases de données génétiques contenant des milliards de séquences d'ADN. Ils ont combiné la bioinformatique, des modèles de comportement des protéines et des outils d'intelligence artificielle tels qu'AlphaFold. Les bases de données incluaient IMG/M du Département de l'Énergie des États-Unis, contenant des échantillons environnementaux provenant du sol, de l'eau de mer et de l'intestin humain.",
+      "heading_de": "Durchsuchung von DNA-Datenbanken",
+      "body_de": "Anstatt Viren im Labor zu züchten, durchsuchten Abelardo Aguilar und Antoni Luque genetische Datenbanken mit Milliarden von DNA-Sequenzen. Sie kombinierten Bioinformatik, Modelle zum Proteinverhalten und Werkzeuge der künstlichen Intelligenz wie AlphaFold. Die Datenbanken umfassten IMG/M des US-Energieministeriums, die Umweltproben aus Boden, Meerwasser und dem menschlichen Darm enthielten.",
+      "heading_es": "Exploración de Bases de Datos de ADN",
+      "body_es": "En lugar de cultivar virus en el laboratorio, Abelardo Aguilar y Antoni Luque buscaron en bases de datos genéticas que contienen miles de millones de secuencias de ADN. Combinaron bioinformática, modelos de comportamiento de proteínas y herramientas de inteligencia artificial como AlphaFold. Las bases de datos incluyeron IMG/M del Departamento de Energía de EE. UU., que contiene muestras ambientales de suelo, agua de mar y el intestino humano."
+    },
+    {
+      "heading_en": "Unexpected Functions",
+      "heading_vi": "Chức năng bất ngờ",
+      "body_en": "The researchers proposed a molecular explanation centered on procapsids, which are immature viral protein shells. These shells may support both genetic functions and metabolic reactions. This raises the possibility that viral capsids help create environments for biochemical reactions to occur. Scientists may need to examine non-infectious virus versions to fully understand their roles in nature.",
+      "body_vi": "Các nhà nghiên cứu đề xuất một lời giải thích phân tử tập trung vào tiền vỏ capsid (*procapsids*), vốn là lớp vỏ protein virus chưa trưởng thành. Các lớp vỏ này có thể hỗ trợ cả chức năng di truyền lẫn phản ứng trao đổi chất. Điều này dấy lên khả năng vỏ virus giúp tạo ra môi trường cho các phản ứng sinh hóa diễn ra. Các nhà khoa học có thể cần kiểm tra các phiên bản virus không gây bệnh để hiểu hết vai trò của chúng trong tự nhiên.",
+      "heading_fr": "Fonctions inattendues",
+      "body_fr": "Les chercheurs ont proposé une explication moléculaire axée sur les pro-capsides, qui sont des enveloppes protéiques virales immatures. Ces enveloppes peuvent soutenir à la fois des fonctions génétiques et des réactions métaboliques. Cela soulève la possibilité que les capsides virales aident à créer des environnements propices aux réactions biochimiques. Les scientifiques devront peut-être examiner des versions virales non infectieuses pour bien comprendre leurs rôles dans la nature.",
+      "heading_de": "Unerwartete Funktionen",
+      "body_de": "Die Forscher schlugen eine molekulare Erklärung vor, die sich auf Prokapside konzentriert, bei denen es sich um unreife virale Proteinhüllen handelt. Diese Hüllen können sowohl genetische Funktionen als auch Stoffwechselreaktionen unterstützen. Dies wirft die Möglichkeit auf, dass virale Kapside dazu beitragen, Umgebungen für biochemische Reaktionen zu schaffen. Wissenschaftler müssen eventuell nicht-infektiöse Virusversionen untersuchen, um deren Rollen in der Natur vollständig zu verstehen.",
+      "heading_es": "Funciones Inesperadas",
+      "body_es": "Los investigadores propusieron una explicación molecular centrada en las procápsides, que son cubiertas proteicas virales inmaduras. Estas cápsides pueden respaldar tanto funciones genéticas como reacciones metabólicas. Esto plantea la posibilidad de que las cápsides virales ayuden a crear entornos para que ocurran reacciones bioquímicas. Es posible que los científicos deban examinar versiones de virus no infecciosas para comprender plenamente sus roles en la naturaleza."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1579544758184-a8994eb607a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1579544758184-a8994eb607a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "CDC",
+    "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/L0jLHqF7Q94",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/L0jLHqF7Q94/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "Mysterious new viruses reveal a missing link in evolution",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Search genetic databases for uncultured viral sequences",
+      "Analyze protein structures using artificial intelligence tools",
+      "Examine non-infectious viral particles for metabolic functions"
+    ],
+    "vi": [
+      "Tìm kiếm cơ sở dữ liệu di truyền để tìm các trình tự virus chưa được nuôi cấy",
+      "Phân tích cấu trúc protein bằng các công cụ trí tuệ nhân tạo",
+      "Kiểm tra các hạt virus không gây bệnh để tìm chức năng trao đổi chất"
+    ],
+    "fr": [
+      "Rechercher des séquences virales non cultivées dans les bases de données génétiques",
+      "Analyser les structures protéiques à l'aide d'outils d'intelligence artificielle",
+      "Examiner les particules virales non infectieuses pour leurs fonctions métaboliques"
+    ],
+    "de": [
+      "Genetische Datenbanken nach nicht kultivierten viralen Sequenzen durchsuchen",
+      "Proteinstrukturen mithilfe von Werkzeugen der künstlichen Intelligenz analysieren",
+      "Nicht-infektiöse virale Partikel auf Stoffwechselfunktionen untersuchen"
+    ],
+    "es": [
+      "Buscar secuencias virales no cultivadas en bases de datos genéticas",
+      "Analizar estructuras proteicas utilizando herramientas de inteligencia artificial",
+      "Examinar partículas virales no infecciosas en busca de funciones metabólicas"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1579544758184-a8994eb607a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1579544758184-a8994eb607a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "CDC",
+      "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/L0jLHqF7Q94",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/L0jLHqF7Q94/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1579781403289-674275bc71c5?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1579781403289-674275bc71c5?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "CDC",
+      "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/c4IBsSCuwIU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/c4IBsSCuwIU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1576765607998-6d8c4cbc5d83?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1576765607998-6d8c4cbc5d83?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "CDC",
+      "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/yW9ZKX9_fs8",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/yW9ZKX9_fs8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1631824687534-f642fc820d54?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1631824687534-f642fc820d54?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "CDC",
+      "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/9zufjjagejk",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/9zufjjagejk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV3JTIwVmlydXNlcyUyMFJldmVhbCUyMEV2b2x1dGlvbmFyeSUyMExpbmslMjB0byUyMENlbGx1bGFyJTIwQ29tcGFydG1lbnRzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2MDEyMTg0fDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADwBACdASoQABwAPu1mqk4ppaOiMAgBMB2JbACdMoMlj0dhGWl/Wjg3oEzSstRTVoAA9VXQhMOMQ/ozDhXf0pJDep71piZGQin3hfo34YIr4NBi1RMovXKlyfydC32wCfZLneidngJkAts0fefQ9a2XS3vLX1XOdMuwSH4ct73JX6c3C9nvAgU9jrQfTmz0WCM+bvyvqgAvPXOiCgoRB+kZEZ2DpKiHRPknSAAA",
+  "dominant": "#6e6a6a",
+  "glossary": {
+    "en": {
+      "hk97-fold": "A distinctive three-dimensional protein structure found in protective shells of viruses and encapsulins.",
+      "encapsulins": "Tiny protein compartments that share structural similarities with viruses.",
+      "genomes": "The complete set of genetic material carried by an organism or virus.",
+      "abelardo aguilar": "One of the researchers who searched genetic databases for viral sequences.",
+      "antoni luque": "A researcher who helped discover the new group of viruses.",
+      "bioinformatics": "The use of computer tools to analyze biological data such as DNA sequences.",
+      "alphafold": "An artificial intelligence tool used to model protein behaviors and structures.",
+      "img/m": "A genetic database from the U.S. Department of Energy containing environmental samples.",
+      "procapsids": "Immature viral protein shells that may support genetic and metabolic functions.",
+      "capsids": "Protein shells of viruses that may help create environments for biochemical reactions."
+    },
+    "vi": {
+      "nếp gấp hk97": "Cấu trúc ba chiều đặc trưng của protein tự lắp ráp thành lớp vỏ bảo vệ.",
+      "encapsulins": "Cấu trúc bao bọc protein nhỏ bé có ở cả virus và các khoang tế bào.",
+      "tin sinh học": "Lĩnh vực khoa học kết hợp khoa học máy tính để phân tích dữ liệu sinh học.",
+      "bioinformatics": "Thuật ngữ tiếng Anh chỉ ngành tin sinh học phân tích trình tự DNA.",
+      "alphafold": "Công cụ trí tuệ nhân tạo dùng để dự đoán mô hình hành vi và cấu trúc protein.",
+      "img/m": "Cơ sở dữ liệu di truyền chứa các mẫu môi trường từ Bộ Năng lượng Hoa Kỳ.",
+      "tiền vỏ capsid": "Lớp vỏ protein virus chưa trưởng thành hỗ trợ chức năng di truyền và trao đổi chất.",
+      "procapsids": "Thuật ngữ tiếng Anh chỉ tiền vỏ capsid hoặc lớp vỏ protein virus chưa trưởng thành."
+    },
+    "fr": {
+      "nature communications": "Revue scientifique internationale où a été publiée la découverte.",
+      "pli hk97": "Structure tridimensionnelle distinctive adoptée par certaines protéines.",
+      "encapsulines": "Minuscules compartiments protéiques cellulaires.",
+      "génomes": "Ensemble du matériel génétique d'un organisme.",
+      "abelardo aguilar": "Chercheur associé à cette découverte.",
+      "antoni luque": "Co-auteur de l'étude sur ces nouveaux virus.",
+      "bioinformatique": "Application des mathématiques et de l'informatique à la biologie.",
+      "alphafold": "Outil d'intelligence artificielle prédisant les structures protéiques.",
+      "img/m": "Base de données génétiques du Département de l'Énergie des États-Unis.",
+      "pro-capsides": "Enveloppes protéiques virales immatures."
+    },
+    "de": {
+      "hk97-fold": "Eine charakteristische dreidimensionale Proteinstruktur, die sich in Virushüllen und Encapsulinen findet.",
+      "encapsulinen": "Winzige Proteinkompartimente in Zellen, die Enzyme oder andere Moleküle einkapseln.",
+      "genome": "Die Gesamtheit der genetischen Information eines Organismus oder Virus.",
+      "bioinformatik": "Anwendung von Informatik und Statistik auf biologische Daten wie DNA-Sequenzen.",
+      "alphafold": "Ein auf künstlicher Intelligenz basierendes Programm zur Vorhersage von Proteinstrukturen.",
+      "img/m": "Eine große Datenbank für genomische und metagenomische Umweltdaten.",
+      "prokapside": "Unreife Proteinhüllen von Viren vor der Reifung und dem Einbau des Erbguts.",
+      "kapside": "Die schützende Proteinhülle von Viren, die das genetische Material umschließt."
+    },
+    "es": {
+      "plegamiento hk97": "Estructura tridimensional distintiva que adoptan ciertas proteínas para formar cubiertas protectoras en virus.",
+      "encapsulinas": "Compartimentos proteicos diminutos que se encuentran en diversos organismos y comparten similitudes estructurales con virus.",
+      "genomas": "Conjunto completo de instrucciones genéticas que posee un organismo o virus.",
+      "bioinformática": "Disciplina científica que utiliza herramientas computacionales para analizar datos biológicos complejos.",
+      "alphafold": "Herramienta de inteligencia artificial utilizada para predecir la estructura tridimensional de las proteínas.",
+      "procápsides": "Cubiertas proteicas virales inmaduras que participan en el desarrollo estructural del virus.",
+      "cápsides": "Cubierta proteica que envuelve el material genético de un virus.",
+      "reacciones metabólicas": "Procesos químicos que ocurren dentro de las células para mantener la vida."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-11-30T04:06:10.284Z"
+}
