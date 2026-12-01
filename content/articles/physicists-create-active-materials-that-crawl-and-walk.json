@@ -1,0 +1,246 @@
+{
+  "slug": "physicists-create-active-materials-that-crawl-and-walk",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=physicists-create-active-materials-that-crawl-and-walk",
+  "category": "technology",
+  "tags": [
+    "active matter",
+    "physics",
+    "robotics",
+    "materials science"
+  ],
+  "title": {
+    "en": "Physicists Create Active Materials That Crawl and Walk",
+    "vi": "Các nhà vật lý tạo ra vật liệu chủ động có khả năng bò và đi",
+    "fr": "Des physiciens créent des matériaux actifs qui rampent et marchent",
+    "de": "Physiker erschaffen aktive Materialien, die kriechen und gehen",
+    "es": "Físicos crean materiales activos que gatean y caminan"
+  },
+  "hook": {
+    "en": "Most substances remain passive when pushed or pulled. A distinct category of matter draws on its internal energy to shift shape spontaneously. Researchers from multiple universities have now uncovered unusual mechanical behaviors that may transform future machine and robot design {source}.",
+    "vi": "Hầu hết các chất giữ nguyên trạng thái thụ động khi chịu lực tác dụng. Một nhóm vật liệu đặc biệt sử dụng năng lượng bên trong để tự động thay đổi hình dạng. Các nhà nghiên cứu từ nhiều trường đại học vừa phát hiện ra những hành vi cơ học bất thường có thể thay đổi thiết kế máy móc và robot trong tương lai {source}.",
+    "fr": "La plupart des substances restent passives lorsqu'elles sont poussées ou tirées. Une catégorie distincte de matière puise dans son énergie interne pour changer de forme spontanément. Des chercheurs de plusieurs universités ont maintenant mis au jour des comportements mécaniques inhabituels susceptibles de transformer la conception future des machines et des robots {source}.",
+    "de": "Die meisten Substanzen verhalten sich passiv, wenn sie geschoben oder gezogen werden. Eine besondere Materiekategorie schöpft aus innerer Energie, um spontan die Form zu verändern. Forscher mehrerer Universitäten haben nun ungewöhnliche mechanische Verhaltensweisen entdeckt, die das künftige Maschinen- und Roboterdesign verändern könnten {source}.",
+    "es": "La mayoría de las sustancias permanecen pasivas al ser empujadas o estiradas. Una categoría distinta de materia recurre a su energía interna para cambiar de forma espontáneamente. Investigadores de múltiples universidades han descubierto ahora comportamientos mecánicos inusuales que pueden transformar el diseño futuro de máquinas y robots {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "Transforming Buckling and Snapping",
+      "heading_vi": "Biến đổi hiện tượng uốn cong và bật góc",
+      "body_en": "Standard passive structures bend and snap only once under external force. Researchers built a flexible chain of rods with small motors at the joints, creating asymmetrical interactions. When external forces acted on these active chains, the structures produced ongoing oscillations rather than a single movement. This behavior stems from a transformed critical point, allowing the chains to generate movements resembling crawling and walking.",
+      "body_vi": "Các cấu trúc thụ động tiêu chuẩn chỉ uốn cong và bật góc một lần khi chịu lực bên ngoài. Các nhà nghiên cứu đã chế tạo một chuỗi thanh linh hoạt gắn động cơ nhỏ tại các khớp, tạo ra sự tương tác bất đối xứng. Khi lực tác động lên các chuỗi [p:chủ động] này, cấu trúc tạo ra dao động liên tục thay vì chỉ chuyển động một lần. Hiện tượng này xuất phát từ một điểm tới hạn đã biến đổi, cho phép chuỗi tạo ra các chuyển động giống như bò và đi.",
+      "heading_fr": "Transformer le flambage et le déclenchement",
+      "body_fr": "Les structures passives standard se plient et se déclenchent une seule fois sous l'effet d'une force externe. Les chercheurs ont construit une chaîne flexible de tiges dotées de petits moteurs au niveau des articulations, créant ainsi des interactions asymétriques. Lorsque des forces externes ont agi sur ces chaînes actives, les structures ont produit des oscillations continues plutôt qu'un mouvement unique. Ce comportement découle d'un point critique transformé, permettant aux chaînes de générer des mouvements rappelant la reptation et la marche.",
+      "heading_de": "Verformung und sprunghafte Bewegung",
+      "body_de": "Standardmäßige passive Strukturen biegen und schnappen unter äußerer Krafteinwirkung nur einmal. Forscher bauten eine flexible Kette aus Stäben mit kleinen Motoren an den Gelenken, wodurch asymmetrische Wechselwirkungen entstanden. Wenn äußere Kräfte auf diese aktiven Ketten einwirkten, erzeugten die Strukturen fortlaufende Schwingungen statt einer einzigen Bewegung. Dieses Verhalten rührt von einem veränderten kritischen Punkt her, wodurch die Ketten Bewegungen erzeugen können, die an Kriechen und Gehen erinnern.",
+      "heading_es": "Transformando el pandeo y el chasquido",
+      "body_es": "Las estructuras pasivas estándar se doblan y chascan una sola vez bajo una fuerza externa. Los investigadores construyeron una cadena flexible de varillas con pequeños motores en las articulaciones, creando interacciones asimétricas. Cuando las fuerzas externas actuaron sobre estas cadenas activas, las estructuras produjeron oscilaciones continuas en lugar de un movimiento único. Este comportamiento surge de un punto crítico transformado, lo que permite a las cadenas generar movimientos similares al gateo y la caminata."
+    },
+    {
+      "heading_en": "Challenging Engineering Principles",
+      "heading_vi": "Thách thức các nguyên lý kỹ thuật",
+      "body_en": "A separate investigation challenged Le Chatelier's Principle, which states that changes to individual parts should produce corresponding changes in the entire structure. The team built a flat, two-dimensional network using motors and rods. They discovered that increasing the activity of individual components can actually reduce the activity of the material as a whole, upending standard engineering expectations.",
+      "body_vi": "Một cuộc khảo sát khác đã thách thức nguyên lý Le Chatelier, vốn cho rằng các thay đổi ở từng bộ phận riêng lẻ sẽ tạo ra sự thay đổi tương ứng ở toàn bộ cấu trúc. Nhóm nghiên cứu đã xây dựng một mạng lưới phẳng hai chiều bằng động cơ và các thanh nối. Họ phát hiện ra rằng việc gia tăng hoạt tính của từng thành phần riêng lẻ thực chất có thể làm giảm hoạt tính của toàn bộ vật liệu, đảo lộn các kỳ vọng kỹ thuật thông thường.",
+      "heading_fr": "Remettre en cause les principes d'ingénierie",
+      "body_fr": "Une autre étude a remis en question le principe de Le Chatelier, qui stipule que les modifications apportées à des parties individuelles doivent produire des changements correspondants dans l'ensemble de la structure. L'équipe a construit un réseau plat et bidimensionnel à l'aide de moteurs et de tiges. Ils ont découvert que l'augmentation de l'activité des composants individuels peut en réalité réduire l'activité globale du matériau, bouleversant ainsi les attentes classiques en matière d'ingénierie.",
+      "heading_de": "Herausforderung für ingenieurwissenschaftliche Prinzipien",
+      "body_de": "Eine separate Untersuchung stellte das Prinzip von Le Chatelier infrage, dem zufolge Änderungen an einzelnen Teilen entsprechende Änderungen in der gesamten Struktur hervorrufen sollten. Das Team baute ein flaches, zweidimensionales Netzwerk aus Motoren und Stäben. Sie entdeckten, dass die Erhöhung der Aktivität einzelner Komponenten die Aktivität des Materials als Ganzes tatsächlich verringern kann, was herkömmliche ingenieurwissenschaftliche Erwartungen auf den Kopf stellt.",
+      "heading_es": "Desafiando los principios de la ingeniería",
+      "body_es": "Una investigación separada desafió el principio de Le Chatelier, el cual establece que los cambios en las partes individuales deben producir cambios correspondientes en toda la estructura. El equipo construyó una red bidimensional plana utilizando motores y varillas. Descubrieron que aumentar la actividad de los componentes individuales puede reducir de hecho la actividad del material en su conjunto, trastocando las expectativas estándar de la ingeniería."
+    },
+    {
+      "heading_en": "The Role of Percolation",
+      "heading_vi": "Vai trò của hiện tượng thấm lọc",
+      "body_en": "The team identified [p:percolation] as the key mechanism behind this counterintuitive effect. If interconnected components have low activity, they prevent elastic responses from spreading through the structure. The way components connect proves just as important as their individual properties, explaining why more localized activity does not automatically produce a more active structure overall.",
+      "body_vi": "Nhóm nghiên cứu xác định hiện tượng thấm lọc (*percolation*) là cơ chế chính đằng sau hiệu ứng đi ngược lại trực giác này. Nếu các thành phần liên kết có hoạt tính thấp, chúng sẽ ngăn cản phản ứng đàn hồi lan truyền qua cấu trúc. Cách thức các thành phần kết nối hóa ra quan trọng không kém gì tính chất riêng lẻ của chúng, giải thích vì sao hoạt tính cục bộ cao hơn không tự động tạo ra một cấu trúc tổng thể năng động hơn.",
+      "heading_fr": "Le rôle de la percolation",
+      "body_fr": "L'équipe a identifié la [p:percolation] comme le mécanisme clé à l'origine de cet effet contre-intuitif. Si les composants interconnectés ont une faible activité, ils empêchent les réponses élastiques de se propager dans toute la structure. La façon dont les composants se connectent s'avère tout aussi importante que leurs propriétés individuelles, ce qui explique pourquoi une activité plus localisée ne produit pas automatiquement une structure plus active dans l'ensemble.",
+      "heading_de": "Die Rolle der Perkolation",
+      "body_de": "Das Team identifizierte [p:Perkolation] als den Schlüsselmechanismus hinter diesem kontraintuitiven Effekt. Wenn miteinander verbundene Komponenten eine geringe Aktivität aufweisen, verhindern sie, dass sich elastische Reaktionen durch die Struktur ausbreiten. Die Art und Weise, wie sich Komponenten verbinden, erweist sich als ebenso wichtig wie ihre individuellen Eigenschaften, was erklärt, warum eine stärker lokalisierte Aktivität nicht automatisch insgesamt zu einer aktiveren Struktur führt.",
+      "heading_es": "El papel de la percolación",
+      "body_es": "El equipo identificó [p:percolación] como el mecanismo clave detrás de este efecto contraintuitivo. Si los componentes interconectados tienen baja actividad, impiden que las respuestas elásticas se propaguen a través de la estructura. La forma en que se conectan los componentes demuestra ser tan importante como sus propiedades individuales, lo que explica por qué una mayor actividad localizada no produce automáticamente una estructura más activa en general."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1676030789424-7fec70ed4840?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFBoeXNpY2lzdHMlMjBDcmVhdGUlMjBBY3RpdmUlMjBNYXRlcmlhbHMlMjBUaGF0JTIwQ3Jhd2wlMjBhbmQlMjBXYWxrJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MTI1NzI2fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1676030789424-7fec70ed4840?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFBoeXNpY2lzdHMlMjBDcmVhdGUlMjBBY3RpdmUlMjBNYXRlcmlhbHMlMjBUaGF0JTIwQ3Jhd2wlMjBhbmQlMjBXYWxrJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MTI1NzI2fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Shubham Dhage",
+    "authorUrl": "https://unsplash.com/@theshubhamdhage?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/5z7tIUPEO5A",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/5z7tIUPEO5A/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFBoeXNpY2lzdHMlMjBDcmVhdGUlMjBBY3RpdmUlMjBNYXRlcmlhbHMlMjBUaGF0JTIwQ3Jhd2wlMjBhbmQlMjBXYWxrJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MTI1NzI2fDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796126299/pagemoor/covers/physicists-create-active-materials-that-crawl-and-walk-140521.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796126303/pagemoor/covers/physicists-create-active-materials-that-crawl-and-walk-140521-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-140521/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "Strange new materials can crawl, walk, and dig like living creatures",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Examine how internal energy sources operate in soft robotics research.",
+      "Review the mechanics of critical exceptional points in active chains.",
+      "Analyze percolation pathways in two-dimensional material networks."
+    ],
+    "vi": [
+      "Nghiên cứu cách thức hoạt động của các nguồn năng lượng bên trong trong lĩnh vực chế tạo robot mềm.",
+      "Xem xét cơ chế học tập của các điểm đặc biệt tới hạn trong các chuỗi chủ động.",
+      "Phân tích các đường dẫn thấm lọc trong các mạng lưới vật liệu hai chiều."
+    ],
+    "fr": [
+      "Examiner le fonctionnement des sources d'énergie interne dans la recherche sur la robotique molle.",
+      "Passer en revue la mécanique des points critiques exceptionnels dans les chaînes actives.",
+      "Analyser les voies de percolation dans les réseaux de matériaux bidimensionnels."
+    ],
+    "de": [
+      "Untersuche, wie innere Energiequellen in der Forschung zur weichen Robotik funktionieren.",
+      "Überprüfe die Mechanik kritischer Ausnahmepunkte in aktiven Ketten.",
+      "Analysiere Perkolationspfade in zweidimensionalen Materialnetzwerken."
+    ],
+    "es": [
+      "Examina cómo operan las fuentes de energía interna en la investigación de robótica blanda.",
+      "Revisa la mecánica de los puntos críticos excepcionales en cadenas activas.",
+      "Analiza las vías de percolación en redes de materiales bidimensionales."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1676030789424-7fec70ed4840?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFBoeXNpY2lzdHMlMjBDcmVhdGUlMjBBY3RpdmUlMjBNYXRlcmlhbHMlMjBUaGF0JTIwQ3Jhd2wlMjBhbmQlMjBXYWxrJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MTI1NzI2fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1676030789424-7fec70ed4840?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFBoeXNpY2lzdHMlMjBDcmVhdGUlMjBBY3RpdmUlMjBNYXRlcmlhbHMlMjBUaGF0JTIwQ3Jhd2wlMjBhbmQlMjBXYWxrJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MTI1NzI2fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Shubham Dhage",
+      "authorUrl": "https://unsplash.com/@theshubhamdhage?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/5z7tIUPEO5A",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/5z7tIUPEO5A/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFBoeXNpY2lzdHMlMjBDcmVhdGUlMjBBY3RpdmUlMjBNYXRlcmlhbHMlMjBUaGF0JTIwQ3Jhd2wlMjBhbmQlMjBXYWxrJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MTI1NzI2fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1673245886349-6b0cae152c50?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UGh5c2ljaXN0cyUyMENyZWF0ZSUyMEFjdGl2ZSUyME1hdGVyaWFscyUyMFRoYXQlMjBDcmF3bCUyMGFuZCUyMFdhbGslMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYxMjU3MjZ8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1673245886349-6b0cae152c50?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UGh5c2ljaXN0cyUyMENyZWF0ZSUyMEFjdGl2ZSUyME1hdGVyaWFscyUyMFRoYXQlMjBDcmF3bCUyMGFuZCUyMFdhbGslMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYxMjU3MjZ8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "TSD Studio",
+      "authorUrl": "https://unsplash.com/@tsd_studio?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/h4jic2mva_E",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/h4jic2mva_E/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UGh5c2ljaXN0cyUyMENyZWF0ZSUyMEFjdGl2ZSUyME1hdGVyaWFscyUyMFRoYXQlMjBDcmF3bCUyMGFuZCUyMFdhbGslMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYxMjU3MjZ8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1676030789476-b42a14ad298d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8UGh5c2ljaXN0cyUyMENyZWF0ZSUyMEFjdGl2ZSUyME1hdGVyaWFscyUyMFRoYXQlMjBDcmF3bCUyMGFuZCUyMFdhbGslMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYxMjU3MjZ8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1676030789476-b42a14ad298d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8UGh5c2ljaXN0cyUyMENyZWF0ZSUyMEFjdGl2ZSUyME1hdGVyaWFscyUyMFRoYXQlMjBDcmF3bCUyMGFuZCUyMFdhbGslMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYxMjU3MjZ8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Shubham Dhage",
+      "authorUrl": "https://unsplash.com/@theshubhamdhage?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/O_KlHFkFWck",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/O_KlHFkFWck/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8UGh5c2ljaXN0cyUyMENyZWF0ZSUyMEFjdGl2ZSUyME1hdGVyaWFscyUyMFRoYXQlMjBDcmF3bCUyMGFuZCUyMFdhbGslMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYxMjU3MjZ8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1679379121062-91bcf75dcfaf?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMENyZWF0ZSUyMEFjdGl2ZSUyME1hdGVyaWFscyUyMFRoYXQlMjBDcmF3bCUyMGFuZCUyMFdhbGslMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYxMjU3MjZ8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1679379121062-91bcf75dcfaf?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMENyZWF0ZSUyMEFjdGl2ZSUyME1hdGVyaWFscyUyMFRoYXQlMjBDcmF3bCUyMGFuZCUyMFdhbGslMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYxMjU3MjZ8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Brew Cat",
+      "authorUrl": "https://unsplash.com/@brewcat?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/XIPc-R4o8gA",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/XIPc-R4o8gA/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMENyZWF0ZSUyMEFjdGl2ZSUyME1hdGVyaWFscyUyMFRoYXQlMjBDcmF3bCUyMGFuZCUyMFdhbGslMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYxMjU3MjZ8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBACdASoQABwAPu1iqk2ppaQiMAgBMB2JZQC7ACP/98ZMuayTHDmet/zwAAD+6UBuZeZwlQd5aHGyiwOKOAMHNMuE0xXPrpmHdMRNUg63H8F1jmQ0cG4x8r2gstN1ebG+vhGkvklOTFfyqytpcwjOHuW9HGI9Yoc1JU2W9C/Col69bW2F/YlrSAA=",
+  "dominant": "#2b261d",
+  "glossary": {
+    "en": {
+      "active materials": "Substances that draw on internal energy to shift shape spontaneously.",
+      "passive": "Remaining unchanged or inert when pushed or pulled by external forces.",
+      "asymmetrical": "Lacking symmetry or having unequal interactions between parts.",
+      "oscillations": "Ongoing back-and-forth movements or vibrations produced by the structure.",
+      "critical point": "A transformed threshold allowing chains to generate crawling and walking.",
+      "le chatelier's principle": "A rule stating that changes to parts should produce corresponding whole changes.",
+      "two-dimensional network": "A flat structural arrangement built using motors and rods.",
+      "percolation": "The key mechanism explaining how responses spread through the structure.",
+      "elastic responses": "Flexible reactions that spread through interconnected components."
+    },
+    "vi": {
+      "vật liệu chủ động": "Vật liệu sử dụng năng lượng bên trong để tự động thay đổi hình dạng.",
+      "động cơ": "Thiết bị nhỏ gắn tại các khớp để tạo ra chuyển động.",
+      "chuỗi thanh linh hoạt": "Cấu trúc gồm các thanh nối có khả năng uốn cong và di chuyển.",
+      "điểm tới hạn": "Ngưỡng giới hạn tạo ra sự biến đổi trạng thái của cấu trúc.",
+      "nguyên lý le chatelier": "Nguyên lý cho rằng thay đổi bộ phận sẽ tạo thay đổi tương ứng toàn cấu trúc.",
+      "mạng lưới phẳng hai chiều": "Cấu trúc vật liệu được xây dựng từ động cơ và các thanh nối.",
+      "hoạt tính": "Mức độ hoạt động hoặc khả năng tạo ra phản ứng của thành phần.",
+      "thấm lọc": "Cơ chế lan truyền phản ứng đàn hồi qua cấu trúc vật liệu.",
+      "phản ứng đàn hồi": "Sự đáp trả của vật liệu khi chịu tác động từ lực bên ngoài.",
+      "robot mềm": "Lĩnh vực chế tạo robot sử dụng các vật liệu linh hoạt, co giãn."
+    },
+    "fr": {
+      "flambage": "Déformation subie par une structure sous l'effet d'une force de compression.",
+      "interactions asymétriques": "Interactions dont les effets ne sont pas symétriques dans la structure.",
+      "oscillations": "Mouvements de va-et-vient réguliers autour d'une position d'équilibre.",
+      "point critique": "État ou seuil où un système change brusquement de comportement.",
+      "principe de le chatelier": "Principe selon lequel un système réagit aux contraintes pour atténuer leur effet.",
+      "réseau plat et bidimensionnel": "Structure organisée sur deux dimensions spatiales.",
+      "percolation": "Phénomène de propagation et de connexion à travers un milieu.",
+      "réponses élastiques": "Capacités d'un matériau à reprendre sa forme après une déformation."
+    },
+    "de": {
+      "materiekategorie": "Eine bestimmte Gruppe oder Klasse von Stoffen mit gemeinsamen physikalischen Eigenschaften.",
+      "asymmetrische wechselwirkungen": "Wechselwirkungen zwischen Kräften, die nicht gleichmäßig oder spiegelbildlich verteilt sind.",
+      "schwingungen": "Periodische, wiederkehrende Bewegungen um einen festen Ruhepunkt herum.",
+      "prinzip von le chatelier": "Ein naturwissenschaftliches Prinzip über das Ausweichen von Systemen bei äußerer Störung.",
+      "komponenten": "Die einzelnen Bauteile oder Elemente, aus denen ein komplexes System besteht.",
+      "perkolation": "Das Durchdringen oder Ausbreiten von Prozessen durch ein zusammenhängendes Netzwerk von Kanälen.",
+      "kontraintuitiven": "Der menschlichen Intuition oder der logischen Erwartung direkt widersprechend.",
+      "elastische reaktionen": "Verformungen eines Körpers, die nach Wegfall der Krafteinwirkung wieder verschwinden."
+    },
+    "es": {
+      "percolación": "Paso de fluidos o propagación de efectos a través de un medio poroso o una red interconectada.",
+      "energía interna": "Energía contenida dentro de un sistema físico que puede convertirse en trabajo mecánico.",
+      "oscilaciones": "Movimientos repetitivos de vaivén alrededor de una posición central de equilibrio.",
+      "punto crítico": "Estado singular donde un sistema físico experimenta cambios drásticos en su comportamiento.",
+      "robótica blanda": "Rama de la robótica que diseña robots con materiales flexibles similares a los de los seres vivos.",
+      "red bidimensional": "Estructura organizada en un plano de dos dimensiones, con longitud y anchura.",
+      "interacciones asimétricas": "Relaciones de fuerza o influencia mutua que carecen de simetría estructural.",
+      "efecto contraintuitivo": "Fenómeno que contradice las expectativas lógicas o el sentido común inicial."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-01T11:43:53.366Z"
+}

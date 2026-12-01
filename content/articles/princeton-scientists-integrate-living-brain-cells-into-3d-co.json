@@ -1,0 +1,232 @@
+{
+  "slug": "princeton-scientists-integrate-living-brain-cells-into-3d-co",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=princeton-scientists-integrate-living-brain-cells-into-3d-co",
+  "category": "technology",
+  "tags": [
+    "biocomputing",
+    "neuroscience",
+    "artificial intelligence",
+    "electronics"
+  ],
+  "title": {
+    "en": "Princeton Scientists Integrate Living Brain Cells Into 3D Computer Chips",
+    "vi": "Các nhà khoa học Princeton tích hợp tế bào não sống vào chip máy tính ba chiều",
+    "fr": "Des scientifiques de Princeton intègrent des cellules cérébrales vivantes dans des puces informatiques 3D",
+    "de": "Princeton-Wissenschaftler integrieren lebende Gehirnzellen in 3D-Computerchips",
+    "es": "Científicos de Princeton integran células cerebrales vivas en chips de computadora en 3D"
+  },
+  "hook": {
+    "en": "Researchers at Princeton University built a computing device that combines living brain cells with electronics {source}. By embedding microscopic wires inside a growing neural network, the team successfully trained the system to recognize specific patterns, pointing toward significantly more energy-efficient computer architectures.",
+    "vi": "Các nhà nghiên cứu tại Đại học Princeton đã chế tạo một thiết bị điện toán kết hợp tế bào não sống với các linh kiện điện tử {source}. Bằng cách gắn các dây dẫn vi mô bên trong một mạng lưới thần kinh đang phát triển, nhóm nghiên cứu đã huấn luyện thành công hệ thống để nhận diện các mẫu tín hiệu cụ thể, mở ra hướng đi cho các kiến trúc máy tính tiết kiệm năng lượng hơn đáng kể.",
+    "fr": "Des chercheurs de l'Université de Princeton ont construit un dispositif informatique qui combine des cellules cérébrales vivantes avec de l'électronique {source}. En intégrant des fils microscopiques au sein d'un réseau neuronal en croissance, l'équipe a réussi à entraîner le système à reconnaître des schémas spécifiques, ouvrant la voie à des architectures informatiques nettement plus économes en énergie.",
+    "de": "Forscher der Princeton University haben ein Computergerät gebaut, das lebende Gehirnzellen mit Elektronik kombiniert {source}. Durch das Einbetten mikroskopisch kleiner Drähte in ein wachsendes neuronales Netzwerk gelang es dem Team, das System darauf zu trainieren, spezifische Muster zu erkennen, was auf deutlich energieeffizientere Computerarchitekturen hindeutet.",
+    "es": "Investigadores de la Universidad de Princeton construyeron un dispositivo informático que combina células cerebrales vivas con componentes electrónicos {source}. Al integrar cables microscópicos dentro de una red neuronal en crecimiento, el equipo logró entrenar con éxito al sistema para reconocer patrones específicos, lo que apunta hacia arquitecturas informáticas considerablemente más eficientes desde el punto de vista energético."
+  },
+  "sections": [
+    {
+      "heading_en": "Embedding Electronics Inside Neural Networks",
+      "heading_vi": "Nhúng thiết bị điện tử vào mạng lưới thần kinh",
+      "body_en": "Previous methods grew neurons in flat dishes or simple three-dimensional clusters. The Princeton team constructed a three-dimensional mesh of microscopic metal wires and electrodes supported by a thin epoxy coating. This flexible scaffold allowed tens of thousands of neurons to grow into an extensive network capable of performing computational tasks.",
+      "body_vi": "Các phương pháp trước đây nuôi cấy tế bào thần kinh (*neurons*) trong đĩa phẳng hoặc các cụm ba chiều đơn giản. Nhóm nghiên cứu tại Princeton đã tạo ra một lưới ba chiều gồm các dây kim loại vi mô và điện cực được hỗ trợ bởi lớp phủ epoxy siêu mỏng. Khung đỡ linh hoạt này cho phép hàng chục nghìn tế bào thần kinh phát triển thành một mạng lưới rộng lớn có khả năng thực hiện các tác vụ tính toán.",
+      "heading_fr": "Intégration de l'électronique au sein des réseaux neuronaux",
+      "body_fr": "Les méthodes précédentes cultivaient des neurones dans des boîtes de Petri plates ou de simples amas tridimensionnels. L'équipe de Princeton a construit un maillage tridimensionnel de fils métalliques microscopiques et d'électrodes soutenu par un mince revêtement époxy. Cet échafaudage flexible a permis à des dizaines de milliers de neurones de croître en un vaste réseau capable d'exécuter des tâches de calcul.",
+      "heading_de": "Elektronik in neuronale Netzwerke einbetten",
+      "body_de": "Frühere Methoden züchteten Neuronen in flachen Schalen oder einfachen dreidimensionalen Clustern. Das Princeton-Team konstruierte ein dreidimensionales Netz aus mikroskopisch kleinen Metalldrähten und Elektroden, das durch eine dünne Epoxidbeschichtung gestützt wird. Dieses flexible Gerüst ermöglichte es Zehntausenden von Neuronen, zu einem ausgedehnten Netzwerk heranzuwachsen, das Rechenaufgaben ausführen kann.",
+      "heading_es": "Integración de componentes electrónicos en redes neuronales",
+      "body_es": "Los métodos anteriores cultivaban neuronas en placas planas o en grupos tridimensionales simples. El equipo de Princeton construyó una malla tridimensional de alambres metálicos microscópicos y electrodos sostenidos por un recubrimiento delgado de epoxi. Este andamio flexible permitió que decenas de miles de neuronas crecieran en una red extensa capaz de realizar tareas computacionales."
+    },
+    {
+      "heading_en": "Training the System to Recognize Patterns",
+      "heading_vi": "Huấn luyện hệ thống nhận diện các mẫu tín hiệu",
+      "body_en": "Led by Tian-Ming Fu, James Sturm, and Kumar Mritunjay, the team monitored electrical activity over six months. They trained an algorithm to identify different spatial arrangements and timing variations in electrical pulses. The system successfully distinguished between these patterns during experiments published in Nature Electronics.",
+      "body_vi": "Dưới sự dẫn dắt của Tian-Ming Fu, James Sturm và Kumar Mritunjay, nhóm nghiên cứu đã theo dõi hoạt động điện trong hơn sáu tháng. Họ huấn luyện một thuật toán để nhận dạng các sắp xếp không gian và biến thể thời gian khác nhau trong các xung điện. Hệ thống đã phân biệt thành công các mẫu này trong các thí nghiệm được công bố trên tạp chí Nature Electronics.",
+      "heading_fr": "Entraînement du système à reconnaître des schémas",
+      "body_fr": "Dirigée par Tian-Ming Fu, James Sturm et Kumar Mritunjay, l'équipe a surveillé l'activité électrique pendant six mois. Ils ont entraîné un algorithme à identifier différentes dispositions spatiales et variations temporelles dans les impulsions électriques. Le système a distingué avec succès ces schémas lors d'expériences publiées dans Nature Electronics.",
+      "heading_de": "Das System auf das Erkennen von Mustern trainieren",
+      "body_de": "Unter der Leitung von Tian-Ming Fu, James Sturm und Kumar Mritunjay überwachte das Team über sechs Monate hinweg die elektrische Aktivität. Sie trainierten einen Algorithmus, um verschiedene räumliche Anordnungen und zeitliche Variationen in elektrischen Impulsen zu identifizieren. Das System unterschied bei Experimenten, die in Nature Electronics veröffentlicht wurden, erfolgreich zwischen diesen Mustern.",
+      "heading_es": "Entrenamiento del sistema para reconocer patrones",
+      "body_es": "Liderado por Tian-Ming Fu, James Sturm y Kumar Mritunjay, el equipo supervisó la actividad eléctrica durante seis meses. Entrenaron un algoritmo para identificar distintas disposiciones espaciales y variaciones temporales en los impulsos eléctricos. El sistema distinguió con éxito entre estos patrones durante experimentos publicados en Nature Electronics."
+    },
+    {
+      "heading_en": "Addressing Artificial Intelligence Energy Demands",
+      "heading_vi": "Giải quyết nhu cầu năng lượng của trí tuệ nhân tạo",
+      "body_en": "Modern artificial intelligence systems consume massive amounts of power. According to Fu, human brains consume about one millionth of the energy required by current artificial intelligence systems for similar tasks. These three-dimensional biological neural networks may eventually help reduce energy consumption while assisting in understanding neurological diseases.",
+      "body_vi": "Các hệ thống trí tuệ nhân tạo (*artificial intelligence*) hiện đại tiêu thụ lượng điện năng khổng lồ. Theo Fu, bộ lọc sinh học của con người tiêu thụ khoảng một phần triệu năng lượng so với hệ thống trí tuệ nhân tạo hiện nay cho các nhiệm vụ tương tự. Những mạng lưới thần kinh sinh học ba chiều này có thể giúp giảm mức tiêu thụ năng lượng đồng thời hỗ trợ tìm hiểu các bệnh lý thần kinh.",
+      "heading_fr": "Répondre aux demandes énergétiques de l'intelligence artificielle",
+      "body_fr": "Les systèmes d'intelligence artificielle modernes consomment énormément d'énergie. Selon Fu, les cerveaux humains consomment environ un millionième de l'énergie requise par les systèmes d'intelligence artificielle actuels pour des tâches similaires. Ces réseaux neuronaux biologiques tridimensionnels pourraient éventuellement aider à réduire la consommation d'énergie tout en contribuant à la compréhension des maladies neurologiques.",
+      "heading_de": "Den Energiebedarf der künstlichen Intelligenz bewältigen",
+      "body_de": "Moderne Systeme der künstlichen Intelligenz verbrauchen enorme Mengen an Strom. Laut Fu verbrauchen menschliche Gehirne etwa ein Millionstel der Energie, die aktuelle KI-Systeme für ähnliche Aufgaben benötigen. Diese dreidimensionalen biologischen neuronalen Netzwerke könnten schließlich dazu beitragen, den Energieverbrauch zu senken und gleichzeitig zum Verständnis neurologischer Erkrankungen beizutragen.",
+      "heading_es": "Abordaje de la demanda energética de la inteligencia artificial",
+      "body_es": "Los sistemas modernos de inteligencia artificial consumen enormes cantidades de energía. Según Fu, los cerebros humanos consumen aproximadamente una millonésima parte de la energía requerida por los sistemas actuales de inteligencia artificial para tareas similares. Estas redes neuronales biológicas tridimensionales eventualmente podrían ayudar a reducir el consumo de energía mientras colaboran en la comprensión de enfermedades neurológicas."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://picsum.photos/id/373/1080/1920",
+    "provider": "unsplash",
+    "author": "Jay Wennington",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/i8CYGnoerR0",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796126340/pagemoor/covers/princeton-scientists-integrate-living-brain-cells-into-3d-co-260163.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796126341/pagemoor/covers/princeton-scientists-integrate-living-brain-cells-into-3d-co-260163-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-260163/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "Princeton scientists build a computer with living brain cells that could transform AI",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Like a tiny biological engine running on a fraction of the power grid, this hybrid technology mimics neural efficiency. How might your daily digital tools change if they operated on biological power levels? Consider reading the original study {source} to explore its full technical scope.",
+    "vi": "Giống như một động cơ sinh học tí hon chạy bằng một phần rất nhỏ điện năng, công nghệ lai này mô phỏng hiệu suất thần kinh. Các công cụ kỹ thuật số hàng ngày của bạn có thể thay đổi ra sao nếu chúng hoạt động ở mức năng lượng sinh học? Hãy xem nghiên cứu gốc {source} để khám phá phạm vi kỹ thuật đầy đủ.",
+    "fr": "Semblable à un minuscule moteur biologique fonctionnant avec une fraction du réseau électrique, cette technologie hybride imite l'efficacité neuronale. Comment vos outils numériques quotidiens pourraient-ils changer s'ils fonctionnaient à des niveaux de puissance biologique ? Envisagez de lire l'étude originale {source} pour explorer toute sa portée technique.",
+    "de": "Wie ein winziger biologischer Motor, der mit einem Bruchteil des Stromnetzes läuft, ahmt diese Hybridtechnologie die neuronale Effizienz nach. Wie könnten sich deine täglichen digitalen Werkzeuge verändern, wenn sie auf biologischem Energieniveau arbeiten würden? Erwäge, die Originalstudie {source} zu lesen, um deren vollen technischen Umfang zu erkunden.",
+    "es": "Al igual que un diminuto motor biológico que funciona con una fracción de la red eléctrica, esta tecnología híbrida imita la eficiencia neuronal. ¿Cómo podrían cambiar sus herramientas digitales cotidianas si operaran con niveles de energía biológica? Considere leer el estudio original {source} para explorar todo su alcance técnico."
+  },
+  "applySteps": {
+    "en": [
+      "Read the abstract of the Nature Electronics study on biological computing.",
+      "List three major energy bottlenecks currently facing artificial intelligence hardware.",
+      "Examine how living neural networks differ from traditional silicon microchips."
+    ],
+    "vi": [
+      "Đọc phần tóm tắt của nghiên cứu trên tạp chí Nature Electronics về điện toán sinh học.",
+      "Liệt kê ba nút thắt năng lượng lớn mà phần cứng trí tuệ nhân tạo đang đối mặt.",
+      "Khảo sát sự khác biệt giữa mạng lưới thần kinh sống và vi mạch silicon truyền thống."
+    ],
+    "fr": [
+      "Lire le résumé de l'étude de Nature Electronics sur l'informatique biologique.",
+      "Lister trois goulots d'étranglement énergétiques majeurs auxquels le matériel d'intelligence artificielle fait actuellement face.",
+      "Examiner en quoi les réseaux neuronaux vivants diffèrent des micropuces en silicium traditionnelles."
+    ],
+    "de": [
+      "Lies den Abstract der Nature Electronics-Studie über biologisches Computing.",
+      "Liste drei große Energieengpässe auf, mit denen aktuelle KI-Hardware derzeit konfrontiert ist.",
+      "Untersuche, wie sich lebende neuronale Netzwerke von herkömmlichen Silizium-Mikrochips unterscheiden."
+    ],
+    "es": [
+      "Lea el resumen del estudio de Nature Electronics sobre computación biológica.",
+      "Enumere tres cuellos de botella energéticos importantes que actualmente enfrenta el hardware de inteligencia artificial.",
+      "Examine en qué se diferencian las redes neuronales vivas de los microchips de silicio tradicionales."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/373/1080/1920",
+      "provider": "unsplash",
+      "author": "Jay Wennington",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/i8CYGnoerR0"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/182/1080/1920",
+      "provider": "unsplash",
+      "author": "Andrea Boldizsar",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/BwgKUh9tN84"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/403/1080/1920",
+      "provider": "unsplash",
+      "author": "Sergey Zolkin",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/E0Spm6XXn2Y"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdIIkDgBShqf9RhgxaxYcjAACgumxRlF1DMtSAxaeQ9SN0nA8Cb6BtbPZgDHLn+AkPBMbQ7Ix5LR24C3wvphvxJIu+Ao1nbwM65KvozDjpk3XXOKowZ1hjVqEMHepBqPksCE2s4/853Z8wmH3qzgx5J0I5tu5iB1Q8R1Lb13d+pzYNpfQb0skq56PjOge5UXcAAAA=",
+  "dominant": "#32454a",
+  "glossary": {
+    "en": {
+      "neural network": "An interconnected system of nerve cells that process information.",
+      "epoxy coating": "A protective polymer layer used to support the wire scaffold.",
+      "tian-ming fu": "A lead researcher on the Princeton study.",
+      "james sturm": "One of the researchers guiding the project.",
+      "kumar mritunjay": "A member of the research team monitoring electrical activity.",
+      "nature electronics": "The academic journal where the experiments were published.",
+      "artificial intelligence": "Computer systems designed to perform tasks requiring humanlike intelligence.",
+      "biological neural networks": "Living networks of brain cells capable of computation."
+    },
+    "vi": {
+      "tế bào não": "Tế bào sinh học của não bộ, đóng vai trò xử lý thông tin.",
+      "chip máy tính": "Vi mạch điện tử thực hiện các phép tính và xử lý dữ liệu.",
+      "thiết bị điện toán": "Hệ thống hoặc thiết bị có khả năng thực hiện các tính toán.",
+      "linh kiện điện tử": "Các bộ phận phần cứng cơ bản cấu thành nên mạch điện.",
+      "mạng lưới thần kinh": "Hệ thống các tế bào thần kinh liên kết với nhau để truyền tín hiệu.",
+      "dây dẫn vi mô": "Đường dẫn điện có kích thước cực nhỏ dùng để kết nối vi mạch.",
+      "tế bào thần kinh": "Đơn vị cơ bản của hệ thần kinh, chuyên truyền dẫn xung điện.",
+      "lưới ba chiều": "Cấu trúc không gian ba chiều nâng đỡ và kết nối các tế bào.",
+      "thuật toán": "Tập hợp các quy tắc từng bước để giải quyết một bài toán.",
+      "trí tuệ nhân tạo": "Công nghệ mô phỏng trí thông minh con người trên máy móc.",
+      "vi mạch silicon": "Mạch điện tử tích hợp làm từ vật liệu bán dẫn silicon."
+    },
+    "fr": {
+      "princeton": "Université américaine où a été menée cette recherche.",
+      "réseau neuronal": "Ensemble de cellules nerveuses interconnectées pour traiter des informations.",
+      "boîtes de petri": "Récipients de laboratoire utilisés pour cultiver des cellules.",
+      "revêtement époxy": "Matière plastique protectrice utilisée sur l'échafaudage.",
+      "tian-ming fu": "Chercheur dirigeant l'équipe scientifique de Princeton.",
+      "james sturm": "Co-auteur du projet de recherche informatique.",
+      "kumar mritunjay": "Membre de l'équipe scientifique ayant participé aux travaux.",
+      "nature electronics": "Revue scientifique ayant publié les résultats des expériences.",
+      "intelligence artificielle": "Technologies simulant l'intelligence humaine sur des ordinateurs.",
+      "silicium": "Matière première principale des micropuces traditionnelles."
+    },
+    "de": {
+      "neuronales netzwerk": "Ein Netz aus miteinander verbundenen Nervenzellen zur Informationsverarbeitung.",
+      "epoxidbeschichtung": "Eine schützende Schicht aus Kunstharz auf dem elektronischen Gerüst.",
+      "algorithmus": "Eine eindeutige Handlungsanweisung zur Lösung von Problemen.",
+      "nature electronics": "Eine renommierte wissenschaftliche Fachzeitschrift für Elektronikforschung.",
+      "hybridtechnologie": "Eine Technologie, die biologische und elektronische Komponenten verbindet.",
+      "silizium-mikrochips": "Traditionelle elektronische Schaltkreise auf Basis von Halbleitermaterial.",
+      "abstract": "Eine kurze Zusammenfassung des Inhalts einer wissenschaftlichen Studie.",
+      "energieengpässe": "Limiten bei der Energieversorgung oder -effizienz von Systemen."
+    },
+    "es": {
+      "red neuronal": "Conjunto interconectado de neuronas biológicas o artificiales que procesan información.",
+      "epoxi": "Material polimérico utilizado como recubrimiento protector y soporte estructural.",
+      "electrodos": "Conductores eléctricos utilizados para establecer contacto con una parte de un circuito.",
+      "algoritmo": "Conjunto de instrucciones o reglas detalladas para resolver un problema computacional.",
+      "impulsos eléctricos": "Señales electroquímicas que transmiten información a través del sistema nervioso.",
+      "arquitecturas informáticas": "Diseño y organización funcional de un sistema de cómputo y sus componentes.",
+      "hardware": "Conjunto de componentes físicos y materiales que integran una computadora.",
+      "silicio": "Elemento químico semiconductor fundamental en la fabricación de microchips tradicionales."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-01T11:46:53.366Z"
+}
