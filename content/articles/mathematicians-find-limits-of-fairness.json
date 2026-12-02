@@ -1,0 +1,245 @@
+{
+  "slug": "mathematicians-find-limits-of-fairness",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=mathematicians-find-limits-of-fairness",
+  "category": "science",
+  "tags": [
+    "mathematics",
+    "fairness",
+    "algorithm",
+    "research"
+  ],
+  "title": {
+    "en": "Mathematicians Find Limits of Fairness",
+    "vi": "Các nhà toán học tìm ra giới hạn của sự công bằng",
+    "fr": "Des mathématiciens trouvent les limites de l'équité",
+    "de": "Mathematiker finden Grenzen der Fairness",
+    "es": "Matemáticos encuentran los límites de la justicia"
+  },
+  "hook": {
+    "en": "Dividing assets without jealousy sounds simple on paper, yet mathematicians struggled for a decade to prove it always works. New computer-assisted proofs reveal that complete fairness fails in certain scenarios, dismantling a long-held belief among researchers.",
+    "vi": "Việc chia tài sản mà không tạo ra sự đố kỵ nghe có vẻ đơn giản trên lý thuyết, nhưng các nhà toán học đã chật vật suốt một thập kỷ để chứng minh điều đó luôn khả thi. Các chứng minh mới hỗ trợ bằng máy tính tiết lộ rằng sự công bằng hoàn hảo thất bại trong một số tình huống nhất định, đập tan niềm tin lâu nay của giới nghiên cứu.",
+    "fr": "Partager des biens sans jalousie semble simple sur le papier, pourtant les mathématiciens ont lutté pendant une décennie pour prouver que cela fonctionne toujours. De nouvelles preuves assistées par ordinateur révèlent que l'équité totale échoue dans certains scénarios, détruisant une croyance de longue date parmi les chercheurs.",
+    "de": "Vermögenswerte ohne Neid aufzuteilen klingt theoretisch einfach, doch Mathematiker rangen ein Jahrzehnt lang darum, dies universell zu beweisen. Neue computergestützte Beweise zeigen, dass vollständige Fairness in bestimmten Szenarien scheitert, was eine lang gehegte Überzeugung von Forschern widerlegt.",
+    "es": "Dividir bienes sin envidia parece sencillo en el papel, pero los matemáticos lucharon durante una década para demostrar que siempre funciona. Nuevas demostraciones asistidas por computadora revelan que la justicia completa falla en ciertos escenarios, desmantelando una creencia arraigada entre los investigadores."
+  },
+  "sections": [
+    {
+      "heading_en": "The Search for Perfection",
+      "heading_vi": "Hành trình tìm kiếm sự hoàn hảo",
+      "body_en": "Researchers proposed envy-freeness up to any one item (envy-freeness up to any one item), known as EFX, as a gold standard for fair division . If someone removes any single piece from another person's bundle and jealousy vanishes, the split counts as EFX. Despite years of trying, scientists could not prove this ideal division always exists. {source}",
+      "body_vi": "Các nhà nghiên cứu từng đề xuất tiêu chuẩn không đố kỵ ngoại trừ một món bất kỳ (envy-freeness up to any one item), gọi tắt là EFX, làm thước đo vàng cho việc phân chia công bằng . Nếu loại bỏ một món bất kỳ khỏi phần của người khác mà sự ghen tị biến mất, cách chia đó đạt chuẩn EFX. Bất chấp nhiều năm nỗ lực, giới khoa học vẫn không thể chứng minh cách chia lý tưởng này luôn tồn tại.",
+      "heading_fr": "La quête de la perfection",
+      "body_fr": "Les chercheurs ont proposé l'absence d'envie à l'égard de n'importe quel article, connue sous le nom d'EFX, comme étalon-or pour le partage équitable {source}. Si quelqu'un retire un seul morceau de la part d'une autre personne et que la jalousie disparaît, la division compte comme EFX. Malgré des années d'essais, les scientifiques n'ont pas pu prouver que cette division idéale existe toujours.",
+      "heading_de": "Die Suche nach Perfektion",
+      "body_de": "Forscher schlugen Neidfreiheit bis auf ein beliebiges Element (Neidfreiheit bis auf ein beliebiges Element), bekannt als EFX, als goldenen Standard für faire Aufteilung vor . Wenn jemand ein beliebiges einzelnes Stück aus dem Bündel einer anderen Person entfernt und der Neid verschwindet, gilt die Aufteilung als EFX. Trotz jahrelanger Bemühungen konnten Wissenschaftler nicht beweisen, dass diese ideale Aufteilung immer existiert. {source}",
+      "heading_es": "La búsqueda de la perfección",
+      "body_es": "Los investigadores propusieron la ausencia de envidia hasta cualquier elemento (ausencia de envidia hasta cualquier elemento), conocida como EFX, como un estándar de oro para la división justa . Si alguien retira una sola pieza del lote de otra persona y la envidia desaparece, el reparto se considera EFX. A pesar de años de intentos, los científicos no pudieron demostrar que esta división ideal siempre exista. {source}"
+    },
+    {
+      "heading_en": "Computer Breakthrough",
+      "heading_vi": "Bước đột phá từ máy tính",
+      "body_en": "Kurt Mehlhorn and colleagues translated the fairness problem into a logical formula . Using a specialized solver, the team tested how three participants divide eight goods. To their astonishment, the computer produced a counterexample showing no EFX allocation exists for those specific preferences.",
+      "body_vi": "Kurt Mehlhorn và các cộng sự đã chuyển đổi bài toán phân chia thành một công thức logic . Sử dụng một phần mềm giải quyết chuyên dụng, nhóm nghiên cứu đã kiểm tra cách ba người chia tám món đồ. Đáng kinh ngạc là máy tính đã tạo ra một phản ví dụ cho thấy không có sự phân bổ EFX nào tồn tại cho các sở thích cụ thể đó.",
+      "heading_fr": "Une avancée informatique",
+      "body_fr": "Kurt Mehlhorn et ses collègues ont traduit le problème de l'équité en une formule logique. À l'aide d'un solveur spécialisé, l'équipe a testé la façon dont trois participants divisent huit biens. À leur grand étonnement, l'ordinateur a produit un contre-exemple montrant qu'aucune allocation EFX n'existe pour ces préférences spécifiques.",
+      "heading_de": "Computer-Durchbruch",
+      "body_de": "Kurt Mehlhorn und Kollegen übersetzten das Fairness-Problem in eine logische Formel . Mithilfe eines spezialisierten Solvers testete das Team, wie drei Teilnehmer acht Güter aufteilen. Zu ihrem Erstaunen produzierte der Computer ein Gegenbeispiel, das zeigt, dass für diese spezifischen Präferenzen keine EFX-Allokation existiert.",
+      "heading_es": "Avance computacional",
+      "body_es": "Kurt Mehlhorn y sus colegas tradujeron el problema de la justicia en una fórmula lógica . Utilizando un solucionador especializado, el equipo probó cómo tres participantes dividen ocho bienes. Para su asombro, la computadora produjo un contraejemplo que muestra que no existe una asignación EFX para esas preferencias específicas."
+    },
+    {
+      "heading_en": "Uncertain Future",
+      "heading_vi": "Tương lai bất định",
+      "body_en": "Researchers subsequently found simpler counterexamples using artificial intelligence tools . Scientists still do not know if simpler settings with additive valuations avoid this pitfall. Without a universal benchmark, experts continue debating alternative standards for dividing goods without conflict.",
+      "body_vi": "Các nhà nghiên cứu sau đó đã tìm ra các phản ví dụ đơn giản hơn nhờ các công cụ trí tuệ nhân tạo . Giới khoa học vẫn chưa rõ liệu các thiết lập đơn giản hơn với hàm định giá cộng tính có tránh được cạm bẫy này hay không. Khi thiếu đi một chuẩn mực phổ quát, các chuyên gia tiếp tục tranh luận về các tiêu chuẩn thay thế.",
+      "heading_fr": "Un avenir incertain",
+      "body_fr": "Les chercheurs ont par la suite trouvé des contre-exemples plus simples en utilisant des outils d'intelligence artificielle. Les scientifiques ignorent toujours si des contextes plus simples avec des valorisations additives évitent cet écueil. Sans repère universel, les experts continuent de débattre de normes alternatives pour diviser les biens sans conflit.",
+      "heading_de": "Ungewisse Zukunft",
+      "body_de": "Forscher fanden daraufhin mithilfe von Werkzeugen der künstlichen Intelligenz einfachere Gegenbeispiele . Wissenschaftler wissen nach wie vor nicht, ob einfachere Einstellungen mit additiven Bewertungen diese Falle vermeiden. Ohne universellen Maßstab diskutieren Experten weiterhin über alternative Standards für die konfliktfreie Aufteilung von Gütern.",
+      "heading_es": "Futuro incierto",
+      "body_es": "Los investigadores encontraron posteriormente contraejemplos más simples utilizando herramientas de inteligencia artificial . Los científicos aún no saben si los entornos más simples con valoraciones aditivas evitan este tropiezo. Sin un punto de referencia universal, los expertos continúan debatiendo estándares alternativos para dividir bienes sin conflictos."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "Quanta Magazine (2026)",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Chris Liverani",
+    "authorUrl": "https://unsplash.com/@chrisliverani?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/ViEBSoZH6M4",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/ViEBSoZH6M4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796236007/pagemoor/covers/mathematicians-find-limits-of-fairness-9180.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796236008/pagemoor/covers/mathematicians-find-limits-of-fairness-9180-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-9180/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Erica Klarreich December 2",
+      "2026"
+    ],
+    "originalTitle": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+    "originalUrl": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202",
+    "publisher": "Quanta Magazine",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "List all items that need to be divided among participants.",
+      "Assign individual numerical values to each item based on personal preferences.",
+      "Test if removing the least desired item satisfies everyone involved."
+    ],
+    "vi": [
+      "Liệt kê tất cả các món đồ cần phân chia giữa những người tham gia.",
+      "Gán giá trị số cá nhân cho từng món đồ dựa trên sở thích riêng.",
+      "Kiểm tra xem việc loại bỏ món ít được mong muốn nhất có làm thỏa mãn mọi người hay không."
+    ],
+    "fr": [
+      "Lister tous les articles à partager entre les participants.",
+      "Attribuer des valeurs numériques individuelles à chaque article selon les préférences personnelles.",
+      "Vérifier si le retrait de l'article le moins désiré satisfait toutes les personnes impliquées."
+    ],
+    "de": [
+      "Liste alle Güter auf, die unter den Teilnehmern aufgeteilt werden müssen.",
+      "Weisen Sie jedem Gegenstand basierend auf persönlichen Präferenzen individuelle Zahlenwerte zu.",
+      "Prüfe, ob das Entfernen des am wenigsten gewünschten Elements alle Beteiligten zufriedenstellt."
+    ],
+    "es": [
+      "Enumera todos los elementos que deben dividirse entre los participantes.",
+      "Asigna valores numéricos individuales a cada elemento según tus preferencias personales.",
+      "Prueba si retirar el elemento menos deseado satisface a todos los involucrados."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Chris Liverani",
+      "authorUrl": "https://unsplash.com/@chrisliverani?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/ViEBSoZH6M4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/ViEBSoZH6M4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1589829068083-7cbcc8f6eed4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1589829068083-7cbcc8f6eed4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Matt Ridley",
+      "authorUrl": "https://unsplash.com/@mattwridley?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/-25h6ZmstiY",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/-25h6ZmstiY/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1560785472-2f186f554644?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1560785472-2f186f554644?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Annie Spratt",
+      "authorUrl": "https://unsplash.com/@anniespratt?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/faAef6F6luc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/faAef6F6luc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1676302447092-14a103558511?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1676302447092-14a103558511?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Antony Hyson Seltran",
+      "authorUrl": "https://unsplash.com/@hyson?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/7RgWuLlea24",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/7RgWuLlea24/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TWF0aGVtYXRpY2lhbnMlMjBGaW5kJTIwTGltaXRzJTIwb2YlMjBGYWlybmVzcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjIzNTQwMnww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQAwCdASoQABwAPu1kqU4ppaOiMAgBMB2JQBdgDDY8j9Wr4NuxZgAA/vx+YfyiYaZVsdc+My6jldJLZKTRX+qPO7anpDrHumecfUsWiPAaKez1/y5hS5K6VdGu7fWO3iMgC2MjQx/2zzcKUZxQNABrrvEycB0E3CtoZeUTVaf4vfSqE/GKAAAA",
+  "dominant": "#8b868d",
+  "glossary": {
+    "en": {
+      "envy-freeness up to any one item": "A fairness standard where jealousy disappears if any single item is removed from another's bundle.",
+      "efx": "An abbreviation for envy-freeness up to any one item, used as a fair division standard.",
+      "kurt mehlhorn": "A researcher who helped translate the fairness problem into a logical formula.",
+      "logical formula": "A formal mathematical expression used by the team to test fairness problems.",
+      "specialized solver": "A tool used to test how participants divide goods.",
+      "counterexample": "An instance that disproves a universal rule, showing no EFX allocation exists.",
+      "allocation": "The action or process of distributing goods among participants.",
+      "artificial intelligence tools": "Technology used by researchers to find simpler counterexamples.",
+      "additive valuations": "Numerical values assigned to items based on personal preferences."
+    },
+    "vi": {
+      "nhà toán học": "Người nghiên cứu chuyên sâu về toán học.",
+      "tài sản": "Của cải, vật chất có giá trị thuộc sở hữu của cá nhân hoặc tập thể.",
+      "giới nghiên cứu": "Tập hợp những người làm công tác nghiên cứu khoa học.",
+      "tiêu chuẩn": "Mức độ, quy chuẩn được dùng làm căn cứ để đánh giá.",
+      "efx": "Tiêu chuẩn phân chia công bằng không đố kỵ ngoại trừ một món bất kỳ.",
+      "khoa học": "Hệ thống tri thức về tự nhiên, xã hội và tư duy.",
+      "phản ví dụ": "Ví dụ thực tế dùng để bác bỏ một khẳng định hay giả thuyết.",
+      "trí tuệ nhân tạo": "Công nghệ mô phỏng trí thông minh của con người trên máy tính."
+    },
+    "fr": {
+      "efx": "Norme d'équité où la jalousie disparaît en retirant un seul article de la part d'autrui.",
+      "kurt mehlhorn": "Chercheur ayant traduit le problème de l'équité en formule logique.",
+      "solveur": "Outil informatique spécialisé utilisé pour tester des formules logiques.",
+      "contre-exemple": "Exemple montrant qu'une règle générale ne s'applique pas universellement.",
+      "allocation": "Action d'attribuer des biens ou des parts à des participants.",
+      "valorisations additives": "Méthodes d'évaluation où la valeur totale est la somme des parties.",
+      "intelligence artificielle": "Outils technologiques utilisés pour trouver des contre-exemples plus simples.",
+      "étalon-or": "Référence absolue ou standard idéal utilisé pour évaluer d'autres éléments."
+    },
+    "de": {
+      "efx": "Neidfreiheit bis auf ein beliebiges Element als Standard für faire Aufteilung.",
+      "gegenbeispiel": "Ein spezifischer Fall, der eine allgemeine Vermutung oder Regel widerlegt.",
+      "allokation": "Die Zuteilung oder Verteilung von Ressourcen und Gütern.",
+      "präferenzen": "Die persönlichen Vorlieben oder Wertschätzungen für bestimmte Dinge.",
+      "künstlichen intelligenz": "Von Maschinen nachgebildete menschliche Intelligenz zur Problemlösung.",
+      "additive": "Durch Addition oder Zusammenzählen entstehend.",
+      "bewertungen": "Die Einschätzung des Wertes von Gütern.",
+      "solver": "Ein spezialisiertes Computerprogramm zum Lösen logischer Probleme."
+    },
+    "es": {
+      "efx": "Ausencia de envidia hasta cualquier elemento, estándar de oro para la división justa.",
+      "kurt mehlhorn": "Investigador que tradujo el problema de la justicia en una fórmula lógica.",
+      "contraejemplo": "Ejemplo que demuestra que una regla general o creencia no siempre es cierta.",
+      "valoraciones aditivas": "Sistema donde el valor total es la suma de los valores de sus partes.",
+      "fórmula lógica": "Expresión matemática estructurada para resolver problemas mediante reglas formales.",
+      "solucionador especializado": "Programa computacional diseñado para resolver problemas lógicos complejos.",
+      "inteligencia artificial": "Tecnología que simula procesos de inteligencia humana mediante sistemas digitales.",
+      "asignación efx": "Reparto de bienes que cumple con la condición de ausencia de envidia."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-02T18:16:23.159Z"
+}

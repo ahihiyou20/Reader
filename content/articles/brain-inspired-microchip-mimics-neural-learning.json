@@ -1,0 +1,261 @@
+{
+  "slug": "brain-inspired-microchip-mimics-neural-learning",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=brain-inspired-microchip-mimics-neural-learning",
+  "category": "technology",
+  "tags": [
+    "hardware",
+    "neuroscience",
+    "electronics",
+    "materials"
+  ],
+  "title": {
+    "en": "Brain-Inspired Microchip Mimics Neural Learning",
+    "vi": "Vi mạch lấy cảm hứng từ não bộ mô phỏng khả năng học tập của tế bào thần kinh",
+    "fr": "Une micropuce inspirée du cerveau imite l'apprentissage neuronal",
+    "de": "Vom Gehirn inspiriertes Mikrochip ahmt neuronales Lernen nach",
+    "es": "Microchip inspirado en el cerebro imita el aprendizaje neuronal"
+  },
+  "hook": {
+    "en": "Researchers have built a tiny electronic device that copies biological learning mechanisms. Conventional computers demand massive energy because memory and processing stay separate. {source} A research team from the Universities of Würzburg and Dresden combined oxide materials to create hardware that adapts directly.",
+    "vi": "Các nhà nghiên cứu đã chế tạo một thiết bị điện tử nhỏ mô phỏng cơ chế học tập sinh học. Máy tính thông thường đòi hỏi lượng năng lượng khổng lồ vì bộ nhớ và bộ phận xử lý tách rời nhau. {source} Nhóm nghiên cứu từ Đại học Würzburg và Dresden đã kết hợp các vật liệu oxit để tạo ra phần cứng tự thích ứng trực tiếp.",
+    "fr": "Des chercheurs ont conçu un minuscule appareil électronique qui copie les mécanismes d'apprentissage biologiques. Les ordinateurs conventionnels exigent une énergie massive car la mémoire et le traitement restent séparés. {source} Une équipe de recherche des universités de Würzburg et de Dresde a combiné des matériaux oxydes pour créer du matériel qui s'adapte directement.",
+    "de": "Forscher haben ein winziges elektronisches Gerät gebaut, das biologische Lernmechanismen kopiert. Herkömmliche Computer erfordern enorme Energie, da Speicher und Verarbeitung getrennt bleiben. {source} Ein Forschungsteam der Universitäten Würzburg und Dresden kombinierte Oxidmaterialien, um Hardware zu schaffen, die sich direkt anpasst.",
+    "es": "Investigadores han construido un diminuto dispositivo electrónico que copia los mecanismos de aprendizaje biológico. Las computadoras convencionales exigen una energía masiva porque la memoria y el procesamiento se mantienen separados. {source} Un equipo de investigación de las Universidades de Würzburg y Dresden combinó materiales de óxido para crear hardware que se adapta directamente."
+  },
+  "sections": [
+    {
+      "heading_en": "Oxide Interfaces",
+      "heading_vi": "Giao diện oxit",
+      "body_en": "Scientists created a conductive boundary using lanthanum aluminate and strontium titanate. When current passes through this interface, oxygen atoms shift positions. This movement alters electrical resistance so the conductivity adapts. Ralph Claessen notes that these complex oxides unite multiple electronic properties in one platform.",
+      "body_vi": "Các nhà khoa học tạo ra ranh giới dẫn điện bằng lanthanum aluminate (*lanthanum aluminate*) và strontium titanate (*strontium titanate*). Khi dòng điện chạy qua giao diện này, các nguyên tử oxy dịch chuyển vị trí. Sự di chuyển này làm thay đổi điện trở (*electrical resistance*) để độ dẫn điện thích ứng. Ralph Claessen lưu ý rằng các oxit phức hợp này kết hợp nhiều tính năng điện tử trong một nền tảng.",
+      "heading_fr": "Interfaces d'oxydes",
+      "body_fr": "Des scientifiques ont créé une frontière conductrice en utilisant de l'aluminate de lanthane et du titanate de strontium. Lorsqu'un courant traverse cette interface, les atomes d'oxygène changent de position. Ce mouvement modifie la résistance électrique de sorte que la conductivité s'adapte. Ralph Claessen note que ces oxydes complexes unissent plusieurs propriétés électroniques sur une seule plateforme.",
+      "heading_de": "Oxid-Grenzflächen",
+      "body_de": "Wissenschaftler erzeugten eine leitfähige Grenze aus Lanthanaluminat und Strontiumtitanat. Wenn Strom durch diese Grenzfläche fließt, verschieben sich Sauerstoffatome. Diese Bewegung verändert den elektrischen Widerstand, sodass sich die Leitfähigkeit anpasst. Ralph Claessen merkt an, dass diese komplexen Oxide mehrere elektronische Eigenschaften in einer Plattform vereinen.",
+      "heading_es": "Interfaces de óxido",
+      "body_es": "Los científicos crearon un límite conductor utilizando aluminato de lantano y titanato de estroncio. Cuando la corriente pasa a través de esta interfaz, los átomos de oxígeno cambian de posición. Este movimiento altera la resistencia eléctrica para que la conductividad se adapte. Ralph Claessen señala que estos óxidos complejos unen múltiples propiedades electrónicas en una sola plataforma."
+    },
+    {
+      "heading_en": "Versatile Components",
+      "heading_vi": "Linh kiện đa năng",
+      "body_en": "A single nanoscale component can function as a switch, a memory element, or a capacitor depending on wiring. Soumen Pradhan explains that this versatility brings researchers closer to hardware that learns and stores information simultaneously without external computing units.",
+      "body_vi": "Một linh kiện kích thước nano duy nhất có thể hoạt động như một công tắc, một phần tử bộ nhớ (*memory element*), hoặc một tụ điện tùy thuộc vào cách đấu dây. Soumen Pradhan giải thích rằng tính linh hoạt này đưa các nhà nghiên cứu đến gần hơn với phần cứng vừa học tập vừa lưu trữ thông tin đồng thời mà không cần đơn vị tính toán ngoài.",
+      "heading_fr": "Composants polyvalents",
+      "body_fr": "Un seul composant à l'échelle nanométrique peut fonctionner comme un interrupteur, un élément de mémoire ou un condensateur selon le câblage. Soumen Pradhan explique que cette polyvalence rapproche les chercheurs d'un matériel qui apprend et stocke des informations simultanément sans unités de calcul externes.",
+      "heading_de": "Vielseitige Komponenten",
+      "body_de": "Eine einzige nanoskalige Komponente kann je nach Verdrahtung als Schalter, Speicherelement oder Kondensator fungieren. Soumen Pradhan erklärt, dass diese Vielseitigkeit Forscher näher an Hardware bringt, die gleichzeitig lernt und Informationen speichert, ganz ohne externe Recheneinheiten.",
+      "heading_es": "Componentes versátiles",
+      "body_es": "Un solo componente a nanoescala puede funcionar como un interruptor, un elemento de memoria o un condensador según el cableado. Soumen Pradhan explica que esta versatilidad acerca a los investigadores a un hardware que aprende y almacena información simultáneamente sin unidades de computación externas."
+    },
+    {
+      "heading_en": "Medical Monitoring",
+      "heading_vi": "Theo dõi y tế",
+      "body_en": "These self-learning systems could eventually support wearable health technology. They might continuously track metrics such as heart rate or blood pressure while analyzing data efficiently on the spot. The findings were published in Nature Communications.",
+      "body_vi": "Các hệ thống tự học này cuối cùng có thể hỗ trợ công nghệ y tế đeo được (*wearable health technology*). Chúng có thể liên tục theo dõi các chỉ số như nhịp tim hoặc huyết áp đồng thời phân tích dữ liệu hiệu quả ngay tại chỗ. Các phát hiện này đã được công bố trên tạp chí Nature Communications.",
+      "heading_fr": "Surveillance médicale",
+      "body_fr": "Ces systèmes d'auto-apprentissage pourraient éventuellement soutenir la technologie de santé portable. Ils pourraient suivre en continu des mesures telles que la fréquence cardiaque ou la pression artérielle tout en analysant efficacement les données sur place. Les résultats ont été publiés dans Nature Communications.",
+      "heading_de": "Medizinische Überwachung",
+      "body_de": "Diese selbstlernenden Systeme könnten schließlich tragbare Gesundheitstechnologie unterstützen. Sie könnten kontinuierlich Messwerte wie Herzfrequenz oder Blutdruck verfolgen und dabei Daten effizient vor Ort analysieren. Die Ergebnisse wurden in Nature Communications veröffentlicht.",
+      "heading_es": "Monitoreo médico",
+      "body_es": "Estos sistemas de autoaprendizaje podrían eventualmente respaldar la tecnología de salud portátil. Podrían rastrear continuamente métricas como la frecuencia cardíaca o la presión arterial mientras analizan los datos de manera eficiente en el acto. Los hallazgos se publicaron en Nature Communications."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1633977264263-3514fb5ca1a2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYyMzU4MTJ8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1633977264263-3514fb5ca1a2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYyMzU4MTJ8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Gaspar Uhas",
+    "authorUrl": "https://unsplash.com/@gasparuhas?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/HdM5nQfCgEE",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/HdM5nQfCgEE/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYyMzU4MTJ8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796235881/pagemoor/covers/brain-inspired-microchip-mimics-neural-learning-47215.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796235882/pagemoor/covers/brain-inspired-microchip-mimics-neural-learning-47215-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-47215/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "A tiny electronic device that learns like the brain could transform AI",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Identify a wearable device you use daily and check its battery limitations.",
+      "Read about brain-inspired computing principles to understand local data processing.",
+      "Discuss how adaptive hardware could eliminate cloud dependence in future sensors."
+    ],
+    "vi": [
+      "Xác định một thiết bị đeo bạn dùng hàng ngày và kiểm tra giới hạn pin của nó.",
+      "Đọc về các nguyên lý tính toán mô phỏng não bộ để hiểu về xử lý dữ liệu tại chỗ.",
+      "Thảo luận về việc phần cứng thích ứng có thể loại bỏ sự phụ thuộc vào điện toán đám mây trong các cảm biến tương lai như thế nào."
+    ],
+    "fr": [
+      "Identifiez un appareil portable que vous utilisez quotidiennement et vérifiez ses limites de batterie.",
+      "Lisez sur les principes informatiques inspirés du cerveau pour comprendre le traitement local des données.",
+      "Discutez de la manière dont le matériel adaptatif pourrait éliminer la dépendance au cloud dans les futurs capteurs."
+    ],
+    "de": [
+      "Identifiziere ein Wearable, das du täglich nutzt, und prüfe dessen Batteriegrenzen.",
+      "Lese über vom Gehirn inspirierte Computerprinzipien, um die lokale Datenverarbeitung zu verstehen.",
+      "Diskutiere, wie adaptive Hardware die Cloud-Abhängigkeit in zukünftigen Sensoren beseitigen könnte."
+    ],
+    "es": [
+      "Identifica un dispositivo portátil que uses a diario y verifica sus limitaciones de batería.",
+      "Lee sobre los principios de computación inspirados en el cerebro para comprender el procesamiento de datos local.",
+      "Analiza cómo el hardware adaptable podría eliminar la dependencia de la nube en futuros sensores."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1633977264263-3514fb5ca1a2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYyMzU4MTJ8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1633977264263-3514fb5ca1a2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYyMzU4MTJ8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Gaspar Uhas",
+      "authorUrl": "https://unsplash.com/@gasparuhas?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/HdM5nQfCgEE",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/HdM5nQfCgEE/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYyMzU4MTJ8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1635321856029-68a8cbae50fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEJyYWluJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1ODEyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1635321856029-68a8cbae50fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEJyYWluJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1ODEyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "OMK",
+      "authorUrl": "https://unsplash.com/@whyomywhy?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/YQkT1zNMSWw",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/YQkT1zNMSWw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEJyYWluJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1ODEyfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1716637644831-e046c73be197?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEJyYWluJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1ODEyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1716637644831-e046c73be197?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEJyYWluJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1ODEyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Aidin Geranrekab",
+      "authorUrl": "https://unsplash.com/@aidingeranrekab?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/bV_P23FXxhI",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/bV_P23FXxhI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEJyYWluJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1ODEyfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1761857352384-aaae23a714a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYyMzU4MTJ8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1761857352384-aaae23a714a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYyMzU4MTJ8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Resource Database",
+      "authorUrl": "https://unsplash.com/@resourcedatabase?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/OobcCeOAH1k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/OobcCeOAH1k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QnJhaW4lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTYyMzU4MTJ8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images-assets.nasa.gov/image/iss058e000975/iss058e000975~medium.jpg",
+      "provider": "nasa",
+      "author": "David Saint-Jacques",
+      "license": "Public domain (NASA)",
+      "sourceUrl": "https://images.nasa.gov/details/iss058e000975"
+    },
+    {
+      "type": "image",
+      "url": "https://images-assets.nasa.gov/image/iss066e078282/iss066e078282~medium.jpg",
+      "provider": "nasa",
+      "author": "Thomas Marshburn",
+      "license": "Public domain (NASA)",
+      "sourceUrl": "https://images.nasa.gov/details/iss066e078282"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABwBACdASoQABwAPu1kqU2ppaOiMAgBMB2JbACdMoADTrN/Y1J4UVBvHIpkAAD+7Tdu/Mt2+K1eZ4Y3G+F6OVBJn9HwMPZsPtKBUxCUdT0dLd59QLsWXoPr0/g8ccxg4PbMpNQ4BM1eL04aHb9y3htM0miwTWFscceQr4nwNhVwyVtc0Ff9Dqr9mH/08bZWFC0qL2XttHp2e9YkLfBEqohxLnzlVT7fjSXAAA==",
+  "dominant": "#7c6b4b",
+  "glossary": {
+    "en": {
+      "lanthanum aluminate": "An oxide material used with strontium titanate to create a conductive boundary.",
+      "strontium titanate": "An oxide material used alongside lanthanum aluminate in the device interface.",
+      "electrical resistance": "A measure of how the material opposes the flow of electric current.",
+      "ralph claessen": "A researcher who noted that complex oxides unite multiple electronic properties.",
+      "nanoscale component": "A tiny device part operating at the scale of nanometers.",
+      "soumen pradhan": "A researcher who explained the versatility of the new hardware components.",
+      "hardware": "The physical electronic components of a computing system.",
+      "nature communications": "The scientific journal where the research findings were published."
+    },
+    "vi": {
+      "lanthanum aluminate": "Một hợp chất oxit dùng để tạo ra ranh giới dẫn điện trong thiết bị nghiên cứu.",
+      "strontium titanate": "Vật liệu oxit kết hợp cùng lanthanum aluminate để tạo ranh giới dẫn điện.",
+      "electrical resistance": "Đại lượng vật lý đo mức độ cản trở dòng điện của vật liệu.",
+      "memory element": "Phần tử lưu trữ thông tin trong một linh kiện điện tử.",
+      "wearable health technology": "Công nghệ y tế có thể đeo trên người để theo dõi sức khỏe.",
+      "vi mạch": "Mạch điện tử tích hợp kích thước rất nhỏ gồm nhiều linh kiện bán dẫn.",
+      "tế bào thần kinh": "Tế bào dẫn truyền xung điện trong hệ thần kinh sinh học.",
+      "oxit": "Hợp chất hóa học gồm nguyên tố oxy kết hợp với một nguyên tố khác.",
+      "điện trở": "Khả năng cản trở dòng điện của vật liệu dẫn điện.",
+      "tụ điện": "Linh kiện điện tử dùng để tích trữ năng lượng và điện tích."
+    },
+    "fr": {
+      "micropuce": "Circuit intégré électronique miniature doté de fonctions de traitement et de mémoire.",
+      "lanthane": "Élément chimique métallique utilisé dans la fabrication de matériaux oxydes conducteurs.",
+      "strontium": "Métal alcalino-terreux employé pour créer des interfaces électroniques avancées.",
+      "nanométrique": "De l'ordre du nanomètre, décrivant des structures extrêmement petites.",
+      "condensateur": "Composant électronique stockant de l'énergie sous forme de champ électrique.",
+      "capteur": "Dispositif convertissant une grandeur physique en signal mesurable.",
+      "cloud": "Serveurs distants accessibles sur Internet pour stocker et traiter des données.",
+      "conductivité": "Capacité d'un matériau à laisser circuler le courant électrique."
+    },
+    "de": {
+      "lanthanaluminat": "Eine chemische Verbindung, die zusammen mit Strontiumtitanat eine leitfähige Grenzfläche bildet.",
+      "strontiumtitanat": "Ein Oxid, das in Verbindung mit Lanthanaluminat für die Erzeugung leitfähiger Grenzen genutzt wird.",
+      "sauerstoffatome": "Teilchen, deren Positionsverschiebung den elektrischen Widerstand im Material verändert.",
+      "leitfähigkeit": "Die Fähigkeit eines Materials, elektrischen Strom zu leiten, die sich hier dynamisch anpasst.",
+      "nanoskalige komponente": "Ein winziges Bauteil im Nanometerbereich, das extrem platzsparend funktioniert.",
+      "kondensator": "Ein elektronisches Bauteil, das elektrische Ladung und Energie speichern kann.",
+      "nature communications": "Eine wissenschaftliche Fachzeitschrift, in der die Forschungsergebnisse veröffentlicht wurden.",
+      "wearable": "Ein tragbares elektronisches Gerät, das oft zur Gesundheitsüberwachung eingesetzt wird."
+    },
+    "es": {
+      "nanoescala": "Escala de dimensiones extremadamente pequeñas medidas en nanómetros.",
+      "condensador": "Dispositivo que almacena energía eléctrica mediante un campo eléctrico.",
+      "aluminato de lantano": "Compuesto químico utilizado para crear interfaces conductoras avanzadas.",
+      "titanato de estroncio": "Material óxido empleado junto con lantano para modificar la resistencia.",
+      "resistencia eléctrica": "Oposición al flujo de corriente eléctrica a través de un material.",
+      "hardware": "Conjunto de elementos físicos o materiales que constituyen una computadora.",
+      "interfaz": "Conexión física o funcional entre dos sistemas o componentes.",
+      "métricas": "Medidas cuantitativas utilizadas para evaluar el rendimiento o estado."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-02T18:06:23.159Z"
+}

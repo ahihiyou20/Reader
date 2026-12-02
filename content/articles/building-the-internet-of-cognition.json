@@ -1,0 +1,249 @@
+{
+  "slug": "building-the-internet-of-cognition",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=building-the-internet-of-cognition",
+  "category": "technology",
+  "tags": [
+    "artificial intelligence",
+    "quantum computing",
+    "networking",
+    "multi-agent systems"
+  ],
+  "title": {
+    "en": "Building the Internet of Cognition",
+    "vi": "Xây dựng mạng lưới nhận thức Internet of Cognition",
+    "fr": "Bâtir l'Internet de la cognition",
+    "de": "Aufbau des Internets der Kognition",
+    "es": "Construyendo el Internet de la Cognición"
+  },
+  "hook": {
+    "en": "Modern workloads require probabilistic computing instead of classical binary logic. Outshift leader Vijoy Pandey explains that agentic artificial intelligence and quantum systems demand a cognitive network capable of handling continuous variables, preventing silent reasoning failures, and coordinating complex decisions across multiple endpoints.",
+    "vi": "Khối lượng công việc hiện đại đòi hỏi tính toán xác suất thay vì logic nhị phân cổ điển. Chuyên gia Vijoy Pandey từ Outshift giải thích rằng trí tuệ nhân tạo tác nhân và hệ thống lượng tử đòi hỏi một mạng lưới nhận thức có khả năng xử lý các biến số liên tục, ngăn ngừa lỗi suy luận ngầm và điều phối các quyết định phức tạp.",
+    "fr": "Les charges de travail modernes exigent une informatique probabiliste plutôt qu'une logique binaire classique. Vijoy Pandey, dirigeant chez Outshift, explique que l'intelligence artificielle agentique et les systèmes quantiques réclament un réseau cognitif capable de gérer des variables continues, d'empêcher les échecs de raisonnement silencieux et de coordonner des décisions complexes entre de multiples points de terminaison.",
+    "de": "Moderne Arbeitslasten erfordern probabilistisches Rechnen anstelle klassischer binärer Logik. Outshift-Leiter Vijoy Pandey erklärt, dass agentische künstliche Intelligenz und Quantensysteme ein kognitives Netzwerk verlangen, das kontinuierliche Variablen verarbeiten, stille Denkfehler verhindern und komplexe Entscheidungen über mehrere Endpunkte hinweg koordinieren kann.",
+    "es": "Las cargas de trabajo modernas requieren computación probabilística en lugar de lógica binaria clásica. El líder de Outshift, Vijoy Pandey, explica que la inteligencia artificial agéntica y los sistemas cuánticos exigen una red cognitiva capaz de manejar variables continuas, prevenir fallas de razonamiento silencioso y coordinar decisiones complejas en múltiples puntos finales."
+  },
+  "sections": [
+    {
+      "heading_en": "Preventing Multi-Agent Failures",
+      "heading_vi": "Ngăn ngừa lỗi hệ thống đa tác nhân",
+      "body_en": "Multi-agent systems often fail silently when distinct artificial intelligence models misread each other while pursuing incorrect outcomes {source}. Outshift tested a coding setup called ChatDev and discovered that seventy-five percent of debates ended with agents unanimously agreeing on the wrong answer. Traditional monitoring tools rated the application as performing well despite complete cognitive failure.",
+      "body_vi": "Hệ thống đa tác nhân (*multi-agent systems*) thường thất bại ngầm khi các mô hình trí tuệ nhân tạo khác nhau hiểu nhầm nhau trong lúc theo đuổi kết quả sai lệch {source}. Tổ chức Outshift đã thử nghiệm một hệ thống lập trình và phát hiện ra rằng phần lớn các cuộc tranh luận kết quả là đồng lòng chấp nhận đáp án sai. Các công cụ giám sát truyền thống đánh giá ứng dụng hoạt động tốt bất chấp thất bại nhận thức hoàn toàn.",
+      "heading_fr": "Prévenir les échecs multi-agents",
+      "body_fr": "Les systèmes multi-agents échouent souvent en silence lorsque des modèles d'intelligence artificielle distincts se méprennent les uns sur les autres tout en poursuivant des résultats erronés {source}. Outshift a testé une configuration de codage appelée ChatDev et a découvert que soixante-quinze pour cent des débats se terminaient par un accord unanime des agents sur la mauvaise réponse. Les outils de surveillance traditionnels jugeaient que l'application fonctionnait bien malgré un échec cognitif total.",
+      "heading_de": "Verhinderung von Multi-Agenten-Ausfällen",
+      "body_de": "Multi-Agenten-Systeme versagen oft unbemerkt, wenn verschiedene Modelle der künstlichen Intelligenz sich gegenseitig falsch verstehen, während sie falsche Ergebnisse anstreben {source}. Outshift testete eine Code-Umgebung namens ChatDev und stellte fest, dass fünfundsiebzig Prozent der Debatten damit endeten, dass Agenten einstimmig der falschen Antwort zustimmten. Herkömmliche Überwachungstools stuften die Anwendung trotz völligen kognitiven Versagens als gut ein.",
+      "heading_es": "Prevención de Fallas Multiagente",
+      "body_es": "Los sistemas multiagente a menudo fallan silenciosamente cuando distintos modelos de inteligencia artificial se malinterpretan mientras persiguen resultados incorrectos {source}. Outshift probó una configuración de programación llamada ChatDev y descubrió que el setenta y cinco por ciento de los debates terminaron con agentes acordando unánimemente la respuesta incorrecta. Las herramientas de monitoreo tradicionales calificaron la aplicación como de buen rendimiento a pesar del fracaso cognitivo completo."
+    },
+    {
+      "heading_en": "Protocols for Coordination",
+      "heading_vi": "Các giao thức điều phối",
+      "body_en": "Outshift developed open-source tools to manage artificial intelligence workflows before, during, and after execution. ACCORD creates intent contracts, CONCORD coordinates decisions and trade-offs, and SCOPE examines operational traces. These additions move multi-agent networks from connected intelligence toward coordinated intelligence, forming early building blocks for horizontal scale.",
+      "body_vi": "Outshift đã phát triển các công cụ mã nguồn mở để quản lý quy trình làm việc của trí tuệ nhân tạo trước, trong và sau khi thực thi. ACCORD tạo ra các hợp đồng ý định, CONCORD điều phối các quyết định và SCOPE kiểm tra các dấu vết hoạt động. Những bổ sung này chuyển dịch mạng lưới từ trí kết nối sang trí tuệ được điều phối.",
+      "heading_fr": "Protocoles de coordination",
+      "body_fr": "Outshift a développé des outils open source pour gérer les flux de travail de l'intelligence artificielle avant, pendant et après l'exécution. ACCORD crée des contrats d'intention, CONCORD coordonne les décisions et les compromis, et SCOPE examine les traces opérationnelles. Ces ajouts font passer les réseaux multi-agents d'une intelligence connectée à une intelligence coordonnée, formant ainsi les premiers blocs de construction pour une échelle horizontale.",
+      "heading_de": "Protokolle für die Koordination",
+      "body_de": "Outshift entwickelte Open-Source-Tools zur Verwaltung von Workflows künstlicher Intelligenz vor, während und nach der Ausführung. ACCORD erstellt Absichtskontrakte, CONCORD koordiniert Entscheidungen und Kompromisse, und SCOPE untersucht operative Spuren. Diese Ergänzungen bewegen Multi-Agenten-Netzwerke von vernetzter zu koordiniertem Intellekt und bilden frühe Bausteine für horizontale Skalierung.",
+      "heading_es": "Protocolos para la Coordinación",
+      "body_es": "Outshift desarrolló herramientas de código abierto para gestionar flujos de trabajo de inteligencia artificial antes, durante y después de la ejecución. ACCORD crea contratos de intenciones, CONCORD coordina decisiones y compensaciones, y SCOPE examina los rastros operativos. Estas adiciones trasladan las redes multiagente de la inteligencia conectada a la inteligencia coordinada, formando bloques de construcción tempranos para la escala horizontal."
+    },
+    {
+      "heading_en": "Quantum and Physical Substrates",
+      "heading_vi": "Nền tảng lượng tử và vật lý",
+      "body_en": "Quantum, thermodynamic, and oscillatory computing harness natural physical dynamics to solve complex problems by settling into minimal energy states. Connecting these chips requires preserving rich physical states rather than relying solely on low latency. If a link introduces a fraction of a cycle of delay, the chips fall out of step and the computed answer changes.",
+      "body_vi": "Điện toán lượng tử, nhiệt động lực học và dao động khai thác động lực học vật lý tự nhiên để giải quyết các vấn đề phức tạp. Việc kết nối các con chip này đòi hỏi phải bảo tồn trạng thái vật lý phong phú thay vì chỉ dựa vào độ trễ thấp. Nếu một liên kết gây ra độ trễ nhỏ, các con chip sẽ lệch nhịp và kết quả tính toán sẽ thay đổi.",
+      "heading_fr": "Substrats quantiques et physiques",
+      "body_fr": "L'informatique quantique, thermodynamique et oscillatoire exploite la dynamique physique naturelle pour résoudre des problèmes complexes en se stabilisant dans des états d'énergie minimale. Connecter ces puces nécessite de préserver de riches états physiques plutôt que de compter uniquement sur une faible latence. Si une liaison introduit une fraction de cycle de retard, les puces se désynchronisent et la réponse calculée change.",
+      "heading_de": "Quanten- und physikalische Substrate",
+      "body_de": "Quanten-, thermodynamische und Oszillationsberechnungen nutzen natürliche physikalische Dynamiken, um komplexe Probleme zu lösen, indem sie sich in minimalen Energiezuständen einpendeln. Die Verbindung dieser Chips erfordert die Erhaltung reichhaltiger physikalischer Zustände, anstatt sich nur auf geringe Latenz zu verlassen. Wenn eine Verbindung einen Bruchteil eines Zyklus an Verzögerung verursacht, geraten die Chips aus dem Takt und das berechnete Ergebnis ändert sich.",
+      "heading_es": "Sustratos Cuánticos y Físicos",
+      "body_es": "La computación cuántica, termodinámica y oscilatoria aprovechan la dinámica física natural para resolver problemas complejos al asentarse en estados de energía mínima. Conectar estos chips requiere preservar estados físicos ricos en lugar de depender únicamente de la baja latencia. Si un enlace introduce una fracción de ciclo de retraso, los chips se desincronizan y la respuesta calculada cambia."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT Technology Review (2026)",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1494515946145-81db6c8e1e9c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fEJ1aWxkaW5nJTIwdGhlJTIwSW50ZXJuZXQlMjBvZiUyMENvZ25pdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjIzNTY5NHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1494515946145-81db6c8e1e9c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fEJ1aWxkaW5nJTIwdGhlJTIwSW50ZXJuZXQlMjBvZiUyMENvZ25pdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjIzNTY5NHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Annie Spratt",
+    "authorUrl": "https://unsplash.com/@anniespratt?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/jue3sIqVz2Y",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/jue3sIqVz2Y/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fEJ1aWxkaW5nJTIwdGhlJTIwSW50ZXJuZXQlMjBvZiUyMENvZ25pdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjIzNTY5NHww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796235910/pagemoor/covers/building-the-internet-of-cognition-278840.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796235912/pagemoor/covers/building-the-internet-of-cognition-278840-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-278840/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "MIT Technology Review Insights"
+    ],
+    "originalTitle": "Building the next cognitive network",
+    "originalUrl": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+    "publisher": "MIT Technology Review",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Define explicit success criteria and constraints before starting tasks.",
+      "Examine operational traces after execution to find hidden reasoning gaps.",
+      "Establish shared intent protocols across different software systems."
+    ],
+    "vi": [
+      "Xác định rõ các tiêu chí thành công và ràng buộc trước khi bắt đầu công việc.",
+      "Kiểm tra các dấu vết hoạt động sau khi thực thi để tìm khoảng cách suy luận ẩn.",
+      "Thiết lập các giao thức ý định chung giữa các hệ thống phần mềm khác nhau."
+    ],
+    "fr": [
+      "Définir des critères de réussite et des contraintes explicites avant de commencer les tâches.",
+      "Examiner les traces opérationnelles après l'exécution pour déceler les lacunes de raisonnement cachées.",
+      "Établir des protocoles d'intention partagés entre différents systèmes logiciels."
+    ],
+    "de": [
+      "Definiere explizite Erfolgskriterien und Einschränkungen vor dem Start von Aufgaben.",
+      "Untersuche operative Spuren nach der Ausführung, um versteckte Denklücken zu finden.",
+      "Etabliere gemeinsame Absichtsprotokolle über verschiedene Softwaresysteme hinweg."
+    ],
+    "es": [
+      "Defina criterios de éxito explícitos y restricciones antes de iniciar tareas.",
+      "Examine los rastros operativos después de la ejecución para encontrar brechas de razonamiento ocultas.",
+      "Establezca protocolos de intención compartidos entre diferentes sistemas de software."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1494515946145-81db6c8e1e9c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fEJ1aWxkaW5nJTIwdGhlJTIwSW50ZXJuZXQlMjBvZiUyMENvZ25pdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjIzNTY5NHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1494515946145-81db6c8e1e9c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fEJ1aWxkaW5nJTIwdGhlJTIwSW50ZXJuZXQlMjBvZiUyMENvZ25pdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjIzNTY5NHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Annie Spratt",
+      "authorUrl": "https://unsplash.com/@anniespratt?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/jue3sIqVz2Y",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/jue3sIqVz2Y/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fEJ1aWxkaW5nJTIwdGhlJTIwSW50ZXJuZXQlMjBvZiUyMENvZ25pdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjIzNTY5NHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1652127691413-6cb8c0304aba?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QnVpbGRpbmclMjB0aGUlMjBJbnRlcm5ldCUyMG9mJTIwQ29nbml0aW9uJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1Njk0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1652127691413-6cb8c0304aba?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QnVpbGRpbmclMjB0aGUlMjBJbnRlcm5ldCUyMG9mJTIwQ29nbml0aW9uJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1Njk0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Andrea De Santis",
+      "authorUrl": "https://unsplash.com/@santesson89?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/UrW0_hewv_Q",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/UrW0_hewv_Q/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QnVpbGRpbmclMjB0aGUlMjBJbnRlcm5ldCUyMG9mJTIwQ29nbml0aW9uJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1Njk0fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1716637644831-e046c73be197?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QnVpbGRpbmclMjB0aGUlMjBJbnRlcm5ldCUyMG9mJTIwQ29nbml0aW9uJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1Njk0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1716637644831-e046c73be197?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QnVpbGRpbmclMjB0aGUlMjBJbnRlcm5ldCUyMG9mJTIwQ29nbml0aW9uJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1Njk0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Aidin Geranrekab",
+      "authorUrl": "https://unsplash.com/@aidingeranrekab?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/bV_P23FXxhI",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/bV_P23FXxhI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QnVpbGRpbmclMjB0aGUlMjBJbnRlcm5ldCUyMG9mJTIwQ29nbml0aW9uJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1Njk0fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1761857352384-aaae23a714a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8QnVpbGRpbmclMjB0aGUlMjBJbnRlcm5ldCUyMG9mJTIwQ29nbml0aW9uJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1Njk0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1761857352384-aaae23a714a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8QnVpbGRpbmclMjB0aGUlMjBJbnRlcm5ldCUyMG9mJTIwQ29nbml0aW9uJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1Njk0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Resource Database",
+      "authorUrl": "https://unsplash.com/@resourcedatabase?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/OobcCeOAH1k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/OobcCeOAH1k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8QnVpbGRpbmclMjB0aGUlMjBJbnRlcm5ldCUyMG9mJTIwQ29nbml0aW9uJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2MjM1Njk0fDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBACdASoQABwAPu1iqk2ppaQiMAgBMB2JbACdLwAFwv7h7RgfQm4Sh+kagAD++8HsudAit4mA7bj6OAhvHZ6k4qLl7EuQlfsTtSXeUtBlqOitoUKKlzYGTcYCmw0Kk9FuO5kVAgdgVgotoqqzASpOwwbawGRkRtCmA+HtPL1k4+fD6a/nk/nGWxfSijw4+dXyhKO2MC078eiQi7JUIAAA",
+  "dominant": "#74858e",
+  "glossary": {
+    "en": {
+      "probabilistic computing": "Computing based on probability rather than classical binary logic.",
+      "agentic artificial intelligence": "AI systems capable of autonomous reasoning and goal pursuit.",
+      "quantum systems": "Advanced systems utilizing quantum mechanics principles for computation.",
+      "chatdev": "A coding setup used for testing multi-agent interactions.",
+      "accord": "An open-source tool that creates intent contracts.",
+      "concord": "An open-source tool that coordinates decisions and trade-offs.",
+      "scope": "An open-source tool that examines operational traces.",
+      "horizontal scale": "The expansion capability of adding more interconnected systems.",
+      "oscillatory computing": "Computing method harnessing natural wave dynamics and oscillations."
+    },
+    "vi": {
+      "logic nhị phân": "Hệ thống tư duy chỉ có hai trạng thái đúng hoặc sai.",
+      "trí tuệ nhân tạo tác nhân": "Hệ thống máy tính có khả năng tự động thực hiện hành động.",
+      "hệ thống lượng tử": "Hệ thống tính toán dựa trên các nguyên lý vật lý lượng tử.",
+      "biến số liên tục": "Các giá trị có thể thay đổi liên tục trong một khoảng.",
+      "hệ thống đa tác nhân": "Nhiều tác nhân nhân tạo cùng tương tác để giải quyết công việc.",
+      "outshift": "Tổ chức nghiên cứu và thử nghiệm công nghệ mới.",
+      "accord": "Công cụ tạo ra các hợp đồng ý định cho trí tuệ nhân tạo.",
+      "concord": "Công cụ điều phối các quyết định của hệ thống.",
+      "scope": "Công cụ kiểm tra các dấu vết hoạt động của phần mềm.",
+      "điện toán lượng tử": "Công nghệ tính toán sử dụng cơ học lượng tử.",
+      "nhiệt động lực học": "Ngành vật lý học nghiên cứu về nhiệt và năng lượng.",
+      "độ trễ": "Khoảng thời gian chậm trễ trong quá trình truyền dữ liệu."
+    },
+    "fr": {
+      "informatique probabiliste": "Mode de calcul basé sur les probabilités pour traiter des variables continues et des scénarios incertains.",
+      "logique binaire": "Système de calcul classique fondé exclusivement sur des valeurs de vérité de zéro ou un.",
+      "intelligence artificielle agentique": "Systèmes d'IA autonomes capables de planifier, d'agir et de coopérer pour accomplir des tâches complexes.",
+      "chatdev": "Configuration de codage expérimentale utilisée pour tester le comportement de réseaux d'agents.",
+      "contrats d'intention": "Accords formalisés définissant les objectifs et les contraintes attendus d'un flux de travail.",
+      "traces opérationnelles": "Enregistrements détaillés des actions et des décisions prises par un système lors de son exécution.",
+      "échelle horizontale": "Capacité d'un système à s'étendre en ajoutant des ressources supplémentaires de manière fluide.",
+      "substrats quantiques": "Supports physiques exploitant la mécanique quantique pour effectuer des calculs avancés."
+    },
+    "de": {
+      "outshift": "Ciscos Inkubations- und Innovationsgruppe für Zukunftstechnologien.",
+      "chatdev": "Eine getestete Software-Umgebung für Multi-Agenten-Systeme.",
+      "accord": "Ein Open-Source-Tool zur Erstellung von Absichtskontrakten.",
+      "concord": "Ein Open-Source-Tool zur Koordinierung von Entscheidungen und Kompromissen.",
+      "scope": "Ein Open-Source-Tool zur Untersuchung operativer Spuren.",
+      "substrate": "Physikalische Grundlagen oder Hardware-Ebenen für Berechnungen.",
+      "oszillationsberechnungen": "Berechnungsarten, die schwingende physikalische Dynamiken nutzen.",
+      "latenz": "Die Verzögerungszeit bei der Datenübertragung über Netzwerke."
+    },
+    "es": {
+      "computación probabilística": "Modelo de cálculo basado en probabilidades que reemplaza la lógica binaria tradicional para manejar la incertidumbre.",
+      "inteligencia artificial agéntica": "Sistemas autónomos capaces de tomar decisiones y realizar acciones orientadas a objetivos específicos.",
+      "chatdev": "Configuración de programación utilizada para probar la interacción y los debates entre agentes de inteligencia artificial.",
+      "accord": "Herramienta de código abierto creada para generar contratos de intenciones en flujos de trabajo.",
+      "concord": "Herramienta diseñada para coordinar decisiones y compensaciones entre múltiples agentes de software.",
+      "scope": "Herramienta encargada de examinar y analizar los rastros operativos posteriores a la ejecución.",
+      "escala horizontal": "Capacidad de expandir la capacidad del sistema añadiendo más nodos o puntos finales de procesamiento.",
+      "computación cuántica": "Tecnología que utiliza principios de la física cuántica para resolver problemas complejos a alta velocidad.",
+      "baja latencia": "Retraso temporal mínimo en la transmisión de datos a través de una red de comunicación."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-02T18:09:23.159Z"
+}
