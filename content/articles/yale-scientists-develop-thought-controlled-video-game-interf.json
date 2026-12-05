@@ -1,0 +1,257 @@
+{
+  "slug": "yale-scientists-develop-thought-controlled-video-game-interf",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=yale-scientists-develop-thought-controlled-video-game-interf",
+  "category": "technology",
+  "tags": [
+    "neuroscience",
+    "brain-computer interface",
+    "yale university",
+    "fmri"
+  ],
+  "title": {
+    "en": "Yale Scientists Develop Thought-Controlled Video Game Interface",
+    "vi": "Các nhà khoa học Yale phát triển giao diện trò chơi điện tử điều khiển bằng suy nghĩ",
+    "fr": "Des scientifiques de Yale développent une interface de jeu vidéo contrôlée par la pensée",
+    "de": "Yale-Wissenschaftler entwickeln gedankengesteuerte Videospiel-Schnittstelle",
+    "es": "Científicos de Yale Desarrollan una Interfaz de Videojuegos Controlada por el Pensamiento"
+  },
+  "hook": {
+    "en": "Researchers have created a novel brain-computer interface that lets people play video games using only their thoughts. By tracking neural activity with real-time functional MRI, the team found that aligning technology with the brain's natural pathways allows users to master control in under an hour.",
+    "vi": "Các nhà nghiên cứu đã tạo ra một giao diện não-máy tính (*brain-computer interface*) mới cho phép mọi người chơi trò chơi điện tử chỉ bằng suy nghĩ của mình. Bằng cách theo dõi hoạt động thần kinh bằng cộng hưởng từ chức năng (*functional MRI*) thời gian thực, nhóm nghiên cứu phát hiện ra rằng việc căn chỉnh công nghệ với các đường dẫn tự nhiên của não bộ giúp người dùng nắm vững quyền kiểm soát trong vòng chưa đầy một giờ.",
+    "fr": "Des chercheurs ont créé une nouvelle interface cerveau-machine qui permet de jouer à des jeux vidéo par la seule force de la pensée. En suivant l'activité neuronale grâce à une IRM fonctionnelle en temps réel, l'équipe a découvert que l'alignement de la technologie sur les voies naturelles du cerveau permet aux utilisateurs de maîtriser le contrôle en moins d'une heure.",
+    "de": "Forscher haben eine neuartige Gehirn-Computer-Schnittstelle entwickelt, mit der Menschen Videospiele allein mit ihren Gedanken spielen können. Durch die Verfolgung neuronaler Aktivität mittels Echtzeit-fMRT stellte das Team fest, dass die Anpassung der Technologie an die natürlichen Bahnen des Gehirns es den Anwendern ermöglicht, die Steuerung in weniger als einer Stunde zu meistern.",
+    "es": "Un grupo de investigadores ha creado una novedosa interfaz cerebro-computadora que permite a las personas jugar videojuegos usando únicamente sus pensamientos. Al rastrear la actividad neuronal mediante resonancia magnética funcional en tiempo real, el equipo descubrió que alinear la tecnología con las vías naturales del cerebro permite a los usuarios dominar el control en menos de una hora."
+  },
+  "sections": [
+    {
+      "heading_en": "Mapping the Brain",
+      "heading_vi": "Lập bản đồ não bộ",
+      "body_en": "A team at Yale University recruited healthy young adults for four scanning sessions. Volunteers used a joystick while scientists monitored spatial navigation networks. Using an algorithm named T-PHATE, researchers identified the underlying structure of each participant's brain activity, known as a neural manifold {source}.",
+      "body_vi": "Một nhóm tại Đại học Yale (*Yale University*) đã tuyển dụng những người trẻ tuổi khỏe mạnh cho bốn buổi quét não. Các tình nguyện viên sử dụng cần điều khiển (*joystick*) trong khi các nhà khoa học theo dõi các mạng lưới điều hướng không gian. Bằng cách sử dụng một thuật toán mang tên T-PHATE, các nhà nghiên cứu đã xác định cấu trúc cơ bản của hoạt động não bộ ở mỗi người tham gia, được gọi là đa tạp thần kinh (*neural manifold*) {source}.",
+      "heading_fr": "Cartographier le cerveau",
+      "body_fr": "Une équipe de l'Université de Yale a recruté de jeunes adultes en bonne santé pour quatre séances de balayage. Les volontaires ont utilisé un joystick pendant que les scientifiques surveillaient les réseaux de navigation spatiale. À l'aide d'un algorithme nommé T-PHATE, les chercheurs ont identifié la structure sous-jacente de l'activité cérébrale de chaque participant, connue sous le nom de variété neuronale {source}.",
+      "heading_de": "Kartierung des Gehirns",
+      "body_de": "Ein Team der Yale University rekrutierte gesunde junge Erwachsene für vier Kirchensitzungen... Nein, für vier Scansitzungen. Freiwillige benutzten einen Joystick, während Wissenschaftler räumliche Navigationsnetzwerke überwachten. Mithilfe eines Algorithmus namens T-PHATE identifizierten die Forscher die zugrundeliegende Struktur der Gehirnaktivität jedes Teilnehmers, die als neuronale Mannigfaltigkeit bekannt ist {source}.",
+      "heading_es": "Mapeando el Cerebro",
+      "body_es": "Un equipo de la Universidad de Yale reclutó a adultos jóvenes sanos para cuatro sesiones de escaneo. Los voluntarios utilizaron un *joystick* mientras los científicos monitoreaban las redes de navegación espacial. Utilizando un algoritmo llamado T-PHATE, los investigadores identificaron la estructura subyacente de la actividad cerebral de cada participante, conocida como colector neuronal {source}."
+    },
+    {
+      "heading_en": "Testing Translation Methods",
+      "heading_vi": "Kiểm thử các phương pháp chuyển đổi",
+      "body_en": "The researchers developed three approaches to translate neural signals into virtual movements. One used familiar activity patterns, another tapped into less frequent pathways, and the third demanded unfamiliar patterns. A feedback system processed a fresh brain scan every two seconds to direct a virtual character.",
+      "body_vi": "Các nhà nghiên cứu đã phát triển ba cách tiếp cận để chuyển đổi các tín hiệu thần kinh thành chuyển động ảo. Một phương pháp sử dụng các mẫu hoạt động quen thuộc, phương pháp thứ hai khai thác các đường dẫn ít thường xuyên hơn và phương pháp thứ ba đòi hỏi các mẫu không quen thuộc. Một hệ thống phản hồi xử lý một bản quét não mới cứ sau hai giây để điều khiển một nhân vật ảo.",
+      "heading_fr": "Tester les méthodes de traduction",
+      "body_fr": "Les chercheurs ont développé trois approches pour traduire les signaux neuronaux en mouvements virtuels. L'une utilisait des schémas d'activité familiers, une autre exploitait des voies moins fréquentes et la troisième exigeait des schémas peu familiers. Un système de rétroaction traitait un nouveau scan cérébral toutes les deux secondes pour diriger un personnage virtuel.",
+      "heading_de": "Test von Übersetzungsmethoden",
+      "body_de": "Die Forscher entwickelten drei Ansätze, um neuronale Signale in virtuelle Bewegungen zu übersetzen. Einer nutzte vertraute Aktivitätsmuster, ein anderer griff auf weniger häufige Pfade zurück, und der dritte erforderte ungewohnte Muster. Ein Rückkopplungssystem verarbeitete alle zwei Sekunden einen neuen Gehirnscan, um eine virtuelle Figur zu steuern.",
+      "heading_es": "Probando Métodos de Traducción",
+      "body_es": "Los investigadores desarrollaron tres enfoques para traducir las señales neuronales en movimientos virtuales. Uno utilizó patrones de actividad familiares, otro aprovechó vías menos frecuentes y el tercero exigió patrones desconocidos. Un sistema de retroalimentación procesó un nuevo escaneo cerebral cada dos segundos para dirigir a un personaje virtual."
+    },
+    {
+      "heading_en": "Rapid Mastery",
+      "heading_vi": "Làm chủ nhanh chóng",
+      "body_en": "When the interface operated within the brain's natural patterns, participants learned control in under an hour. Unfamiliar patterns yielded no learning success within the same timeframe. Practice also triggered neural reorganization, extending the effects across broader brain networks according to Nick Turk-Browne.",
+      "body_vi": "Khi giao diện hoạt động trong các mẫu tự nhiên của não bộ, những người tham gia đã học được cách kiểm soát trong vòng chưa đầy một giờ. Các mẫu không quen thuộc không mang lại sự thành công trong học tập trong cùng khoảng thời gian đó. Quá trình luyện tập cũng kích hoạt sự tái tổ chức thần kinh, lan rộng các tác động trên các mạng lưới não rộng lớn hơn theo Nick Turk-Browne.",
+      "heading_fr": "Une maîtrise rapide",
+      "body_fr": "Lorsque l'interface fonctionnait dans le cadre des schémas naturels du cerveau, les participants ont appris le contrôle en moins d'une heure. Les schémas non familiers n'ont généré aucun succès d'apprentissage dans le même laps de temps. La pratique a également déclenché une réorganisation neuronale, prolongeant les effets sur des réseaux cérébraux plus larges selon Nick Turk-Browne.",
+      "heading_de": "Schnelle Beherrschung",
+      "body_de": "Wenn die Schnittstelle innerhalb der natürlichen Muster des Gehirns arbeitete, erlernten die Teilnehmer die Steuerung in weniger als einer Stunde. Ungewohnte Muster brachten innerhalb desselben Zeitrahmens keinen Lernerfolg. Übung löste zudem eine neuronale Reorganisation aus, wodurch sich die Effekte laut Nick Turk-Browne auf breitere Gehirnnetzwerke ausdehnten.",
+      "heading_es": "Dominio Rápido",
+      "body_es": "Cuando la interfaz operó dentro de los patrones naturales del cerebro, los participantes aprendieron el control en menos de una hora. Los patrones desconocidos no arrojaron éxito de aprendizaje en el mismo período. La práctica también desencadenó una reorganización neuronal, extendiendo los efectos a redes cerebrales más amplias según Nick Turk-Browne."
+    },
+    {
+      "heading_en": "Broader Implications",
+      "heading_vi": "Ý nghĩa rộng lớn hơn",
+      "body_en": "Erica Busch noted that these interventions could help individuals with motor or communication disorders. For conditions like depression, modifying existing neural patterns may prove more effective than attempting fundamental restructuring. Funding sources included the U.S. National Science Foundation and the National Institutes of Health.",
+      "body_vi": "Erica Busch lưu ý rằng các biện pháp này có thể giúp những người gặp chứng rối loạn vận động hoặc giao tiếp. Đối với các tình trạng như trầm cảm, việc sửa đổi các mẫu thần kinh hiện có có thể chứng tỏ hiệu quả hơn so với việc cố gắng tái cấu trúc cơ bản. Các nguồn tài trợ bao gồm Quỹ Khoa học Quốc gia Hoa Kỳ (*U.S. National Science Foundation*) và Viện Y tế Quốc gia (*National Institutes of Health*).",
+      "heading_fr": "Implications plus larges",
+      "body_fr": "Erica Busch a noté que ces interventions pourraient aider les personnes souffrant de troubles moteurs ou de communication. Pour des affections comme la dépression, modifier les schémas neuronaux existants peut s'avérer plus efficace que de tenter une restructuration fondamentale. Les sources de financement comprenaient la U.S. National Science Foundation et les National Institutes of Health.",
+      "heading_de": "Breitere Implikationen",
+      "body_de": "Erica Busch wies darauf hin, dass diese Interventionen Menschen mit motorischen oder Kommunikationsstörungen helfen könnten. Bei Erkrankungen wie Depressionen könnte sich die Modifikation bestehender neuronaler Muster als wirksamer erweisen als der Versuch einer grundlegenden Umstrukturierung. Zu den Finanzierungsquellen gehörten die US-amerikanische National Science Foundation und die National Institutes of Health.",
+      "heading_es": "Implicaciones Más Amplias",
+      "body_es": "Erica Busch señaló que estas intervenciones podrían ayudar a personas con trastornos motores o de comunicación. Para afecciones como la depresión, modificar los patrones neuronales existentes puede resultar más eficaz que intentar una reestructuración fundamental. Las fuentes de financiación incluyeron la Fundación Nacional de Ciencias de EE. UU. y los Institutos Nacionales de Salud."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1631816285969-2628b4ef3489?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1631816285969-2628b4ef3489?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "CDC",
+    "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/qGh8xK-ptEM",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/qGh8xK-ptEM/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796336726/pagemoor/covers/yale-scientists-develop-thought-controlled-video-game-interf-330028.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796336727/pagemoor/covers/yale-scientists-develop-thought-controlled-video-game-interf-330028-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-330028/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Identify a complex skill you want to learn today.",
+      "Break the skill down into smaller steps that match your current habits.",
+      "Practice for twenty minutes using your existing strengths."
+    ],
+    "vi": [
+      "Xác định một kỹ năng phức tạp bạn muốn học ngày hôm nay.",
+      "Chia nhỏ kỹ năng thành các bước nhỏ hơn phù hợp với thói quen hiện tại của bạn.",
+      "Luyện tập trong hai mươi phút bằng cách sử dụng thế mạnh sẵn có của bạn."
+    ],
+    "fr": [
+      "Identifiez une compétence complexe que vous souhaitez acquérir aujourd'hui.",
+      "Décomposez la compétence en plus petites étapes qui correspondent à vos habitudes actuelles.",
+      "Pratiquez pendant vingt minutes en utilisant vos forces existantes."
+    ],
+    "de": [
+      "Identifiziere eine komplexe Fähigkeit, die du heute lernen möchtest.",
+      "Zerlege die Fähigkeit in kleinere Schritte, die zu deinen aktuellen Gewohnheiten passen.",
+      "Übe zwanzig Minuten lang unter Nutzung deiner vorhandenen Stärken."
+    ],
+    "es": [
+      "Identifica una habilidad compleja que quieras aprender hoy.",
+      "Divide la habilidad en pasos más pequeños que coincidan con tus hábitos actuales.",
+      "Practica durante veinte minutos utilizando tus fortalezas existentes."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1631816285969-2628b4ef3489?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1631816285969-2628b4ef3489?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "CDC",
+      "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/qGh8xK-ptEM",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/qGh8xK-ptEM/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1631816290764-25bbf9ea8e85?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1631816290764-25bbf9ea8e85?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "CDC",
+      "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/TJ540i0i8Kg",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/TJ540i0i8Kg/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1750365920056-d4b4ca73fbaa?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1750365920056-d4b4ca73fbaa?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Omar:. Lopez-Rincon",
+      "authorUrl": "https://unsplash.com/@procopiopi?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/8i9dzwZ_O4I",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/8i9dzwZ_O4I/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1701187259640-cf49a30b881b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1701187259640-cf49a30b881b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Alla Kemelmakher",
+      "authorUrl": "https://unsplash.com/@alla_kemelmakher?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/25od77rZ6tk",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/25od77rZ6tk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8WWFsZSUyMFNjaWVudGlzdHMlMjBEZXZlbG9wJTIwVGhvdWdodCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjMzNjA5NXww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JQBOgMZGORVFIAuvRd1neaVAA/loTiRtGRZVB3WNiwkeLcvofX5wp/vL8/ES158P244jUAKTE9Cxud/MRxVPBzR8pEvHiyYN5HYQTx4VAOSKHnFA9W1f7SHF+yG8HPM2cNPVVUMxgPXl0LFoSgVnxxsrYqYLw9MfuL1ZKYwAg9wjMAAA=",
+  "dominant": "#5f5e6e",
+  "glossary": {
+    "en": {
+      "functional mri": "An imaging technique that measures brain activity by detecting changes associated with blood flow.",
+      "neural manifold": "The underlying structure and pattern of a participant's brain activity.",
+      "t-phate": "An algorithm used by researchers to identify brain activity structure.",
+      "nick turk-browne": "A researcher who discussed how practice triggers neural reorganization.",
+      "erica busch": "A researcher who noted potential interventions for motor or communication disorders.",
+      "u.s. national science foundation": "An organization that provided funding sources for the research.",
+      "national institutes of health": "A funding source that supported the scientific study.",
+      "yale university": "The institution where the research team recruited healthy young adults."
+    },
+    "vi": {
+      "giao diện não-máy tính": "Hệ thống kết nối trực tiếp não bộ với thiết bị điện tử bên ngoài.",
+      "cộng hưởng từ chức năng": "Phương pháp chụp ảnh y tế theo dõi hoạt động của các vùng não.",
+      "thuật toán": "Tập hợp các quy tắc toán học để giải quyết vấn đề bằng máy tính.",
+      "đa tạp thần kinh": "Cấu trúc cơ bản biểu diễn các hoạt động phức tạp của não bộ.",
+      "tín hiệu thần kinh": "Xung điện truyền thông tin giữa các tế bào thần kinh.",
+      "hệ thống phản hồi": "Cơ chế trả kết quả xử lý thông tin để điều chỉnh hoạt động.",
+      "tái tổ chức thần kinh": "Khả năng thay đổi và thích ứng cấu trúc của mạng lưới não bộ.",
+      "rối loạn vận động": "Tình trạng bệnh lý gây khó khăn trong việc kiểm soát chuyển động cơ thể.",
+      "mẫu thần kinh": "Trình tự hoạt động đặc trưng của các tế bào não.",
+      "tái cấu trúc cơ bản": "Quá trình thay đổi toàn diện nền tảng ban đầu."
+    },
+    "fr": {
+      "irm": "Imagerie par résonance magnétique, technique d'imagerie médicale.",
+      "variété neuronale": "Structure sous-jacente de l'activité cérébrale identifiée par algorithme.",
+      "t-phate": "Algorithme utilisé pour analyser l'activité cérébrale.",
+      "rétroaction": "Système de traitement des scans cérébraux en temps réel.",
+      "réorganisation": "Modification et adaptation des réseaux du cerveau.",
+      "troubles moteurs": "Difficultés liées au mouvement du corps.",
+      "u.s. national science foundation": "Agence gouvernementale américaine finançant la recherche scientifique.",
+      "national institutes of health": "Organisme américain de recherche biomédicale et de santé publique."
+    },
+    "de": {
+      "gehirn-computer-schnittstelle": "Eine direkte Kommunikationsverbindung zwischen einem Gehirn und einem externen Gerät.",
+      "echtzeit-fmrt": "Ein bildgebendes Verfahren, das Gehirnaktivität sofort misst und darstellt.",
+      "t-phate": "Ein spezifischer Algorithmus zur Analyse von hochdimensionalen Daten.",
+      "neuronale mannigfaltigkeit": "Die zugrundeliegende geometrische Struktur der gemeinsamen Gehirnaktivität.",
+      "rückkopplungssystem": "Ein System, das Reaktionen auf Handlungen an den Benutzer zurückmeldet.",
+      "reorganisation": "Die strukturelle und funktionelle Umformung von Netzwerken im Gehirn.",
+      "national science foundation": "Eine US-amerikanische Bundesbehörde zur Förderung der Grundlagenforschung.",
+      "national institutes of health": "Die medizinische Forschungsbehörde der US-amerikanischen Regierung."
+    },
+    "es": {
+      "interfaz cerebro-computadora": "Sistema tecnológico que permite la comunicación directa entre el cerebro humano y un dispositivo externo.",
+      "resonancia magnética funcional": "Técnica de neuroimagen que mide la actividad cerebral detectando cambios en el flujo sanguíneo.",
+      "actividad neuronal": "Proceso mediante el cual las células del sistema nervioso transmiten señales eléctricas y químicas.",
+      "algoritmo": "Conjunto de instrucciones o reglas definidas que permiten realizar cálculos y resolver problemas informáticos.",
+      "colector neuronal": "Estructura matemática que describe la organización subyacente de los datos de actividad cerebral.",
+      "retroalimentación": "Proceso de retorno de información sobre un resultado para ajustar y mejorar el funcionamiento del sistema.",
+      "reorganización neuronal": "Capacidad del cerebro para modificar sus conexiones en respuesta al aprendizaje y la experiencia.",
+      "trastornos motores": "Afecciones médicas que afectan la capacidad para moverse y controlar los movimientos corporales."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-03T22:04:19.767Z"
+}

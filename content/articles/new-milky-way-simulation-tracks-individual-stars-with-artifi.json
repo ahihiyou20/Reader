@@ -1,0 +1,239 @@
+{
+  "slug": "new-milky-way-simulation-tracks-individual-stars-with-artifi",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=new-milky-way-simulation-tracks-individual-stars-with-artifi",
+  "category": "science",
+  "tags": [
+    "astronomy",
+    "supercomputer",
+    "simulation",
+    "milky way"
+  ],
+  "title": {
+    "en": "New Milky Way Simulation Tracks Individual Stars With Artificial Intelligence",
+    "vi": "Mô phỏng mới về Ngân Hà theo dõi từng ngôi sao bằng trí tuệ nhân tạo",
+    "fr": "Une nouvelle simulation de la Voie lactée suit des étoiles individuelles grâce à l'intelligence artificielle",
+    "de": "Neue Milchstraßen-Simulation verfolgt einzelne Sterne mit Künstlicher Intelligenz",
+    "es": "Nueva simulación de la Vía Láctea rastrea estrellas individuales con inteligencia artificial"
+  },
+  "hook": {
+    "en": "Astronomers designed a digital galaxy matching our own scale down to individual suns {source}. By combining three supercomputers with artificial intelligence, this program named PHEASANT handles billions of objects to reveal details of cosmic evolution that ground-based telescopes cannot capture from Earth.",
+    "vi": "Các nhà thiên văn học thiết kế một thiên hà kỹ thuật số có quy mô tương đương dải ngân hà của chúng ta xuống đến từng mặt trời riêng lẻ {source}. Bằng cách kết hợp ba siêu máy tính với trí tuệ nhân tạo (*artificial intelligence*), chương trình này mang tên PHEASANT xử lý hàng tỷ vật thể để tiết lộ chi tiết về sự tiến hóa vũ trụ mà kính viễn vọng trên mặt đất không thể ghi lại từ Trái Đất.",
+    "fr": "Des astronomes ont conçu une galaxie numérique à notre échelle, jusque dans ses soleils individuels {source}. En combinant trois supercalculateurs et l'intelligence artificielle, ce programme nommé PHEASANT gère des milliards d'objets pour révéler des détails de l'évolution cosmique que les télescopes terrestres ne peuvent capturer depuis la Terre.",
+    "de": "Astronomen entwarfen eine digitale Galaxie, die unserem eigenen Maßstab bis auf einzelne Sonnen entspricht {source}. Durch die Kombination von drei Supercomputern mit Künstlicher Intelligenz bewältigt dieses Programm namens PHEASANT Milliarden von Objekten, um Details der kosmischen Evolution zu enthüllen, die bodengebundene Teleskope von der Erde aus nicht erfassen können.",
+    "es": "Los astrónomos diseñaron una galaxia digital que coincide con nuestra propia escala hasta llegar a soles individuales {source}. Al combinar tres supercomputadoras con inteligencia artificial, este programa llamado PHEASANT maneja miles de millones de objetos para revelar detalles de la evolución cósmica que los telescopios terrestres no pueden capturar desde la Tierra."
+  },
+  "sections": [
+    {
+      "heading_en": "The Computing Scale",
+      "heading_vi": "Quy mô tính toán",
+      "body_en": "Researchers presented this model for the SC26 High Performance Computing Conference. **Tracking hundreds of billions of stars**, gas and dust requires immense resources because crowded regions demand more computing power than sparse ones.",
+      "body_vi": "Các nhà nghiên cứu trình bày mô hình này tại Hội nghị Điện toán Hiệu suất Cao SC26. **Việc theo dõi hàng trăm tỷ ngôi sao**, khí và bụi đòi hỏi nguồn lực khổng lồ vì các vùng đông đúc cần nhiều năng lực tính toán hơn các vùng thưa thớt (*sparse regions*). [p:The simulation tracks gas, dust, and forces like gravity.]",
+      "heading_fr": "L'échelle informatique",
+      "body_fr": "Des chercheurs ont présenté ce modèle lors de la conférence SC26 sur le calcul haute performance. **Le suivi de centaines de milliards d'étoiles**, de gaz et de poussière exige des ressources immenses, car les régions denses demandent plus de puissance de calcul que les zones clairsemées.",
+      "heading_de": "Der Rechenmaßstab",
+      "body_de": "Forscher stellten dieses Modell für die SC26 High Performance Computing Conference vor. **Das Verfolgen von Hunderten von Milliarden Sternen**, Gas und Staub erfordert enorme Ressourcen, da überfüllte Regionen mehr Rechenleistung erfordern als spärliche.",
+      "heading_es": "La escala informática",
+      "body_es": "Los investigadores presentaron este modelo para la Conferencia de Computación de Alto Rendimiento SC26. **Rastrear cientos de miles de millones de estrellas**, gas y polvo requiere recursos inmensos porque las regiones densamente pobladas exigen más potencia informática que las dispersas."
+    },
+    {
+      "heading_en": "Artificial Intelligence Speed",
+      "heading_vi": "Tốc độ của trí tuệ nhân tạo",
+      "body_en": "Study author Michiko Fujii noted that scaling up resolution is difficult. The software uses algorithms to predict gas behavior during stellar deaths, allowing the calculations to jump forward in intervals of 100,000 years.",
+      "body_vi": "Tác giả nghiên cứu Michiko Fujii lưu ý rằng việc mở rộng độ phân giải rất khó khăn. Phần mềm sử dụng các thuật toán để dự đoán hành vi của khí trong các vụ sao chết, cho phép các tính toán nhảy vọt với khoảng thời gian 100.000 năm (*100,000 years*).",
+      "heading_fr": "La vitesse de l'intelligence artificielle",
+      "body_fr": "L'auteure de l'étude, Michiko Fujii, a souligné qu'il est difficile d'augmenter la résolution. Le logiciel utilise des algorithmes pour prédire le comportement du gaz lors de la mort des étoiles, permettant aux calculs de progresser par bonds de 100 000 ans.",
+      "heading_de": "Geschwindigkeit der Künstlichen Intelligenz",
+      "body_de": "Studienautorin Michiko Fujii wies darauf hin, dass eine Vergrößerung der Auflösung schwierig ist. Die Software verwendet Algorithmen, um das Gasverhalten bei Sterntod vorherzusagen, sodass die Berechnungen in Intervallen von 100.000 Jahren vorwärtsspringen können.",
+      "heading_es": "La velocidad de la inteligencia artificial",
+      "body_es": "La autora del estudio, Michiko Fujii, señaló que aumentar la resolución es difícil. El software utiliza algoritmos para predecir el comportamiento del gas durante las muertes estelares, lo que permite que los cálculos avancen en intervalos de 100.000 años."
+    },
+    {
+      "heading_en": "New Cosmic Insights",
+      "heading_vi": "Góc nhìn vũ trụ mới",
+      "body_en": "Individual star resolution removes errors caused by grouping stars together. Scientists can now examine how supernovae influence gas bubbles, how stellar material travels through space, and how dark matter shapes spiral arms.",
+      "body_vi": "Độ phân giải từng ngôi sao loại bỏ các sai số do việc gom các ngôi sao lại với nhau. Các nhà khoa học giờ đây có thể kiểm tra cách các siêu tân tinh (*supernovae*) ảnh hưởng đến các bong bóng khí, cách vật chất sao di chuyển qua không gian và cách vật chất tối (*dark matter*) định hình các nhánh xoắn ốc.",
+      "heading_fr": "Nouvelles perspectives cosmiques",
+      "body_fr": "La résolution à l'échelle de l'étoile individuelle élimine les erreurs causées par le regroupement des étoiles. Les scientifiques peuvent désormais examiner comment les supernovas influencent les bulles de gaz, comment la matière stellaire voyage dans l'espace et comment la matière noire façonne les bras spiraux.",
+      "heading_de": "Neue kosmische Erkenntnisse",
+      "body_de": "Die Auflösung einzelner Sterne beseitigt Fehler, die durch das Zusammenfassen von Sternen entstehen. Wissenschaftler können nun untersuchen, wie Supernovae Gasblasen beeinflussen, wie Sternenmaterial durch den Raum reist und wie dunkle Materie Spiralarme formt.",
+      "heading_es": "Nuevas perspectivas cósmicas",
+      "body_es": "La resolución de estrellas individuales elimina los errores causados por agrupar estrellas. Los científicos ahora pueden examinar cómo las supernovas influyen en las burbujas de gas, cómo viaja el material estelar por el espacio y cómo la materia oscura forma los brazos espirales."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "nautil.us (2026)",
+      "url": "https://nautil.us/this-incredibly-detailed-milky-way-simulation-gets-down-to-individual-stars-1287303"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Ivana Cajina",
+    "authorUrl": "https://unsplash.com/@von_co?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/asuyh-_ZX54",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/asuyh-_ZX54/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "David Nield"
+    ],
+    "originalTitle": "This Incredibly Detailed Milky Way Simulation Gets Down to Individual Stars",
+    "originalUrl": "https://nautil.us/this-incredibly-detailed-milky-way-simulation-gets-down-to-individual-stars-1287303",
+    "publisher": "nautil.us",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Search for the SC26 High Performance Computing Conference details online",
+      "Read the published study about the PHEASANT simulation project",
+      "Explore open-source telescope datasets available from research institutes"
+    ],
+    "vi": [
+      "Tìm kiếm chi tiết về Hội nghị Điện toán Hiệu suất Cao SC26 trực tuyến",
+      "Đọc nghiên cứu đã công bố về dự án mô phỏng PHEASANT",
+      "Khám phá các tập dữ liệu kính viễn vọng mã nguồn mở từ các viện nghiên cứu"
+    ],
+    "fr": [
+      "Rechercher en ligne les détails de la conférence SC26 sur le calcul haute performance",
+      "Lire l'étude publiée sur le projet de simulation PHEASANT",
+      "Explorer les ensembles de données de télescopes en libre accès fournis par les instituts de recherche"
+    ],
+    "de": [
+      "Suche online nach den Details der SC26 High Performance Computing Conference",
+      "Lese die veröffentlichte Studie über das PHEASANT-Simulationsprojekt",
+      "Erkunde Open-Source-Teleskopdatensätze, die von Forschungsinstituten bereitgestellt werden"
+    ],
+    "es": [
+      "Busque en línea los detalles de la Conferencia de Computación de Alto Rendimiento SC26",
+      "Lea el estudio publicado sobre el proyecto de simulación PHEASANT",
+      "Explore los conjuntos de datos de telescopios de código abierto disponibles en institutos de investigación"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Ivana Cajina",
+      "authorUrl": "https://unsplash.com/@von_co?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/asuyh-_ZX54",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/asuyh-_ZX54/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1519810755548-39cd217da494?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1519810755548-39cd217da494?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Ferenc Horvath",
+      "authorUrl": "https://unsplash.com/@designhorf?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/skcFiBu91AA",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/skcFiBu91AA/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1572191783453-62f99a6055ce?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1572191783453-62f99a6055ce?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "David Monje",
+      "authorUrl": "https://unsplash.com/@davidmonje?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/3THn0EN_Ydo",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/3THn0EN_Ydo/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1531333377070-c6575ba98c97?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1531333377070-c6575ba98c97?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Adam Dutton",
+      "authorUrl": "https://unsplash.com/@dutts?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/ryuYt0-1Ro4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/ryuYt0-1Ro4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8TmV3JTIwTWlsa3klMjBXYXklMjBTaW11bGF0aW9uJTIwVHJhY2tzJTIwSW5kaXZpZHVhbCUyMFN0YXJzJTIwV2l0aCUyMEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBzY3xlbnwxfDF8fHwxNzk2MzM1ODExfDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4WAoAAAAQAAAADwAAGwAAQUxQSBIAAAABD3Dg/4iIIBBIQt9/gYj+hy5WUDggPAAAAHADAJ0BKhAAHAA+7WKqTa0lpCIwCAGgHYllAMKALQV/VTrtMAD+78VWPNtqWc2toMdwNKtxTbufUwAAAA==",
+  "dominant": "#151719",
+  "glossary": {
+    "en": {
+      "milky way": "The galaxy that contains our Solar System.",
+      "artificial intelligence": "Computer systems able to perform tasks normally requiring human intelligence.",
+      "supercomputers": "Extremely powerful computers used for complex calculations.",
+      "pheasant": "The name of the simulation program used in the study.",
+      "telescopes": "Instruments used to observe distant objects in space.",
+      "sc26 high performance computing conference": "The event where researchers presented the galaxy model.",
+      "algorithms": "Processes or sets of rules followed by computers for calculations.",
+      "stellar": "Relating to a star or stars.",
+      "supernovae": "Powerful and luminous explosions of dying stars.",
+      "dark matter": "Hypothetical matter that does not emit light, shaping galaxies."
+    },
+    "vi": {
+      "pheasant": "Tên của chương trình mô phỏng thiên hà kỹ thuật số",
+      "artificial intelligence": "Trí tuệ nhân tạo dùng để xử lý dữ liệu",
+      "sparse regions": "Các vùng thưa thớt trong không gian mô phỏng",
+      "siêu tân tinh": "Các ngôi sao phát nổ với năng lượng cực lớn",
+      "vật chất tối": "Loại vật chất bí ẩn định hình các nhánh xoắn ốc",
+      "trí tuệ nhân tạo": "Công nghệ mô phỏng suy nghĩ con người trong máy móc",
+      "siêu máy tính": "Máy tính có năng lực xử lý dữ liệu cực khủng",
+      "thuật toán": "Tập hợp quy luật để máy tính giải quyết bài toán"
+    },
+    "fr": {
+      "supercalculateurs": "Ordinateurs extrêmement puissants utilisés pour effectuer des calculs massifs et complexes.",
+      "pheasant": "Programme informatique simulant des milliards d'objets cosmiques grâce à l'intelligence artificielle.",
+      "sc26": "Conférence dédiée au calcul haute performance où le modèle a été présenté.",
+      "résolution": "Niveau de détail visible dans une image ou une simulation numérique.",
+      "algorithmes": "Suites d'instructions mathématiques permettant de résoudre des problèmes et de prédire des comportements.",
+      "supernovas": "Explosions cataclysmiques marquant la fin de vie d'étoiles massives.",
+      "matière noire": "Matière invisible et hypothétique qui façonne la structure des galaxies.",
+      "bras spiraux": "Structures en forme de spirale qui composent les bras des galaxies comme la Voie lactée."
+    },
+    "de": {
+      "astronomen": "Wissenschaftler, die den Weltraum und Himmelskörper erforschen.",
+      "supercomputern": "Extrem leistungsstarke Computer für komplexe Berechnungen.",
+      "künstlicher intelligenz": "Von Maschinen simulierte menschliche Intelligenz.",
+      "pheasant": "Name des Simulationsprogramms für die Galaxie.",
+      "algorithmen": "Rechenvorschriften zur Lösung von Problemen.",
+      "intervallen": "Feste zeitliche oder räumliche Abstände.",
+      "supernovae": "Explosionen massereicher Sterne am Ende ihres Lebens.",
+      "dunkle materie": "Unsichtbare Materie im Universum, die gravitativ wirkt."
+    },
+    "es": {
+      "supercomputadoras": "Computadoras extremadamente potentes utilizadas para cálculos científicos complejos.",
+      "pheasant": "Programa informático basado en inteligencia artificial que simula miles de millones de objetos galácticos.",
+      "algoritmos": "Conjuntos de instrucciones paso a paso utilizadas por el software para resolver problemas.",
+      "supernovas": "Explosiones estelares masivas que ocurren al final de la vida de ciertas estrellas.",
+      "materia oscura": "Materia invisible que no emite luz pero ejerce una fuerte influencia gravitacional.",
+      "brazos espirales": "Estructuras en forma de remolino que se extienden desde el centro de galaxias como la nuestra.",
+      "resolución": "Nivel de detalle y claridad con el que se puede observar o calcular un objeto.",
+      "estelares": "Relativo a las estrellas o procedente de ellas."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-03T22:08:19.767Z"
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "new-robot-memory-system-enables-millisecond-reaction-times",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=new-robot-memory-system-enables-millisecond-reaction-times",
+  "category": "technology",
+  "tags": [
+    "robotics",
+    "artificial intelligence",
+    "machine learning",
+    "mit"
+  ],
+  "title": {
+    "en": "New Robot Memory System Enables Millisecond Reaction Times",
+    "vi": "Hệ thống bộ nhớ robot mới cho phép phản hồi trong mili giây",
+    "fr": "Un nouveau système de mémoire pour robots permet des réactions en millisecondes",
+    "de": "Neues Roboter-Gedächtnissystem ermöglicht Millisekunden-Reaktionszeiten",
+    "es": "Un nuevo sistema de memoria para robots permite tiempos de reacción de milisegundos"
+  },
+  "hook": {
+    "en": "Robots frequently struggle with routine physical chores because they cannot easily extract relevant details from past camera footage and act on them in real time {source}. Researchers at MIT and Carnegie Mellon University have created a solution that trains lightweight models offline, allowing robotic arms to plan movements almost instantly.",
+    "vi": "Robot thường gặp khó khăn với các công việc thể chất thông thường vì chúng không thể dễ dàng trích xuất chi tiết liên quan từ đoạn phim camera trước đó và hành động theo thời gian thực {source}. Các nhà nghiên cứu tại MIT và Đại học Carnegie Mellon đã tạo ra giải pháp huấn luyện các mô hình gọn nhẹ ngoại tuyến, cho phép cánh tay robot lập kế hoạch chuyển động gần như ngay lập tức.",
+    "fr": "Les robots peinent souvent à accomplir des tâches physiques routinières car ils ont du mal à extraire rapidement les détails pertinents d'images de caméras passées pour agir en temps réel {source}. Des chercheurs du MIT et de l'Université Carnegie Mellon ont créé une solution qui entraîne des modèles légers hors ligne, permettant aux bras robotiques de planifier leurs mouvements presque instantanément.",
+    "de": "Roboter haben häufig Schwierigkeiten mit alltäglichen körperlichen Aufgaben, weil sie relevante Details aus vergangenen Kameraaufnahmen nicht einfach extrahieren und in Echtzeit darauf reagieren können {source}. Forscher des MIT und der Carnegie Mellon University haben eine Lösung entwickelt, die leichte Modelle offline trainiert, sodass Roboterarme Bewegungen fast sofort planen können.",
+    "es": "Los robots a menudo batallan con las tareas físicas rutinarias porque no pueden extraer fácilmente detalles relevantes de secuencias de cámaras pasadas y actuar sobre ellos en tiempo real {source}. Investigadores del MIT y de la Universidad Carnegie Mellon han creado una solución que entrena modelos ligeros sin conexión, permitiendo que los brazos robóticos planeen movimientos casi al instante."
+  },
+  "sections": [
+    {
+      "heading_en": "Offline training for online speed",
+      "heading_vi": "Huấn luyện ngoại tuyến cho tốc độ trực tuyến",
+      "body_en": "A new framework called Workspace Models shifts heavy computations away from live robot deployment. Large vision-language models review video footage offline to extract spatial data and determine key details. These large models then train a smaller module to convert observations into high-dimensional data points called latent vectors. This setup enables a lightweight policy model to predict robotic actions in milliseconds {source}.",
+      "body_vi": "Một khung làm việc mới gọi là mô hình không gian làm việc (*Workspace Models*) chuyển các tính toán nặng khỏi quá trình vận hành robot trực tiếp. Các mô hình thị giác ngôn ngữ lớn (*vision-language models*) xem lại đoạn phim ngoại tuyến để trích xuất dữ liệu không gian và xác định chi tiết chính. Các mô hình lớn này sau đó huấn luyện một mô-đun nhỏ hơn để chuyển đổi quan sát thành các điểm dữ liệu chiều cao gọi là vectơ tiềm ẩn (*latent vectors*). Thiết lập này cho phép mô hình chính sách (*policy*) gọn nhẹ dự đoán hành động của robot trong mili giây {source}.",
+      "heading_fr": "Entraînement hors ligne pour vitesse en ligne",
+      "body_fr": "Un nouveau cadre appelé Workspace Models déplace les calculs lourds loin du déploiement robotique en direct. De grands modèles vision-langage examinent des séquences vidéo hors ligne pour extraire des données spatiales et déterminer les détails clés. Ces grands modèles entraînent ensuite un module plus petit pour convertir les observations en points de données à haute dimension appelés vecteurs latents. Cette configuration permet à un modèle de politique léger de prédire les actions robotiques en millisecondes {source}.",
+      "heading_de": "Offlinetraining für Onlinetempo",
+      "body_de": "Ein neues Framework namens Workspace Models verlagert rechenintensive Prozesse weg vom Live-Einsatz des Roboters. Große Vision-Language-Modelle werten Videomaterial offline aus, um räumliche Daten zu extrahieren und wichtige Details zu ermitteln. Diese großen Modelle trainieren anschließend ein kleineres Modul, um Beobachtungen in hochdimensionale Datenpunkte namens latente Vektoren zu konvertieren. Dieser Aufbau ermöglicht es einem leichtgewichtigen Richtlinienmodell, Roboteraktionen innerhalb von Millisekunden vorherzusagen {source}.",
+      "heading_es": "Entrenamiento sin conexión para velocidad en línea",
+      "body_es": "Un nuevo marco llamado Modelos de Espacio de Trabajo traslada los cálculos pesados lejos del despliegue robótico en vivo. Los modelos grandes de visión y lenguaje revisan las grabaciones de video sin conexión para extraer datos espaciales y determinar detalles clave. Estos modelos grandes luego entrenan un módulo más pequeño para convertir observaciones en puntos de datos de alta dimensión llamados vectores latentes. Esta configuración permite que un modelo de política ligero prediga acciones robóticas en milisegundos {source}."
+    },
+    {
+      "heading_en": "Outperforming existing agent systems",
+      "heading_vi": "Vượt trội hơn các hệ thống tác nhân hiện có",
+      "body_en": "Virtual and real-world trials demonstrate a significant performance jump over traditional agent-based setups. A robotic arm successfully picked up and stored cubes roughly 92 percent of the time during testing {source}. This accuracy rate sits about 25 percentage points above competing methods that rely on agents to search keyframes on the spot.",
+      "body_vi": "Các thử nghiệm trên môi trường ảo và thế giới thực chứng minh một bước nhảy vọt đáng kể về hiệu suất so với các thiết lập dựa trên tác nhân (*agent-based*) truyền thống. Cánh tay robot đã gắp và cất thành công các khối lập phương khoảng 92 phần trăm thời gian trong quá trình thử nghiệm {source}. Tỷ lệ chính xác này cao hơn khoảng 25 điểm phần trăm so với các phương pháp cạnh tranh phụ thuộc vào các tác nhân để tìm kiếm khung hình chính (*keyframes*) ngay tại chỗ.",
+      "heading_fr": "Surpasser les systèmes d'agents existants",
+      "body_fr": "Des essais virtuels et réels démontrent un bond de performance significatif par rapport aux configurations traditionnelles basées sur des agents. Un bras robotique a réussi à ramasser et ranger des cubes environ 92 pour cent du temps lors des tests {source}. Ce taux de précision se situe à environ 25 points de pourcentage au-dessus des méthodes concurrentes qui comptent sur des agents pour chercher des images clés sur le moment.",
+      "heading_de": "Bestehende Agentsysteme übertreffen",
+      "body_de": "Virtuelle und reale Tests zeigen einen signifikanten Leistungssprung gegenüber herkömmlichen Agent-basierten Systemen. Ein Roboterarm nahm während Tests in rund 92 Prozent der Fälle Würfel erfolgreich auf und räumte sie weg {source}. Diese Genauigkeitsrate liegt etwa 25 Prozentpunkte über konkurrierenden Methoden, die sich darauf verlassen, dass Agenten Keyframes vor Ort durchsuchen.",
+      "heading_es": "Superando a los sistemas de agentes existentes",
+      "body_es": "Pruebas virtuales y del mundo real demuestran un salto de rendimiento significativo sobre las configuraciones tradicionales basadas en agentes. Un brazo robótico recogió y guardó cubos con éxito aproximadamente el 92 por ciento de las veces durante las pruebas {source}. Esta tasa de precisión se sitúa unos 25 puntos porcentuales por encima de los métodos competidores que dependen de agentes para buscar fotogramas clave sobre la marcha."
+    },
+    {
+      "heading_en": "Redefining AI agent roles",
+      "heading_vi": "Định nghĩa lại vai trò của tác nhân trí tuệ nhân tạo",
+      "body_en": "Lead author Nitish Dashora suggests that agents may operate more efficiently by acting as meta-learners rather than direct robot controllers. Instead of forcing heavy systems to guide physical tasks live, large models can orchestrate what smaller modules learn {source}. This division of labor provides a built-in muscle memory that lets machines handle physical chores without complex real-time deliberation.",
+      "body_vi": "Tác giả chính Nitish Dashora đề xuất rằng các tác nhân có thể vận hành hiệu quả hơn bằng cách đóng vai trò là người học siêu cấp (*meta-learners*) thay vì điều khiển robot trực tiếp. Thay vì ép các hệ thống nặng hướng dẫn tác vụ vật lý trực tiếp, các mô hình lớn có thể điều phối những gì các mô-đun nhỏ hơn học {source}. Sự phân công lao động này cung cấp một bộ nhớ cơ bắp (*muscle memory*) tích hợp cho phép máy móc xử lý các công việc thể chất mà không cần suy nghĩ thời gian thực phức tạp.",
+      "heading_fr": "Redéfinir les rôles des agents d'IA",
+      "body_fr": "L'auteur principal Nitish Dashora suggère que les agents pourraient fonctionner plus efficacement en agissant comme des méta-apprenants plutôt que comme des contrôleurs de robots directs. Au lieu de forcer des systèmes lourds à guider des tâches physiques en direct, de grands modèles peuvent orchestrer ce que les modules plus petits apprennent {source}. Cette division du travail offre une mémoire musculaire intégrée qui permet aux machines de gérer des tâches physiques sans délibération complexe en temps réel.",
+      "heading_de": "Rollen von KI-Agenten neu definieren",
+      "body_de": "Der Erstautor Nitish Dashora schlägt vor, dass Agenten effizienter arbeiten könnten, indem sie als Meta-Lerner statt als direkte Robotersteuerungen agieren. Anstatt rechenintensive Systeme dazu zu bringen, physische Aufgaben live zu steuern, können große Modelle orchestrieren, was kleinere Module lernen {source}. Diese Arbeitsteilung sorgt für ein eingebautes Muskelgedächtnis, das es Maschinen ermöglicht, körperliche Aufgaben ohne komplexe Echtzeit-Überlegungen zu bewältigen.",
+      "heading_es": "Redefiniendo los roles de los agentes de IA",
+      "body_es": "El autor principal Nitish Dashora sugiere que los agentes pueden operar de manera más eficiente actuando como metaaprendices en lugar de controladores directos de robots. En lugar de forzar a los sistemas pesados a guiar tareas físicas en vivo, los modelos grandes pueden orquestar lo que aprenden los módulos más pequeños {source}. Esta división del trabajo proporciona una memoria muscular integrada que permite a las máquinas manejar tareas físicas sin una deliberación compleja en tiempo real."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT News | Massachusetts Institute of Technology (2026)",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1516192518150-0d8fee5425e3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1516192518150-0d8fee5425e3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Franck V.",
+    "authorUrl": "https://unsplash.com/@possessedphotography?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/YKW0JjP7rlU",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/YKW0JjP7rlU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Alex Shipps | MIT CSAIL"
+    ],
+    "originalTitle": "A new form of memory helps robots learn complex skills",
+    "originalUrl": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+    "publisher": "MIT News | Massachusetts Institute of Technology",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Think of this system as teaching a musician a song slowly during practice so they can play it effortlessly on stage. How can you break down a complex daily task into offline preparation and fast execution? [p:Workspace Models allow robots to react in milliseconds by offloading heavy reasoning to offline training.]",
+    "vi": "Hãy coi hệ thống này giống như việc dạy một nhạc sĩ một bài hát chậm rãi trong lúc tập luyện để họ có thể chơi nó một cách dễ dàng trên sân khấu. Bạn có thể chia một nhiệm vụ hàng ngày phức tạp thành quá trình chuẩn bị ngoại tuyến và thực thi nhanh chóng như thế nào? [p:Mô hình không gian làm việc cho phép robot phản ứng trong mili giây bằng cách chuyển bớt lý luận nặng sang huấn luyện ngoại tuyến.]",
+    "fr": "Considérez ce système comme l'apprentissage lent d'une chanson par un musicien lors des répètitions afin qu'il puisse la jouer sans effort sur scène. Comment pouvez-vous décomposer une tâche quotidienne complexe en préparation hors ligne et exécution rapide ? [p:Workspace Models permettent aux robots de réagir en millisecondes en déchargeant le raisonnement lourd vers un entraînement hors ligne.]",
+    "de": "Betrachte dieses System so, als würde man einem Musiker während des Übens langsam ein Lied beibringen, damit er es auf der Bühne mühelos spielen kann. Wie kannst du eine komplexe tägliche Aufgabe in Offline-Vorbereitung und schnelle Ausführung unterteilen? [p:Workspace Models ermöglichen es Robotern, in Millisekunden zu reagieren, indem sie aufwendiges Schlussfolgern auf das Offlinetraining auslagern.]",
+    "es": "Piense en este sistema como enseñarle una canción a un músico lentamente durante la práctica para que pueda tocarla sin esfuerzo en el escenario. ¿Cómo puede dividir una tarea diaria compleja en preparación sin conexión y ejecución rápida? [p:Los Modelos de Espacio de Trabajo permiten a los robots reaccionar en milisegundos al descargar el razonamiento pesado al entrenamiento sin conexión.]"
+  },
+  "applySteps": {
+    "en": [
+      "Identify a repetitive physical task that requires remembering past visual states.",
+      "Isolate the core decisions needed to complete the movement successfully.",
+      "Automate the repetitive execution step to reduce processing time."
+    ],
+    "vi": [
+      "Xác định một tác vụ thể chất lặp đi lặp lại đòi hỏi phải ghi nhớ trạng thái trực quan trước đó.",
+      "Cô lập các quyết định cốt lõi cần thiết để hoàn thành chuyển động thành công.",
+      "Tự động hóa bước thực thi lặp đi lặp lại để giảm thời gian xử lý."
+    ],
+    "fr": [
+      "Identifier une tâche physique répétitive qui nécessite de se souvenir d'états visuels passés.",
+      "Isoler les décisions fondamentales nécessaires pour réussir le mouvement.",
+      "Automatiser l'étape d'exécution répétitive pour réduire le temps de traitement."
+    ],
+    "de": [
+      "Identifiziere eine repetitive physische Aufgabe, die das Erinnern an vergangene visuelle Zustände erfordert.",
+      "Isoliere die Kernentscheidungen, die für den erfolgreichen Abschluss der Bewegung erforderlich sind.",
+      "Automatisiere den repetitiven Ausführungsschritt, um die Verarbeitungszeit zu verkürzen."
+    ],
+    "es": [
+      "Identifique una tarea física repetitiva que requiera recordar estados visuales pasados.",
+      "Aísle las decisiones centrales necesarias para completar el movimiento con éxito.",
+      "Automatice el paso de ejecución repetitiva para reducir el tiempo de procesamiento."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1516192518150-0d8fee5425e3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1516192518150-0d8fee5425e3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Franck V.",
+      "authorUrl": "https://unsplash.com/@possessedphotography?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/YKW0JjP7rlU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/YKW0JjP7rlU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1593376893114-1aed528d80cf?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1593376893114-1aed528d80cf?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Maximalfocus",
+      "authorUrl": "https://unsplash.com/@maximalfocus?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/naSAHDWRNbQ",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/naSAHDWRNbQ/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1593377201811-4516986cbe41?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1593377201811-4516986cbe41?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Maximalfocus",
+      "authorUrl": "https://unsplash.com/@maximalfocus?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/khHs6rdee7I",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/khHs6rdee7I/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1654009603731-20b6d7536002?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1654009603731-20b6d7536002?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Cash Macanaya",
+      "authorUrl": "https://unsplash.com/@cashmacanaya?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/ykO7Nb5pQt8",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/ykO7Nb5pQt8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TmV3JTIwUm9ib3QlMjBNZW1vcnklMjBTeXN0ZW0lMjBFbmFibGVzJTIwTWlsbGlzZWNvbmQlMjBSZWFjdGlvbiUyMFRpbWVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0ODMzfDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JZQC7B3gGyus5XOdouom71YAA/loNR6K51UjjnVm0cv3D1O5KWV4WMQLRB5XdHkf56nd+6G+upQmuRp9kTzAV5d74bt7OK+O/lS/U0p7HixGot3vc0ksqWTkkk2unbWmt5E2Ppe7/Rps9yu/jrT+rlppW+l/a+AyeGFWhOQ5vlQQTTHgWpisRR1tsN4ywRxiNueHLDv6swAAA",
+  "dominant": "#605d58",
+  "glossary": {
+    "en": {
+      "workspace models": "A new framework that shifts heavy computations away from live robot deployment.",
+      "vision-language models": "Large models that review video footage offline to extract spatial data.",
+      "latent vectors": "High-dimensional data points converted from observations by a smaller module.",
+      "policy model": "A lightweight model that enables robots to predict actions in milliseconds.",
+      "agent-based setups": "Traditional systems used for virtual and real-world robot trials.",
+      "keyframes": "Specific frames searched on the spot by competing methods.",
+      "meta-learners": "A role where agents operate more efficiently rather than as direct controllers.",
+      "muscle memory": "A built-in feature letting machines handle physical chores without deliberation."
+    },
+    "vi": {
+      "workspace models": "Mô hình không gian làm việc giúp chuyển các tính toán nặng khỏi quá trình vận hành trực tiếp.",
+      "vision-language models": "Các mô hình thị giác ngôn ngữ lớn xem xét đoạn phim ngoại tuyến để trích xuất dữ liệu không gian.",
+      "latent vectors": "Vectơ tiềm ẩn là các điểm dữ liệu chiều cao chuyển đổi từ quan sát thị giác.",
+      "policy": "Mô hình chính sách gọn nhẹ giúp dự đoán hành động của robot trong mili giây.",
+      "agent-based": "Các thiết lập dựa trên tác nhân truyền thống trong hệ thống máy tính.",
+      "keyframes": "Khung hình chính được tìm kiếm ngay tại chỗ trong phương pháp cạnh tranh.",
+      "meta-learners": "Người học siêu cấp đóng vai trò điều phối thay vì điều khiển robot trực tiếp.",
+      "muscle memory": "Bộ nhớ cơ bắp tích hợp cho phép máy móc xử lý công việc thể chất."
+    },
+    "fr": {
+      "workspace models": "Cadre informatique permettant d'entraîner des modèles légers hors ligne pour accélérer les robots.",
+      "vision-langage": "Modèles combinant la compréhension de l'image et du texte.",
+      "vecteurs latents": "Points de données à haute dimension représentant des observations.",
+      "modèle de politique": "Modèle léger prédisant les actions robotiques en temps réel.",
+      "agents": "Systèmes d'intelligence artificielle effectuant des recherches ou des contrôles.",
+      "méta-apprenants": "Rôles où l'IA orchestre ce que d'autres modules plus petits apprennent.",
+      "délibération": "Processus de réflexion complexe en temps réel.",
+      "mit": "Institut de technologie du Massachusetts, célèbre université américaine."
+    },
+    "de": {
+      "workspace models": "Ein Framework, das rechenintensive Prozesse für Roboter in das Offlinetraining verlagert.",
+      "vision-language-modelle": "Künstliche Intelligenzen, die sowohl Bild- als auch Textdaten analysieren und verarbeiten können.",
+      "latente vektoren": "Hochdimensionale Datenpunkte, in die Beobachtungen für Roboteraktionen umgewandelt werden.",
+      "richtlinienmodell": "Ein leichtgewichtiges Modell, das Roboteraktionen in kürzester Zeit vorhersagt.",
+      "keyframes": "Schlüsselbilder in einem Video, die wichtige Momente oder Zustände definieren.",
+      "meta-lerner": "Systeme, die lernen, wie andere Module lernen, anstatt direkte Steuerungsaufgaben zu übernehmen.",
+      "muskelgedächtnis": "Ein automatisierter Ablauf von Bewegungen ohne bewusste, komplexe Echtzeit-Überlegungen.",
+      "framework": "Ein Software-Grundgerüst, das Struktur und Werkzeuge für die Programmentwicklung bereitstellt."
+    },
+    "es": {
+      "modelos de espacio de trabajo": "Nuevo marco que traslada los cálculos pesados lejos del despliegue robótico en vivo.",
+      "datos espaciales": "Información sobre la ubicación y disposición de los objetos en el espacio.",
+      "vectores latentes": "Puntos de datos de alta dimensión que resumen observaciones complejas.",
+      "modelo de política": "Sistema ligero que predice acciones robóticas en milisegundos.",
+      "fotogramas clave": "Imágenes individuales específicas dentro de una secuencia de video.",
+      "metaaprendices": "Sistemas que aprenden a aprender en lugar de controlar directamente.",
+      "memoria muscular": "Capacidad integrada para manejar tareas físicas sin deliberación compleja.",
+      "deliberación": "Proceso de pensar y considerar cuidadosamente antes de actuar."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-05T04:11:46.307Z"
+}
