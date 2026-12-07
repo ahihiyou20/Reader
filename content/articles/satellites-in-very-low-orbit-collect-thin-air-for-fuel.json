@@ -1,0 +1,228 @@
+{
+  "slug": "satellites-in-very-low-orbit-collect-thin-air-for-fuel",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=satellites-in-very-low-orbit-collect-thin-air-for-fuel",
+  "category": "technology",
+  "tags": [
+    "satellites",
+    "propulsion",
+    "aerospace",
+    "space"
+  ],
+  "title": {
+    "en": "Satellites in very low orbit collect thin air for fuel",
+    "vi": "Vệ tinh ở quỹ đạo rất thấp thu gom không khí mỏng làm nhiên liệu",
+    "fr": "Des satellites en orbite très basse captent l'air raréfié comme carburant",
+    "de": "Satellites in sehr niedriger Umlaufbahn sammeln dünne Luft als Treibstoff",
+    "es": "Satélites en órbita muy baja recolectan aire tenue como combustible"
+  },
+  "hook": {
+    "en": "Global teams are racing to build satellites that operate indefinitely in very low Earth orbit {source}. By scooping up the wispy upper atmosphere and using nitrogen and oxygen as propellant, these spacecraft could bypass the limits of traditional chemical and ion engines.",
+    "vi": "Các đội ngũ toàn cầu đang chạy đua chế tạo vệ tinh hoạt động vô thời hạn ở quỹ đạo Trái Đất rất thấp {source}. Bằng cách thu gom lớp khí quyển mỏng phía trên và sử dụng nitơ cùng oxy làm chất đẩy, những con tàu vũ trụ này có thể vượt qua giới hạn của động cơ hóa học và ion truyền thống.",
+    "fr": "Des équipes mondiales se lancent dans la course pour construire des satellites capables de fonctionner indéfiniment en orbite terrestre très basse {source}. En capturant les couches minces de la haute atmosphère et en utilisant l'azote et l'oxygène comme ergols, ces engins spatiaux pourraient contourner les limites des moteurs chimiques et ioniques traditionnels.",
+    "de": "Globale Teams wetteifern darum, Satelliten zu bauen, die in sehr niedrigen Erdumlaufbahnen unbegrenzt betrieben werden können {source}. Indem diese Raumfahrzeuge die dünne obere Atmosphäre einfangen und Stickstoff sowie Sauerstoff als Treibstoff nutzen, könnten sie die Grenzen herkömmlicher chemischer und Ionenantriebe umgehen.",
+    "es": "Equipos internacionales compiten por construir satélites que operen indefinidamente en la órbita terrestre muy baja {source}. Al capturar la delgada atmósfera superior y usar nitrógeno y oxígeno como propulsor, estas naves espaciales podrían superar los límites de los motores químicos e iónicos tradicionales."
+  },
+  "sections": [
+    {
+      "heading_en": "The atmospheric drag problem",
+      "heading_vi": "Vấn đề sức cản khí quyển",
+      "body_en": "Most satellites fly in low Earth orbit between 100 and 2,000 kilometers. Very low Earth orbit spans from 100 to 400 kilometers, offering uncrowded space, faster communications, and sharper images. At speeds exceeding 17,000 miles per hour, satellites face heavy atmospheric drag. Michael Mulqueen of DARPA notes that without continuous propulsion, spacecraft deorbit quickly and burn up.",
+      "body_vi": "Phần lớn vệ tinh bay ở quỹ đạo Trái Đất thấp từ 100 đến 2.000 kilômét. Quỹ đạo Trái Đất rất thấp kéo dài từ 100 đến 400 kilômét, mang lại không gian trống trải, liên lạc nhanh hơn và hình ảnh sắc nét hơn. Ở tốc độ vượt 17.000 dặm một giờ, vệ tinh phải đối mặt với sức cản khí quyển nặng nề. Michael Mulqueen từ DARPA lưu ý rằng nếu không có động cơ đẩy liên tục, tàu vũ trụ sẽ rời quỹ đạo nhanh chóng và cháy rụi.",
+      "heading_fr": "Le problème de la traînée atmosphérique",
+      "body_fr": "La plupart des satellites volent en orbite terrestre basse entre 100 et 2 000 kilomètres. L'orbite terrestre très basse s'étend de 100 à 400 kilomètres, offrant un espace dégui, des communications plus rapides et des images plus nettes. À des vitesses dépassant 17 000 milles par heure, les satellites subissent une forte traînée atmosphérique. Michael Mulqueen de la DARPA note que sans propulsion continue, les engins spatiaux se désorbitent rapidement et brûlent.",
+      "heading_de": "Das Problem des atmosphärischen Widerstands",
+      "body_de": "Die meisten Satelliten fliegen in einer niedrigen Erdumlaufbahn zwischen 100 und 2.000 Kilometern. Die sehr niedrige Erdumlaufbahn erstreckt sich von 100 bis 400 Kilometern und bietet ungedrängten Raum, schnellere Kommunikation und schärfere Bilder. Bei Geschwindigkeiten von über 17.000 Meilen pro Stunde sind Satelliten einem starken atmosphärischen Widerstand ausgesetzt. Michael Mulqueen von der DARPA stellt fest, dass Raumfahrzeuge ohne kontinuierlichen Antrieb schnell abstürzen und verglühen.",
+      "heading_es": "El problema de la resistencia atmosférica",
+      "body_es": "La mayoría de los satélites vuelan en la órbita terrestre baja entre 100 y 2000 kilómetros. La órbita terrestre muy baja abarca de 100 a 400 kilómetros, ofreciendo espacio despejado, comunicaciones más rápidas e imágenes más nítidas. A velocidades que superan las 17 000 millas por hora, los satélites enfrentan una fuerte resistencia atmosférica. Michael Mulqueen, de DARPA, señala que sin propulsión continua, las naves espaciales descienden rápidamente y se desintegran."
+    },
+    {
+      "heading_en": "Air-breathing electric propulsion",
+      "heading_vi": "Động cơ đẩy điện hít khí trời",
+      "body_en": "Traditional ion engines require xenon fuel, which eventually depletes and ends the mission. The Otter program led by DARPA aims to use an air-breathing electric propulsion engine {source}. This system captures ambient gas to generate thrust, meaning a satellite can remain operational until its solar cells fail, according to Andy Vick of RAL.",
+      "body_vi": "Động cơ ion truyền thống đòi hỏi nhiên liệu xenon, thứ sẽ cạn kiệt và chấm dứt sứ mệnh. Chương trình Otter do DARPA dẫn dắt nhằm mục đích sử dụng động cơ đẩy điện hít không khí {source}. Hệ thống này thu giữ khí xung quanh để tạo lực đẩy, nghĩa là vệ tinh có thể tiếp tục hoạt động cho đến khi pin mặt trời hỏng, theo Andy Vick thuộc RAL.",
+      "heading_fr": "La propulsion électrique aérobie",
+      "body_fr": "Les moteurs ioniques traditionnels nécessitent du carburant au xénon, qui finit par s'épuiser et met fin à la mission. Le programme Otter mené par la DARPA vise à utiliser un moteur de propulsion électrique aérobie {source}. Ce système capture le gaz ambiant pour générer de la poussée, ce qui signifie qu'un satellite peut rester opérationnel jusqu'à la panne de ses cellules solaires, selon Andy Vick de RAL.",
+      "heading_de": "Lufteinlass-Elektroantrieb",
+      "body_de": "Herkömmliche Ionenantriebe benötigen Xenon-Treibstoff, der schließlich aufbraucht und die Mission beendet. Das von der DARPA geleitete Otter-Programm zielt darauf ab, einen elektrischen Lufteinlass-Triebwerksmotor zu nutzen {source}. Dieses System fängt Umgebungsgas ein, um Schub zu erzeugen, was bedeutet, dass ein Satellit betriebsbereit bleiben kann, bis seine Solarzellen ausfallen, so Andy Vick vom RAL.",
+      "heading_es": "Propulsión eléctrica de admisión de aire",
+      "body_es": "Los motores iónicos tradicionales requieren combustible de xenón, que eventualmente se agota y finaliza la misión. El programa Otter, liderado por DARPA, apunta a utilizar un motor de propulsión eléctrica de admisión de aire {source}. Este sistema captura gas ambiental para generar empuje, lo que significa que un satélite puede permanecer operativo hasta que sus celdas solares fallen, según Andy Vick, de RAL."
+    },
+    {
+      "heading_en": "Global race and engineering hurdles",
+      "heading_vi": "Cuộc đua toàn cầu và rào cản kỹ thuật",
+      "body_en": "Building a scoop mechanism creates higher air resistance, demanding extremely efficient thrusters. DARPA contractor Redwire plans a 2027 test for its SaberSat satellite. Meanwhile, Spanish startup Kreios Space secured funding from the NATO Innovation Fund and expects an orbital test soon. Indian startup Bellatrix and Chinese researchers also pursue low-orbit radar and imaging projects.",
+      "body_vi": "Việc chế tạo cơ chế thu gom tạo ra sức cản không khí lớn hơn, đòi hỏi các động cơ cực kỳ hiệu quả. Nhà thầu Redwire của DARPA lên kế hoạch thử nghiệm năm 2027 cho vệ tinh SaberSat. Trong khi đó, công ty khởi nghiệp Tây Ban Nha Kreios Space đã đảm bảo nguồn vốn từ Quỹ Đổi mới NATO và mong đợi một cuộc thử nghiệm quỹ đạo sớm. Công ty khởi nghiệp Ấn Độ Bellatrix và các nhà nghiên cứu Trung Quốc cũng theo đuổi các dự án radar và hình ảnh quỹ đạo thấp.",
+      "heading_fr": "Course mondiale et obstacles d'ingénierie",
+      "body_fr": "La construction d'un mécanisme de captage crée une résistance à l'air accrue, ce qui exige des propulseurs extrêmement efficaces. Le sous-traitant de la DARPA Redwire prévoit un test en 2027 pour son satellite SaberSat. Parallèlement, la startup espagnole Kreios Space a obtenu un financement du Fonds d'innovation de l'OTAN et s'attend à un test orbital prochainement. La startup indienne Bellatrix et des chercheurs chinois poursuivent également des projets de radar et d'imagerie en orbite basse.",
+      "heading_de": "Globales Rennen und technische Hürden",
+      "body_de": "Der Bau eines Schaufelmechanismus erzeugt einen höheren Luftwiderstand, was extrem effiziente Triebwerke erfordert. Der DARPA-Auftragnehmer Redwire plant einen Test für seinen SaberSat-Satelliten im Jahr 2027. Unterdessen sicherte sich das spanische Startup Kreios Space Mittel des NATO Innovation Fund und erwartet bald einen orbitalen Test. Das indische Startup Bellatrix und chinesische Forscher verfolgen ebenfalls Niedrigumlaufbahn-Radar- und Imaging-Projekte.",
+      "heading_es": "Carrera global e impedimentos de ingeniería",
+      "body_es": "Construir un mecanismo de recolección crea mayor resistencia al aire, exigiendo propulsores extremadamente eficientes. El contratista de DARPA, Redwire, planea una prueba para 2027 de su satélite SaberSat. Mientras tanto, la startup española Kreios Space aseguró financiamiento del Fondo de Innovación de la OTAN y espera una prueba orbital pronto. La startup india Bellatrix e investigadores chinos también persiguen proyectos de radar e imágenes en órbita baja."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT Technology Review (2026)",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://picsum.photos/id/182/1080/1920",
+    "provider": "unsplash",
+    "author": "Andrea Boldizsar",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/BwgKUh9tN84",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796617798/pagemoor/covers/satellites-in-very-low-orbit-collect-thin-air-for-fuel-241.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796617799/pagemoor/covers/satellites-in-very-low-orbit-collect-thin-air-for-fuel-241-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-241/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "David Hambling"
+    ],
+    "originalTitle": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "originalUrl": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit",
+    "publisher": "MIT Technology Review",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review technical parameters of the DARPA Otter program and Redwire SaberSat development.",
+      "Compare the orbital mechanics of low Earth orbit versus very low Earth orbit applications.",
+      "Track upcoming 2027 and 2028 flight tests from participating aerospace startups and agencies."
+    ],
+    "vi": [
+      "Xem xét các thông số kỹ thuật của chương trình DARPA Otter và quá trình phát triển Redwire SaberSat.",
+      "So sánh cơ học quỹ đạo của ứng dụng quỹ đạo Trái Đất thấp với quỹ đạo Trái Đất rất thấp.",
+      "Theo dõi các chuyến bay thử nghiệm năm 2027 và 2028 sắp tới từ các cơ quan và công ty khởi nghiệp hàng không vũ trụ tham gia."
+    ],
+    "fr": [
+      "Examiner les paramètres techniques du programme DARPA Otter et du développement de Redwire SaberSat.",
+      "Comparer la mécanique orbitale des applications en orbite terrestre basse et en orbite terrestre très basse.",
+      "Suivre les prochains essais en vol de 2027 et 2028 des startups et agences aérospatiales participantes."
+    ],
+    "de": [
+      "Überprüfe die technischen Parameter des DARPA Otter-Programms und der Redwire SaberSat-Entwicklung.",
+      "Vergleiche die Orbitalmechanik von Anwendungen in niedrigen Erdumlaufbahnen im Vergleich zu sehr niedrigen Erdumlaufbahnen.",
+      "Verfolge bevorstehende Flugtests der teilnehmenden Raumfahrt-Startups und -Agenturen in den Jahren 2027 und 2028."
+    ],
+    "es": [
+      "Revisar los parámetros técnicos del programa DARPA Otter y el desarrollo de Redwire SaberSat.",
+      "Comparar la mecánica orbital de las aplicaciones en órbita terrestre baja frente a la órbita terrestre muy baja.",
+      "Rastrear las próximas pruebas de vuelo de 2027 y 2028 de las startups y agencias aeroespaciales participantes."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/182/1080/1920",
+      "provider": "unsplash",
+      "author": "Andrea Boldizsar",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/BwgKUh9tN84"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/403/1080/1920",
+      "provider": "unsplash",
+      "author": "Sergey Zolkin",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/E0Spm6XXn2Y"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/885/1080/1920",
+      "provider": "unsplash",
+      "author": "Dustin Lee",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/jLwVAUtLOAQ"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoQABwAPu1orU2ppqSiMAgBMB2JZACdLwAB04p851TpgsiXD9AA/ni52ejFXOO8V8BTg73Yxhke9bZozC/gOx2dC23yeIclLWOpnMbNW9c6WAcT4fLflM02LL+zWIJ1S70S/eATu59j9/OXXei3QpKY8ahdtravebj+2UxAAAA=",
+  "dominant": "#4e6070",
+  "glossary": {
+    "en": {
+      "low earth orbit": "An orbital spaceflight environment between 100 and 2,000 kilometers above Earth.",
+      "very low earth orbit": "An orbital region spanning from 100 to 400 kilometers with heavy atmospheric drag.",
+      "atmospheric drag": "Friction caused by air molecules slowing down moving spacecraft.",
+      "darpa": "The Defense Advanced Research Projects Agency funding advanced aerospace projects.",
+      "deorbit": "The descent of a satellite out of orbit and back into Earth's atmosphere.",
+      "ion engines": "Propulsion systems that accelerate ions to create thrust using onboard fuel.",
+      "xenon": "A heavy noble gas traditionally used as fuel in ion engines.",
+      "otter program": "A DARPA initiative aiming to use air-breathing electric propulsion.",
+      "air-breathing electric propulsion engine": "A thruster system that captures ambient atmospheric gas to generate spacecraft thrust.",
+      "ral": "A research laboratory where aerospace expert Andy Vick works.",
+      "redwire": "A DARPA contractor planning a 2027 orbital test for its SaberSat.",
+      "nato innovation fund": "An investment fund that backed Spanish startup Kreios Space."
+    },
+    "vi": {
+      "quỹ đạo trái đất rất thấp": "Vùng không gian quanh Trái Đất kéo dài từ 100 đến 400 kilômét.",
+      "chất đẩy": "Vật liệu được sử dụng để tạo ra lực đẩy cho tàu vũ trụ.",
+      "động cơ hóa học": "Loại động cơ dùng phản ứng hóa học để tạo năng lượng đẩy.",
+      "động cơ ion": "Loại động cơ sử dụng điện để tăng tốc các ion tạo lực đẩy.",
+      "sức cản khí quyển": "Lực cản của bầu khí quyển tác động lên vật thể bay.",
+      "darpa": "Cơ quan Quản lý Dự án Nghiên cứu Tiên tiến Quốc phòng Mỹ.",
+      "động cơ đẩy điện hít không khí": "Hệ thống thu giữ khí xung quanh để tạo lực đẩy liên tục.",
+      "pin mặt trời": "Thiết bị chuyển đổi ánh sáng mặt trời thành năng lượng điện.",
+      "sabersat": "Dự án vệ tinh thử nghiệm của nhà thầu Redwire.",
+      "kreios space": "Công ty khởi nghiệp hàng không vũ trụ tại Tây Ban Nha.",
+      "bellatrix": "Công ty khởi nghiệp hàng không vũ trụ của Ấn Độ."
+    },
+    "fr": {
+      "ergols": "Matières propulsives utilisées pour faire fonctionner un moteur de fusée ou un propulseur.",
+      "xénon": "Gaz rare traditionnellement utilisé comme carburant dans les moteurs ioniques spatiaux.",
+      "propulsion électrique": "Technologie utilisant l'électricité pour accélérer un gaz et produire de la poussée.",
+      "cellules solaires": "Composants qui convertissent la lumière du soleil en énergie électrique pour les satellites.",
+      "traînée atmosphérique": "Force de résistance exercée par l'atmosphère sur un objet en mouvement rapide.",
+      "orbite terrestre basse": "Zone spatiale située entre 100 et 2 000 kilomètres d'altitude autour de la Terre.",
+      "désorbitent": "Action pour un satellite de quitter son orbite et de retomber vers la Terre.",
+      "mécanisme de captage": "Système embarqué conçu pour recueillir les gaz présents dans l'atmosphère raréfiée."
+    },
+    "de": {
+      "ionenantriebe": "Elektrische Raketentriebwerke, die ionisiertes Gas zur Erzeugung von Schub nutzen.",
+      "xenon": "Ein schweres Edelgas, das häufig als Treibstoff in Ionenantrieben verwendet wird.",
+      "darpa": "Die US-Behörde für fortgeschrittene Verteidigungsprojekte und militärische Forschung.",
+      "schub": "Die Vortriebskraft, die ein Triebwerk erzeugt, um ein Raumfahrzeug zu bewegen.",
+      "solarzellen": "Module zur Umwandlung von Sonnenlicht in elektrische Energie für Satelliten.",
+      "luftwiderstand": "Die Reibungskraft der Atmosphäre, die Satelliten abbremst und zum Verglühen bringt.",
+      "startup": "Ein junges, innovatives Unternehmen mit hohem technischem Wachstumspotenzial.",
+      "radar": "Ein Funk- und Ortungsverfahren zur Erkennung von Objekten und zur Kartierung.",
+      "orbit": "Die Umlaufbahn eines Satelliten oder Himmelskörpers um die Erde."
+    },
+    "es": {
+      "propulsor": "Dispositivo que genera empuje para mover una nave espacial.",
+      "órbita terrestre baja": "Región espacial cercana a la Tierra situada entre los 100 y 2000 kilómetros de altitud.",
+      "resistencia atmosférica": "Fuerza de frenado que ejerce la atmósfera sobre los objetos en movimiento.",
+      "motores iónicos": "Sistema de propulsión que acelera iones mediante electricidad para generar empuje.",
+      "xenón": "Gas noble pesado utilizado tradicionalmente como combustible en motores iónicos espaciales.",
+      "gas ambiental": "Gases naturales presentes en la atmósfera circundante que pueden ser capturados.",
+      "celdas solares": "Dispositivos que convierten la luz del sol directamente en energía eléctrica.",
+      "mecánica orbital": "Estudio de las trayectorias de naves espaciales bajo la influencia de la gravedad."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-07T04:08:22.348Z"
+}

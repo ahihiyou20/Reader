@@ -1,0 +1,253 @@
+{
+  "slug": "chemists-discover-dual-atom-rule-to-lower-fuel-cell-costs",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=chemists-discover-dual-atom-rule-to-lower-fuel-cell-costs",
+  "category": "technology",
+  "tags": [
+    "chemistry",
+    "catalysts",
+    "fuel cells",
+    "artificial intelligence"
+  ],
+  "title": {
+    "en": "Chemists Discover Dual-Atom Rule to Lower Fuel Cell Costs",
+    "vi": "Nhà hóa học phát hiện quy tắc nguyên tử đôi giúp giảm giá pin nhiên liệu",
+    "fr": "Des chimistes découvrent une règle à double atome pour réduire le coût des piles à combustible",
+    "de": "Chemiker entdecken Zwei-Atome-Regel zur Senkung von Brennstoffzellenkosten",
+    "es": "Químicos descubren la regla de doble átomo para reducir costos de pilas de combustible"
+  },
+  "hook": {
+    "en": "Researchers at Tohoku University have uncovered a hidden chemical rule that breaks long-standing scientific assumptions {source}. By examining atomic pairs through computational models, the team found that these catalysts follow an alternative reaction pathway {p:with two distinct performance peaks}. This breakthrough challenges conventional views and points toward cheaper ways to build hydrogen fuel cells for clean energy.",
+    "vi": "Các nhà nghiên cứu tại Đại học Tohoku vừa phát hiện một quy tắc hóa học ẩn giấu phá vỡ những giả định khoa học lâu đời {source}. Thông qua các mô hình máy tính, nhóm nghiên cứu nhận ra các chất xúc tác này tuân theo một cơ chế phản ứng thay thế {p:với hai đỉnh hiệu suất riêng biệt}. Khám phá này thách thức các quan điểm truyền thống và hướng tới cách chế tạo pin nhiên liệu hydro rẻ hơn.",
+    "fr": "Des chercheurs de l'Université de Tohoku ont mis au jour une règle chimique cachée qui contredit des hypothèses scientifiques de longue date {source}. En examinant des paires atomiques grâce à des modèles informatiques, l'équipe a découvert que ces catalyseurs suivent une voie de réaction alternative {p:avec deux pics de performance distincts}. Cette avancée remet en cause les visions conventionnelles et ouvre la voie à des moyens moins coûteux de construire des piles à combustible à hydrogène pour une énergie propre.",
+    "de": "Forscher der Tohoku-Universität haben eine versteckte chemische Regel aufgedeckt, die langjährige wissenschaftliche Annahmen widerlegt {source}. Durch die Untersuchung von Atompaaren mittels Computer modellen fand das Team heraus, dass diese Katalysatoren einem alternativen Reaktionspfad folgen {p:mit zwei unterschiedlichen Leistungsmaxima}. Dieser Durchbruch stellt herkömmliche Ansichten infrage und weist auf günstigere Wege hin, Wasserstoffbrennstoffzellen für saubere Energie zu bauen.",
+    "es": "Investigadores de la Universidad de Tohoku han descubierto una regla química oculta que rompe suposiciones científicas arraigadas {source}. Al examinar pares atómicos mediante modelos computacionales, el equipo halló que estos catalizadores siguen una vía de reacción alternativa {p:con dos picos de rendimiento distintos}. Este avance desafía las opiniones convencionales y apunta hacia formas más baratas de construir pilas de combustible de hidrógeno para energía limpia."
+  },
+  "sections": [
+    {
+      "heading_en": "Two Atoms Change the Model",
+      "heading_vi": "Hai nguyên tử thay đổi mô hình",
+      "body_en": "For decades, scientists used a single-peak model to measure catalyst performance. **Dual-atom catalysts** defy this rule by producing two peaks instead of one. Data from the Digital Catalysis Platform showed that pairs of metal atoms work differently than isolated atoms do.",
+      "body_vi": "Trong nhiều thập kỷ, các nhà khoa học đã dùng mô hình một đỉnh để đo lường hiệu suất chất xúc tác. **Chất xúc tác nguyên tử đôi** (*dual-atom catalysts*) bất chấp quy tắc này bằng cách tạo ra hai đỉnh thay vì một. Dữ liệu từ Nền tảng Xúc tác Số cho thấy các cặp nguyên tử kim loại hoạt động khác biệt so với nguyên tử đơn lẻ.",
+      "heading_fr": "Deux atomes modifient le modèle",
+      "body_fr": "Pendant des décennies, les scientifiques ont utilisé un modèle à pic unique pour mesurer la performance des catalyseurs. Les **catalyseurs à double atome** défient cette règle en produisant deux pics au lieu d'un. Les données de la plateforme Digital Catalysis Platform ont montré que des paires d'atomes métalliques fonctionnent différemment des atomes isolés.",
+      "heading_de": "Zwei Atome verändern das Modell",
+      "body_de": "Jahrzehntelang nutzten Wissenschaftler ein Modell mit einem einzigen Maximum, um die Leistung von Katalysatoren zu messen. **Zweiatomige Katalysatoren** widersetzen sich dieser Regel, indem sie zwei Maxima statt einem erzeugen. Daten der Digital Catalysis Platform zeigten, dass Paare von Metallatomen anders arbeiten als isolierte Atome.",
+      "heading_es": "Dos átomos cambian el modelo",
+      "body_es": "Durante décadas, los científicos utilizaron un modelo de un solo pico para medir el rendimiento de los catalizadores. **Los catalizadores de doble átomo** desafían esta regla al producir dos picos en lugar de uno. Los datos de la Plataforma de Catálisis Digital mostraron que los pares de átomos metálicos funcionan de manera diferente a como lo hacen los átomos aislados."
+    },
+    {
+      "heading_en": "Uncovering the Reaction Pathway",
+      "heading_vi": "Khám phá con đường phản ứng",
+      "body_en": "The Tohoku University team analyzed more than 200 atomic configurations using simulations and machine learning. They found that these pairs follow a dissociative mechanism. Bottlenecks shift between oxygen dissociation, oxygen protonation, and hydroxyl protonation depending on the specific properties involved.",
+      "body_vi": "Nhóm Đại học Tohoku đã phân tích hơn 200 cấu hình nguyên tử bằng mô phỏng và học máy. Họ phát hiện các cặp này tuân theo cơ chế phân ly. Các điểm nghẽn dịch chuyển giữa sự phân ly oxy, quá trình proton hóa oxy và quá trình proton hóa gốc hydroxyl tùy thuộc vào các đặc tính cụ thể.",
+      "heading_fr": "Découverte de la voie de réaction",
+      "body_fr": "L'équipe de l'Université de Tohoku a analysé plus de 200 configurations atomiques à l'aide de simulations et d'apprentissage automatique. Ils ont constaté que ces paires suivent un mécanisme dissociatif. Les goulots d'étranglement basculent entre la dissociation de l'oxygène, la protonation de l'oxygène et la protonation de l'hydroxyle selon les propriétés spécifiques impliquées.",
+      "heading_de": "Aufdeckung des Reaktionspfads",
+      "body_de": "Das Team der Tohoku-Universität analysierte mehr als 200 Atomkonfigurationen mithilfe von Simulationen und maschinellem Lernen. Sie fanden heraus, dass diese Paare einem dissoziativen Mechanismus folgen. Engpässe verschieben sich je nach den beteiligten spezifischen Eigenschaften zwischen Sauerstoffdissoziation, Sauerstoffprotonierung und Hydroxylprotonierung.",
+      "heading_es": "Descubrimiento de la vía de reacción",
+      "body_es": "El equipo de la Universidad de Tohoku analizó más de 200 configuraciones atómicas mediante simulaciones y aprendizaje automático. Descubrieron que estos pares siguen un mecanismo disociativo. Los cuellos de botella se desplazan entre la disociación del oxígeno, la protonación del oxígeno y la protonación del hidroxilo según las propiedades específicas involucradas."
+    },
+    {
+      "heading_en": "A Predictive AI Framework",
+      "heading_vi": "Khung trí tuệ nhân tạo dự đoán",
+      "body_en": "Led by Professor Hao Li, the researchers integrated theoretical modeling with interpretable machine learning. This approach pinpoints promising structures quickly. The resulting framework extends across transition metals and non-metal atoms alike, speeding up the search for efficient materials.",
+      "body_vi": "Dưới sự dẫn dắt của Giáo sư Hao Li, các nhà nghiên cứu đã tích hợp mô hình lý thuyết với học máy dễ giải thích. Phương pháp này xác định nhanh các cấu trúc triển khai. Khung kết quả áp dụng cho cả kim loại chuyển tiếp và nguyên tử phi kim, đẩy nhanh quá trình tìm kiếm vật liệu hiệu quả.",
+      "heading_fr": "Un cadre d'intelligence artificielle prédictif",
+      "body_fr": "Dirigés par le professeur Hao Li, les chercheurs ont intégré la modélisation théorique à un apprentissage automatique interprétable. Cette approche identifie rapidement les structures prometteuses. Le cadre qui en découle s'étend aux métaux de transition comme aux atomes non métalliques, accélérant la recherche de matériaux efficaces.",
+      "heading_de": "Ein prädiktives KI-Framework",
+      "body_de": "Unter der Leitung von Professor Hao Li integrierten die Forscher theoretische Modellierung mit interpretierbarem maschinellem Lernen. Dieser Ansatz ermittelt vielversprechende Strukturen schnell. Das resultierende Framework erstreckt sich gleichermaßen auf Übergangsmetalle und Nichtmetallatome und beschleunigt die Suche nach effizienten Materialien.",
+      "heading_es": "Un marco de IA predictivo",
+      "body_es": "Dirigidos por el profesor Hao Li, los investigadores integraron modelos teóricos con aprendizaje automático interpretable. Este enfoque identifica estructuras prometedoras rápidamente. El marco resultante se extiende a metales de transición y átomos no metálicos por igual, acelerando la búsqueda de materiales eficientes."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1556229162-5c63ed9c4efb?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fENoZW1pc3RzJTIwRGlzY292ZXIlMjBEdWFsJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0NjcwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1556229162-5c63ed9c4efb?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fENoZW1pc3RzJTIwRGlzY292ZXIlMjBEdWFsJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0NjcwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Curology",
+    "authorUrl": "https://unsplash.com/@curology?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/VItxz6u036U",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/VItxz6u036U/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fENoZW1pc3RzJTIwRGlzY292ZXIlMjBEdWFsJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0NjcwfDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796445132/pagemoor/covers/chemists-discover-dual-atom-rule-to-lower-fuel-cell-costs-9789.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796445133/pagemoor/covers/chemists-discover-dual-atom-rule-to-lower-fuel-cell-costs-9789-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-9789/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review current material limitations in energy conversion projects.",
+      "Test dual-atom catalyst properties using available digital datasets.",
+      "Simulate alternative reaction pathways to identify performance bottlenecks."
+    ],
+    "vi": [
+      "Đánh giá các giới hạn vật liệu hiện tại trong dự án chuyển đổi năng lượng.",
+      "Kiểm tra các đặc tính chất xúc tác nguyên tử đôi bằng bộ dữ liệu số sẵn có.",
+      "Mô phỏng các con đường phản ứng thay thế để nhận diện điểm nghẽn hiệu suất."
+    ],
+    "fr": [
+      "Examiner les limites actuelles des matériaux dans les projets de conversion d'énergie.",
+      "Tester les propriétés des catalyseurs à double atome à l'aide des ensembles de données numériques disponibles.",
+      "Simuler des voies de réaction alternatives pour identifier les goulots d'étranglement de performance."
+    ],
+    "de": [
+      "Überprüfe aktuelle Materialeinschränkungen bei Energieumwandlungsprojekten.",
+      "Teste Eigenschaften zweiatomiger Katalysatoren anhand verfügbarer digitaler Datensätze.",
+      "Simuliere alternative Reaktionspfade, um Leistungsengpässe zu identifizieren."
+    ],
+    "es": [
+      "Revisar las limitaciones actuales de los materiales en proyectos de conversión de energía.",
+      "Probar las propiedades de los catalizadores de doble átomo utilizando conjuntos de datos digitales disponibles.",
+      "Simular vías de reacción alternativas para identificar cuellos de botella en el rendimiento."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1556229162-5c63ed9c4efb?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fENoZW1pc3RzJTIwRGlzY292ZXIlMjBEdWFsJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0NjcwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1556229162-5c63ed9c4efb?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fENoZW1pc3RzJTIwRGlzY292ZXIlMjBEdWFsJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0NjcwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Curology",
+      "authorUrl": "https://unsplash.com/@curology?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/VItxz6u036U",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/VItxz6u036U/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fENoZW1pc3RzJTIwRGlzY292ZXIlMjBEdWFsJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NDQ0NjcwfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1578496479531-32e296d5c6e1?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8Q2hlbWlzdHMlMjBEaXNjb3ZlciUyMER1YWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY0NDQ2NzB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1578496479531-32e296d5c6e1?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8Q2hlbWlzdHMlMjBEaXNjb3ZlciUyMER1YWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY0NDQ2NzB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "National Cancer Institute",
+      "authorUrl": "https://unsplash.com/@nci?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/2fyeLhUeYpg",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/2fyeLhUeYpg/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8Q2hlbWlzdHMlMjBEaXNjb3ZlciUyMER1YWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY0NDQ2NzB8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1538879680978-b42cc75b700a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8Q2hlbWlzdHMlMjBEaXNjb3ZlciUyMER1YWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY0NDQ2NzB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1538879680978-b42cc75b700a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8Q2hlbWlzdHMlMjBEaXNjb3ZlciUyMER1YWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY0NDQ2NzB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Devin Avery",
+      "authorUrl": "https://unsplash.com/@devintavery?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/exF952Qmavc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/exF952Qmavc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8Q2hlbWlzdHMlMjBEaXNjb3ZlciUyMER1YWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY0NDQ2NzB8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1581093451371-27a7814703a1?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8Q2hlbWlzdHMlMjBEaXNjb3ZlciUyMER1YWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY0NDQ2NzB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1581093451371-27a7814703a1?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8Q2hlbWlzdHMlMjBEaXNjb3ZlciUyMER1YWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY0NDQ2NzB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "ThisisEngineering",
+      "authorUrl": "https://unsplash.com/@thisisengineering?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/g2ipZJ_WX48",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/g2ipZJ_WX48/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8Q2hlbWlzdHMlMjBEaXNjb3ZlciUyMER1YWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY0NDQ2NzB8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACQBACdASoQABwAPu1mq04ppaQiMAgBMB2JZACdMoMxgOU2ZMTEtjN02DYpvYAA/vf/f+2e/D4/DltGEJsbntHga9YDaKxDmjQtj3jwEb6bumRK3ymZPL6+dTmXZ6/PUl81ElatBczi4ExIKKLLTOFyEn1uIjemXciWPxskS7evHjpRt0t+5/abKDHgAA==",
+  "dominant": "#827b89",
+  "glossary": {
+    "en": {
+      "catalysts": "Substances that increase the rate of a chemical reaction without being consumed.",
+      "hydrogen fuel cells": "Devices that convert chemical energy from hydrogen into electricity.",
+      "dual-atom catalysts": "Catalysts utilizing pairs of metal atoms instead of isolated single atoms.",
+      "digital catalysis platform": "A computational platform used for analyzing catalytic data and simulations.",
+      "dissociative mechanism": "A chemical reaction pathway where molecules break apart into separate components.",
+      "oxygen dissociation": "The splitting of oxygen molecules into individual atoms during a reaction.",
+      "oxygen protonation": "The addition of a proton to an oxygen species in a chemical pathway.",
+      "hydroxyl protonation": "The addition of a proton to a hydroxyl group within a reaction.",
+      "machine learning": "An application of artificial intelligence that learns from data to make predictions.",
+      "transition metals": "Metallic elements that have partially filled d orbitals."
+    },
+    "vi": {
+      "chất xúc tác nguyên tử đôi": "Chất xúc tác chứa các cặp nguyên tử kim loại hoạt động song song để thúc đẩy phản ứng hóa học.",
+      "đại học tohoku": "Cơ sở giáo dục đại học hàng đầu tại Nhật Bản nơi diễn ra nghiên cứu này.",
+      "nền tảng xúc tác số": "Hệ thống dữ liệu số dùng để lưu trữ và phân tích thông tin về các chất xúc tác.",
+      "học máy": "Công nghệ trí tuệ nhân tạo giúp máy tính tự động học hỏi từ dữ liệu để đưa ra dự đoán.",
+      "cơ chế phân ly": "Quá trình phân tách các phân tử thành nguyên tử hoặc gốc nhỏ hơn trong phản ứng.",
+      "proton hóa": "Quá trình bổ sung ion hydro vào một nguyên tử, phân tử hoặc ion.",
+      "gốc hydroxyl": "Nhóm nguyên tử gồm một nguyên tử oxy và một nguyên tử hydro liên kết với nhau.",
+      "kim loại chuyển tiếp": "Nhóm nguyên tố kim loại có đặc tính trung gian trong bảng tuần hoàn hóa học.",
+      "nguyên tử phi kim": "Các nguyên tố không mang tính chất kim loại trong bảng tuần hoàn."
+    },
+    "fr": {
+      "catalyseurs à double atome": "Structures comportant des paires d'atomes métalliques fonctionnant différemment des atomes isolés.",
+      "digital catalysis platform": "Plateforme numérique utilisée pour analyser des paires d'atomes et leurs données.",
+      "mécanisme dissociatif": "Voie de réaction chimique suivie par les paires atomiques.",
+      "goulots d'étranglement": "Étapes limitantes de la réaction comme la dissociation ou la protonation de l'oxygène.",
+      "protonation de l'hydroxyle": "Processus d'ajout d'un proton à un groupe hydroxyle lors de la réaction.",
+      "apprentissage automatique": "Technique d'intelligence artificielle utilisée pour analyser les configurations atomiques.",
+      "métaux de transition": "Catégorie d'éléments chimiques incluse dans le nouveau cadre prédictif.",
+      "piles à combustible": "Dispositifs de production d'énergie propre alimentés par l'hydrogène."
+    },
+    "de": {
+      "brennstoffzellen": "Galvanische Zellen, die chemische Energie in elektrische Energie umwandeln.",
+      "katalysatoren": "Stoffe, die chemische Reaktionen beschleunigen oder überhaupt erst ermöglichen.",
+      "zweiatomige katalysatoren": "Katalysatoren aus Paaren von Metallatomen mit zwei Leistungsmaxima.",
+      "digital catalysis platform": "Plattform zur Analyse von Katalysatordaten durch Simulationen.",
+      "atomkonfigurationen": "Anordnung von Atomen in einer bestimmten molekularen Struktur.",
+      "maschinellem lernen": "Teilgebiet der künstlichen Intelligenz zur automatischen Mustererkennung.",
+      "dissoziativen mechanismus": "Reaktionsweg, bei dem Bindungen unter Spaltung von Molekülen getrennt werden.",
+      "sauerstoffdissoziation": "Aufspaltung von Sauerstoffmolekülen in einzelne Atome oder Radikale.",
+      "sauerstoffprotonierung": "Anlagerung von Protonen an Sauerstoffatome während einer Reaktion.",
+      "hydroxylprotonierung": "Anlagerung von Protonen an Hydroxylgruppen im Reaktionsverlauf.",
+      "framework": "Ein strukturierter Software- oder Modellierungsrahmen für Berechnungen.",
+      "übergangsmetalle": "Gruppe von Metallen mit variablen Oxidationsstufen im Periodensystem.",
+      "nichtmetallatome": "Chemische Elemente, die keine metallischen Eigenschaften besitzen."
+    },
+    "es": {
+      "pilas de combustible": "Dispositivos que convierten energía química en electricidad mediante hidrógeno.",
+      "catalizadores": "Sustancias que aceleran reacciones químicas sin consumirse en el proceso.",
+      "modelos computacionales": "Simulaciones por computadora para estudiar fenómenos físicos y químicos complejos.",
+      "pares atómicos": "Combinaciones de dos átomos que actúan conjuntamente en una estructura.",
+      "plataforma de catálisis digital": "Base de datos y herramientas digitales para analizar procesos catalíticos.",
+      "aprendizaje automático": "Rama de la inteligencia artificial centrada en sistemas que aprenden de datos.",
+      "mecanismo disociativo": "Proceso donde moléculas se separan en átomos o radicales más simples.",
+      "protonación": "Adición de un protón a un átomo, molécula o ion.",
+      "hidroxilo": "Grupo funcional formado por un átomo de oxígeno y otro de hidrógeno.",
+      "metales de transición": "Elementos químicos situados en la parte central del sistema periódico."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-05T04:13:46.307Z"
+}

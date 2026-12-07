@@ -1,0 +1,244 @@
+{
+  "slug": "multi-organ-chip-recreates-how-cancer-spreads-to-human-tissu",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=multi-organ-chip-recreates-how-cancer-spreads-to-human-tissu",
+  "category": "health",
+  "tags": [
+    "cancer metastasis",
+    "organs on a chip",
+    "biomedical engineering",
+    "breast cancer"
+  ],
+  "title": {
+    "en": "Multi-Organ Chip Recreates How Cancer Spreads to Human Tissues",
+    "vi": "Chip đa cơ quan mô phỏng cách ung thư di căn sang mô người",
+    "fr": "Une puce multi-organes recrée la façon dont le cancer se propage aux tissus humains",
+    "de": "Multi-Organ-Chip simuliert die Ausbreitung von Krebs in menschlichem Gewebe",
+    "es": "Un chip multiorgánico recrea cómo el cáncer se propaga a los tejidos humanos"
+  },
+  "hook": {
+    "en": "Metastasis drives most cancer deaths, yet animal models often fail to predict how tumors spread in humans. Researchers led by Gordana Vunjak-Novakovic have built a groundbreaking multi-organ chip {source} featuring engineered human bone and lung tissues linked by a shared circulatory system, revealing exact cellular mechanisms of cancer colonization.",
+    "vi": "Di căn gây ra phần lớn ca tử vong do ung thư, nhưng các mô hình động vật thường không dự đoán được cách khối u lan rộng ở người. Các nhà nghiên cứu do Gordana Vunjak-Novakovic dẫn đầu đã chế tạo một chip đa cơ quan mang tính bước ngoặt {source} gồm các mô xương và phổi người nhân tạo được liên kết bởi hệ thống tuần hoàn chung, làm sáng tỏ các cơ chế tế bào chính xác của quá trình ung thư xâm lấn.",
+    "fr": "La métastase est responsable de la plupart des décès liés au cancer, mais les modèles animaux peinent souvent à prédire la propagation des tumeurs chez l'humain. Des chercheurs dirigés par Gordana Vunjak-Novakovic ont conçu une puce multi-organes innovante {source} dotée de tissus osseux et pulmonaires humains recréés et reliés par un système circulatoire partagé, révélant les mécanismes cellulaires précis de la colonisation cancéreuse.",
+    "de": "Metastasen verursachen die meisten Krebstodesfälle, doch Tierversuche versagen oft dabei, die Ausbreitung von Tumoren im Menschen vorherzusagen. Von Gordana Vunjak-Novakovic geleitete Forschende haben einen bahnbrechenden Multi-Organ-Chip {source} entwickelt, der künstliches menschliches Knochen- und Lungengewebe über ein gemeinsames Kreislaufsystem verbindet und so die genauen zellulären Mechanismen der Krebsbesiedlung enthüllt.",
+    "es": "La metástasis causa la mayoría de las muertes por cáncer, pero los modelos animales a menudo fallan al predecir cómo se propagan los tumores en humanos. Investigadores liderados por Gordana Vunjak-Novakovic han construido un innovador chip multiorgánico {source} que incluye tejidos humanos de hueso y pulmón diseñados y conectados por un sistema circulatorio compartido, revelando los mecanismos celulares exactos de la colonización del cáncer."
+  },
+  "sections": [
+    {
+      "heading_en": "Recreating Organ Colonization",
+      "heading_vi": "Tái tạo quá trình xâm lấn cơ quan",
+      "body_en": "The spread of cancer cells to distant organs accounts for at least two-thirds of all cancer deaths. Animal studies have advanced biological understanding, but fundamental physiological differences between rodents and humans cause frequent clinical trial failures. To bridge this gap, engineers designed a device with miniature human bone and lung tissues. A shared fluid circulation connects these compartments, allowing researchers to track breast cancer cells as they travel between tissues.",
+      "body_vi": "Sự di căn của tế bào ung thư sang các cơ quan từ xa chiếm ít nhất hai phần ba tổng số ca tử vong do ung thư. Các nghiên cứu trên động vật đã nâng cao sự hiểu biết sinh học, nhưng sự khác biệt sinh lý cơ bản giữa loài gặm nhấm và con người gây ra thất bại thường xuyên trong thử nghiệm lâm sàng. Để thu hẹp khoảng cách này, các kỹ sư đã thiết kế một thiết bị với các mô xương và phổi người thu nhỏ. Hệ thống tuần hoàn chất lỏng chung kết nối các ngăn này, cho phép các nhà nghiên cứu theo dõi các tế bào ung thư vú khi chúng di chuyển giữa các mô.",
+      "heading_fr": "Recréer la colonisation des organes",
+      "body_fr": "La propagation des cellules cancéreuses vers des organes distants est à l'origine d'au moins deux tiers des décès par cancer. Les études sur les animaux ont amélioré la compréhension biologique, mais des différences physiologiques fondamentales entre les rongeurs et les humains entraînent de fréquents échecs lors des essais cliniques. Pour combler cet écart, des ingénieurs ont conçu un dispositif doté de minuscules tissus osseux et pulmonaires humains. Une circulation fluide partagée relie ces compartiments, permettant aux chercheurs de suivre les cellules de cancer du sein lorsqu'elles voyagent entre les tissus.",
+      "heading_de": "Nachbildung der Organbesiedlung",
+      "body_de": "Die Ausbreitung von Krebszellen auf entfernte Organe ist für mindestens zwei Drittel aller Krebstodesfälle verantwortlich. Tierstudien haben das biologische Verständnis zwar vorangebracht, aber fundamentale physiologische Unterschiede zwischen Nagetieren und Menschen führen häufig zum Scheitern klinischer Studien. Um diese Lücke zu schließen, entwickelten Ingenieure ein Gerät mit miniaturisiertem menschlichem Knochen- und Lungengewebe. Ein gemeinsamer Flüssigkeitskreislauf verbindet diese Kammern und ermöglicht es Forschenden, Brustkrebszellen auf ihrem Weg zwischen den Geweben zu verfolgen.",
+      "heading_es": "Recreando la colonización de órganos",
+      "body_es": "La propagación de células cancerosas a órganos distantes causa al menos dos tercios de todas las muertes por cáncer. Los estudios en animales han avanzado la comprensión biológica, pero las diferencias fisiológicas fundamentales entre los roedores y los humanos provocan frecuentes fracasos en los ensayos clínicos. Para cerrar esta brecha, los ingenieros diseñaron un dispositivo con tejidos humanos en miniatura de hueso y pulmón. Una circulación de fluidos compartida conecta estos compartimentos, lo que permite a los investigadores rastrear las células de cáncer de mama mientras viajan entre los tejidos."
+    },
+    {
+      "heading_en": "Observing Cell Invasion",
+      "heading_vi": "Quan sát sự xâm nhập của tế bào",
+      "body_en": "Breast cancer cells introduced into the device successfully crossed endothelial [lớp lót bên trong mạch máu] barriers to reach target tissues. The engineered system mirrored patient outcomes. Cells known to target bones established themselves extensively in the bone compartment and triggered tissue deterioration, while lung-targeting cells inflicted more damage on the lung tissue. This selective invasion confirmed that the platform reproduces authentic disease patterns.",
+      "body_vi": "Các tế bào ung thư vú được đưa vào thiết bị đã vượt qua thành công các hàng rào tế bào nội mô để đến các mô đích. Hệ thống nhân tạo phản ánh kết quả lâm sàng của bệnh nhân. Các tế bào được biết là nhắm vào xương đã thiết lập mạnh mẽ trong ngăn xương và gây ra sự suy giảm mô, trong khi các tế bào nhắm vào phổi gây tổn thương nhiều hơn cho mô phổi. Sự xâm lấn có chọn lọc này xác nhận rằng nền tảng tái tạo các mô hình bệnh thực tế.",
+      "heading_fr": "Observer l'invasion cellulaire",
+      "body_fr": "Les cellules de cancer du sein introduites dans le dispositif ont franchi avec succès les barrières endothéliales [lớp lót bên trong mạch máu] pour atteindre les tissus cibles. Le système recréé a reflété les résultats cliniques observés chez les patients. Les cellules connues pour cibler les os se sont largement implantées dans le compartiment osseux et ont provoqué une détérioration des tissus, tandis que les cellules ciblant les poumons ont endommagé davantage le tissu pulmonaire. Cette invasion sélective a confirmé que la plateforme reproduit des schémas pathologiques authentiques.",
+      "heading_de": "Beobachtung der Zellinvasion",
+      "body_de": "In das Gerät eingebrachte Brustkrebszellen überwanden erfolgreich endotheliale [lớp lót bên trong mạch máu] Barrieren, um Zielgewebe zu erreichen. Das künstliche System spiegelte die Patientenergebnisse wider. Zellen, von denen bekannt ist, dass sie Knochen befallen, ließen sich dort stark nieder und lösten Gewebeabbau aus, während lungenorientierte Zellen dem Lungengewebe mehr Schaden zufügten. Diese selektive Invasion bestätigte, dass die Plattform authentische Krankheitsmuster reproduziert.",
+      "heading_es": "Observando la invasión celular",
+      "body_es": "Las células de cáncer de mama introducidas en el dispositivo cruzaron con éxito las barreras endoteliales para llegar a los tejidos objetivo. El sistema diseñado reflejó los resultados de los pacientes. Las células conocidas por atacar los huesos se establecieron ampliamente en el compartimento óseo y desencadenaron el deterioro del tejido, mientras que las células dirigidas a los pulmones causaron más daños en el tejido pulmonar. Esta invasión selectiva confirmó que la plataforma reproduce patrones auténticos de la enfermedad."
+    },
+    {
+      "heading_en": "Altering Distant Tissues",
+      "heading_vi": "Thay đổi các mô ở xa",
+      "body_en": "Analysis of the engineered compartments revealed that cancer cells actively condition target environments before actual colonization occurs. This pre-metastatic niche formation prepares unfamiliar biological terrain to become more receptive to arriving tumor cells. Using patient-specific cells, the platform enables direct observation of these previously inaccessible stages, offering a reliable experimental alternative that satisfies the shifting regulatory standards of the Food and Drug Administration and the National Institutes of Health.",
+      "body_vi": "Phân tích các ngăn nhân tạo tiết lộ rằng các tế bào ung thư chủ động điều hòa môi trường đích trước khi quá trình xâm lấn thực sự diễn ra. Sự hình thành ổ vi môi trường tiền di căn này chuẩn bị cho địa hình sinh học không quen thuộc trở nên dễ tiếp nhận hơn đối với các tế bào khối u đến. Bằng cách sử dụng các tế bào đặc hiệu của bệnh nhân, nền tảng cho phép quan sát trực tiếp các giai đoạn trước đây không thể tiếp cận này, cung cấp một giải pháp thay thế thử nghiệm đáng tin cậy đáp ứng các tiêu chuẩn quy định đang thay đổi của Cục Quản lý Thực phẩm và Dược phẩm cùng Viện Y tế Quốc gia.",
+      "heading_fr": "Modifier les tissus distants",
+      "body_fr": "L'analyse des compartiments artificiels a révélé que les cellules cancéreuses modifient activement les environnements cibles avant même que la colonisation ne se produise. Cette formation de niche pré-métastatique prépare un terrain biologique inconnu pour le rendre plus réceptif à l'arrivée des cellules tumorales. Grâce à des cellules spécifiques aux patients, la plateforme permet l'observation directe de ces étapes auparavant inaccessibles, offrant une alternative expérimentale fiable qui répond aux normes réglementaires en évolution de la Food and Drug Administration et des National Institutes of Health.",
+      "heading_de": "Veränderung entfernter Gewebe",
+      "body_de": "Die Analyse der künstlichen Kammern ergab, dass Krebszellen die Zielumgebungen aktiv konditionieren, bevor die eigentliche Besiedlung stattfindet. Diese Bildung prä-metastatischer Nischen bereitet ungewohntes biologisches Terrain darauf vor, ankommende Tumorzellen aufnahmefähiger zu empfangen. Unter Verwendung patientenspezifischer Zellen ermöglicht die Plattform die direkte Beobachtung dieser zuvor unzugänglichen Stadien und bietet eine zuverlässige experimentelle Alternative, die den sich wandelnden regulatorischen Standards der Food and Drug Administration und der National Institutes of Health entspricht.",
+      "heading_es": "Alterando tejidos distantes",
+      "body_es": "El análisis de los compartimentos diseñados reveló que las células cancerosas acondicionan activamente los entornos objetivo antes de que ocurra la colonización real. Esta formación de nichos premetastásicos prepara un terreno biológico desconocido para que sea más receptivo a la llegada de las células tumorales. Utilizando células específicas de pacientes, la plataforma permite la observación directa de estas etapas antes inaccesibles, ofreciendo una alternativa experimental confiable que cumple con las cambiantes normas regulatorias de la Administración de Alimentos y Medicamentos y los Institutos Nacionales de Salud."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1596177583101-26b7dada4f5c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE11bHRpJTIwaGVhbHRofGVufDF8MXx8fDE3OTYxMjU5Njh8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1596177583101-26b7dada4f5c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE11bHRpJTIwaGVhbHRofGVufDF8MXx8fDE3OTYxMjU5Njh8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Nathan Dumlao",
+    "authorUrl": "https://unsplash.com/@nate_dumlao?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/kVv8rucgGtc",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/kVv8rucgGtc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE11bHRpJTIwaGVhbHRofGVufDF8MXx8fDE3OTYxMjU5Njh8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796126262/pagemoor/covers/multi-organ-chip-recreates-how-cancer-spreads-to-human-tissu-131701.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796126263/pagemoor/covers/multi-organ-chip-recreates-how-cancer-spreads-to-human-tissu-131701-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-131701/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "Revolutionary multi-organ chip reveals how cancer spreads through the human body",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review current research papers detailing multi-organ chip technologies for oncology.",
+      "Examine how human stem cells build microphysiological systems in laboratory settings.",
+      "Monitor regulatory updates from health agencies regarding animal testing alternatives."
+    ],
+    "vi": [
+      "Xem xét các bài báo nghiên cứu hiện tại chi tiết về công nghệ chip đa cơ quan cho ung thư học.",
+      "Kiểm tra cách các tế bào gốc của con người xây dựng các hệ thống vi sinh lý trong phòng thí nghiệm.",
+      "Theo dõi các cập nhật quy định từ các cơ quan y tế về các phương pháp thay thế thử nghiệm trên động vật."
+    ],
+    "fr": [
+      "Consulter les articles de recherche actuels détaillant les technologies de puces multi-organes en oncologie.",
+      "Examiner comment les cellules souches humaines construisent des systèmes microphysiologiques en laboratoire.",
+      "Surveiller les mises à jour réglementaires des agences de santé concernant les alternatives aux tests sur les animaux."
+    ],
+    "de": [
+      "Aktuelle Forschungsarbeiten zu Multi-Organ-Chip-Technologien in der Onkologie durchsuchen.",
+      "Untersuchen, wie menschliche Stammzellen mikrophysiologische Systeme im Labor aufbauen.",
+      "Regulatorische Updates von Gesundheitsbehörden zu Alternativen zu Tierversuchen verfolgen."
+    ],
+    "es": [
+      "Revisa artículos de investigación actuales que detallan tecnologías de chips multiorgánicos para oncología.",
+      "Examina cómo las células madre humanas construyen sistemas microfisiológicos en entornos de laboratorio.",
+      "Monitorea las actualizaciones regulatorias de las agencias de salud sobre alternativas a las pruebas en animales."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1596177583101-26b7dada4f5c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE11bHRpJTIwaGVhbHRofGVufDF8MXx8fDE3OTYxMjU5Njh8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1596177583101-26b7dada4f5c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE11bHRpJTIwaGVhbHRofGVufDF8MXx8fDE3OTYxMjU5Njh8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Nathan Dumlao",
+      "authorUrl": "https://unsplash.com/@nate_dumlao?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/kVv8rucgGtc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/kVv8rucgGtc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE11bHRpJTIwaGVhbHRofGVufDF8MXx8fDE3OTYxMjU5Njh8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1596177827809-37a21c6dc576?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TXVsdGklMjBoZWFsdGh8ZW58MXwxfHx8MTc5NjEyNTk2OHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1596177827809-37a21c6dc576?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TXVsdGklMjBoZWFsdGh8ZW58MXwxfHx8MTc5NjEyNTk2OHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Nathan Dumlao",
+      "authorUrl": "https://unsplash.com/@nate_dumlao?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/b3pDhtja_Z4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/b3pDhtja_Z4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TXVsdGklMjBoZWFsdGh8ZW58MXwxfHx8MTc5NjEyNTk2OHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1729260551367-258b001f1b76?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8TXVsdGklMjBoZWFsdGh8ZW58MXwxfHx8MTc5NjEyNTk2OHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1729260551367-258b001f1b76?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8TXVsdGklMjBoZWFsdGh8ZW58MXwxfHx8MTc5NjEyNTk2OHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Keith Tanner",
+      "authorUrl": "https://unsplash.com/@keithtanman?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/cv6sNGNB_PY",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/cv6sNGNB_PY/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8TXVsdGklMjBoZWFsdGh8ZW58MXwxfHx8MTc5NjEyNTk2OHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1662695086881-3d17803121d3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8TXVsdGklMjBoZWFsdGh8ZW58MXwxfHx8MTc5NjEyNTk2OHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1662695086881-3d17803121d3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8TXVsdGklMjBoZWFsdGh8ZW58MXwxfHx8MTc5NjEyNTk2OHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Nataliia Hordiiuk",
+      "authorUrl": "https://unsplash.com/@whynotnatali?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/FA3NhxNfKjA",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/FA3NhxNfKjA/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8TXVsdGklMjBoZWFsdGh8ZW58MXwxfHx8MTc5NjEyNTk2OHww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQAwCdASoQABwAPu1iqU2ppaQiMAgBMB2JZQDLLCGwkDo3m9n8/YAA+PYxmkmrjilW8fYfEAHez4SevKJYPUe7i4r/7KUQ2dJXca9KuxBaanszldWnG3mY5UJDDPcAb3Z87itkYmNb665KvIAAAA==",
+  "dominant": "#7c8082",
+  "glossary": {
+    "en": {
+      "metastasis": "The spread of cancer cells to distant organs.",
+      "gordana vunjak-novakovic": "Lead researcher of the multi-organ chip project.",
+      "multi-organ chip": "A laboratory device featuring linked miniature human tissues.",
+      "endothelial": "Relating to the inner lining of blood vessels.",
+      "pre-metastatic niche formation": "The conditioning of target environments before tumor cells arrive.",
+      "food and drug administration": "A US health agency regulating medical products.",
+      "national institutes of health": "A US agency for biomedical and public health research.",
+      "microphysiological systems": "Laboratory models that mimic human organ functions."
+    },
+    "vi": {
+      "di căn": "Sự lây lan của tế bào ung thư từ khối u nguyên phát sang các cơ quan khác trong cơ thể.",
+      "gordana vunjak-novakovic": "Nhà khoa học hàng đầu dẫn đầu nhóm nghiên cứu chế tạo chip đa cơ quan.",
+      "chip đa cơ quan": "Thiết bị tích hợp các mô người nhân tạo thu nhỏ để mô phỏng hoạt động sinh lý.",
+      "sinh lý cơ bản": "Những đặc điểm cốt lõi về chức năng và cấu trúc sinh học của sinh vật.",
+      "thử nghiệm lâm sàng": "Quy trình thử nghiệm y học trên cơ thể người để đánh giá hiệu quả và độ an toàn.",
+      "tế bào nội mô": "Loại tế bào lót bên trong các mạch máu và hệ thống tuần hoàn.",
+      "vi môi trường tiền di căn": "Môi trường được tế bào ung thư biến đổi trước để chuẩn bị cho việc xâm lấn.",
+      "cục quản lý thực phẩm và dược phẩm": "Cơ quan quản lý y tế và dược phẩm của Hoa Kỳ, thường gọi là FDA.",
+      "viện y tế quốc gia": "Cơ quan chính phủ Hoa Kỳ chịu trách nhiệm về nghiên cứu y biomedical."
+    },
+    "fr": {
+      "métastase": "Propagation de cellules cancéreuses vers un autre organe du corps.",
+      "tissus osseux": "Tissu composant les os du squelette humain.",
+      "essais cliniques": "Études scientifiques réalisées sur des êtres humains.",
+      "barrières endothéliales": "Couche de cellules tapissant l'intérieur des vaisseaux sanguins.",
+      "cellules de cancer du sein": "Cellules tumorales malignes issues du tissu mammaire.",
+      "niche pré-métastatique": "Microenvironnement préparé par la tumeur avant l'arrivée des métastases.",
+      "food and drug administration": "Agence fédérale américaine régulant les produits alimentaires et pharmaceutiques.",
+      "national institutes of health": "Principal organisme américain de recherche biomédicale."
+    },
+    "de": {
+      "multi-organ-chip": "Miniaturisiertes Laborgerät, das verschiedene menschliche Gewebe über einen Kreislauf verbindet.",
+      "metastasen": "Tochtergeschwulste, die durch die Ausbreitung von Krebszellen in andere Organe entstehen.",
+      "endotheliale": "Die innerste Zellschicht von Blut- und Lymphgefäßen betreffend.",
+      "prä-metastatischer nischen": "Vorbereitete Zielumgebungen im Körper, die die Ansiedlung von Krebszellen begünstigen.",
+      "onkologie": "Medizinische Wissenschaft und Lehre von Krebserkrankungen.",
+      "mikrophysiologische": "Biologische Funktionen im Kleinformat nachbildend.",
+      "food and drug administration": "US-amerikanische Behörde für Lebensmittel- und Arzneimittelsicherheit.",
+      "national institutes of health": "Die amerikanische Bundesbehörde für biomedizinische Forschung."
+    },
+    "es": {
+      "metástasis": "Propagación de células cancerosas desde su lugar de origen a otras partes del cuerpo.",
+      "chip multiorgánico": "Dispositivo de laboratorio que simula las funciones de varios órganos humanos conectados.",
+      "tejidos": "Conjuntos de células organizadas que realizan una función específica en el cuerpo.",
+      "endoteliales": "Relativo al tejido que recubre el interior de los vasos sanguíneos y linfáticos.",
+      "nichos premetastásicos": "Entornos modificados en órganos distantes que facilitan la llegada futura de células tumorales.",
+      "células madre": "Células capaces de dividirse y dar origen a diferentes tipos de tejidos especializados.",
+      "sistemas microfisiológicos": "Modelos in vitro que imitan la fisiología y la estructura de los tejidos humanos.",
+      "fisiológicas": "Pertenecientes al funcionamiento biológico de los organismos vivos."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-01T11:39:53.366Z"
+}
