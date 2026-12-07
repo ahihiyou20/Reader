@@ -1,0 +1,243 @@
+{
+  "slug": "new-material-outperforms-copper-for-tiny-chip-wires",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=new-material-outperforms-copper-for-tiny-chip-wires",
+  "category": "technology",
+  "tags": [
+    "microelectronics",
+    "materials",
+    "copper",
+    "nanotechnology"
+  ],
+  "title": {
+    "en": "New Material Outperforms Copper for Tiny Chip Wires",
+    "vi": "Vật liệu mới vượt trội hơn đồng trong dây dẫn vi mạch nhỏ",
+    "fr": "Un nouveau matériau surclasse le cuivre pour les puces",
+    "de": "Neues Material übertrifft Kupfer bei winzigen Chip-Drähten",
+    "es": "Nuevo material supera al cobre en cables diminutos"
+  },
+  "hook": {
+    "en": "Researchers developed ultra-thin wires from niobium phosphide that maintain stable electrical flow at dimensions where copper fails completely {source}. Scientists measured a resistivity of 18 microohm-centimeters at a cross-section of nine square nanometers, opening a path past physical limits in microelectronics.",
+    "vi": "Các nhà nghiên cứu phát triển các dây dẫn siêu mỏng từ niobium phosphide duy trì dòng điện ổn định ở kích thước mà đồng hoàn toàn hỏng {source}. Các nhà khoa học đo được điện trở suất 18 microohm-centimeters ở tiết diện khoảng chín nanômét vuông, mở ra con đường vượt qua giới hạn vật lý trong vi điện tử.",
+    "fr": "Des chercheurs ont conçu des fils ultra-fins en phosphure de niobium qui maintiennent un flux électrique stable à des dimensions où le cuivre échoue totalement {source}. Les scientifiques ont mesuré une résistivité de 18 microohm-centimètres pour une section de neuf nanomètres carrés, ouvrant la voie au-delà des limites physiques en microélectronique.",
+    "de": "Forschende haben ultradünne Drähte aus Niobpohosphid entwickelt, die bei Abmessungen, an denen Kupfer völlig versagt, einen stabilen elektrischen Fluss aufrechtzuerhalten {source}. Wissenschaftler maßen einen spezifischen Widerstand von 18 Mikroohm-Zentimetern bei einem Querschnitt von neun Quadratnanometern, was einen Weg jenseits physikalischer Grenzen in der Mikroelektronik eröffnet.",
+    "es": "Investigadores desarrollaron cables ultradelgados de fosfuro de niobio que mantienen un flujo eléctrico estable a dimensiones donde el cobre falla por completo {source}. Los científicos midieron una resistividad de 18 microohm-centímetros en una sección transversal de nueve nanómetros cuadrados, abriendo un camino más allá de los límites físicos en la microelectrónica."
+  },
+  "sections": [
+    {
+      "heading_en": "Electrical resistance",
+      "heading_vi": "Điện trở suất",
+      "body_en": "Current research wires measure between 50 and 100 square nanometers, with resistance climbing as engineers shrink them {source}. Yichong Su and colleagues created wires with a cross-section of about [p:nine square nanometers] showing a resistivity of 18 microohm-centimeters. Standard copper wires cannot reach this microscopic scale without severe performance loss.",
+      "body_vi": "Các dây dẫn nghiên cứu hiện tại đo được từ 50 đến 100 nanômét vuông, với điện trở tăng lên khi các kỹ sư thu nhỏ chúng {source}. Yichong Su và các cộng sự tạo ra các dây dẫn với tiết diện khoảng [p:chín nanômét vuông] cho thấy điện trở suất 18 microohm-centimeters. Các dây dẫn bằng đồng tiêu chuẩn không thể đạt tới quy mô vi mô này mà không bị suy giảm hiệu năng nghiêm trọng.",
+      "heading_fr": "Résistance électrique",
+      "body_fr": "Les fils de recherche actuels mesurent entre 50 et 100 nanomètres carrés, leur résistance augmentant à mesure que les ingénieurs les réduisent {source}. Yichong Su et ses collègues ont créé des fils d'une section d'environ [p:neuf nanomètres carrés] affichant une résistivité de 18 microohm-centimètres. Les fils de cuivre standard ne peuvent atteindre cette échelle microscopique sans une perte sévère de performance.",
+      "heading_de": "Elektrischer Widerstand",
+      "body_de": "Aktuelle Forschungsdrähte messen zwischen 50 und 100 Quadratnanometern, wobei der Widerstand steigt, wenn Ingenieure sie verkleinern {source}. Yichong Su und Kollegen schufen Drähte mit einem Querschnitt von etwa [p:neun Quadratnanometern], die einen spezifischen Widerstand von 18 Mikroohm-Zentimetern zeigen. Standard-Kupferdrähte können diesen mikroskopischen Maßstab ohne schweren Leistungsverlust nicht erreichen.",
+      "heading_es": "Resistencia eléctrica",
+      "body_es": "Los cables de investigación actuales miden entre 50 y 100 nanómetros cuadrados, y la resistencia aumenta a medida que los ingenieros los reducen {source}. Yichong Su y sus colegas crearon cables con una sección transversal de aproximadamente [p:nueve nanómetros cuadrados] que muestran una resistividad de 18 microohm-centímetros. Los cables de cobre estándar no pueden alcanzar esta escala microscópica sin una severa pérdida de rendimiento."
+    },
+    {
+      "heading_en": "Durability and current",
+      "heading_vi": "Độ bền và dòng điện",
+      "body_en": "Heavy electrical currents cause flowing electrons to push metal atoms into surrounding materials in a process named electromigration {source}. The niobium phosphide ribbons carried over [p:400 megaamps per square centimeter] before failing. Copper wires typically fail around 100 under similar conditions.",
+      "body_vi": "Dòng điện lớn khiến các electron đang chảy đẩy các nguyên tử kim loại vào các vật liệu xung quanh trong một quá trình gọi là hiện tượng di cư electromigration (*electromigration*) {source}. Các dải niobium phosphide dẫn qua hơn [p:400 megaamps trên mỗi centimét vuông] trước khi hỏng. Các dây đồng thường hỏng ở mức khoảng 100 trong các điều kiện tương tự.",
+      "heading_fr": "Durabilité et courant",
+      "body_fr": "De fortes intensités électriques poussent les électrons en mouvement à déplacer les atomes de métal vers les matériaux environnants, un processus nommé électromigration {source}. Les rubans de phosphure de niobium ont supporté plus de [p:400 mégaampères par centimètre carré] avant de céder. Les fils de cuivre échouent généralement autour de 100 dans des conditions similaires.",
+      "heading_de": "Haltbarkeit und Strom",
+      "body_de": "Starke elektrische Ströme führen dazu, dass fließende Elektronen Metallatome in umgebende Materialien drängen, ein Prozess namens Elektromigration {source}. Die Niobphosphid-Bänder trugen über [p:400 Megaampere pro Quadratzentimeter], bevor sie versagten. Kupferdrähte versagen unter ähnlichen Bedingungen typischerweise um die 100.",
+      "heading_es": "Durabilidad y corriente",
+      "body_es": "Las corrientes eléctricas intensas provocan que los electrones en movimiento empujen a los átomos metálicos hacia los materiales circundantes en un proceso llamado electromigración {source}. Las Cintas de fosfuro de niobio soportaron más de [p:400 megaamperios por centímetro cuadrado] antes de fallar. Los cables de cobre suelen fallar alrededor de 100 en condiciones similares."
+    },
+    {
+      "heading_en": "Production hurdles",
+      "heading_vi": "Rào cản sản xuất",
+      "body_en": "The material currently grows on a sapphire substrate that must be eliminated for industrial use {source}. The team also needs to grow the material directly on silicon or silicon oxide. Su plans to test whether thinning or removing the niobium seed layer changes the measured resistivity.",
+      "body_vi": "Vật liệu này hiện phát triển trên một đế sapphire phải được loại bỏ để sử dụng trong công nghiệp {source}. Nhóm cũng cần phát triển vật liệu trực tiếp trên silicon hoặc silicon oxide. Su dự định kiểm tra xem việc làm mỏng hoặc loại bỏ lớp đệm niobium có làm thay đổi điện trở suất đã đo hay không.",
+      "heading_fr": "Obstacles de production",
+      "body_fr": "Le matériau croît actuellement sur un substrat de saphir qui doit être éliminé pour un usage industriel {source}. L'équipe doit également cultiver le matériau directement sur du silicium ou de l'oxyde de silicium. Su prévoit de tester si l'amincissement ou la suppression de la couche tampon en niobium modifie la résistivité mesurée.",
+      "heading_de": "Produktionshürden",
+      "body_de": "Das Material wächst derzeit auf einem Saphirsubstrat, das für die industrielle Nutzung eliminiert werden muss {source}. Das Team muss das Material zudem direkt auf Silizium oder Siliziumoxid wachsen lassen. Su plant zu testen, ob das Ausdünnen oder Entfernen der Niob-Keimschicht den gemessenen spezifischen Widerstand verändert.",
+      "heading_es": "Obstáculos de producción",
+      "body_es": "El material actualmente crece sobre un sustrato de zafiro que debe eliminarse para su uso industrial {source}. El equipo también necesita hacer crecer el material directamente sobre silicio u óxido de silicio. Su planea probar si adelgazar o eliminar la capa semilla de niobio cambia la resistividad medida."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "Ars Technica (2026)",
+      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1628694647734-bf4aedeede1e?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1628694647734-bf4aedeede1e?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Andrew Kliatskyi",
+    "authorUrl": "https://unsplash.com/@kirp?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/P46Fz8onsbs",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/P46Fz8onsbs/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796617733/pagemoor/covers/new-material-outperforms-copper-for-tiny-chip-wires-27725.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796617734/pagemoor/covers/new-material-outperforms-copper-for-tiny-chip-wires-27725-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-27725/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Jacek Krywko"
+    ],
+    "originalTitle": "How new materials can beat copper for internal chip wiring",
+    "originalUrl": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner",
+    "publisher": "Ars Technica",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review current research limitations on copper wiring at sub-ten-nanometer scales.",
+      "Compare electrical resistivity metrics between copper and niobium phosphide.",
+      "Identify substrate replacement requirements for silicon integration."
+    ],
+    "vi": [
+      "Xem xét các hạn chế nghiên cứu hiện tại về dây dẫn đồng ở quy mô dưới mười nanômét.",
+      "So sánh các chỉ số điện trở suất giữa đồng và niobium phosphide.",
+      "Xác định các yêu cầu thay thế đế cho việc tích hợp silicon."
+    ],
+    "fr": [
+      "Examiner les limites actuelles de la recherche sur le câblage en cuivre aux échelles inférieures à dix nanomètres.",
+      "Comparer les mesures de résistivité électrique entre le cuivre et le phosphure de niobium.",
+      "Identifier les exigences de remplacement du substrat pour l'intégration sur silicium."
+    ],
+    "de": [
+      "Prüfe aktuelle Forschungsgrenzen bei Kupferverdrahtung im Sub-Zehn-Nanometer-Maßstab.",
+      "Vergleiche Messwerte des elektrischen Widerstands zwischen Kupfer und Niobphosphid.",
+      "Identifiziere Anforderungen an den Substratersatz für die Siliziumintegration."
+    ],
+    "es": [
+      "Revisar las limitaciones actuales de la investigación sobre el cableado de cobre en escalas inferiores a diez nanómetros.",
+      "Comparar las métricas de resistividad eléctrica entre el cobre y el fosfuro de niobio.",
+      "Identificar los requisitos de reemplazo de sustrato para la integración con silicio."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1628694647734-bf4aedeede1e?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1628694647734-bf4aedeede1e?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Andrew Kliatskyi",
+      "authorUrl": "https://unsplash.com/@kirp?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/P46Fz8onsbs",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/P46Fz8onsbs/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1542384429323-0d88833b122a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyME1hdGVyaWFsJTIwT3V0cGVyZm9ybXMlMjBDb3BwZXIlMjBmb3IlMjBUaW55JTIwQ2hpcCUyMFdpcmVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NjE3Mzc0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1542384429323-0d88833b122a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyME1hdGVyaWFsJTIwT3V0cGVyZm9ybXMlMjBDb3BwZXIlMjBmb3IlMjBUaW55JTIwQ2hpcCUyMFdpcmVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NjE3Mzc0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Janine Joles",
+      "authorUrl": "https://unsplash.com/@joyful_janine?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/aH7mf5AMpEk",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/aH7mf5AMpEk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyME1hdGVyaWFsJTIwT3V0cGVyZm9ybXMlMjBDb3BwZXIlMjBmb3IlMjBUaW55JTIwQ2hpcCUyMFdpcmVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NjE3Mzc0fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1681908571122-97f349e1ace0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1681908571122-97f349e1ace0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Planet Volumes",
+      "authorUrl": "https://unsplash.com/@planetvolumes?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/7dRmpT3vxV8",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/7dRmpT3vxV8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1673245886452-cd1192862de2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1673245886452-cd1192862de2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "TSD Studio",
+      "authorUrl": "https://unsplash.com/@tsd_studio?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/1f97uj7Pltw",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/1f97uj7Pltw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwTWF0ZXJpYWwlMjBPdXRwZXJmb3JtcyUyMENvcHBlciUyMGZvciUyMFRpbnklMjBDaGlwJTIwV2lyZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTczNzR8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4WAoAAAAQAAAADwAAGwAAQUxQSBIAAAABD3Dg/4iIIBBIQt9/gYj+hy5WUDgg/gAAAPAEAJ0BKhAAHAA+7WKpTamlo6IwCAEwHYlmAJ0ygo/4qWIssZcMlycYPAiM1zKXgAD9vr5paS0TG1SoPbLUhSI3eSKLLWKAlRYQIuQ3QBiZu7AAezpyGSm6A6vktVH+ME6uz2EIsvRErt/uNAFdvmQDV/okla53scM8JXWy/ljhIWIlNfbovFvrzAnIT6D/902E6ol6dxjU4J/P4t0Ee/JVe28+++oodJCe2abmzuvg33PleAds6L4tRFvK1JYccmqN7cOkekWpDoTE3VNbe4WXcK8ZO70pDQk7/xaRy+pKiuvE6vXP4fkl222sAxpdHNugGrauE9xGHPEGAAAA",
+  "dominant": "#6b463a",
+  "glossary": {
+    "en": {
+      "niobium phosphide": "An ultra-thin material used to create wires that maintain stable electrical flow.",
+      "resistivity": "A measure of how strongly a material opposes the flow of electric current.",
+      "microohm-centimeters": "A unit used to measure electrical resistivity.",
+      "microelectronics": "The branch of electronics dealing with miniature electronic components.",
+      "electromigration": "The transport of material caused by the gradual movement of ions in a conductor.",
+      "megaamps per square centimeter": "A unit used to measure current density in high-intensity electrical conditions.",
+      "substrate": "An underlying substance or layer on which other materials are grown or deposited.",
+      "silicon oxide": "A chemical compound of silicon and oxygen often used in electronics."
+    },
+    "vi": {
+      "niobium phosphide": "Vật liệu mới dùng làm dây dẫn siêu mỏng vượt trội hơn đồng.",
+      "microohm-centimeters": "Đơn vị đo điện trở suất của vật liệu dẫn điện.",
+      "nanômét vuông": "Đơn vị đo diện tích tiết diện cực nhỏ của dây dẫn.",
+      "yichong su": "Nhà nghiên cứu chính tham gia phát triển dây dẫn mới.",
+      "electromigration": "Hiện tượng dòng điện lớn đẩy nguyên tử kim loại vào vật liệu xung quanh.",
+      "megaamps": "Đơn vị đo cường độ dòng điện rất lớn.",
+      "sapphire": "Vật liệu đế hiện đang dùng để phát triển vật liệu mới.",
+      "silicon oxide": "Vật liệu nền tảng mà nhóm nghiên cứu cần hướng tới tích hợp."
+    },
+    "fr": {
+      "phosphure de niobium": "Matériau conducteur ultra-fin utilisé pour fabriquer des fils nanométriques stables.",
+      "résistivité": "Mesure de la capacité d'un matériau à s'opposer au passage du courant électrique.",
+      "microohm-centimètres": "Unité de mesure de la résistivité électrique.",
+      "nanomètres carrés": "Unité de mesure de surface extrêmement petite.",
+      "électromigration": "Déplacement des atomes métalliques sous l'effet du flux d'électrons.",
+      "mégaampères par centimètre carré": "Unité mesurant une densité de courant électrique très élevée.",
+      "substrat": "Matériau de base sur lequel on fait croître ou déposer une couche mince.",
+      "oxyde de silicium": "Composant isolant couramment utilisé dans la fabrication des puces électroniques."
+    },
+    "de": {
+      "niobphosphid": "Ein neues Verbindungsmaterial für extrem dünne und leistungsfähige Mikrochip-Drähte.",
+      "elektromigration": "Wanderung von Atomen in Leitern durch den Impuls fließender Elektronen.",
+      "saphirsubstrat": "Trägermaterial, auf dem das Niobphosphid derzeit im Labor wächst.",
+      "siliziumoxid": "Eine chemische Verbindung, die in der Halbleiterindustrie häufig verwendet wird.",
+      "niob-keimschicht": "Eine dünne Materialschicht, die das Wachstum des Kristallgitters beeinflusst.",
+      "mikroelektronik": "Technologie zur Herstellung sehr kleiner elektronischer Schaltkreise.",
+      "querschnitt": "Die Schnittfläche durch ein dreidimensionales Objekt wie einen Draht.",
+      "megaampere": "Maßeinheit für sehr hohe elektrische Stromstärken."
+    },
+    "es": {
+      "fosfuro de niobio": "Material innovador utilizado para fabricar cables ultrafinos que mantienen la estabilidad eléctrica a escala nanométrica.",
+      "resistividad": "Medida de la oposición de un material al flujo de corriente eléctrica.",
+      "microohm-centímetros": "Unidad de medida utilizada para cuantificar la resistividad eléctrica de los materiales.",
+      "electromigración": "Movimiento gradual de los átomos metálicos en un conductor causado por el impacto de los electrones.",
+      "megaamperios": "Unidad que mide corrientes eléctricas extremadamente altas, equivalente a un millón de amperios.",
+      "sustrato": "Material base sobre el cual se cultiva o deposita otra capa de sustancia en procesos industriales.",
+      "zafiro": "Sustrato cristalino duro empleado actualmente como base para el crecimiento del fosfuro de niobio.",
+      "silicio": "Elemento semiconductor fundamental ampliamente utilizado en la fabricación de chips y circuitos integrados."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-07T04:04:22.348Z"
+}

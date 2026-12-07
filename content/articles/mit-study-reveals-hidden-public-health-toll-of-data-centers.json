@@ -1,0 +1,249 @@
+{
+  "slug": "mit-study-reveals-hidden-public-health-toll-of-data-centers",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=mit-study-reveals-hidden-public-health-toll-of-data-centers",
+  "category": "technology",
+  "tags": [
+    "data centers",
+    "air pollution",
+    "public health",
+    "energy demand"
+  ],
+  "title": {
+    "en": "MIT Study Reveals Hidden Public Health Toll of Data Centers",
+    "vi": "Nghiên cứu của MIT tiết lộ cái giá phải trả về sức khỏe công cộng từ các trung tâm dữ liệu",
+    "fr": "Une étude du MIT révèle le coût caché des centres de données pour la santé publique",
+    "de": "MIT-Studie offenbart versteckte gesundheitliche Folgen von Rechenzentren",
+    "es": "Estudio del MIT revela el costo oculto de los centros de datos para la salud pública"
+  },
+  "hook": {
+    "en": "Artificial intelligence data centers consumed massive amounts of electricity in 2023. Researchers at the Massachusetts Institute of Technology discovered that the resulting power plant emissions contributed to hundreds of premature deaths across the United States. Surprisingly, communities far away from these facilities experienced the highest per capita mortality rates.",
+    "vi": "Các trung tâm dữ liệu phục vụ trí tuệ nhân tạo tiêu thụ lượng điện năng khổng lồ trong năm 2023. Các nhà nghiên cứu tại Học viện Công nghệ Massachusetts phát hiện ra rằng lượng khí thải từ nhà máy điện liên quan đã góp phần gây ra hàng trăm ca tử vong sớm trên khắp Hoa Kỳ. Đáng ngạc nhiên là các cộng đồng ở rất xa các cơ sở này lại phải gánh chịu tỷ lệ tử vong bình quân đầu người cao nhất.",
+    "fr": "Les centres de données dédiés à l'intelligence artificielle ont consommé des quantités massives d'électricité en 2023. Des chercheurs du Massachusetts Institute of Technology ont découvert que les émissions des centrales électriques ainsi générées ont contribué à des centaines de décès prématurés à travers les États-Unis. Étonnamment, les communautés éloignées de ces installations ont enregistré les taux de mortalité par habitant les plus élevés.",
+    "de": "Rechenzentren für Künstliche Intelligenz verbrauchten im Jahr 2023 immense Mengen Strom. Forscher des Massachusetts Institute of Technology fanden heraus, dass die daraus resultierenden Kraftwerkspemissions zu Hunderten von vorzeitigen Todesfällen in den Vereinigten Staaten beitrugen. Überraschenderweise verzeichneten Gemeinden weit entfernt von diesen Einrichtungen die höchsten Sterblichkeitsraten pro Kopf.",
+    "es": "Los centros de datos de inteligencia artificial consumieron cantidades masivas de electricidad en 2023. Investigadores del Instituto Tecnológico de Massachusetts descubrieron que las emisiones resultantes de las centrales eléctricas contribuyeron a cientos de muertes prematuras en todo Estados Unidos. Sorprendentemente, las comunidades alejadas de estas instalaciones experimentaron las mayores tasas de mortalidad per cápita."
+  },
+  "sections": [
+    {
+      "heading_en": "Tracing Power Grid Emissions",
+      "heading_vi": "Lần theo lượng khí thải từ lưới điện",
+      "body_en": "Data centers accounted for approximately 4 percent of total U.S. energy demand in 2023. Led by Noelle Selin and Yuang Chen, researchers created a model to track hourly electricity generation across the national grid. The team examined data from {source} for over 10,000 individual generators to determine which power plants increased production to meet continuous digital demands.",
+      "body_vi": "Các trung tâm dữ liệu chiếm khoảng 4 phần trăm tổng nhu cầu năng lượng của Hoa Kỳ vào năm 2023. Do Noelle Selin và Yuang Chen dẫn dắt, các nhà nghiên cứu đã tạo ra một mô hình để theo dõi việc sản xuất điện hàng giờ trên toàn lưới điện quốc gia. Nhóm nghiên cứu đã kiểm tra dữ liệu từ {source} của hơn 10.000 máy phát điện riêng lẻ để xác định nhà máy điện nào tăng cường sản xuất nhằm đáp ứng nhu cầu kỹ thuật số liên tục.",
+      "heading_fr": "Suivi des émissions du réseau électrique",
+      "body_fr": "Les centres de données ont représenté environ 4 pour cent de la demande énergétique totale des États-Unis en 2023. Dirigés par Noelle Selin et Yuang Chen, des chercheurs ont créé un modèle pour suivre la production d'électricité heure par heure sur l'ensemble du réseau national. L'équipe a examiné les données de {source} pour plus de 10 000 générateurs individuels afin de déterminer quelles centrales électriques ont accru leur production pour répondre à la demande numérique continue.",
+      "heading_de": "Rückverfolgung der Stromnetzemissionen",
+      "body_de": "Rechenzentren machten im Jahr 2023 etwa 4 Prozent des gesamten US-Energiebedarfs aus. Unter der Leitung von Noelle Selin und Yuang Chen entwickelten Forscher ein Modell zur Verfolgung der stündlichen Stromerzeugung im gesamten nationalen Netz. Das Team untersuchte Daten von {source} für über 10.000 einzelne Generatoren, um festzustellen, welche Kraftwerke ihre Produktion erhöhten, um den kontinuierlichen digitalen Bedarf zu decken.",
+      "heading_es": "Rastreo de emisiones en la red eléctrica",
+      "body_es": "Los centros de datos representaron aproximadamente el 4 por ciento de la demanda total de energía en EE. UU. en 2023. Dirigidos por Noelle Selin y Yuang Chen, los investigadores crearon un modelo para rastrear la generación eléctrica por hora en toda la red nacional. El equipo examinó datos de {source} de más de 10,000 generadores individuales para determinar qué centrales aumentaron su producción para satisfacer la demanda digital continua."
+    },
+    {
+      "heading_en": "Calculating Premature Deaths",
+      "heading_vi": "Tính toán số ca tử vong sớm",
+      "body_en": "The team fed emissions data for nitrogen oxides and sulfur dioxide into a chemical transport model. Their analysis indicates that data center electricity use contributed to roughly 650 premature deaths nationwide in 2023. This total includes 513 deaths from fine particulate matter and 137 deaths from ground-level ozone {source}.",
+      "body_vi": "Nhóm nghiên cứu đã đưa dữ liệu khí thải của các oxit nitơ và lưu huỳnh đioxit vào mô hình vận chuyển hóa chất. Phân tích của họ chỉ ra rằng việc sử dụng điện của trung tâm dữ liệu đã góp phần gây ra khoảng 650 ca tử vong sớm trên toàn quốc vào năm 2023. Tổng số này bao gồm 513 ca tử vong do bụi mịn và 137 ca tử vong do tầng ozone mặt đất {source}.",
+      "heading_fr": "Calcul des décès prématurés",
+      "body_fr": "L'équipe a intégré les données d'émissions d'oxydes d'azote et de dioxyde de soufre dans un modèle de transport chimique. Leur analyse indique que la consommation électrique des centres de données a contribué à environ 650 décès prématurés à l'échelle nationale en 2023. Ce total comprend 513 décès liés aux particules fines et 137 décès dus à l'ozone troposphérique {source}.",
+      "heading_de": "Berechnung vorzeitiger Todesfälle",
+      "body_de": "Das Team speiste Emissionsdaten für Stickoxide und Schwefeldioxid in ein chemisches Transportmodell ein. Ihre Analyse zeigt, dass der Stromverbrauch von Rechenzentren im Jahr 2023 zu schätzungsweise 650 vorzeitigen Todesfällen landesweit beitrug. Diese Gesamtzahl umfasst 513 Todesfälle durch Feinstaub und 137 Todesfälle durch bodennahes Ozon {source}.",
+      "heading_es": "Cálculo de muertes prematuras",
+      "body_es": "El equipo introdujo datos de emisiones de óxidos de nitrógeno y dióxido de azufre en un modelo de transporte químico. Su análisis indica que el uso de electricidad de los centros de datos contribuyó a unas 650 muertes prematuras a nivel nacional en 2023. Este total incluye 513 muertes por partículas finas y 137 muertes por ozono a nivel del suelo {source}."
+    },
+    {
+      "heading_en": "Geographic Discrepancies",
+      "heading_vi": "Sự khác biệt về mặt địa lý",
+      "body_en": "While northern Virginia and Texas drove much of the electricity demand, Iowa, Nevada, South Dakota, and Kansas recorded the highest premature mortality rates. Older coal and natural gas plants in the Ohio Valley supplied distant power needs. Agricultural ammonia from fertilizers in states like Nebraska worsened fine particulate matter formation {source}.",
+      "body_vi": "Trong khi miền bắc Virginia và Texas thúc đẩy phần lớn nhu cầu điện năng, thì Iowa, Nevada, South Dakota và Kansas lại ghi nhận tỷ lệ tử vong sớm cao nhất. Các nhà máy đốt than và khí đốt cũ ở thung lũng Ohio đã cung cấp điện cho các nhu cầu ở xa. Hơn nữa, amoniac nông nghiệp từ phân bón ở các bang như Nebraska đã làm trầm trọng thêm quá trình hình thành bụi mịn {source}.",
+      "heading_fr": "Disparités géographiques",
+      "body_fr": "Alors que le nord de la Virginie et le Texas ont stimulé une grande partie de la demande en électricité, l'Iowa, le Nevada, le Dakota du Sud et le Kansas ont enregistré les taux de mortalité prématurée les plus élevés. D'anciennes centrales au charbon et au gaz naturel de la vallée de l'Ohio ont alimenté des besoins énergétiques distants. De plus, l'ammoniac agricole provenant des engrais dans des États comme le Nebraska a aggravé la formation de particules fines {source}.",
+      "heading_de": "Geografische Diskrepanzen",
+      "body_de": "Während Nord-Virginia und Texas einen Großteil der Stromnachfrage antrieben, verzeichneten Iowa, Nevada, South Dakota und Kansas die höchsten Sterblichkeitsraten vorzeitiger Todesfälle. Ältere Kohle- und Gaskraftwerke im Ohio-Tal lieferten den Strombedarf für entfernte Regionen. Darüber hinaus verschlechterte landwirtschaftliches Ammoniak aus Düngemitteln in Bundesstaaten wie Nebraska die Feinstaubbildung {source}.",
+      "heading_es": "Discrepancias geográficas",
+      "body_es": "Si bien el norte de Virginia y Texas impulsaron gran parte de la demanda de electricidad, Iowa, Nevada, Dakota del Sud y Kansas registraron las mayores tasas de mortalidad prematura. Las plantas antiguas de carbón y gas natural en el valle de Ohio abastecieron las necesidades energéticas a distancia. Además, el amoníaco agrícola de los fertilizantes en estados como Nebraska empeoró la formación de partículas finas {source}."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1561233835-f937539b95b9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1561233835-f937539b95b9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Krzysztof Kowalik",
+    "authorUrl": "https://unsplash.com/@kowalikus?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/KiH2-tdGQRY",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/KiH2-tdGQRY/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796617664/pagemoor/covers/mit-study-reveals-hidden-public-health-toll-of-data-centers-91282.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796617665/pagemoor/covers/mit-study-reveals-hidden-public-health-toll-of-data-centers-91282-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-91282/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "MIT scientists reveal the hidden death toll of America’s data centers",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review local energy consumption habits linked to digital services",
+      "Examine regional power grid sources supplying nearby areas",
+      "Support clean energy policies addressing cross-state emissions"
+    ],
+    "vi": [
+      "Xem lại thói quen tiêu thụ năng lượng địa phương liên kết với các dịch vụ kỹ thuật số",
+      "Kiểm tra các nguồn lưới điện khu vực cung cấp cho các vùng lân cận",
+      "Ủng hộ các chính sách năng lượng sạch giải quyết vấn đề khí thải xuyên bang"
+    ],
+    "fr": [
+      "Examiner les habitudes de consommation énergétique locale liées aux services numériques",
+      "Étudier les sources du réseau électrique régional alimentant les zones proches",
+      "Soutenir les politiques d'énergie propre s'attaquant aux émissions interétatiques"
+    ],
+    "de": [
+      "Überprüfe den lokalen Energieverbrauch im Zusammenhang mit digitalen Diensten",
+      "Untersuche die regionalen Stromquellen, die nahegelegene Gebiete versorgen",
+      "Unterstütze Richtlinien für saubere Energie, die bundesstaatsübergreifende Emissionen adressieren"
+    ],
+    "es": [
+      "Revisar los hábitos locales de consumo de energía vinculados a servicios digitales",
+      "Examinar las fuentes de la red eléctrica regional que abastecen las zonas cercanas",
+      "Apoyar políticas de energía limpia que aborden las emisiones interestatales"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1561233835-f937539b95b9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1561233835-f937539b95b9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Krzysztof Kowalik",
+      "authorUrl": "https://unsplash.com/@kowalikus?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/KiH2-tdGQRY",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/KiH2-tdGQRY/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1639066648921-82d4500abf1a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1639066648921-82d4500abf1a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Matthieu Beaumont",
+      "authorUrl": "https://unsplash.com/@matthieu_cabri?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/iYnpYeyu57k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/iYnpYeyu57k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1698668975271-2ba9a323be6b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE1JVCUyMFN0dWR5JTIwUmV2ZWFscyUyMEhpZGRlbiUyMFB1YmxpYyUyMEhlYWx0aCUyMFRvbGwlMjBvZiUyMERhdGElMjBDZW50ZXJzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NjE3MjcwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1698668975271-2ba9a323be6b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE1JVCUyMFN0dWR5JTIwUmV2ZWFscyUyMEhpZGRlbiUyMFB1YmxpYyUyMEhlYWx0aCUyMFRvbGwlMjBvZiUyMERhdGElMjBDZW50ZXJzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NjE3MjcwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Yuriy Vertikov",
+      "authorUrl": "https://unsplash.com/@noa69?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/c-lSQecD9oI",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/c-lSQecD9oI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE1JVCUyMFN0dWR5JTIwUmV2ZWFscyUyMEhpZGRlbiUyMFB1YmxpYyUyMEhlYWx0aCUyMFRvbGwlMjBvZiUyMERhdGElMjBDZW50ZXJzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2NjE3MjcwfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1565004483481-619356648f54?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1565004483481-619356648f54?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "ERIC ZHU",
+      "authorUrl": "https://unsplash.com/@guoyong?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/q181MjHbH2U",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/q181MjHbH2U/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TUlUJTIwU3R1ZHklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUHVibGljJTIwSGVhbHRoJTIwVG9sbCUyMG9mJTIwRGF0YSUyMENlbnRlcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY2MTcyNzB8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAACwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JagCdMoMYA+qavUvsUCi+VujdxPSgAP7RFxnX6uDaCPhlo05sjpKIZOO3KmnABgheF//FHklfwu6MLJViEZbp4QKzQyFMlStqSm/HyrN/gDe3KxGuypgZNzQtaLqp4pvh4NtZ3wzWLeNIfa0+PlfIryFWQIW29F/xvjdMT1TU1CPrQQrcrFq/DQL+vBcca3biBs/TfNccGmT9jdRVt0KenALJO+JCn9LmMQAFogPhwaqTEAA=",
+  "dominant": "#1b324e",
+  "glossary": {
+    "en": {
+      "artificial intelligence": "Computer systems designed to perform tasks that typically require human intellect.",
+      "massachusetts institute of technology": "A prestigious research university located in Cambridge, Massachusetts.",
+      "power plant": "An industrial facility for the generation of electric power.",
+      "per capita": "A Latin term meaning for each person.",
+      "electricity generation": "The process of generating electric energy from other sources of primary energy.",
+      "national grid": "An electricity supply network connecting power stations to consumers.",
+      "generators": "Machines that convert motive power into electrical power for use in an external circuit.",
+      "nitrogen oxides": "A mixture of gases that can react to form smog and acid rain.",
+      "sulfur dioxide": "A toxic gas responsible for smelling burnt matches and contributing to acid rain.",
+      "chemical transport model": "A computer model simulating the transport and chemical transformation of pollutants in the atmosphere.",
+      "fine particulate matter": "Tiny solid or liquid particles suspended in the air that can penetrate deep into lungs.",
+      "ground-level ozone": "A harmful air pollutant created by chemical reactions between air pollutants in sunlight.",
+      "agricultural ammonia": "A chemical compound commonly used in fertilizers that can react to worsen air quality."
+    },
+    "vi": {
+      "mit": "Học viện Công nghệ Massachusetts, một trường đại học nghiên cứu hàng đầu tại Hoa Kỳ.",
+      "trí tuệ nhân tạo": "Công nghệ máy tính mô phỏng trí thông minh của con người.",
+      "lưới điện": "Hệ thống liên kết dùng để truyền tải và phân phối điện năng.",
+      "máy phát điện": "Thiết bị chuyển hóa các dạng năng lượng khác thành điện năng.",
+      "oxit nitơ": "Hợp chất hóa học góp phần gây ô nhiễm không khí và hình thành mưa axit.",
+      "lưu huỳnh đioxit": "Khí độc hại sinh ra từ quá trình đốt nhiên liệu hóa thạch.",
+      "tầng ozone": "Lớp khí quyển ở tầng đối lưu gây hại cho sức khỏe khi nồng độ cao.",
+      "bụi mịn": "Các hạt lơ lửng siêu nhỏ trong không khí gây nguy hiểm cho hệ hô hấp.",
+      "amoniac": "Hợp chất hóa học thường có trong phân bón nông nghiệp."
+    },
+    "fr": {
+      "mit": "Prestigieuse université américaine de recherche.",
+      "oxydes d'azote": "Gaz polluants issus de la combustion.",
+      "dioxyde de soufre": "Gaz irritant émis par les centrales fossiles.",
+      "particules fines": "Polluants atmosphériques microscopiques nocifs.",
+      "ozone troposphérique": "Ozone de basse altitude, polluant et nocif.",
+      "vallée de l'ohio": "Région industrielle américaine riche en centrales.",
+      "ammoniac agricole": "Gaz émis par les engrais et l'élevage.",
+      "taux de mortalité": "Nombre de décès par rapport à la population."
+    },
+    "de": {
+      "rechenzentren": "Einrichtungen zur Unterbringung von Serversystemen und Netzwerkinfrastruktur.",
+      "emissionen": "Ausstoß von Schadstoffen wie Gasen und Partikeln in die Atmosphäre.",
+      "stickoxide": "Gefährliche gasförmige Verbindungen aus Stickstoff und Sauerstoff.",
+      "schwefeldioxid": "Ein stechend riechendes Gas, das bei der Verbrennung fossiler Brennstoffe entsteht.",
+      "feinstaub": "Mikroskopisch kleine Schwebeteilchen in der Luft, die die Gesundheit schädigen.",
+      "ozon": "Ein gasförmiger Schadstoff in Bodennähe, der die Atemwege reizt.",
+      "sterblichkeitsraten": "Anzahl der Todesfälle bezogen auf die Bevölkerung in einem bestimmten Zeitraum.",
+      "ammoniak": "Eine chemische Verbindung, die häufig in der Landwirtschaft als Düngemittel verwendet wird."
+    },
+    "es": {
+      "óxidos de nitrógeno": "Gases contaminantes emitidos por la quema de combustibles fósiles que dañan el sistema respiratorio.",
+      "dióxido de azufre": "Gas tóxico liberado por centrales eléctricas de carbón que contribuye a la lluvia ácida.",
+      "partículas finas": "Pequeños contaminantes atmosféricos que penetran en los pulmones y la sangre, causando graves problemas de salud.",
+      "ozono a nivel del suelo": "Contaminante secundario nocivo formado por reacciones químicas entre gases bajo la luz solar.",
+      "mortalidad per cápita": "Tasa de defunciones calculada en relación con el número total de habitantes de una zona.",
+      "transporte químico": "Modelo científico que simula cómo los contaminantes se desplazan y transforman en la atmósfera.",
+      "amoníaco agrícola": "Compuesto químico derivado de fertilizantes que favorece la formación de partículas contaminantes.",
+      "red nacional": "Sistema interconectado de transmisión y distribución de electricidad que abastece a todo un país."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-07T04:09:22.348Z"
+}

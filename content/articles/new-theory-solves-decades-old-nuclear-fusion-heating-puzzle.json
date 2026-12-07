@@ -1,0 +1,256 @@
+{
+  "slug": "new-theory-solves-decades-old-nuclear-fusion-heating-puzzle",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=new-theory-solves-decades-old-nuclear-fusion-heating-puzzle",
+  "category": "science",
+  "tags": [
+    "nuclear fusion",
+    "plasma physics",
+    "tokamak",
+    "iter",
+    "sparc"
+  ],
+  "title": {
+    "en": "New Theory Solves Decades-Old Nuclear Fusion Heating Puzzle",
+    "vi": "Lý thuyết mới giải mã bài toán làm nóng trong phản ứng tổng hợp hạt nhân",
+    "fr": "Une nouvelle théorie résout le vieux mystère du chauffage par fusion nucléaire",
+    "de": "Neue Theorie löst jahrzehntelanges Rätsel der Kernfusionsheizung",
+    "es": "Nueva teoría resuelve misterio de calefacción en fusión nuclear"
+  },
+  "hook": {
+    "en": "Researchers at EPFL's Swiss Plasma Center have solved a decades-old puzzle regarding nuclear fusion. By explaining how plasma retains heat, their mathematical model predicts the exact heating power required for reactors like ITER and SPARC {source}.",
+    "vi": "Các nhà nghiên cứu tại Trung tâm Plasma Thụy Sĩ thuộc EPFL vừa giải quyết một bài toán kéo dài nhiều thập kỷ về phản ứng tổng hợp hạt nhân. Bằng cách giải thích cách plasma giữ nhiệt, mô hình toán học của họ dự đoán chính xác công suất gia nhiệt cần thiết cho các lò phản ứng như ITER và SPARC {source}.",
+    "fr": "Des chercheurs du Centre de Recherches en Physique des Plasmas de l'EPFL ont résolu une énigme vieille de plusieurs décennies concernant la fusion nucléaire. En expliquant comment le plasma retient la chaleur, leur modèle mathématique prédit la puissance de chauffage exacte requise pour des réacteurs comme ITER et SPARC {source}.",
+    "de": "Forschende des Swiss Plasma Center der EPFL haben ein jahrzehntelanges Rätsel der Kernfusion gelöst. Indem sie erklären, wie Plasma Wärme speichert, sagt ihr mathematisches Modell die exakte Heizleistung voraus, die für Reaktoren wie ITER und SPARC benötigt wird {source}.",
+    "es": "Investigadores del Centro de Plasma Suizo de la EPFL han resuelto un misterio de décadas sobre la fusión nuclear. Al explicar cómo el plasma retiene el calor, su modelo matemático predice la potencia de calefacción exacta necesaria para reactores como ITER y SPARC {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "The Turbulence Challenge",
+      "heading_vi": "Thử thách từ nhiễu loạn",
+      "body_en": "Recreating the energy of the Sun on Earth requires heating a gas until it forms plasma inside magnetic containment machines {source}. Turbulence within this electrically charged matter allows heat to escape {source}. Scientists discovered in 1982 that increasing heating power past a certain point weakens this turbulence and improves heat retention {source}.",
+      "body_vi": "Việc tái tạo năng lượng của Mặt Trời trên Trái Đất đòi hỏi phải nung nóng khí cho đến khi nó tạo thành plasma bên trong các thiết bị giam giữ từ tính {source}. Nhiễu loạn bên trong vật chất mang điện này làm cho nhiệt thoát ra ngoài {source}. Các nhà khoa học phát hiện vào năm 1982 rằng việc tăng công suất gia nhiệt vượt qua một ngưỡng nhất định sẽ làm suy yếu nhiễu loạn này và cải thiện khả năng giữ nhiệt {source}.",
+      "heading_fr": "Le défi de la turbulence",
+      "body_fr": "Recréer l'énergie du Soleil sur Terre nécessite de chauffer un gaz jusqu'à former du plasma à l'intérieur de machines de confinement magnétique {source}. La turbulence au sein de cette matière chargée électriquement permet à la chaleur de s'échapper {source}. Des scientifiques ont découvert en 1982 qu'augmenter la puissance de chauffage au-delà d'un certain seuil affaiblit cette turbulence et améliore la rétention thermique {source}.",
+      "heading_de": "Die Herausforderung der Turbulenz",
+      "body_de": "Um die Energie der Sonne auf der Erde nachzubilden, muss Gas erhitzt werden, bis es in magnetischen Einschlussanlagen Plasma bildet {source}. Turbulenzen in dieser elektrisch geladenen Materie lassen Wärme entweichen {source}. Wissenschaftler entdeckten 1982, dass eine Erhöhung der Heizleistung über einen bestimmten Punkt hinaus diese Turbulenz schwächt und die Wärmespeicherung verbessert {source}.",
+      "heading_es": "El desafío de la turbulencia",
+      "body_es": "Recrear la energía del Sol en la Tierra requiere calentar un gas hasta que forma plasma dentro de máquinas de contención magnética {source}. La turbulencia dentro de esta materia con carga eléctrica permite que el calor escape {source}. Los científicos descubrieron en 1982 que aumentar la potencia de calefacción más allá de cierto punto debilita esta turbulencia y mejora la retención de calor {source}."
+    },
+    {
+      "heading_en": "A Unified Mathematical Model",
+      "heading_vi": "Mô hình toán học thống nhất",
+      "body_en": "A team led by Brenno De Lucca used computer simulations to study plasma behavior as heating power increases {source}. Their findings show that turbulence paradoxically creates the very flows that suppress it {source}. These speed variations limit heat loss and explain how magnetic field orientation alters the required heating threshold {source}.",
+      "body_vi": "Một nhóm do Brenno De Lucca dẫn đầu đã sử dụng mô phỏng máy tính để nghiên cứu hành vi của plasma khi công suất gia nhiệt tăng lên {source}. Phát hiện của họ cho thấy nhiễu loạn lại tạo ra chính các dòng chảy làm kìm hãm nó {source}. Những biến động tốc độ này hạn chế sự thất thoát nhiệt và giải thích cách định hướng từ trường thay đổi ngưỡng gia nhiệt cần thiết {source}.",
+      "heading_fr": "Un modèle mathématique unifié",
+      "body_fr": "Une équipe dirigée par Brenno De Lucca a utilisé des simulations informatiques pour étudier le comportement du plasma à mesure que la puissance de chauffage augmente {source}. Leurs résultats montrent que la turbulence crée paradoxalement les flux mêmes qui la suppriment {source}. Ces variations de vitesse limitent les pertes de chaleur et expliquent comment l'orientation du champ magnétique modifie le seuil de chauffage requis {source}.",
+      "heading_de": "Ein einheitliches mathematisches Modell",
+      "body_de": "Ein Team unter der Leitung von Brenno De Lucca nutzte Computersimulationen, um das Plasmateilchenverhalten bei steigender Heizleistung zu untersuchen {source}. Ihre Ergebnisse zeigen, dass Turbulenzen paradoxerweise genau jene Strömungen erzeugen, die sie unterdrücken {source}. Diese Geschwindigkeitsvariationen begrenzen den Wärmeverlust und erklären, wie die Ausrichtung des Magnetfelds die erforderliche Heizschwelle verändert {source}.",
+      "heading_es": "Un modelo matemático unificado",
+      "body_es": "Un equipo dirigido por Brenno De Lucca usó simulaciones por computadora para estudiar el comportamiento del plasma a medida que aumenta la potencia de calefacción {source}. Sus hallazgos muestran que la turbulencia crea paradójicamente los mismos flujos que la suprimen {source}. Estas variaciones de velocidad limitan la pérdida de calor y explican cómo la orientación del campo magnético altera el umbral de calefacción requerido {source}."
+    },
+    {
+      "heading_en": "Predictions for Future Reactors",
+      "heading_vi": "Dự đoán cho các lò phản ứng tương lai",
+      "body_en": "The new equations explain why increasing density can either raise or lower the needed heating power depending on conditions {source}. When applied to the international ITER project in France, the model calculates a minimum requirement of 43 megawatts, staying below its planned 73-megawatt capacity {source}. For the compact SPARC reactor, the predicted 26 megawatts slightly exceeds its 25-megawatt limit {source}.",
+      "body_vi": "Các phương trình mới giải thích lý do tại sao việc tăng mật độ có thể làm tăng hoặc giảm công suất gia nhiệt cần thiết tùy thuộc vào điều kiện {source}. Khi áp dụng cho dự án quốc tế ITER ở Pháp, mô hình tính toán mức tối thiểu là 43 megawatt, nằm dưới mức công suất dự kiến 73 megawatt {source}. Đối với lò phản ứng nhỏ gọn SPARC, mức dự đoán 26 megawatt vượt qua giới hạn 25 megawatt của nó {source}.",
+      "heading_fr": "Prédictions pour les futurs réacteurs",
+      "body_fr": "Les nouvelles équations expliquent pourquoi l'augmentation de la densité peut soit élever, soit abaisser la puissance de chauffage nécessaire selon les conditions {source}. Appliqué au projet international ITER en France, le modèle calcule un besoin minimal de 43 mégawatts, restant en deçà de sa capacité prévue de 73 mégawatts {source}. Pour le réacteur compact SPARC, les 26 mégawatts prédits dépassent légèrement sa limite de 25 mégawatts {source}.",
+      "heading_de": "Vorhersagen für zukünftige Reaktoren",
+      "body_de": "Die neuen Gleichungen erklären, warum eine erhöhte Dichte den benötigten Heizbedarf je nach Bedingungen entweder erhöhen oder senken kann {source}. Bei Anwendung auf das internationale ITER-Projekt in Frankreich berechnet das Modell einen Mindestbedarf von 43 Megawatt und bleibt damit unter seiner geplanten Kapazität von 73 Megawatt {source}. Für den kompakten SPARC-Reaktor übersteigt die vorhergesagte Leistung von 26 Megawatt leicht dessen Limit von 25 Megawatt {source}.",
+      "heading_es": "Predicciones para futuros reactores",
+      "body_es": "Las nuevas ecuaciones explican por qué aumentar la densidad puede elevar o reducir la potencia de calefacción necesaria según las condiciones {source}. Al aplicarse al proyecto internacional ITER en Francia, el modelo calcula un requisito mínimo de 43 megavatios, manteniéndose por debajo de su capacidad planificada de 73 megavatios {source}. Para el reactor compacto SPARC, los 26 megavatios predichos superan ligeramente su límite de 25 megavatios {source}."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1731877818770-820faabe2d4c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwVGhlb3J5JTIwU29sdmVzJTIwRGVjYWRlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjYxNzAyN3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1731877818770-820faabe2d4c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwVGhlb3J5JTIwU29sdmVzJTIwRGVjYWRlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjYxNzAyN3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Shubham Dhage",
+    "authorUrl": "https://unsplash.com/@theshubhamdhage?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/tWNSdhcCWrk",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/tWNSdhcCWrk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwVGhlb3J5JTIwU29sdmVzJTIwRGVjYWRlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjYxNzAyN3ww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796617767/pagemoor/covers/new-theory-solves-decades-old-nuclear-fusion-heating-puzzle-130911.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796617768/pagemoor/covers/new-theory-solves-decades-old-nuclear-fusion-heating-puzzle-130911-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-130911/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Predicting plasma behavior in a fusion reactor is like tuning a complex musical instrument where every string affects the others. How can engineers apply these new power equations to design safer and more efficient containment chambers for upcoming clean energy plants?",
+    "vi": "Dự đoán hành vi của plasma trong lò phản ứng giống như việc tinh chỉnh một nhạc cụ phức tạp mà trong đó mọi dây đàn đều ảnh hưởng lẫn nhau. Các kỹ sư có thể áp dụng các phương trình công suất mới này như thế nào để thiết kế buồng giam giữ an toàn và hiệu quả hơn cho các nhà máy năng lượng sạch sắp tới?",
+    "fr": "Prédire le comportement du plasma dans un réacteur à fusion revient à accorder un instrument de musique complexe où chaque corde influence les autres. Comment les ingénieurs peuvent-ils appliquer ces nouvelles équations de puissance pour concevoir des chambres de confinement plus sûres et plus efficaces pour les futures centrales d'énergie propre ?",
+    "de": "Die Vorhersage des Plasmaverhaltens in einem Fusionsreaktor gleicht dem Stimmen eines komplexen Musikinstruments, bei dem jede Saite die anderen beeinflusst. Wie können Ingenieure diese neuen Leistungsgleichungen anwenden, um sicherere und effizientere Einschlusskammern für kommende saubere Kraftwerke zu entwerfen?",
+    "es": "Predecir el comportamiento del plasma en un reactor de fusión es como afinar un instrumento musical complejo donde cada cuerda afecta a las demás. ¿Cómo pueden los ingenieros aplicar estas nuevas ecuaciones de potencia para diseñar cámaras de contención más seguras y eficientes para las próximas plantas de energía limpia?"
+  },
+  "applySteps": {
+    "en": [
+      "Review the basic principles of magnetic confinement fusion and plasma turbulence.",
+      "Examine the specific heating power thresholds calculated for ITER and SPARC.",
+      "Analyze how plasma density and magnetic field orientation affect energy retention."
+    ],
+    "vi": [
+      "Xem xét các nguyên lý cơ bản của việc giam giữ từ tính và nhiễu loạn plasma.",
+      "Kiểm tra các ngưỡng công suất gia nhiệt cụ thể được tính toán cho ITER và SPARC.",
+      "Phân tích cách mật độ plasma và định hướng từ trường ảnh hưởng đến việc giữ năng lượng."
+    ],
+    "fr": [
+      "Examiner les principes fondamentaux du confinement magnétique par fusion et de la turbulence du plasma.",
+      "Analyser les seuils de puissance de chauffage spécifiques calculés pour ITER et SPARC.",
+      "Étudier l'impact de la densité du plasma et de l'orientation du champ magnétique sur la rétention d'énergie."
+    ],
+    "de": [
+      "Überprüfe die Grundprinzipien des magnetischen Einschlusses und der Plasmaturbulenz.",
+      "Untersuche die spezifischen Schwellenwerte der Heizleistung, die für ITER und SPARC berechnet wurden.",
+      "Analysiere, wie Plasmadichte und Ausrichtung des Magnetfelds die Energiespeicherung beeinflussen."
+    ],
+    "es": [
+      "Revisar los principios básicos de la fusión por confinamiento magnético y la turbulencia del plasma.",
+      "Examinar los umbrales específicos de potencia de calefacción calculados para ITER y SPARC.",
+      "Analizar cómo la densidad del plasma y la orientación del campo magnético afectan la retención de energía."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1731877818770-820faabe2d4c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwVGhlb3J5JTIwU29sdmVzJTIwRGVjYWRlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjYxNzAyN3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1731877818770-820faabe2d4c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwVGhlb3J5JTIwU29sdmVzJTIwRGVjYWRlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjYxNzAyN3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Shubham Dhage",
+      "authorUrl": "https://unsplash.com/@theshubhamdhage?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/tWNSdhcCWrk",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/tWNSdhcCWrk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TmV3JTIwVGhlb3J5JTIwU29sdmVzJTIwRGVjYWRlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjYxNzAyN3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1693179302863-40ca0cdef4d2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8TmV3JTIwVGhlb3J5JTIwU29sdmVzJTIwRGVjYWRlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjYxNzAyN3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1693179302863-40ca0cdef4d2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8TmV3JTIwVGhlb3J5JTIwU29sdmVzJTIwRGVjYWRlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjYxNzAyN3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Nick Design",
+      "authorUrl": "https://unsplash.com/@nickshuperdesign?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/3fyrp9e0XSY",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/3fyrp9e0XSY/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8TmV3JTIwVGhlb3J5JTIwU29sdmVzJTIwRGVjYWRlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NjYxNzAyN3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1660144636762-3a3c4ee86ccf?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyMFRoZW9yeSUyMFNvbHZlcyUyMERlY2FkZXMlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY2MTcwMjd8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1660144636762-3a3c4ee86ccf?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyMFRoZW9yeSUyMFNvbHZlcyUyMERlY2FkZXMlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY2MTcwMjd8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Alex Shuper",
+      "authorUrl": "https://unsplash.com/@alexshuperart?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/K7kW50iRg4U",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/K7kW50iRg4U/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyMFRoZW9yeSUyMFNvbHZlcyUyMERlY2FkZXMlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY2MTcwMjd8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1653079833435-6bafcbf2b918?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE5ldyUyMFRoZW9yeSUyMFNvbHZlcyUyMERlY2FkZXMlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY2MTcwMjd8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1653079833435-6bafcbf2b918?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE5ldyUyMFRoZW9yeSUyMFNvbHZlcyUyMERlY2FkZXMlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY2MTcwMjd8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Dorian D1",
+      "authorUrl": "https://unsplash.com/@doriandussartd?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/VRxopLn84EQ",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/VRxopLn84EQ/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE5ldyUyMFRoZW9yeSUyMFNvbHZlcyUyMERlY2FkZXMlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY2MTcwMjd8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoQABwAPu1iqk2ppaQiMAgBMB2JbAC7MoAlpRf2duN2orj4W9W4AAD+7n6ny+D5YN1oq0mFsRDnI5NtFteIJJ6MyXbgJF+QeoEEiAuvO/paodpABsHW6Ta9E94z/BAy9D7m7FdX7oRo1x8J6bypYGsJV1bzKuiQQb7OX2GKsXiNWvLBlncgR2cYlp/tnPQHOchMboZ1mJ+xOS5AAAA=",
+  "dominant": "#3a2c38",
+  "glossary": {
+    "en": {
+      "epfl": "A prestigious research university located in Switzerland.",
+      "swiss plasma center": "A research laboratory focusing on plasma physics and fusion energy.",
+      "nuclear fusion": "The process of combining atomic nuclei to release massive amounts of energy.",
+      "plasma": "A high-energy state of matter consisting of charged particles.",
+      "iter": "A large-scale international nuclear fusion research and engineering project in France.",
+      "sparc": "A compact magnetic confinement nuclear fusion reactor design.",
+      "turbulence": "Chaotic and unstable fluid or gas movement that causes heat loss.",
+      "brenno de lucca": "The lead researcher who spearheaded the plasma simulation study.",
+      "megawatts": "A unit of power equal to one million watts."
+    },
+    "vi": {
+      "phản ứng tổng hợp hạt nhân": "Quá trình kết hợp các hạt nhân nguyên tử để giải phóng năng lượng lớn.",
+      "trung tâm plasma thụy sĩ": "Cơ quan nghiên cứu khoa học thuộc EPFL chuyên về vật lý plasma.",
+      "epfl": "Viện Công nghệ Liên bang Lausanne tại Thụy Sĩ.",
+      "plasma": "Trạng thái vật chất thứ tư gồm các hạt mang điện tự do.",
+      "giam giữ từ tính": "Phương pháp dùng từ trường mạnh để giữ plasma ở nhiệt độ cực cao.",
+      "nhiễu loạn": "Sự dao động hỗn loạn và không ổn định bên trong dòng vật chất.",
+      "công suất gia nhiệt": "Lượng năng lượng cung cấp để làm nóng vật chất lên nhiệt độ cao.",
+      "mô phỏng máy tính": "Việc sử dụng phần mềm để tái tạo và dự đoán hành vi hệ thống.",
+      "định hướng từ trường": "Góc độ và chiều của các đường sức từ trong lò phản ứng.",
+      "iter": "Dự án lò phản ứng tổng hợp hạt nhân quốc tế lớn đặt tại Pháp.",
+      "sparc": "Dự án lò phản ứng tổng hợp hạt nhân nhỏ gọn tiên tiến.",
+      "megawatt": "Đơn vị đo công suất điện tương đương một triệu watt."
+    },
+    "fr": {
+      "plasma": "État de la matière constitué de gaz ionisé et de charges libres.",
+      "fusion nucléaire": "Réaction où des noyaux atomiques légers fusionnent pour libérer de l'énergie.",
+      "confinement magnétique": "Méthode utilisant des champs magnétiques puissants pour retenir un plasma chaud.",
+      "turbulence": "Mouvement fluide irrégulier et chaotique favorisant les pertes thermiques.",
+      "iter": "Progetto international de réacteur thermonucléaire expérimental en construction en France.",
+      "sparc": "Projet de réacteur à fusion compact et à fort champ magnétique.",
+      "mégawatts": "Unité de mesure de puissance électrique équivalente à un million de watts.",
+      "champ magnétique": "Zone d'influence invisible exercée par des aimants ou des courants électriques."
+    },
+    "de": {
+      "kernfusion": "Verschmelzung von Atomkernen zur Energiegewinnung.",
+      "plasma": "Ein ionisiertes Gas aus geladenen Teilchen.",
+      "magnetischen einschluss": "Festhaltung von Plasma durch starke Magnetfelder.",
+      "turbulenz": "Unruhige Strömung von Teilchen oder Flüssigkeiten.",
+      "computersimulationen": "Rechnergestützte Nachbildungen physikalischer Prozesse.",
+      "megawatt": "Maßeinheit für elektrische Leistung.",
+      "plasmadichte": "Anzahl der Teilchen im Plasma pro Volumeneinheit.",
+      "magnetfeld": "Raum, in dem magnetische Kräfte wirken."
+    },
+    "es": {
+      "fusión nuclear": "Proceso físico que imita la energía del Sol uniendo núcleos atómicos.",
+      "plasma": "Gas ionizado con carga eléctrica que constituye el combustible principal.",
+      "contención magnética": "Método para retener plasma caliente usando campos magnéticos intensos.",
+      "turbulencia": "Movimiento caótico dentro del plasma que provoca la pérdida de calor.",
+      "campo magnético": "Fuerza invisible utilizada para confinar y controlar el plasma.",
+      "megavatios": "Unidad de medida empleada para cuantificar la potencia eléctrica.",
+      "simulaciones": "Modelos computacionales usados para estudiar fenómenos físicos complejos.",
+      "umbral": "Límite específico a partir del cual se produce un cambio físico."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-07T04:16:22.348Z"
+}
