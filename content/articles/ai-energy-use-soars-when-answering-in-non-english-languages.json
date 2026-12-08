@@ -1,0 +1,262 @@
+{
+  "slug": "ai-energy-use-soars-when-answering-in-non-english-languages",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=ai-energy-use-soars-when-answering-in-non-english-languages",
+  "category": "technology",
+  "tags": [
+    "artificial intelligence",
+    "energy consumption",
+    "languages",
+    "technology access"
+  ],
+  "title": {
+    "en": "AI energy use soars when answering in non-English languages",
+    "vi": "Năng lượng AI tăng vọt khi trả lời bằng các ngôn ngữ khác tiếng Anh",
+    "fr": "La consommation énergétique de l'IA grimpe pour les langues non anglaises",
+    "de": "Energieverbrauch von KI steigt bei Antworten in Nicht-Englisch stark an",
+    "es": "El consumo energético de la IA se dispara al responder en otros idiomas"
+  },
+  "hook": {
+    "en": "Asking an artificial intelligence tool the same question in different languages reveals a hidden cost. A recent study shows that processing prompts in less widely spoken languages demands drastically more energy while delivering lower accuracy {source}.",
+    "vi": "Việc đặt cùng một câu hỏi cho công cụ trí tuệ nhân tạo bằng các ngôn ngữ khác nhau cho thấy một chi phí ẩn. Một nghiên cứu gần đây cho thấy việc xử lý các câu lệnh bằng các ngôn ngữ ít được sử dụng rộng rãi đòi hỏi nhiều năng lượng hơn đáng kể trong khi mang lại độ chính xác thấp hơn {source}.",
+    "fr": "Poser la même question à un outil d'intelligence artificielle dans différentes langues révèle un coût caché. Une étude récente montre que le traitement des requêtes dans des langues moins parlées exige beaucoup plus d'énergie tout en offrant une précision moindre {source}.",
+    "de": "Wenn man ein Werkzeug der künstlichen intelligenzen dieselbe Frage in verschiedenen Sprachen stellt, zeigt sich ein versteckter Preis. Eine aktuelle Studie zeigt, dass die Verarbeitung von Prompts in weniger verbreiteten Sprachen drastisch mehr Energie erfordert und gleichzeitig eine geringere Genauigkeit liefert {source}.",
+    "es": "Hacer la misma pregunta a una herramienta de inteligencia artificial en diferentes idiomas revela un costo oculto. Un estudio reciente muestra que procesar instrucciones en idiomas menos hablados exige drásticamente más energía y ofrece menor precisión {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "Energy and accuracy disparities",
+      "heading_vi": "Chênh lệch năng lượng và độ chính xác",
+      "body_en": "Alibaba's Qwen3-8B model used up to 179 times as much energy to answer reading comprehension questions in Southern Pashto compared with English. In four languages requiring the highest energy consumption, the model answered fewer than half of the questions correctly. This contrasts with a success rate of nearly 95 percent in English.",
+      "body_vi": "Mô hình Qwen3-8B của Alibaba sử dụng năng lượng gấp tới 179 lần để trả lời các câu hỏi đọc hiểu bằng tiếng Pashto miền Nam so với tiếng Anh. Ở bốn ngôn ngữ tiêu thụ nhiều năng lượng nhất, mô hình trả lời đúng chưa tới một nửa số câu hỏi. Con số này trái ngược với tỷ lệ thành công gần 95 phần trăm bằng tiếng Anh.",
+      "heading_fr": "Disparités d'énergie et de précision",
+      "body_fr": "Le modèle Qwen3-8B d'Alibaba a consommé jusqu'à 179 fois plus d'énergie pour répondre à des questions de compréhension écrite en pachtou du Sud qu'en anglais. Pour les quatre langues nécessitant la plus forte consommation d'énergie, le modèle a répondu correctement à moins de la moitié des questions. Cela contraste avec un taux de réussite de près de 95 % en anglais.",
+      "heading_de": "Unterschiede bei Energie und Genauigkeit",
+      "body_de": "Das Modell Qwen3-8B von Alibaba benötigte bis zu 179-mal so viel Energie, um Fragen zum Leseverständnis auf Süd-Paschtu zu beantworten, verglichen mit Englisch. In vier Sprachen, die den höchsten Energieverbrauch erfordern, beantwortete das Modell weniger als die Hälfte der Fragen richtig. Dies steht im Gegensatz zu einer Erfolgsquote von fast 95 Prozent auf Englisch.",
+      "heading_es": "Disparidades en energía y precisión",
+      "body_es": "El modelo Qwen3-8B de Alibaba utilizó hasta 179 veces más energía para responder preguntas de comprensión lectora en pastún sureño en comparación con el inglés. En los cuatro idiomas que exigieron mayor consumo energético, el modelo respondió correctamente a menos de la mitad de las preguntas. Esto contrasta con una tasa de acierto cercana al 95 por ciento en inglés."
+    },
+    {
+      "heading_en": "Root cause in tokenization",
+      "heading_vi": "Nguyên nhân gốc rễ trong việc mã hóa từ",
+      "body_en": "Efficiency gaps stem partly from tokenization (*tokenization*), which breaks prompts into smaller pieces for the model to process. The process is optimized for English, which breaks into fewer and longer pieces. Text in unique writing systems requires significantly more pieces, driving up processing demands.",
+      "body_vi": "Khoảng cách hiệu quả xuất phát một phần từ việc phân tách văn bản thành các đơn vị nhỏ hơn (*tokenization*). Quá trình này được tối ưu hóa cho tiếng Anh, vốn được chia thành ít mảnh hơn và dài hơn. Văn bản bằng các hệ thống chữ viết độc đáo đòi hỏi nhiều đơn vị hơn đáng kể, đẩy nhu cầu xử lý lên cao.",
+      "heading_fr": "Cause profonde dans la tokenisation",
+      "body_fr": "Les écarts d'efficacité proviennent en partie de la tokenisation (*tokenization*), qui découpe les requêtes en plus petits morceaux que le modèle peut traiter. Le processus est optimisé pour l'anglais, qui se divise en morceaux plus longs et moins nombreux. Les textes dans des systèmes d'écriture uniques exigent nettement plus de morceaux, ce qui fait grimper les besoins de traitement.",
+      "heading_de": "Grundursache in der Tokenisierung",
+      "body_de": "Effizienzlücken rühren teilweise von der Tokenisierung (*tokenization*) her, die Prompts in kleinere Teile zerlegt, die das Modell verarbeiten kann. Der Prozess ist für Englisch optimiert, das in weniger und längere Teile zerfällt. Text in einzigartigen Schreibsystemen erfordert deutlich mehr Teile, was den Verarbeitungsbedarf in die Höhe treibt.",
+      "heading_es": "Causa raíz en la tokenización",
+      "body_es": "Las brechas de eficiencia surgen en parte de la tokenización (*tokenization*), que divide las instrucciones en fragmentos más pequeños para que el modelo los procese. El proceso está optimizado para el inglés, que se divide en piezas menores y más largas. Los textos en sistemas de escritura únicos requieren considerablemente más fragmentos, lo que eleva las demandas de procesamiento."
+    },
+    {
+      "heading_en": "Broader software impacts",
+      "heading_vi": "Tác động phần mềm rộng hơn",
+      "body_en": "Similar gaps appear across other systems. Google's Gemma and Meta's Llama also show high variations in energy use per token (*token*). OpenAI's ChatGPT uses up to 15 times more tokens for some supported languages than for English, pointing to widespread efficiency divides.",
+      "body_vi": "Những khoảng cách tương tự xuất hiện trên các hệ thống khác. Các mô hình Gemma của Google và Llama của Meta cũng cho thấy sự biến động lớn về mức sử dụng năng lượng cho mỗi đơn vị (*token*). Công cụ ChatGPT của OpenAI sử dụng số lượng đơn vị nhiều hơn tới 15 lần đối với một số ngôn ngữ so với tiếng Anh, cho thấy sự chia rẽ hiệu quả rộng khắp.",
+      "heading_fr": "Impacts logiciels plus larges",
+      "body_fr": "Des écarts similaires apparaissent dans d'autres systèmes. Gemma de Google et Llama de Meta affichent également de fortes variations de consommation d'énergie par jeton (*token*). ChatGPT d'OpenAI utilise jusqu'à 15 fois plus de jetons pour certaines langues prises en charge que pour l'anglais, ce qui met en évidence des divisions généralisées en matière d'efficacité.",
+      "heading_de": "Breitere Auswirkungen auf Software",
+      "body_de": "Ähnliche Lücken zeigen sich auch in anderen Systemen. Gemmas von Google und Llamas von Meta zeigen ebenfalls hohe Schwankungen beim Energieverbrauch pro Token (*token*). OpenAIs ChatGPT verwendet für einige unterstützte Sprachen bis zu 15-mal mehr Tokens als für Englisch, was auf weit verbreitete Effizienzunterschiede hindeutet.",
+      "heading_es": "Impactos más amplios en el software",
+      "body_es": "Brechas similares aparecen en otros sistemas. Gemma de Google y Llama de Meta también muestran grandes variaciones en el uso de energía por *token* (*token*). El ChatGPT de OpenAI utiliza hasta 15 veces más *tokens* para algunos idiomas compatibles que para el inglés, lo que apunta a divisiones de eficiencia generalizadas."
+    },
+    {
+      "heading_en": "Potential solutions",
+      "heading_vi": "Các giải pháp tiềm năng",
+      "body_en": "Researchers suggest companies report these gaps during evaluations and adjust pricing models for languages requiring more tokens. A short-term fix involves translating prompts into English before processing, though long-term fixes might require training new models from scratch.",
+      "body_vi": "Các nhà nghiên cứu đề nghị các công ty báo cáo những khoảng cách này trong quá trình đánh giá và điều chỉnh mô hình định giá cho các ngôn ngữ đòi hỏi nhiều đơn vị hơn. Một giải pháp ngắn hạn liên quan đến việc dịch các câu lệnh sang tiếng Anh trước khi xử lý, mặc dù các giải pháp dài hạn có thể đòi hỏi huấn luyện các mô hình mới từ đầu.",
+      "heading_fr": "Solutions potentielles",
+      "body_fr": "Les chercheurs suggèrent aux entreprises de signaler ces écarts lors des évaluations et d'ajuster les modèles de tarification pour les langues nécessitant plus de jetons. Une solution à court terme consiste à traduire les requêtes en anglais avant le traitement, bien que des solutions à long terme puissent nécessiter l'entraînement de nouveaux modèles à partir de zéro.",
+      "heading_de": "Mögliche Lösungen",
+      "body_de": "Forscher schlagen vor, dass Unternehmen diese Lücken bei Bewertungen melden und Preissmodelle für Sprachen anpassen, die mehr Tokens erfordern. Eine kurzfristige Lösung besteht darin, Prompts vor der Verarbeitung ins Englische zu übersetzen, während langfristige Korrekturen möglicherweise das Training neuer Modelle von Grund auf erfordern.",
+      "heading_es": "Posibles soluciones",
+      "body_es": "Los investigadores sugieren que las empresas informen sobre estas brechas durante las evaluaciones y ajustuen los modelos de precios para los idiomas que requieren más *tokens*. Una solución a corto plazo consiste en traducir las instrucciones al inglés antes de procesarlas, aunque las soluciones a largo plazo podrían requerir entrenar nuevos modelos desde cero."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "Science News (2026)",
+      "url": "https://www.sciencenews.org/article/ai-question-languages-energy-english"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1589651532882-0f22df0fffa2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1589651532882-0f22df0fffa2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Dorrell Tibbs",
+    "authorUrl": "https://unsplash.com/@whatuprell?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/GQND7M8i5dI",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/GQND7M8i5dI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796718177/pagemoor/covers/ai-energy-use-soars-when-answering-in-non-english-languages-68978.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796718178/pagemoor/covers/ai-energy-use-soars-when-answering-in-non-english-languages-68978-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-68978/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Lily Burton"
+    ],
+    "originalTitle": "Ask AI the same question in another language and its energy use can soar",
+    "originalUrl": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+    "publisher": "Science News",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Think of AI language processing as a car engine tuned for smooth highways that struggles on rough dirt roads. [p:Can developers build tools that treat every language with equal efficiency?] Try translating your prompt into English before submitting it to a multilingual model.",
+    "vi": "Hãy hình dung việc xử lý ngôn ngữ của AI giống như động cơ ô tô được tinh chỉnh cho đường cao tốc mượt mà nhưng lại chật vật trên đường đất gồ ghề. [p:Các nhà phát triển có thể xây dựng các công cụ đối xử với mọi ngôn ngữ có độ hiệu quả ngang nhau không?] Hãy thử dịch câu lệnh của bạn sang tiếng Anh trước khi gửi cho mô hình đa ngôn ngữ.",
+    "fr": "Considérez le traitement linguistique de l'IA comme un moteur de voiture réglé pour des autoroutes lisses qui peine sur des routes de terre accidentées. [p:Les développeurs peuvent-ils créer des outils qui traitent chaque langue avec une efficacité égale ?] Essayez de traduire votre requête en anglais avant de la soumettre à un modèle multilingue.",
+    "de": "Stellen Sie sich die KI-Sprachverarbeitung wie einen für glatte Autobahnen abgestimmten Automotor vor, der sich auf holprigen Feldwegen schwerfährt. [p:Können Entwickler Werkzeuge bauen, die jede Sprache mit gleicher Effizienz behandeln?] Versuchen Sie, Ihren Prompt ins Englische zu übersetzen, bevor Sie ihn an ein mehrsprachiges Modell übermitteln.",
+    "es": "Piense en el procesamiento de lenguajes de la IA como el motor de un auto afinado para carreteras lisas que batalla en caminos de tierra rudos. [p:¿Pueden los desarrolladores crear herramientas que traten a cada idioma con la misma eficiencia?] Pruebe traduciendo su instrucción al inglés antes de enviarla a un modelo multilingüe."
+  },
+  "applySteps": {
+    "en": [
+      "Translate your complex prompt into English using a basic translation tool before sending it to an AI model.",
+      "Monitor the response quality and compare it against the output generated in your native language.",
+      "Report accuracy or token disparity issues to software providers if you experience usage limits."
+    ],
+    "vi": [
+      "Dịch câu lệnh phức tạp của bạn sang tiếng Anh bằng một công cụ dịch cơ bản trước khi gửi đến mô hình AI.",
+      "Theo dõi chất lượng phản hồi và so sánh nó với kết quả được tạo ra bằng ngôn ngữ mẹ đẻ của bạn.",
+      "Báo cáo các vấn đề về độ chính xác hoặc sự chênh lệch đơn vị cho nhà cung cấp phần mềm nếu bạn gặp giới hạn sử dụng."
+    ],
+    "fr": [
+      "Traduisez votre requête complexe en anglais à l'aide d'un outil de traduction de base avant de l'envoyer à un modèle d'IA.",
+      "Surveillez la qualité de la réponse et comparez-la au résultat généré dans votre langue maternelle.",
+      "Signalez les problèmes d'exactitude ou de disparité de jetons aux fournisseurs de logiciels si vous rencontrez des limites d'utilisation."
+    ],
+    "de": [
+      "Übersetzen Sie Ihren komplexen Prompt mit einem einfachen Übersetzungstool ins Englische, bevor Sie ihn an ein KI-Modell senden.",
+      "Überwachen Sie die Qualität der Antwort und vergleichen Sie diese mit dem in Ihrer Muttersprache generierten Ergebnis.",
+      "Melden Sie Probleme mit der Genauigkeit oder dem Token-Verbrauch an Softwareanbieter, wenn Sie Nutzungslimits erreichen."
+    ],
+    "es": [
+      "Traduzca su instrucción compleja al inglés usando una herramienta de traducción básica antes de enviarla a un modelo de IA.",
+      "Monitoree la calidad de la respuesta y compárela con el resultado generado en su idioma nativo.",
+      "Informe sobre problemas de precisión o disparidad de *tokens* a los proveedores de software si experimenta límites de uso."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1589651532882-0f22df0fffa2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1589651532882-0f22df0fffa2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Dorrell Tibbs",
+      "authorUrl": "https://unsplash.com/@whatuprell?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/GQND7M8i5dI",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/GQND7M8i5dI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1709510852963-6228ab316473?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1709510852963-6228ab316473?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Jon Tyson",
+      "authorUrl": "https://unsplash.com/@jontyson?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Y806bwgm0gc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Y806bwgm0gc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1750365920056-d4b4ca73fbaa?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1750365920056-d4b4ca73fbaa?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Omar:. Lopez-Rincon",
+      "authorUrl": "https://unsplash.com/@procopiopi?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/8i9dzwZ_O4I",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/8i9dzwZ_O4I/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8QUklMjBlbmVyZ3klMjB1c2UlMjBzb2FycyUyMHdoZW4lMjBhbnN3ZXJpbmclMjBpbiUyMG5vbiUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjcxNzk5M3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1734254807102-fbf62b0cc513?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwZW5lcmd5JTIwdXNlJTIwc29hcnMlMjB3aGVuJTIwYW5zd2VyaW5nJTIwaW4lMjBub24lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY3MTc5OTN8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1734254807102-fbf62b0cc513?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwZW5lcmd5JTIwdXNlJTIwc29hcnMlMjB3aGVuJTIwYW5zd2VyaW5nJTIwaW4lMjBub24lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY3MTc5OTN8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Tunde Buremo",
+      "authorUrl": "https://unsplash.com/@tundeburemo?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/xoevEGNeykc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/xoevEGNeykc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwZW5lcmd5JTIwdXNlJTIwc29hcnMlMjB3aGVuJTIwYW5zd2VyaW5nJTIwaW4lMjBub24lMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY3MTc5OTN8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4WAoAAAAQAAAADwAAGwAAQUxQSBIAAAABD3Dg/4iIIBBIQt9/gYj+hy5WUDggdAAAAJADAJ0BKhAAHAAutXa7XaOpqamJgLRLEATplAA1LDQmoDAAJAAA/u1E71yqiw6dwr0S9nBKoKwJLEF515lFqrZU1lhtlCCt5jaD3zM5xvwMOULnDoquFOqp0XrklbdlS0IfdM1d9X6UR8uLYruZ08klGKgA",
+  "dominant": "#5f6666",
+  "glossary": {
+    "en": {
+      "southern pashto": "An Iranian language spoken in parts of Afghanistan and Pakistan.",
+      "tokenization": "The method of breaking text prompts into smaller fragments for processing.",
+      "token": "A small piece of text processed by an artificial intelligence model.",
+      "alibaba": "A major technology company that developed the Qwen3-8B model.",
+      "google": "A technology company that created the Gemma AI software.",
+      "meta": "A technology company that developed the Llama AI software.",
+      "openai": "The artificial intelligence organization behind ChatGPT.",
+      "chatgpt": "An artificial intelligence conversational assistant created by OpenAI."
+    },
+    "vi": {
+      "qwen3-8b": "Mô hình ngôn ngữ lớn do hãng Alibaba phát triển.",
+      "pashto miền nam": "Một ngôn ngữ ít được sử dụng rộng rãi, tiêu thụ nhiều năng lượng khi AI xử lý.",
+      "tokenization": "Quá trình phân tách văn bản thành các đơn vị nhỏ hơn.",
+      "gemma": "Dòng mô hình trí tuệ nhân tạo do Google phát triển.",
+      "llama": "Dòng mô hình trí tuệ nhân tạo do Meta phát triển.",
+      "token": "Đơn vị văn bản nhỏ được sử dụng trong quá trình xử lý của AI.",
+      "chatgpt": "Công cụ trò chuyện trí tuệ nhân tạo do OpenAI phát triển.",
+      "openai": "Công ty nghiên cứu và phát triển trí tuệ nhân tạo."
+    },
+    "fr": {
+      "tokenisation": "Processus qui découpe le texte en petits morceaux pour permettre à l'intelligence artificielle de le traiter.",
+      "jeton": "Unité de texte de base, telle qu'un mot ou une partie de mot, traitée par les modèles d'IA.",
+      "pachtou du sud": "Langue parlée principalement en Afghanistan et au Pakistan, caractérisée par une forte consommation énergétique dans l'IA.",
+      "qwen3-8b": "Modèle d'intelligence artificielle développé par Alibaba.",
+      "gemma": "Famille de modèles ouverts d'intelligence artificielle développée par Google.",
+      "llama": "Série de grands modèles de langage développée par Meta.",
+      "chatgpt": "Agent conversationnel basé sur l'intelligence artificielle générative développé par OpenAI.",
+      "requêtes": "Instructions ou questions textuelles soumises à un outil d'intelligence artificielle."
+    },
+    "de": {
+      "prompts": "Eingaben oder Befehle, die an ein KI-Modell gerichtet werden.",
+      "qwen3-8b": "Ein spezifisches Sprachmodell des Unternehmens Alibaba.",
+      "tokenisierung": "Zerlegung von Texten in kleinere Einheiten zur maschinellen Verarbeitung.",
+      "tokenization": "Englischer Fachbegriff für die Zerlegung von Texten in Tokens.",
+      "gemmas": "Eine Familie von KI-Modellen, die von Google entwickelt wurde.",
+      "llamas": "Eine von Meta entwickelte Familie von Sprachmodellen.",
+      "token": "Eine kleine Texteinheit, die von KI-Modellen verarbeitet wird.",
+      "chatgpt": "Ein bekannter KI-Chatbot und Sprachmodell von OpenAI."
+    },
+    "es": {
+      "tokenización": "Proceso que divide las instrucciones en fragmentos más pequeños para que el modelo los procese.",
+      "token": "Cada uno de los fragmentos de texto en los que se divide una instrucción para la IA.",
+      "pastún sureño": "Idioma que demostró un consumo energético extremadamente alto al ser procesado por el modelo.",
+      "comprensión lectora": "Prueba utilizada para medir la capacidad del modelo de entender textos escritos.",
+      "modelo multilingüe": "Sistema de inteligencia artificial capaz de procesar y responder en múltiples idiomas diferentes.",
+      "brechas de eficiencia": "Diferencias notables en el rendimiento y consumo de recursos entre distintos idiomas.",
+      "evaluaciones": "Pruebas estandarizadas para medir el rendimiento, precisión y consumo energético de los sistemas.",
+      "software": "Conjunto de programas y rutinas que permiten a la computadora realizar determinadas tareas."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-08T08:02:16.854Z"
+}
