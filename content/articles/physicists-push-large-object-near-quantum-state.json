@@ -1,0 +1,253 @@
+{
+  "slug": "physicists-push-large-object-near-quantum-state",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=physicists-push-large-object-near-quantum-state",
+  "category": "science",
+  "tags": [
+    "quantum physics",
+    "mit",
+    "mechanics",
+    "gravity"
+  ],
+  "title": {
+    "en": "Physicists Push Large Object Near Quantum State",
+    "vi": "Các nhà vật lý đẩy vật thể lớn đến sát trạng thái lượng tử",
+    "fr": "Des physiciens poussent un objet massif près de l'état quantique",
+    "de": "Physiker bringen großes Objekt nahe an Quantenzustand",
+    "es": "Físicos acercan un objeto grande al estado cuántico"
+  },
+  "hook": {
+    "en": "Where does classical physics end and quantum mechanics begin? Researchers at MIT and other institutions have brought a remarkably large mechanical beam near a pure quantum state by measuring its motion, offering a new path to study gravity at the quantum scale {source}.",
+    "vi": "Vật lý cổ điển kết thúc và cơ học lượng tử bắt đầu ở đâu? Các nhà nghiên cứu tại MIT và các viện khác đã đưa một thanh cơ học có kích thước đáng kinh ngạc đến gần trạng thái lượng tử thuần khiết bằng cách đo lường chuyển động của nó, mở ra hướng đi mới để nghiên cứu trọng lực ở quy mô lượng tử {source}.",
+    "fr": "Où s'arrête la physique classique et où commence la mécanique quantique ? Des chercheurs du MIT et d'autres institutions ont approché une poutre mécanique remarquablement grande d'un état quantique pur en mesurant son mouvement, offrant une nouvelle voie pour étudier la gravité à l'échelle quantique {source}.",
+    "de": "Wo endet die klassische Physik und wo beginnt die Quantenmechanik? Forscher am MIT und an anderen Institutionen haben einen remarkably großen mechanischen Balken durch die Messung seiner Bewegung nahe an einen reinen Quantenzustand gebracht, was einen neuen Weg zur Untersuchung der Gravitation auf der Quantenskala eröffnet {source}.",
+    "es": "¿Dónde termina la física clásica y comienza la mecánica cuántica? Investigadores del MIT y otras instituciones han acercado una viga mecánica notablemente grande a un estado cuántico puro al medir su movimiento, lo que ofrece un nuevo camino para estudiar la gravedad a escala cuántica {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "Measuring a Miniature Beam",
+      "heading_vi": "Đo lường một thanh thu nhỏ",
+      "body_en": "The team manufactured a cantilever approximately the width of a human hair and cooled it inside an optical cavity. A laser bounced off the device thousands of times, generating a continuous stream of data about its displacement.",
+      "body_vi": "Nhóm nghiên cứu chế tạo một thanh công xôn (*cantilever*) có chiều rộng xấp xỉ một sợi tóc người và làm lạnh nó bên trong một khoang quang học. Một chùm tia laser phản xạ qua lại hàng nghìn lần, tạo ra dòng dữ liệu liên tục về độ dịch chuyển của nó.",
+      "heading_fr": "Mesurer une poutre miniature",
+      "body_fr": "L'équipe a fabriqué un cantilever d'environ la largeur d'un cheveu humain et l'a refroidi à l'intérieur d'une cavité optique. Un laser a rebondi sur le dispositif des milliers de fois, générant un flux continu de données sur son déplacement.",
+      "heading_de": "Messung an einem winzigen Balken",
+      "body_de": "Das Team fertigte einen Ausleger an, der etwa so breit ist wie ein menschliches Haar, und kühlte ihn in einem optischen Resonator ab. Ein Laser traf tausendmal auf das Gerät und erzeugte einen kontinuierlichen Datenstrom über seine Verschiebung.",
+      "heading_es": "Medición de una viga en miniatura",
+      "body_es": "El equipo fabricó un voladizo de aproximadamente el ancho de un cabello humano y lo enfrió dentro de una cavidad óptica. Un láser rebotó en el dispositivo miles de veces, generando un flujo continuo de datos sobre su desplazamiento."
+    },
+    {
+      "heading_en": "Suppressing Classical Noise",
+      "heading_vi": "Loại bỏ nhiễu cổ điển",
+      "body_en": "Heat and residual energy typically obscure quantum effects. By applying a technique called conditional squeezing, the scientists reduced uncertainty in the device's position while increasing uncertainty in its momentum.",
+      "body_vi": "Nhiệt lượng và năng lượng dư thừa thường làm lu mờ các hiệu ứng lượng tử. Bằng cách áp dụng kỹ thuật nén có điều kiện (*conditional squeezing*), các nhà khoa học đã giảm độ bất định về vị trí của thiết bị đồng thời tăng độ bất định về động lượng.",
+      "heading_fr": "Supprimer le bruit classique",
+      "body_fr": "La chaleur et l'énergie résiduelle obscurcissent généralement les effets quantiques. En appliquant une technique appelée compression conditionnelle, les scientifiques ont réduit l'incertitude sur la position du dispositif tout en augmentant l'incertitude sur sa quantité de mouvement.",
+      "heading_de": "Unterdrückung klassisches Rauschen",
+      "body_de": "Wärme und Restenergie verdecken typischerweise Quanteneffekte. Durch die Anwendung einer Technik namens bedingtes Quetschen verringerten die Wissenschaftler die Unsicherheit in der Position des Geräts und erhöhten gleichzeitig die Unsicherheit in seinem Impuls.",
+      "heading_es": "Supresión del ruido clásico",
+      "body_es": "El calor y la energía residual suelen oscurecer los efectos cuánticos. Al aplicar una técnica llamada compresión condicional, los científicos redujeron la incertidumbre en la posición del dispositivo al tiempo que aumentaron la incertidumbre en su momento."
+    },
+    {
+      "heading_en": "Filtering Signals with Math",
+      "heading_vi": "Lọc tín hiệu bằng toán học",
+      "body_en": "The researchers employed a mathematical method developed by Norbert Wiener to process the measurement data. This signal processing approach successfully removed classical noise and brought the mechanical state close to its ground state.",
+      "body_vi": "Các nhà nghiên cứu sử dụng phương pháp toán học do Norbert Wiener phát triển để xử lý dữ liệu đo lường. Cách tiếp cận xử lý tín hiệu này đã loại bỏ thành công nhiễu cổ điển và đưa trạng thái cơ học đến gần mức năng lượng thấp nhất.",
+      "heading_fr": "Filtrer les signaux par les mathématiques",
+      "body_fr": "Les chercheurs ont employé une méthode mathématique développée par Norbert Wiener pour traiter les données de mesure. Cette approche de traitement du signal a éliminé avec succès le bruit classique et a rapproché l'état mécanique de son état fondamental.",
+      "heading_de": "Filterung von Signalen mit Mathematik",
+      "body_de": "Die Forscher setzten eine von Norbert Wiener entwickelte mathematische Methode ein, um die Messdaten zu verarbeiten. Dieser Signalverarbeitungsansatz entfernte erfolgreich klassisches Rauschen und brachte den mechanischen Zustand nahe an seinen Grundzustand.",
+      "heading_es": "Filtrado de señales con matemáticas",
+      "body_es": "Los investigadores emplearon un método matemático desarrollado por Norbert Wiener para procesar los datos de medición. Este enfoque de procesamiento de señales eliminó con éxito el ruido clásico y acercó el estado mecánico a su estado fundamental."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1706257085563-eae02e34f5bd?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMFB1c2glMjBMYXJnZSUyME9iamVjdCUyME5lYXIlMjBRdWFudHVtJTIwU3RhdGUlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY4MDIxNTN8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1706257085563-eae02e34f5bd?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMFB1c2glMjBMYXJnZSUyME9iamVjdCUyME5lYXIlMjBRdWFudHVtJTIwU3RhdGUlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY4MDIxNTN8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "David Clode",
+    "authorUrl": "https://unsplash.com/@davidclode?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/-g6seEumg4o",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/-g6seEumg4o/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMFB1c2glMjBMYXJnZSUyME9iamVjdCUyME5lYXIlMjBRdWFudHVtJTIwU3RhdGUlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY4MDIxNTN8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796802914/pagemoor/covers/physicists-push-large-object-near-quantum-state-65959.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796802915/pagemoor/covers/physicists-push-large-object-near-quantum-state-65959-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-65959/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Like adjusting the focus on a camera to sharpen a blurry subject, scientists filtered out thermal noise to reveal quantum behavior in a massive object. [p:Can this method help researchers finally measure the hidden influence of gravity on quantum systems?]",
+    "vi": "Giống như việc điều chỉnh lấy nét trên máy ảnh để làm rõ một chủ thể mờ, các nhà khoa học đã lọc bỏ nhiễu nhiệt để quan sát hành vi lượng tử ở vật thể lớn. [p:Liệu phương pháp này có giúp các nhà nghiên cứu cuối cùng đo lường được ảnh hưởng ẩn giấu của trọng lực đối với hệ lượng tử?]",
+    "fr": "Comme pour ajuster la mise au point d'un appareil photo pour rendre net un sujet flou, les scientifiques ont filtré le bruit thermique pour révéler un comportement quantique dans un objet massif. [p:Cette méthode peut-elle aider les chercheurs à mesurer enfin l'influence cachée de la gravité sur les systèmes quantiques ?]",
+    "de": "Wie das Einstellen des Fokus einer Kamera auf ein unscharfes Motiv filterten Wissenschaftler thermisches Rauschen heraus, um das Quantenverhalten in einem massiven Objekt zu offenbaren. [p:Can this method help researchers finally measure the hidden influence of gravity on quantum systems?]",
+    "es": "Al igual que ajustar el enfoque en una cámara para nítidar un sujeto borroso, los científicos filtraron el ruido térmico para revelar un comportamiento cuántico en un objeto masivo. [p:¿Puede este método ayudar a los investigadores a medir finalmente la influencia oculta de la gravedad en los sistemas cuánticos?]"
+  },
+  "applySteps": {
+    "en": [
+      "Identify a complex problem involving multiple overlapping sources of noise or uncertainty.",
+      "Isolate one specific variable to measure while allowing complementary variables to fluctuate.",
+      "Apply a mathematical filter to separate relevant signals from background interference."
+    ],
+    "vi": [
+      "Xác định một vấn đề phức tạp liên quan đến nhiều nguồn nhiễu hoặc sự bất định chồng chéo.",
+      "Cô lập một biến số cụ thể để đo lường trong khi cho phép các biến bổ trợ dao động.",
+      "Áp dụng bộ lọc toán học để tách các tín hiệu có liên quan khỏi sự can thiệp từ nền."
+    ],
+    "fr": [
+      "Identifier un problème complexe impliquant plusieurs sources de bruit ou d'incertitude qui se chevauchent.",
+      "Isoler une variable spécifique à mesurer tout en permettant aux variables complémentaires de fluctuer.",
+      "Appliquer un filtre mathématique pour séparer les signaux pertinents des interférences de fond."
+    ],
+    "de": [
+      "Identifiziere ein komplexes Problem mit mehreren sich überlappenden Quellen von Rauschen oder Unsicherheit.",
+      "Isolieren Sie eine spezifische Variable zur Messung, während Sie zulassen, dass komplementäre Variablen fluktuieren.",
+      "Wende einen mathematischen Filter an, um relevante Signale von Hintergrundstörungen zu trennen."
+    ],
+    "es": [
+      "Identificar un problema complejo que involucra múltiples fuentes superpuestas de ruido o incertidumbre.",
+      "Aislar una variable específica para medir mientras se permite que las variables complementarias fluctúen.",
+      "Aplicar un filtro matemático para separar las señales relevantes de la interferencia de fondo."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1706257085563-eae02e34f5bd?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMFB1c2glMjBMYXJnZSUyME9iamVjdCUyME5lYXIlMjBRdWFudHVtJTIwU3RhdGUlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY4MDIxNTN8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1706257085563-eae02e34f5bd?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMFB1c2glMjBMYXJnZSUyME9iamVjdCUyME5lYXIlMjBRdWFudHVtJTIwU3RhdGUlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY4MDIxNTN8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "David Clode",
+      "authorUrl": "https://unsplash.com/@davidclode?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/-g6seEumg4o",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/-g6seEumg4o/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMFB1c2glMjBMYXJnZSUyME9iamVjdCUyME5lYXIlMjBRdWFudHVtJTIwU3RhdGUlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY4MDIxNTN8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1689030340400-0ace728c4bf5?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fFBoeXNpY2lzdHMlMjBQdXNoJTIwTGFyZ2UlMjBPYmplY3QlMjBOZWFyJTIwUXVhbnR1bSUyMFN0YXRlJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2ODAyMTUzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1689030340400-0ace728c4bf5?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fFBoeXNpY2lzdHMlMjBQdXNoJTIwTGFyZ2UlMjBPYmplY3QlMjBOZWFyJTIwUXVhbnR1bSUyMFN0YXRlJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2ODAyMTUzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "yared lopez",
+      "authorUrl": "https://unsplash.com/@aysl?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/6rVM2x7Yyx0",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/6rVM2x7Yyx0/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fFBoeXNpY2lzdHMlMjBQdXNoJTIwTGFyZ2UlMjBPYmplY3QlMjBOZWFyJTIwUXVhbnR1bSUyMFN0YXRlJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2ODAyMTUzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1781034379784-db048bb943b4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFBoeXNpY2lzdHMlMjBQdXNoJTIwTGFyZ2UlMjBPYmplY3QlMjBOZWFyJTIwUXVhbnR1bSUyMFN0YXRlJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2ODAyMTUzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1781034379784-db048bb943b4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFBoeXNpY2lzdHMlMjBQdXNoJTIwTGFyZ2UlMjBPYmplY3QlMjBOZWFyJTIwUXVhbnR1bSUyMFN0YXRlJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2ODAyMTUzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Brecht Corbeel",
+      "authorUrl": "https://unsplash.com/@brechtcorbeel?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/AyEKQMlSFtg",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/AyEKQMlSFtg/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFBoeXNpY2lzdHMlMjBQdXNoJTIwTGFyZ2UlMjBPYmplY3QlMjBOZWFyJTIwUXVhbnR1bSUyMFN0YXRlJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk2ODAyMTUzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1780956185260-148a27b1749c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UGh5c2ljaXN0cyUyMFB1c2glMjBMYXJnZSUyME9iamVjdCUyME5lYXIlMjBRdWFudHVtJTIwU3RhdGUlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY4MDIxNTN8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1780956185260-148a27b1749c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UGh5c2ljaXN0cyUyMFB1c2glMjBMYXJnZSUyME9iamVjdCUyME5lYXIlMjBRdWFudHVtJTIwU3RhdGUlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY4MDIxNTN8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Brecht Corbeel",
+      "authorUrl": "https://unsplash.com/@brechtcorbeel?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/YdIpbdnaLOg",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/YdIpbdnaLOg/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UGh5c2ljaXN0cyUyMFB1c2glMjBMYXJnZSUyME9iamVjdCUyME5lYXIlMjBRdWFudHVtJTIwU3RhdGUlMjBzY2llbmNlfGVufDF8MXx8fDE3OTY4MDIxNTN8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACQBACdASoQABwAPu1mqk2ppaQiMAgBMB2JbAC7LwGUAAwNfWAD7N/iyozLQwAA/vQb/CO3aOWvdNxJtZeSdwb0kRZhgB/00x8Tj4lSR4TXBYD/Cj3g8n1GTiNA50nYnz/7fDKC1BaF+fWIfqUu+6/OSuGO+OMCfxgFtt0O8s9gZIbJpwvlln2lh075XAXfv/HZP8GTsXafFFizKHS5rf5N7cs6f5AAAAA=",
+  "dominant": "#312a11",
+  "glossary": {
+    "en": {
+      "quantum state": "The condition of a physical system described by the rules of quantum mechanics.",
+      "cantilever": "A rigid structural element supported at one end only.",
+      "optical cavity": "An arrangement of mirrors that forms a standing wave cavity for light waves.",
+      "displacement": "The amount by which something is moved from its position.",
+      "classical noise": "Random fluctuations governed by classical physics rather than quantum mechanics.",
+      "conditional squeezing": "A technique to reduce uncertainty in one variable while increasing it in another.",
+      "momentum": "The quantity of motion of a moving body, measured as a product of mass and velocity.",
+      "norbert wiener": "An American mathematician who developed foundational signal processing methods.",
+      "ground state": "The lowest energy state of a quantum mechanical system."
+    },
+    "vi": {
+      "cơ học lượng tử": "Ngành vật lý nghiên cứu các hiện tượng ở quy mô nguyên tử và hạ nguyên tử.",
+      "vật lý cổ điển": "Hệ thống lý thuyết vật lý dựa trên các nguyên lực trước khi có cơ học lượng tử.",
+      "thanh cơ học": "Một linh kiện vật lý bằng chất rắn chịu tác động của lực và chuyển động cơ học.",
+      "khoang quang học": "Hệ thống gương phản xạ ánh sáng qua lại để khuếch đại và kiểm soát chùm tia laser.",
+      "nhiệt lượng": "Năng lượng nhiệt truyền từ vật này sang vật khác do chênh lệch nhiệt độ.",
+      "hiệu ứng lượng tử": "Hiện tượng vật lý chỉ xuất hiện ở quy mô vô cùng nhỏ của các hạt cơ bản.",
+      "độ bất định": "Giới hạn cơ bản trong việc đo lường đồng thời các đại lượng vật lý đi kèm.",
+      "động lượng": "Đại lượng đặc trưng cho khả năng chuyển động của một vật thể có khối lượng.",
+      "trạng thái cơ học": "Tình trạng chuyển động hoặc vị trí của một hệ thống vật lý dưới tác dụng lực.",
+      "nhiễu cổ điển": "Các tín hiệu nhiễu ngẫu nhiên ngoài ý muốn phát sinh từ thế giới vĩ mô."
+    },
+    "fr": {
+      "cantilever": "Poutre encastrée d'un seul côté, utilisée ici comme résonateur mécanique miniature.",
+      "cavité optique": "Espace délimité par des miroirs où la lumière est piégée et amplifiée.",
+      "déplacement": "Action de bouger d'un endroit à un autre ou distance parcourue.",
+      "compression conditionnelle": "Technique réduisant l'incertitude sur une variable physique en augmentant celle de sa variable conjuguée.",
+      "quantité de mouvement": "Grandeur physique égale au produit de la masse d'un objet par sa vitesse.",
+      "état fondamental": "État quantique d'énergie minimale d'un système physique.",
+      "bruit thermique": "Fluctuations aléatoires dues à la température affectant la précision des mesures.",
+      "traitement du signal": "Manipulation mathématique de signaux pour en extraire des informations utiles."
+    },
+    "de": {
+      "quantenzustand": "Der Zustand eines Systems in der Quantenmechanik.",
+      "resonator": "Ein optischer Hohlraum zur Verstärkung von Lichtwellen.",
+      "ausleger": "Ein mechanischer Balken von der Breite eines Haares.",
+      "quetschen": "Eine Technik zur Reduzierung der Unsicherheit einer Variablen.",
+      "impuls": "Eine physikalische Größe, die die Bewegung beschreibt.",
+      "norbert wiener": "Der Mathematiker, der die verwendete Methode entwickelte.",
+      "grundzustand": "Der Zustand niedrigster Energie eines physikalischen Systems.",
+      "signalverarbeitung": "Die mathematische Bearbeitung von Messdaten."
+    },
+    "es": {
+      "física clásica": "Rama de la física basada en principios anteriores a la teoría cuántica y la relatividad.",
+      "mecánica cuántica": "Teoría física que estudia la naturaleza y los fenómenos a escalas espaciales atómicas y subatómicas.",
+      "estado cuántico": "Situación en la que se encuentra un sistema físico en la mecánica cuántica.",
+      "voladizo": "Elemento estructural rígido que se proyecta horizontalmente y está apoyado solo en un extremo.",
+      "cavidad óptica": "Arreglo de espejos que permite que un haz de luz rebote repetidamente entre ellos.",
+      "compresión condicional": "Técnica utilizada en física para reducir la incertidumbre en una variable medible específica.",
+      "momento": "Magnitud física que relaciona la masa de un objeto y su velocidad.",
+      "estado fundamental": "Estado estacionario de menor energía posible de un sistema cuántico."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-09T07:40:24.134Z"
+}

@@ -1,0 +1,245 @@
+{
+  "slug": "new-method-transfers-ai-architectures-for-better-efficiency",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=new-method-transfers-ai-architectures-for-better-efficiency",
+  "category": "technology",
+  "tags": [
+    "artificial intelligence",
+    "deep learning",
+    "neural networks",
+    "machine learning"
+  ],
+  "title": {
+    "en": "New Method Transfers AI Architectures for Better Efficiency",
+    "vi": "Phương thức mới chuyển giao kiến trúc trí tuệ nhân tạo để tăng hiệu quả",
+    "fr": "Une nouvelle méthode transfère les architectures d'IA pour plus d'efficacité",
+    "de": "Neue Methode überträgt KI-Architekturen für bessere Effizienz",
+    "es": "Nuevo método transfiere arquitecturas de IA para mayor eficiencia"
+  },
+  "hook": {
+    "en": "Engineers often choose artificial intelligence models based on training ease rather than deployment efficiency. A training technique developed at the Massachusetts Institute of Technology allows developers to transfer powerful network architectures to smaller devices while preserving performance and privacy.",
+    "vi": "Các kỹ sư thường chọn mô hình trí tuệ nhân tạo dựa trên độ dễ huấn luyện hơn là hiệu quả triển khai. Kỹ thuật huấn luyện do Viện Công nghệ Massachusetts phát triển cho phép nhà phát triển chuyển giao các kiến trúc mạng mạnh mẽ sang thiết bị nhỏ hơn trong khi vẫn giữ nguyên hiệu năng và bảo mật.",
+    "fr": "Les ingénieurs choisissent souvent des modèles d'intelligence artificielle en fonction de la facilité d'entraînement plutôt que de l'efficacité de déploiement. Une technique d'entraînement mise au point au Massachusetts Institute of Technology permet aux développeurs de transférer de puissantes architectures de réseau vers des appareils plus petits tout en préservant les performances et la confidentialité.",
+    "de": "Ingenieure wählen Modelle der künstlichen Intelligenz oft nach der Trainingsfreundlichkeit statt nach der Effizienz beim Einsatz aus. Eine am Massachusetts Institute of Technology entwickelte Trainingstechnik ermöglicht es Entwicklern, leistungsstarke Netzwerkarchitekturen auf kleinere Geräte zu übertragen und dabei Leistung und Datenschutz zu wahren.",
+    "es": "Los ingenieros a menudo eligen modelos de inteligencia artificial basándose en la facilidad de entrenamiento en lugar de la eficiencia de implementación. Una técnica de entrenamiento desarrollada en el Instituto de Tecnologías de Massachusetts permite a los desarrolladores transferir potentes arquitecturas de red a dispositivos más pequeños mientras preservan el rendimiento y la privacidad."
+  },
+  "sections": [
+    {
+      "heading_en": "Overcoming deployment limits",
+      "heading_vi": "Vượt qua giới hạn triển khai",
+      "body_en": "Ingestible health monitors often lack the computational power or battery capacity to run deep-learning models locally. This forces devices to transmit sensitive information to cloud servers, which raises privacy concerns and causes latency. A new training method developed by researchers at the Massachusetts Institute of Technology and other organizations changes this dynamic {source}.",
+      "body_vi": "Thiết bị theo dõi sức khỏe dạng uống thường thiếu năng lực tính toán hoặc dung lượng pin để chạy mô hình học sâu (*deep learning*) cục bộ. Điều này buộc thiết bị truyền thông tin nhạy cảm đến máy chủ đám mây, gây ra lo ngại về quyền riêng tư và độ trễ. Phương pháp huấn luyện mới do các nhà nghiên cứu tại Viện Công nghệ Massachusetts và các tổ chức khác phát triển thay đổi động lực này {source}.",
+      "heading_fr": "Surmonter les limites de déploiement",
+      "body_fr": "Les moniteurs de santé ingérables manquent souvent de puissance de calcul ou de capacité de batterie pour exécuter des modèles d'apprentissage profond en local. Cela oblige les appareils à transmettre des informations sensibles à des serveurs cloud, ce qui soulève des problèmes de confidentialité et provoque de la latence. Une nouvelle méthode d'entraînement développée par des chercheurs du Massachusetts Institute of Technology et d'autres organisations modifie cette dynamique {source}.",
+      "heading_de": "Einsatzgrenzen überwinden",
+      "body_de": "Schluckbare Gesundheitsmonitore verfügen oft nicht über die Rechenleistung oder Batteriekapazität, um Deep-Learning-Modelle lokal auszuführen. Dies zwingt Geräte dazu, sensible Informationen an Cloud-Server zu senden, was Datenschutzbedenken aufwirft und Latenz verursacht. Eine neue Ausbildungsmethode von Forschern des Massachusetts Institute of Technology und anderer Organisationen verändert diese Dynamik {source}.",
+      "heading_es": "Superando los límites de implementación",
+      "body_es": "Los monitores de salud ingeribles a menudo carecen de la potencia computacional o la capacidad de batería para ejecutar modelos de aprendizaje profundo localmente. Esto obliga a los dispositivos a transmitir información sensible a servidores en la nube, lo que plantea problemas de privacidad y causa latencia. Un nuevo método de entrenamiento desarrollado por investigadores del Instituto de Tecnologías de Massachusetts y otras organizaciones cambia esta dinámica {source}."
+    },
+    {
+      "heading_en": "The Network of Theseus technique",
+      "heading_vi": "Kỹ thuật Mạng lưới Theseus",
+      "body_en": "The technique uses an original deep-learning architecture as a guide. Engineers transfer the guide network inner workings to a target network by replacing layers one at a time. The researchers named this method Network of Theseus after the philosophical thought experiment about incrementally replacing parts of a ship.",
+      "body_vi": "Kỹ thuật này sử dụng kiến trúc học sâu ban đầu làm hướng dẫn. Các kỹ sư chuyển giao hoạt động bên trong của mạng hướng dẫn sang mạng đích bằng cách thay thế từng lớp một. Các nhà nghiên cứu đặt tên phương pháp này là Mạng lưới Theseus (*Network of Theseus*) theo thí nghiệm tư duy triết học về việc thay thế dần các bộ phận của con tàu.",
+      "heading_fr": "La technique du Réseau de Thésée",
+      "body_fr": "La technique utilise une architecture d'apprentissage profond originale comme guide. Les ingénieurs transfèrent le fonctionnement interne du réseau guide vers un réseau cible en remplaçant les couches une par une. Les chercheurs ont nommé cette méthode Réseau de Thésée d'après l'expérience de pensée philosophique sur le remplacement progressif des pièces d'un navire.",
+      "heading_de": "Die Theseus-Netzwerk-Technik",
+      "body_de": "Die Technik nutzt eine originelle Deep-Learning-Architektur als Leitfaden. Ingenieure übertragen das innere Funktionieren des Leitfaden-Netzwerks auf ein Zielnetzwerk, indem sie Schichten nacheinander austauschen. Die Forscher benannten diese Methode Network of Theseus nach dem philosophischen Gedankenexperiment über das schrittweise Ersetzen von Teilen eines Schiffes.",
+      "heading_es": "La técnica Red de Teseo",
+      "body_es": "La técnica utiliza una arquitectura de aprendizaje profundo original como guía. Los ingenieros transfieren el funcionamiento interno de la red guía a una red objetivo reemplazando las capas una a una. Los investigadores nombraron a este método Red de Teseo en honor al experimento mental filosófico sobre reemplazar incrementalmente las partes de un barco."
+    },
+    {
+      "heading_en": "Performance and future plans",
+      "heading_vi": "Hiệu năng và kế hoạch tương lai",
+      "body_en": "When tested, Network of Theseus boosted target network performance by about 22 percent compared to randomly replacing layers. The researchers plan to expand training to more architectures and run experiments on real edge devices to further validate the technique.",
+      "body_vi": "Khi thử nghiệm, Mạng lưới Theseus thúc đẩy hiệu năng mạng đích lên khoảng 22 phần trăm so với việc thay thế các lớp ngẫu nhiên. Các nhà nghiên cứu dự định mở rộng việc huấn luyện sang nhiều kiến trúc hơn và chạy thí nghiệm trên các thiết bị biên thực tế nhằm xác thực thêm kỹ thuật này.",
+      "heading_fr": "Performances et projets futurs",
+      "body_fr": "Lors des tests, le Réseau de Thésée a amélioré les performances du réseau cible d'environ 22 pour cent par rapport au remplacement aléatoire de couches. Les chercheurs prévoient d'étendre l'entraînement à un plus grand nombre d'architectures et de mener des expériences sur de réels appareils en périphérie pour valider davantage la technique.",
+      "heading_de": "Leistung und Zukunftspläne",
+      "body_de": "Beim Testen steigerte Network of Theseus die Leistung des Zielnetzwerks um etwa 22 Prozent im Vergleich zum zufälligen Ersetzen von Schichten. Die Forscher planen, das Training auf weitere Architekturen auszuweiten und Experimente auf echten Edge-Geräten durchzuführen, um die Technik weiter zu validieren.",
+      "heading_es": "Rendimiento y planes futuros",
+      "body_es": "Al ser probada, la Red de Teseo aumentó el rendimiento de la red objetivo en aproximadamente un 22 por ciento en comparación con reemplazar capas aleatoriamente. Los investigadores planean expandir el entrenamiento a más arquitecturas y realizar experimentos en dispositivos periféricos reales para validar aún más la técnica."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT News | Massachusetts Institute of Technology (2026)",
+      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1653119574903-ae9c3204bc35?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyME1ldGhvZCUyMFRyYW5zZmVycyUyMEFJJTIwQXJjaGl0ZWN0dXJlcyUyMGZvciUyMEJldHRlciUyMEVmZmljaWVuY3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY4MDI1NTd8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1653119574903-ae9c3204bc35?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyME1ldGhvZCUyMFRyYW5zZmVycyUyMEFJJTIwQXJjaGl0ZWN0dXJlcyUyMGZvciUyMEJldHRlciUyMEVmZmljaWVuY3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY4MDI1NTd8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Risto Kokkonen",
+    "authorUrl": "https://unsplash.com/@risto_kokkonen?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/FT4hPjqk24s",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/FT4hPjqk24s/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyME1ldGhvZCUyMFRyYW5zZmVycyUyMEFJJTIwQXJjaGl0ZWN0dXJlcyUyMGZvciUyMEJldHRlciUyMEVmZmljaWVuY3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY4MDI1NTd8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796802810/pagemoor/covers/new-method-transfers-ai-architectures-for-better-efficiency-329187.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796802810/pagemoor/covers/new-method-transfers-ai-architectures-for-better-efficiency-329187-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-329187/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Adam Zewe | MIT News"
+    ],
+    "originalTitle": "Designing deep-learning models that require less memory and power when deployed",
+    "originalUrl": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+    "publisher": "MIT News | Massachusetts Institute of Technology",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review current deep learning models for deployment bottlenecks.",
+      "Select a guide architecture to serve as a structural blueprint.",
+      "Replace target network layers incrementally while monitoring performance metrics."
+    ],
+    "vi": [
+      "Đánh giá các mô hình học sâu hiện tại để tìm điểm nghẽn triển khai.",
+      "Chọn một kiến trúc hướng dẫn làm bản thiết kế cấu trúc.",
+      "Thay thế các lớp mạng đích từng bước trong khi theo dõi các chỉ số hiệu năng."
+    ],
+    "fr": [
+      "Examiner les modèles d'apprentissage profond actuels pour identifier les goulets d'étranglement du déploiement.",
+      "Sélectionner une architecture guide pour servir de plan structurel.",
+      "Remplacer les couches du réseau cible de manière incrémentielle tout en surveillant les métriques de performance."
+    ],
+    "de": [
+      "Aktuelle Deep-Learning-Modelle auf Einsatzengpässe überprüfen.",
+      "Eine Leitfaden-Architektur als strukturelle Blaupause auswählen.",
+      "Zielnetzwerkschichten schrittweise ersetzen und dabei Leistungskennzahlen überwachen."
+    ],
+    "es": [
+      "Revisa los modelos actuales de aprendizaje profundo en busca de cuellos de botella de implementación.",
+      "Selecciona una arquitectura guía para que sirva como plano estructural.",
+      "Reemplaza las capas de la red objetivo incrementalmente mientras monitoreas las métricas de rendimiento."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1653119574903-ae9c3204bc35?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyME1ldGhvZCUyMFRyYW5zZmVycyUyMEFJJTIwQXJjaGl0ZWN0dXJlcyUyMGZvciUyMEJldHRlciUyMEVmZmljaWVuY3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY4MDI1NTd8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1653119574903-ae9c3204bc35?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyME1ldGhvZCUyMFRyYW5zZmVycyUyMEFJJTIwQXJjaGl0ZWN0dXJlcyUyMGZvciUyMEJldHRlciUyMEVmZmljaWVuY3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY4MDI1NTd8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Risto Kokkonen",
+      "authorUrl": "https://unsplash.com/@risto_kokkonen?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/FT4hPjqk24s",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/FT4hPjqk24s/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fE5ldyUyME1ldGhvZCUyMFRyYW5zZmVycyUyMEFJJTIwQXJjaGl0ZWN0dXJlcyUyMGZvciUyMEJldHRlciUyMEVmZmljaWVuY3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY4MDI1NTd8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1665725045018-d734fe11e46d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8TmV3JTIwTWV0aG9kJTIwVHJhbnNmZXJzJTIwQUklMjBBcmNoaXRlY3R1cmVzJTIwZm9yJTIwQmV0dGVyJTIwRWZmaWNpZW5jeSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjgwMjU1N3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1665725045018-d734fe11e46d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8TmV3JTIwTWV0aG9kJTIwVHJhbnNmZXJzJTIwQUklMjBBcmNoaXRlY3R1cmVzJTIwZm9yJTIwQmV0dGVyJTIwRWZmaWNpZW5jeSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjgwMjU1N3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Pramod Tiwari",
+      "authorUrl": "https://unsplash.com/@pramodtiwari?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/vuN2nAQCg3k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/vuN2nAQCg3k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8TmV3JTIwTWV0aG9kJTIwVHJhbnNmZXJzJTIwQUklMjBBcmNoaXRlY3R1cmVzJTIwZm9yJTIwQmV0dGVyJTIwRWZmaWNpZW5jeSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjgwMjU1N3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1649741657910-fd4e1d358768?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV3JTIwTWV0aG9kJTIwVHJhbnNmZXJzJTIwQUklMjBBcmNoaXRlY3R1cmVzJTIwZm9yJTIwQmV0dGVyJTIwRWZmaWNpZW5jeSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjgwMjU1N3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1649741657910-fd4e1d358768?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV3JTIwTWV0aG9kJTIwVHJhbnNmZXJzJTIwQUklMjBBcmNoaXRlY3R1cmVzJTIwZm9yJTIwQmV0dGVyJTIwRWZmaWNpZW5jeSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjgwMjU1N3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Laura Ockel",
+      "authorUrl": "https://unsplash.com/@viazavier?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/KjOm3k6tq1k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/KjOm3k6tq1k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV3JTIwTWV0aG9kJTIwVHJhbnNmZXJzJTIwQUklMjBBcmNoaXRlY3R1cmVzJTIwZm9yJTIwQmV0dGVyJTIwRWZmaWNpZW5jeSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjgwMjU1N3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1730578726760-bd351ae7070d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TmV3JTIwTWV0aG9kJTIwVHJhbnNmZXJzJTIwQUklMjBBcmNoaXRlY3R1cmVzJTIwZm9yJTIwQmV0dGVyJTIwRWZmaWNpZW5jeSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjgwMjU1N3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1730578726760-bd351ae7070d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TmV3JTIwTWV0aG9kJTIwVHJhbnNmZXJzJTIwQUklMjBBcmNoaXRlY3R1cmVzJTIwZm9yJTIwQmV0dGVyJTIwRWZmaWNpZW5jeSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjgwMjU1N3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Jason Leung",
+      "authorUrl": "https://unsplash.com/@ninjason?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/j8Tc1rV-gUw",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/j8Tc1rV-gUw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TmV3JTIwTWV0aG9kJTIwVHJhbnNmZXJzJTIwQUklMjBBcmNoaXRlY3R1cmVzJTIwZm9yJTIwQmV0dGVyJTIwRWZmaWNpZW5jeSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NjgwMjU1N3ww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4WAoAAAAQAAAADwAAGwAAQUxQSBIAAAABD3Dg/4iIIBBIQt9/gYj+hy5WUDgguAAAAJAEAJ0BKhAAHAA+7WiqTqmmJCIwCAEwHYlsAKwgk+ChSdGzA3dZPogNro4sAAD+/MdoQo92BxUbSCDOF+RIZGY/rqxR/CQYqyAGtYd4EkRUGSxccD86e98jCiuVf+H94C5U1d2oBCjf11R5Z/s84wSWhQowQOyuRHQCSC9hZxhaqT2/Udl43JgLJD3BalF8lCAA4uK+DaCMU5x8k2fupyUT1LG4GRbNtQLPIxMsxCF6Zg/sHDEjAAA=",
+  "dominant": "#253033",
+  "glossary": {
+    "en": {
+      "artificial intelligence": "Computer systems able to perform tasks normally requiring human intelligence.",
+      "deployment": "The process of making software available for use in real-world environments.",
+      "computational power": "The capacity of a device to process data and execute calculations.",
+      "deep-learning": "A subset of machine learning based on multi-layered artificial neural networks.",
+      "latency": "The delay before a transfer of data begins following an instruction.",
+      "network of theseus": "A training method that transfers network architectures by replacing layers one at a time.",
+      "architecture": "The structural design and organization of an artificial intelligence network.",
+      "edge devices": "Local hardware devices that process data at the source rather than on cloud servers."
+    },
+    "vi": {
+      "trí tuệ nhân tạo": "Công nghệ mô phỏng trí thông minh của con người trên máy móc.",
+      "viện công nghệ massachusetts": "Tổ chức giáo dục đại học và nghiên cứu khoa học hàng đầu tại Mỹ.",
+      "học sâu": "Nhánh của học máy sử dụng mạng nơ-ron nhân tạo với nhiều lớp.",
+      "deep learning": "Thuật ngữ tiếng Anh chỉ phương pháp học sâu trong trí tuệ nhân tạo.",
+      "máy chủ đám mây": "Hệ thống máy tính từ xa lưu trữ và xử lý dữ liệu qua internet.",
+      "mạng lưới theseus": "Tên phương pháp huấn luyện chuyển giao kiến trúc mạng nơ-ron.",
+      "network of theseus": "Tên tiếng Anh của phương pháp huấn luyện mạng lưới Theseus.",
+      "thí nghiệm tư duy": "Phương pháp giả định tình huống để suy ngẫm về một vấn đề triết học.",
+      "hiệu năng mạng": "Mức độ hoạt động và khả năng xử lý của mạng máy tính.",
+      "thiết bị biên": "Thiết bị phần cứng xử lý dữ liệu tại chỗ thay vì gửi lên đám mây."
+    },
+    "fr": {
+      "apprentissage profond": "Branche de l'intelligence artificielle utilisant des réseaux de neurones artificiels à plusieurs couches.",
+      "modèles": "Structures mathématiques entraînées à reconnaître des schémas dans les données.",
+      "latence": "Délai de transmission des données entre l'appareil et le serveur.",
+      "architecture": "Conception structurelle et organisation des composants d'un réseau de neurones.",
+      "réseau": "Ensemble interconnecté de neurones artificiels traitant l'information.",
+      "couches": "Niveaux de traitement successifs au sein d'un réseau de neurones.",
+      "métriques": "Indicateurs quantitatifs mesurant la performance ou l'efficacité du système.",
+      "périphérie": "Appareils locaux effectuant des calculs près de la source des données."
+    },
+    "de": {
+      "deep-learning-modelle": "Künstliche neuronale Netze für komplexe Lernaufgaben.",
+      "cloud-server": "Rechenzentren im Internet zur Datenverarbeitung.",
+      "latenz": "Verzögerung bei der Datenübertragung.",
+      "architektur": "Struktureller Aufbau eines Softwaresystems.",
+      "zielnetzwerk": "Das zu optimierende Netzwerk.",
+      "edge-geräten": "Dezentrale Endgeräte am Rand eines Netzwerks.",
+      "validieren": "Die Gültigkeit von Ergebnissen überprüfen.",
+      "leistungskennzahlen": "Messwerte zur Beurteilung der Systemleistung."
+    },
+    "es": {
+      "inteligencia artificial": "Disciplina científica que crea sistemas capaces de imitar funciones cognitivas humanas.",
+      "aprendizaje profundo": "Subcampo del aprendizaje automático basado en redes neuronales artificiales de múltiples capas.",
+      "servidores en la nube": "Infraestructura remota que procesa y almacena datos a través de internet.",
+      "latencia": "Retardo temporal en la transmisión de datos dentro de una red.",
+      "arquitectura de aprendizaje profundo": "Estructura interna y organización de capas en un modelo neuronal.",
+      "red objetivo": "Red neuronal que recibe la transferencia de funcionamiento para mejorar su desempeño.",
+      "dispositivos periféricos": "Equipos tecnológicos situados cerca del usuario con recursos de procesamiento limitados.",
+      "métricas de rendimiento": "Indicadores cuantitativos utilizados para medir la eficiencia de un sistema."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-09T07:28:24.134Z"
+}
