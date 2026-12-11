@@ -1,0 +1,254 @@
+{
+  "slug": "ai-reveals-hidden-patterns-in-deadly-brain-cancer",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=ai-reveals-hidden-patterns-in-deadly-brain-cancer",
+  "category": "health",
+  "tags": [
+    "glioblastoma",
+    "brain cancer",
+    "artificial intelligence",
+    "nature"
+  ],
+  "title": {
+    "en": "AI Reveals Hidden Patterns in Deadly Brain Cancer",
+    "vi": "Trí tuệ nhân tạo phát hiện quy luật ẩn trong ung thư não ác tính",
+    "fr": "L'IA révèle des motifs cachés dans un cancer cérébral mortel",
+    "de": "KI enthüllt verborgene Muster bei tödlichem Hirntumor",
+    "es": "La IA revela patrones ocultos en el cáncer cerebral letal"
+  },
+  "hook": {
+    "en": "Glioblastoma remains one of the most lethal brain tumors because its cells constantly change identities to evade medical treatments. However, new research published in Nature demonstrates that these transformations follow strict biological rules {source}, giving scientists a novel angle to fight the disease.",
+    "vi": "U nguyên bào thần kinh đệm vẫn là một trong những dạng u não gây tử vong cao nhất vì tế bào của chúng liên tục thay đổi nhận dạng để né tránh điều trị y tế. Tuy nhiên, nghiên cứu mới công bố trên tạp chí Nature cho thấy các quá trình biến đổi này tuân theo quy luật sinh học nghiêm ngặt {source}, mang lại cho các nhà khoa học một góc nhìn mới để chống lại căn bệnh này.",
+    "fr": "Le glioblastome demeure l'une des tumeurs cérébrales les plus mortelles car ses cellules changent constamment d'identité pour échapper aux traitements médicaux. Cependant, de nouvelles recherches publiées dans *Nature* démontrent que ces transformations suivent des règles biologiques strictes {source}, offrant aux scientifiques un angle inédit pour combattre la maladie.",
+    "de": "Glioblastome gehören nach wie vor zu den tödlichsten Hirntumoren, da ihre Zellen ständig ihre Identität wechseln, um medizinischen Behandlungen zu entkommen. Neue Forschungen in Nature zeigen jedoch, dass diese Transformationen strengen biologischen Regeln folgen {source}, was Wissenschaftlern einen neuartigen Ansatz im Kampf gegen die Krankheit liefert.",
+    "es": "El glioblastoma sigue siendo uno de los tumores cerebrales más letales porque sus células cambian constantemente de identidad para evadir los tratamientos médicos. Sin embargo, una nueva investigación publicada en Nature demuestra que estas transformaciones siguen estrictas reglas biológicas {source}, lo que ofrece a los científicos un ángulo novedoso para combatir la enfermedad."
+  },
+  "sections": [
+    {
+      "heading_en": "Mapping Cell Diversity",
+      "heading_vi": "Lập bản đồ đa dạng tế bào",
+      "body_en": "Researchers analyzed DNA, RNA, and epigenetic data from twelve patients {source}. They discovered that cancer cells do not shift identities at random. Instead, these cells follow consistent pathways and occupy distinct regions within every tumor.",
+      "body_vi": "Các nhà nghiên cứu đã phân tích dữ liệu DNA, RNA và biểu sinh (*epigenetic marks*) từ mười hai bệnh nhân {source}. Họ phát hiện ra rằng các tế bào ung thư không thay đổi nhận dạng một cách ngẫu nhiên. Thay vào đó, những tế bào này tuân theo các con đường nhất quán và chiếm giữ các vùng riêng biệt bên trong mọi khối u.",
+      "heading_fr": "Cartographier la diversité cellulaire",
+      "body_fr": "Des chercheurs ont analysé les données d'ADN, d'ARN et épigénétiques de douze patients {source}. Ils ont découvert que les cellules cancéreuses ne changent pas d'identité au hasard. Au lieu de cela, ces cellules suivent des voies cohérentes et occupent des régions distinctes au sein de chaque tumeur.",
+      "heading_de": "Kartierung der Zellvielfalt",
+      "body_de": "Forscher analysierten DNA-, RNA- und epigenetische Daten von zwölf Patienten {source}. Sie entdeckten, dass Krebszellen ihre Identität nicht zufällig verändern. Stattdessen folgen diese Zellen konsistenten Pfaden und nehmen in jedem Tumor klar abgegrenzte Regionen ein.",
+      "heading_es": "Mapeo de la diversidad celular",
+      "body_es": "Los investigadores analizaron datos de ADN, ARN y epigenética de doce pacientes {source}. Descubrieron que las células cancerosas no cambian de identidad al azar. En su lugar, estas células siguen vías coherentes y ocupan regiones distintas dentro de cada tumor."
+    },
+    {
+      "heading_en": "Controlling Cell Identity",
+      "heading_vi": "Kiểm soát nhận dạng tế bào",
+      "body_en": "An organized hierarchical program governs how cancer cells switch states. Scientists found specific molecular regulators acting as safeguards to restrict this cellular plasticity. Increasing the activity of a regulator named MYT1L reduced the malignant behavior of the tumor cells and extended the survival of mice.",
+      "body_vi": "Một chương trình phân cấp có tổ chức chi phối cách các tế bào ung thư chuyển đổi trạng thái. Các nhà khoa học tìm thấy các chất điều hòa phân tử cụ thể đóng vai trò như các biện pháp bảo vệ để hạn chế tính dẻo của tế bào (*cellular plasticity*). Việc tăng hoạt động của một chất điều hòa tên là MYT1L đã làm giảm hành vi ác tính của các tế bào ung thư và kéo dài thời gian sống của chuột.",
+      "heading_fr": "Contrôler l'identité cellulaire",
+      "body_fr": "Un programme hiérarchique organisé régit la façon dont les cellules cancéreuses changent d'état. Les scientifiques ont trouvé des régulateurs moléculaires spécifiques agissant comme des gardiens pour restreindre cette plasticité cellulaire. L'augmentation de l'activité d'un régulateur nommé MYT1L a réduit le comportement malin des cellules tumorales et prolongé la survie de souris.",
+      "heading_de": "Kontrolle der Zellidentität",
+      "body_de": "Ein organisiertes hierarchisches Programm steuert, wie Krebszellen ihre Zustände wechseln. Wissenschaftler fanden spezifische molekulare Regulatoren, die als Schutzmechanismen dienen, um diese zelluläre Plastizität einzuschränken. Die Erhöhung der Aktivität eines Regulators namens MYT1L verringerte das bösartige Verhalten der Tumorzellen und verlängerte das Überleben von Mäusen.",
+      "heading_es": "Control de la identidad celular",
+      "body_es": "Un programa jerárquico organizado rige cómo las células cancerosas cambian de estado. Los científicos encontraron reguladores moleculares específicos que actúan como salvaguardas para restringir esta plasticidad celular. Aumentar la actividad de un regulador llamado MYT1L redujo el comportamiento maligno de las células tumorales y prolongó la supervivencia de los ratones."
+    },
+    {
+      "heading_en": "Artificial Intelligence Tool",
+      "heading_vi": "Công cụ trí tuệ nhân tạo",
+      "body_en": "An artificial intelligence tool called scDORI helped researchers analyze data from over one million cells {source}. This deep learning system reconstructed gene regulatory networks and extracted patterns that exposed how tumor cells choose their fates.",
+      "body_vi": "Một công cụ trí tuệ nhân tạo có tên là scDORI đã giúp các nhà nghiên cứu phân tích dữ liệu từ hơn một triệu tế bào {source}. Hệ thống học sâu (*deep learning*) này đã tái tạo các mạng điều hòa gen và trích xuất các quy luật phơi bày cách tế bào khối u lựa chọn số phận của chúng.",
+      "heading_fr": "Outil d'intelligence artificielle",
+      "body_fr": "Un outil d'intelligence artificielle nommé scDORI a aidé les chercheurs à analyser des données provenant de plus d'un million de cellules {source}. Ce système d'apprentissage profond a reconstruit des réseaux de régulation génétique et extrait des motifs qui ont exposé comment les cellules tumorales choisissent leur destin.",
+      "heading_de": "Werkzeug der künstlichen Intelligenz",
+      "body_de": "Ein Werkzeug der künstlichen Intelligenz namens scDORI half Forschern dabei, Daten von über einer Million Zellen zu analysieren {source}. Dieses Deep-Learning-System rekonstruierte genregulatorische Netzwerke und extrahierte Muster, die aufdeckten, wie Tumorzellen ihr Schicksal bestimmen.",
+      "heading_es": "Herramienta de inteligencia artificial",
+      "body_es": "Una herramienta de inteligencia artificial llamada scDORI ayudó a los investigadores a analizar datos de más de un millón de células {source}. Este sistema de aprendizaje profundo reconstruyó redes reguladoras de genes y extrajo patrones que revelaron cómo las células tumorales eligen sus destinos."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1640941295021-a2f78b997312?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QUklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUGF0dGVybnMlMjBpbiUyMERlYWRseSUyMEJyYWluJTIwQ2FuY2VyJTIwaGVhbHRofGVufDF8MXx8fDE3OTY5OTA4NjV8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1640941295021-a2f78b997312?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QUklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUGF0dGVybnMlMjBpbiUyMERlYWRseSUyMEJyYWluJTIwQ2FuY2VyJTIwaGVhbHRofGVufDF8MXx8fDE3OTY5OTA4NjV8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Ferhat Deniz Fors",
+    "authorUrl": "https://unsplash.com/@ferhat?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/GzNZ1KNq6fM",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/GzNZ1KNq6fM/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QUklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUGF0dGVybnMlMjBpbiUyMERlYWRseSUyMEJyYWluJTIwQ2FuY2VyJTIwaGVhbHRofGVufDF8MXx8fDE3OTY5OTA4NjV8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796991058/pagemoor/covers/ai-reveals-hidden-patterns-in-deadly-brain-cancer-119670.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796991059/pagemoor/covers/ai-reveals-hidden-patterns-in-deadly-brain-cancer-119670-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-119670/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Think of glioblastoma as a shifting maze where cancer cells constantly disguise themselves to escape traps. Artificial intelligence now acts as a map, exposing the secret pathways these cells use. How can future therapies lock these changing cells into safer, stable states?",
+    "vi": "Hãy coi u nguyên bào thần kinh đệm giống như một mê cung biến đổi, nơi các tế bào ung thư liên tục ngụy trang để trốn thoát các cỗ bẫy. Trí tuệ nhân tạo giờ đây đóng vai trò như một bản đồ, vạch trần những con đường bí mật mà các tế bào này sử dụng. Làm thế nào các liệu pháp tương lai có thể khóa chặt các tế bào đang thay đổi này vào những trạng thái an toàn và ổn định hơn?",
+    "fr": "Considérez le glioblastome comme un labyrinthe changeant où les cellules cancéreuses se déguisent constamment pour échapper aux pièges. L'intelligence artificielle agit désormais comme une carte, exposant les voies secrètes que ces cellules empruntent. Comment les thérapies futures pourront-elles enfermer ces cellules changeantes dans des états plus sûrs et stables ?",
+    "de": "Betrachte das Glioblastom als ein sich veränderndes Labyrinth, in dem Krebszellen sich ständig tarnen, um Fallen zu entkommen. Künstliche Intelligenz fungiert nun als Karte und enthüllt die geheimen Pfade, die diese Zellen nutzen. Wie können zukünftige Therapien diese sich wandelnden Zellen in sicherere, stabile Zustände versetzen?",
+    "es": "Piense en el glioblastoma como un laberinto cambiante donde las células cancerosas se disfrazan constantemente para escapar de las trampas. La inteligencia artificial actúa ahora como un mapa, exponiendo las vías secretas que utilizan estas células. ¿Cómo pueden las futuras terapias fijar estas células cambiantes en estados más seguros y estables?"
+  },
+  "applySteps": {
+    "en": [
+      "Read the published study details in Nature",
+      "Review how single cell analysis maps tumor traits",
+      "Discuss brain cancer plasticity with a medical professional"
+    ],
+    "vi": [
+      "Đọc chi tiết nghiên cứu được công bố trên tạp chí Nature",
+      "Xem xét cách phân tích đơn bào lập bản đồ các đặc điểm khối u",
+      "Thảo luận về tính dẻo của ung thư não với chuyên gia y tế"
+    ],
+    "fr": [
+      "Lire les détails de l'étude publiée dans Nature",
+      "Examiner comment l'analyse unicellulaire cartographie les traits tumoraux",
+      "Discuter de la plasticité du cancer du cerveau avec un professionnel médical"
+    ],
+    "de": [
+      "Lies die Details der veröffentlichten Studie in Nature",
+      "Überprüfe, wie die Einzelzellanalyse Tumormerkmale kartiert",
+      "Bespreche die Plastizität von Hirntumoren mit einem Mediziner"
+    ],
+    "es": [
+      "Lea los detalles del estudio publicado en Nature",
+      "Revise cómo el análisis de célula única mapea los rasgos tumorales",
+      "Consulte sobre la plasticidad del cáncer cerebral con un profesional médico"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1640941295021-a2f78b997312?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QUklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUGF0dGVybnMlMjBpbiUyMERlYWRseSUyMEJyYWluJTIwQ2FuY2VyJTIwaGVhbHRofGVufDF8MXx8fDE3OTY5OTA4NjV8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1640941295021-a2f78b997312?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QUklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUGF0dGVybnMlMjBpbiUyMERlYWRseSUyMEJyYWluJTIwQ2FuY2VyJTIwaGVhbHRofGVufDF8MXx8fDE3OTY5OTA4NjV8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Ferhat Deniz Fors",
+      "authorUrl": "https://unsplash.com/@ferhat?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/GzNZ1KNq6fM",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/GzNZ1KNq6fM/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QUklMjBSZXZlYWxzJTIwSGlkZGVuJTIwUGF0dGVybnMlMjBpbiUyMERlYWRseSUyMEJyYWluJTIwQ2FuY2VyJTIwaGVhbHRofGVufDF8MXx8fDE3OTY5OTA4NjV8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1634059093108-91347680d1b2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTR8fEFJJTIwUmV2ZWFscyUyMEhpZGRlbiUyMFBhdHRlcm5zJTIwaW4lMjBEZWFkbHklMjBCcmFpbiUyMENhbmNlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk2OTkwODY1fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1634059093108-91347680d1b2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTR8fEFJJTIwUmV2ZWFscyUyMEhpZGRlbiUyMFBhdHRlcm5zJTIwaW4lMjBEZWFkbHklMjBCcmFpbiUyMENhbmNlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk2OTkwODY1fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Imaginary Flavour",
+      "authorUrl": "https://unsplash.com/@imaginaryflavour?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/ve2BoRkMAfo",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/ve2BoRkMAfo/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTR8fEFJJTIwUmV2ZWFscyUyMEhpZGRlbiUyMFBhdHRlcm5zJTIwaW4lMjBEZWFkbHklMjBCcmFpbiUyMENhbmNlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk2OTkwODY1fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1725399633872-32ba508b0607?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwUmV2ZWFscyUyMEhpZGRlbiUyMFBhdHRlcm5zJTIwaW4lMjBEZWFkbHklMjBCcmFpbiUyMENhbmNlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk2OTkwODY1fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1725399633872-32ba508b0607?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwUmV2ZWFscyUyMEhpZGRlbiUyMFBhdHRlcm5zJTIwaW4lMjBEZWFkbHklMjBCcmFpbiUyMENhbmNlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk2OTkwODY1fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "The New York Public Library",
+      "authorUrl": "https://unsplash.com/@nypl?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/AhpNp--I2ME",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/AhpNp--I2ME/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFJJTIwUmV2ZWFscyUyMEhpZGRlbiUyMFBhdHRlcm5zJTIwaW4lMjBEZWFkbHklMjBCcmFpbiUyMENhbmNlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk2OTkwODY1fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1743488270483-6934e7a8d6d8?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fEFJJTIwUmV2ZWFscyUyMEhpZGRlbiUyMFBhdHRlcm5zJTIwaW4lMjBEZWFkbHklMjBCcmFpbiUyMENhbmNlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk2OTkwODY1fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1743488270483-6934e7a8d6d8?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fEFJJTIwUmV2ZWFscyUyMEhpZGRlbiUyMFBhdHRlcm5zJTIwaW4lMjBEZWFkbHklMjBCcmFpbiUyMENhbmNlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk2OTkwODY1fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Eugene Golovesov",
+      "authorUrl": "https://unsplash.com/@eugene_golovesov?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/P1EQIgujg0Y",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/P1EQIgujg0Y/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fEFJJTIwUmV2ZWFscyUyMEhpZGRlbiUyMFBhdHRlcm5zJTIwaW4lMjBEZWFkbHklMjBCcmFpbiUyMENhbmNlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk2OTkwODY1fDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoQABwAPu1kqk4ppaQiMAgBMB2JZwAAW+yaKUUJAWOgAAD+8rA/qMYAF+9FELhbQnVuzGERxpfrfF5dS9IIBdLMM8kMAAAA",
+  "dominant": "#090806",
+  "glossary": {
+    "en": {
+      "glioblastoma": "One of the most lethal brain tumors.",
+      "dna": "Molecule containing genetic instructions for living organisms.",
+      "rna": "Nucleic acid essential for various biological roles.",
+      "epigenetic": "Changes in gene expression without altering DNA sequence.",
+      "molecular regulators": "Proteins that control specific biological functions and pathways.",
+      "cellular plasticity": "Ability of cells to change their identity or state.",
+      "myt1l": "A specific molecular regulator tested in the study.",
+      "malignant": "Very virulent or infectious tumor behavior.",
+      "scdori": "An artificial intelligence tool used for data analysis.",
+      "deep learning": "Advanced type of machine learning using artificial neural networks.",
+      "gene regulatory networks": "Complex systems of molecular interactions governing gene expression."
+    },
+    "vi": {
+      "u nguyên bào thần kinh đệm": "Một dạng u não ác tính và gây tử vong cao.",
+      "nature": "Tạp chí khoa học uy tín nơi nghiên cứu mới được công bố.",
+      "dna": "Vật liệu di truyền mang thông tin sinh học của tế bào.",
+      "rna": "Phân tử đóng vai trò truyền đạt thông tin từ DNA để tổng hợp protein.",
+      "epigenetic marks": "Các dấu hiệu biểu sinh kiểm soát sự bật tắt hoạt động của gen.",
+      "cellular plasticity": "Khả năng thay đổi trạng thái và nhận dạng của tế bào.",
+      "myt1l": "Một chất điều hòa phân tử hạn chế tính dẻo của tế bào.",
+      "scdori": "Công cụ trí tuệ nhân tạo dùng để phân tích dữ liệu tế bào.",
+      "deep learning": "Hệ thống học sâu mô phỏng mạng lưới thần kinh nhân tạo."
+    },
+    "fr": {
+      "glioblastome": "Tumeur cérébrale maligne et particulièrement mortelle chez l'humain.",
+      "épigénétiques": "Modifications de l'expression des gènes sans altération de l'ADN.",
+      "plasticité cellulaire": "Capacité des cellules à changer d'identité et de fonction.",
+      "myt1l": "Régulateur moléculaire agissant pour restreindre la plasticité tumorale.",
+      "scdori": "Outil d'intelligence artificielle analysant les données unicellulaires.",
+      "apprentissage profond": "Technique d'intelligence artificielle inspirée des réseaux neuronaux.",
+      "adn": "Molécule portant l'information génétique des organismes vivants.",
+      "arn": "Molécule jouant un rôle clé dans la synthèse des protéines."
+    },
+    "de": {
+      "glioblastome": "Eine besonders aggressive und tödliche Art von bösartigem Hirntumor.",
+      "epigenetische": "Die Genaktivität betreffend, ohne die zugrundeliegende DNA-Sequenz zu verändern.",
+      "plastizität": "Die Fähigkeit von Zellen, sich zu verändern und neue Identitäten anzunehmen.",
+      "regulatoren": "Moleküle, die biologische Prozesse steuern und kontrollieren.",
+      "myt1l": "Ein spezifischer molekularer Regulator, der das bösartige Verhalten einschränken kann.",
+      "scdori": "Ein auf künstlicher Intelligenz basierendes Werkzeug zur Analyse von Zelldaten.",
+      "deep-learning-system": "Ein fortschrittliches System der künstlichen Intelligenz für komplexe Datenanalysen.",
+      "genregulatorische netzwerke": "Komplexe Wechselwirkungen von Genen, die zelluläre Funktionen steuern."
+    },
+    "es": {
+      "glioblastoma": "Tumor cerebral maligno altamente agresivo y letal.",
+      "epigenética": "Estudio de los cambios en la expresión génica sin alterar la secuencia de ADN.",
+      "plasticidad": "Capacidad de las células para cambiar su estado e identidad.",
+      "myt1l": "Regulador molecular que restringe la plasticidad de las células tumorales.",
+      "scdori": "Herramienta de inteligencia artificial para analizar datos celulares.",
+      "aprendizaje profundo": "Subcampo de inteligencia artificial basado en redes neuronales complejas.",
+      "adn": "Molécula que contiene la información genética de los organismos vivos.",
+      "arn": "Ácido nucleico esencial para la síntesis de proteínas celulares."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-11T11:50:43.774Z"
+}
