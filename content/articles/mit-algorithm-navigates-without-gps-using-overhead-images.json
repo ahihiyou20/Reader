@@ -1,0 +1,237 @@
+{
+  "slug": "mit-algorithm-navigates-without-gps-using-overhead-images",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=mit-algorithm-navigates-without-gps-using-overhead-images",
+  "category": "technology",
+  "tags": [
+    "robotics",
+    "navigation",
+    "algorithm",
+    "mit"
+  ],
+  "title": {
+    "en": "MIT Algorithm Navigates Without GPS Using Overhead Images",
+    "vi": "Thuật toán của MIT giúp định vị không cần GPS bằng ảnh chụp từ trên cao",
+    "fr": "Un algorithme du MIT navigue sans GPS grâce à des images aériennes",
+    "de": "MIT-Algorithmus navigiert ohne GPS anhand von Luftbildern",
+    "es": "Algoritmo del MIT navega sin GPS usando imágenes aéreas"
+  },
+  "hook": {
+    "en": "Engineers at the Massachusetts Institute of Technology built a new navigation system that allows robots to find their exact position using only ground-level camera feeds and aerial photographs, eliminating the need for satellite tracking signals {source}.",
+    "vi": "Các kỹ sư tại Viện Công nghệ Massachusetts (*Massachusetts Institute of Technology*) đã xây dựng một hệ thống dẫn đường mới cho phép robot tìm vị trí chính xác chỉ bằng camera mặt đất và ảnh chụp từ trên cao, loại bỏ nhu cầu về tín hiệu định vị vệ tinh {source}.",
+    "fr": "Des ingénieurs du Massachusetts Institute of Technology ont conçu un nouveau système de navigation qui permet aux robots de trouver leur position exacte en utilisant uniquement des flux de caméras au sol et des photographies aériennes, éliminant ainsi le besoin de signaux de suivi par satellite {source}.",
+    "de": "Ingenieure am Massachusetts Institute of Technology haben ein neues Navigationssystem entwickelt, mit dem Roboter ihre genaue Position ausschließlich mithilfe von bodennahen Kamerabildern und Luftaufnahmen bestimmen können, wodurch Satellitensignale überflüssig werden {source}.",
+    "es": "Ingenieros del Instituto Tecnológico de Massachusetts crearon un nuevo sistema de navegación que permite a los robots encontrar su posición exacta usando únicamente transmisiones de cámaras a nivel del suelo y fotografías aéreas, eliminando la necesidad de señales de rastreo por satélite {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "Cross-View Matching",
+      "heading_vi": "Khớp nối góc nhìn",
+      "body_en": "Traditional mapping software relies on continuous satellite connectivity to triangulate device coordinates. When signals fail, robots lose their orientation. To solve this limitation, the team created **Meridian**, a geomapping algorithm that compares ground-level visuals with overhead maps.",
+      "body_vi": "Phần mềm bản đồ truyền thống dựa vào kết nối vệ tinh liên tục để định vị tọa độ thiết bị. Khi tín hiệu mất, robot sẽ mất phương hướng. Để giải quyết hạn chế này, nhóm nghiên cứu đã tạo ra **Meridian**, một thuật toán lập bản đồ địa lý so sánh hình ảnh mặt đất với bản đồ từ trên xuống.",
+      "heading_fr": "Correspondance inter-vues",
+      "body_fr": "Les logiciels de cartographie traditionnels s'appuient sur une connectivité satellite continue pour trianguler les coordonnées des appareils. Lorsque les signaux échouent, les robots perdent leur orientation. Pour résoudre cette limitation, l'équipe a créé **Meridian**, un algorithme de géolocalisation qui compare les visuels au sol avec des cartes aériennes.",
+      "heading_de": "Kartenübergreifender Abgleich",
+      "body_de": "Herkömmliche Kartierungssoftware ist auf eine kontinuierliche Satellitenverbindung angewiesen, um Gerätekoordinaten zu triangulieren. Wenn Signale ausfallen, verlieren Roboter die Orientierung. Um diese Einschränkung zu lösen, entwickelte das Team **Meridian**, einen Geokartierungsalgorithmus, der bodennahe Bilder mit Übersichtskarten vergleicht.",
+      "heading_es": "Emparejamiento entre vistas",
+      "body_es": "El software de cartografía tradicional depende de la conectividad satelital continua para triangular las coordenadas de los dispositivos. Cuando las señales fallan, los robots pierden su orientación. Para resolver esta limitación, el equipo creó **Meridian**, un algoritmo de geomapeo que compara imágenes visuales a nivel del suelo con mapas cenitales."
+    },
+    {
+      "heading_en": "How the Algorithm Works",
+      "heading_vi": "Cách hoạt động của thuật toán",
+      "body_en": "The software translates aerial photographs into geometric shapes. Continuous borders become lines, while distinct objects like trees transform into dots. As a four-wheeled rover travels across natural terrain, its onboard cameras record similar features. The program matches these records with overhead patterns to pinpoint coordinates.",
+      "body_vi": "Phần mềm dịch các bức ảnh trên không thành các hình học. Các đường ranh giới liên tục thành đường thẳng, trong khi các vật thể như cây cối biến thành điểm. Khi một chiếc xe bốn bánh di chuyển qua địa hình tự nhiên, camera ghi lại các đặc điểm tương tự. Chương trình khớp các bản ghi này với mẫu phía trên để xác định tọa độ.",
+      "heading_fr": "Fonctionnement de l'algorithme",
+      "body_fr": "Le logiciel convertit les photographies aériennes en formes géométriques. Les frontières continues deviennent des lignes, tandis que des objets distincts comme les arbres se transforment en points. Alors qu'un rover à quatre roues se déplace sur un terrain naturel, ses caméras embarquées enregistrent des caractéristiques similaires. Le programme associe ces enregistrements aux motifs aériens pour déterminer les coordonnées.",
+      "heading_de": "Wie der Algorithmus funktioniert",
+      "body_de": "Die Software übersetzt Luftaufnahmen in geometrische Formen. Durchgehende Ränder werden zu Linien, während markante Objekte wie Bäume zu Punkten werden. Wenn ein vierrädriges Roboterfahrzeug durch natürliches Gelände fährt, erfassen seine Onboard-Kameras ähnliche Merkmale. Das Programm gleicht diese Datensätze mit Mustern von oben ab, um die Koordinaten zu bestimmen.",
+      "heading_es": "Cómo funciona el algoritmo",
+      "body_es": "El programa traduce fotografías aéreas en formas geométricas. Los bordes continuos se convierten en líneas, mientras que objetos distintos como los árboles se transforman en puntos. A medida que un vehículo de cuatro ruedas recorre terreno natural, sus cámaras a bordo registran características similares. El programa compara estos registros con los patrones cenitales para determinar las coordenadas."
+    },
+    {
+      "heading_en": "Field Tests and Future Uses",
+      "heading_vi": "Thực nghiệm và ứng dụng tương lai",
+      "body_en": "During tests in parks and forested areas near Boston, the rover identified its position within roughly two meters of accuracy. The system maintained precision even when seasonal changes altered the landscape appearance. Researchers believe the technology will eventually assist planetary exploration on Mars.",
+      "body_vi": "Trong các thử nghiệm tại công viên và khu rừng gần Boston, chiếc xe đã xác định vị trí với độ chính xác khoảng hai mét. Hệ thống duy trì độ chính xác ngay cả khi thay đổi theo mùa làm thay đổi cảnh quan. Các nhà nghiên cứu tin rằng công nghệ này cuối cùng sẽ hỗ trợ khám phá hành tinh trên sao Hỏa.",
+      "heading_fr": "Tests sur le terrain et utilisations futures",
+      "body_fr": "Lors de tests dans des parcs et des zones boisées près de Boston, le rover a identifié sa position avec une précision d'environ deux mètres. Le système a maintenu cette précision même lorsque les changements saisonniers ont altéré l'apparence du paysage. Les chercheurs pensent qu'à terme, cette technologie facilitera l'exploration planétaire sur Mars.",
+      "heading_de": "Praxistests und zukünftige Anwendungen",
+      "body_de": "Bei Tests in Parks und bewaldeten Gebieten nahe Boston ermittelte der Rover seine Position mit einer Genauigkeit von etwa zwei Metern. Das System behielt seine Präzision selbst dann bei, wenn saisonale Veränderungen das Erscheinungsbild der Landschaft veränderten. Forscher gehen davon aus, dass die Technologie künftig auch die Planetenforschung auf dem Mars unterstützen wird.",
+      "heading_es": "Pruebas de campo y usos futuros",
+      "body_es": "Durante pruebas en parques y zonas boscosas cerca de Boston, el vehículo identificó su posición con una precisión aproximada de dos metros. El sistema mantuvo su precisión incluso cuando los cambios estacionales alteraron el aspecto del paisaje. Los investigadores creen que la tecnología eventualmente ayudará en la exploración planetaria en Marte."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT News | Massachusetts Institute of Technology (2026)",
+      "url": "https://news.mit.edu/2026/no-gps-no-problem-1210"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1603638725135-928baf863eff?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1603638725135-928baf863eff?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Brecht Denil",
+    "authorUrl": "https://unsplash.com/@brechtdenil?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/H54mZnQua8k",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/H54mZnQua8k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Jennifer Chu | MIT News"
+    ],
+    "originalTitle": "No GPS? No problem.",
+    "originalUrl": "https://news.mit.edu/2026/no-gps-no-problem-1210",
+    "publisher": "MIT News | Massachusetts Institute of Technology",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Capture aerial imagery of your target navigation area",
+      "Convert continuous boundaries into simple line vectors",
+      "Compare ground camera feeds with overhead map data"
+    ],
+    "vi": [
+      "Thu thập hình ảnh trên không của khu vực định hướng mục tiêu",
+      "Chuyển đổi ranh giới liên tục thành các véc-tơ đường đơn giản",
+      "So sánh nguồn cấp dữ liệu camera mặt đất với dữ liệu bản đồ trên không"
+    ],
+    "fr": [
+      "Capturer des images aériennes de la zone de navigation cible",
+      "Convertir les frontières continues en vecteurs de lignes simples",
+      "Comparer les flux de caméras au sol avec les données de cartes aériennes"
+    ],
+    "de": [
+      "Luftbilder des Zielnavigationsgebiets aufnehmen",
+      "Durchgehende Begrenzungen in einfache Vektorlinien umwandeln",
+      "Bodenkamerabilder mit Kartendaten aus der Vogelperspektive abgleichen"
+    ],
+    "es": [
+      "Capture imágenes aéreas de su área de navegación objetivo",
+      "Convierta los límites continuos en vectores de líneas simples",
+      "Compare las transmisiones de cámaras terrestres con los datos de mapas aéreos"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1603638725135-928baf863eff?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1603638725135-928baf863eff?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Brecht Denil",
+      "authorUrl": "https://unsplash.com/@brechtdenil?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/H54mZnQua8k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/H54mZnQua8k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1615153633888-da0f14b3c2fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1615153633888-da0f14b3c2fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Karthik Sridasyam",
+      "authorUrl": "https://unsplash.com/@karthik1324?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Wpdah8LA6IU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Wpdah8LA6IU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1634743556192-d19f0c69ff3a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1634743556192-d19f0c69ff3a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Erik Mclean",
+      "authorUrl": "https://unsplash.com/@introspectivedsgn?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/HJjc4uczOJU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/HJjc4uczOJU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TUlUJTIwQWxnb3JpdGhtJTIwTmF2aWdhdGVzJTIwV2l0aG91dCUyMEdQUyUyMFVzaW5nJTIwT3ZlcmhlYWQlMjBJbWFnZXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTY5OTA3OTd8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1700934509422-075b6e2830bb?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE1JVCUyMEFsZ29yaXRobSUyME5hdmlnYXRlcyUyMFdpdGhvdXQlMjBHUFMlMjBVc2luZyUyME92ZXJoZWFkJTIwSW1hZ2VzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2OTkwNzk3fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1700934509422-075b6e2830bb?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE1JVCUyMEFsZ29yaXRobSUyME5hdmlnYXRlcyUyMFdpdGhvdXQlMjBHUFMlMjBVc2luZyUyME92ZXJoZWFkJTIwSW1hZ2VzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2OTkwNzk3fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Mark Chan",
+      "authorUrl": "https://unsplash.com/@markcjn?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/i1LSv5MGMMQ",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/i1LSv5MGMMQ/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE1JVCUyMEFsZ29yaXRobSUyME5hdmlnYXRlcyUyMFdpdGhvdXQlMjBHUFMlMjBVc2luZyUyME92ZXJoZWFkJTIwSW1hZ2VzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2OTkwNzk3fDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBQCdASoQABwAPu1iqU2ppaOiMAgBMB2JZQC7B2pcUCj+GKQMNmemSdk5m/mGevQOAP6O9y/LKMBQxsD00eGCTVZSgtJzOyoRvSQYHu7J60XxWkUgQtEzWm55DFHHn8QyY3RH+0oxqmaPZNpBndoMSV92+3Iztxkv1SMpFIst8xNxgyu5z/JRsbvYmQWFBKxAAFqiPbiuMr3sYY/mXgUlAalsjOF32eQTKrQAPad+a5pxP8LMAo2hiqSFqAAA",
+  "dominant": "#393b3a",
+  "glossary": {
+    "en": {
+      "mit": "Massachusetts Institute of Technology, a renowned research university.",
+      "gps": "Global Positioning System, a satellite-based navigation network.",
+      "meridian": "A geomapping algorithm that compares ground-level visuals with overhead maps.",
+      "geomapping": "The process of creating maps using geographical data.",
+      "triangulate": "To calculate exact locations using geometric angles and distances.",
+      "rover": "A four-wheeled vehicle designed to travel across natural terrain.",
+      "vector": "A geometric representation using lines and shapes.",
+      "planetary exploration": "Scientific missions exploring other planets like Mars."
+    },
+    "vi": {
+      "mit": "Viện Công nghệ Massachusetts, trường đại học hàng đầu về kỹ thuật tại Mỹ.",
+      "gps": "Hệ thống định vị toàn cầu dựa trên tín hiệu vệ tinh.",
+      "meridian": "Tên thuật toán lập bản đồ địa lý do nhóm nghiên cứu tạo ra.",
+      "véc-tơ": "Đại lượng có cả độ lớn và hướng, dùng trong toán học và lập trình.",
+      "boston": "Thành phố tại Mỹ nơi diễn ra các thử nghiệm thực tế.",
+      "sao hỏa": "Hành tinh đỏ trong hệ Mặt Trời, mục tiêu khám phá trong tương lai.",
+      "thuật toán": "Tập hợp các quy tắc hoặc bước giải quyết vấn đề bằng máy tính.",
+      "camera": "Thiết bị ghi hình ảnh quang học."
+    },
+    "fr": {
+      "mit": "Institut de technologie du Massachusetts, une université américaine de recherche renommée.",
+      "gps": "Système de géolocalisation et de navigation par satellite à l'échelle mondiale.",
+      "meridian": "Algorithme de géomapping qui compare des visuels terrestres et aériens.",
+      "géolocalisation": "Procédé permettant de situer un objet ou une personne sur une carte.",
+      "rover": "Véhicule automobile conçu pour se déplacer sur la surface d'un astre ou d'un terrain naturel.",
+      "vecteurs": "Objets géométriques définis par une direction, un sens et une longueur.",
+      "algorithme": "Suite finie et non ambigüe d'instructions pour résoudre un problème.",
+      "trianguler": "Déterminer la position d'un point en mesurant des angles."
+    },
+    "de": {
+      "mit": "Massachusetts Institute of Technology, eine US-amerikanische Elite-Universität.",
+      "gps": "Global Positioning System zur weltweiten Positionsbestimmung.",
+      "satellitensignale": "Funksignale von Navigationssatelliten im All.",
+      "kartierungssoftware": "Computerprogramme zur Erstellung von Landkarten.",
+      "meridian": "Ein neu entwickelter Geokartierungsalgorithmus des Forscherteams.",
+      "geokartierungsalgorithmus": "Rechenvorschrift zur geografischen Kartierung von Daten.",
+      "onboard-kameras": "Direkt am Roboterfahrzeug angebrachte digitale Kameras.",
+      "planetenforschung": "Wissenschaftliche Untersuchung von Planeten im Weltall."
+    },
+    "es": {
+      "gps": "Sistema global de navegación por satélite para determinar la posición.",
+      "meridian": "Algoritmo de geomapeo creado por el MIT.",
+      "cartografía": "Ciencia que se encarga del estudio y la elaboración de mapas.",
+      "coordenadas": "Conjunto de valores que determinan la posición exacta de un punto.",
+      "geomapeo": "Proceso de creación de mapas geográficos mediante tecnología.",
+      "cenitales": "Vistas o mapas tomados desde arriba hacia abajo verticalmente.",
+      "fotografías aéreas": "Imágenes tomadas desde aeronaves o satélites de la superficie.",
+      "vectores": "Representaciones geométricas de líneas con dirección y magnitud."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-11T11:51:43.774Z"
+}

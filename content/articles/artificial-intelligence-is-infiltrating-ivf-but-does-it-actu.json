@@ -1,0 +1,261 @@
+{
+  "slug": "artificial-intelligence-is-infiltrating-ivf-but-does-it-actu",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=artificial-intelligence-is-infiltrating-ivf-but-does-it-actu",
+  "category": "science",
+  "tags": [
+    "artificial intelligence",
+    "ivf",
+    "medicine",
+    "fertility"
+  ],
+  "title": {
+    "en": "Artificial intelligence is infiltrating IVF, but does it actually help?",
+    "vi": "Trí tuệ nhân tạo đang thâm nhập vào thụ tinh ống nghiệm nhưng liệu có thực sự hữu ích?",
+    "fr": "L'intelligence artificielle s'infiltre dans la FIV, mais aide-t-elle vraiment ?",
+    "de": "Künstliche Intelligenz erobert die IVF, aber hilft sie wirklich?",
+    "es": "La inteligencia artificial se infiltra en la FIV, pero ¿realmente ayuda?"
+  },
+  "hook": {
+    "en": "Artificial intelligence is rapidly entering medicine to transcribe notes, triage patients, and assist with fertility treatments. While doctors hope these tools will make procedures cheaper and more effective, clinical tests reveal a surprising reality about whether automated systems truly improve outcomes {source}.",
+    "vi": "Trí tuệ nhân tạo đang nhanh chóng thâm nhập vào y học để ghi chép hồ sơ, phân loại bệnh nhân và hỗ trợ điều trị sinh sản. Dù các bác sĩ hy vọng những công cụ này sẽ giúp quy trình rẻ hơn và hiệu quả hơn, các thử nghiệm lâm sàng lại hé lộ một thực tế bất ngờ về việc liệu hệ thống tự động có thực sự cải thiện kết quả hay không {source}.",
+    "fr": "L'intelligence artificielle entre rapidement en médecine pour transcrire des notes, trier des patients et assister les traitements de fertilité. Alors que les médecins espèrent que ces outils rendront les procédures moins chères et plus efficaces, des tests cliniques révèlent une réalité surprenante quant à l'amélioration réelle des résultats par les systèmes automatisés {source}.",
+    "de": "Künstliche Intelligenz hält rasant Einzug in die Medizin, um Notizen zu transkribieren, Patienten einzuteilen und bei Fruchtbarkeitsbehandlungen zu helfen. Während Ärzte hoffen, dass diese Werkzeuge Verfahren billiger und effektiver machen, offenbaren klinische Tests eine überraschende Realität darüber, ob automatisierte Systeme die Ergebnisse tatsächlich verbessern {source}.",
+    "es": "La inteligencia artificial entra rápidamente en la medicina para transcribir notas, clasificar pacientes y ayudar en tratamientos de fertilidad. Aunque los médicos esperan que estas herramientas abaraten los procedimientos y los hagan más eficaces, las pruebas clínicas revelan una realidad sorprendente sobre si los sistemas automatizados mejoran de verdad los resultados {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "Initial promise",
+      "heading_vi": "Lời hứa ban đầu",
+      "body_en": "Medical researchers explore automation to screen sperm, analyze eggs, and personalize fertility treatments. Christos Venetis, a gynecologist at Aristotle University of Thessaloniki, helped develop an embryo-assessment tool called Ivy in the 2010s. The system analyzed video footage and pregnancy data, predicting outcomes at rates surpassing human embryologists during initial testing.",
+      "body_vi": "Các nhà nghiên cứu y học khám phá công nghệ tự động hóa để sàng lọc tinh trùng, phân tích trứng và cá nhân hóa việc điều trị sinh sản. Christos Venetis, bác sĩ phụ khoa tại Đại học Aristotle ở Thessaloniki, từng tham gia phát triển một công cụ đánh giá phôi mang tên Ivy trong thập niên 2010. Hệ thống này phân tích các đoạn phim và dữ liệu mang thai, đưa ra dự đoán với tỷ lệ vượt qua các chuyên viên phôi học trong giai đoạn thử nghiệm ban đầu.",
+      "heading_fr": "Promesse initiale",
+      "body_fr": "Des chercheurs en médecine explorent l'automatisation pour sélectionner les spermatozoïdes, analyser les ovocytes et personnaliser les traitements de fertilité. Christos Venetis, gynécologue à l'Université Aristote de Thessalonique, a contribué au développement d'un outil d'évaluation embryonnaire nommé Ivy dans les années 2010. Le système a analysé des séquences vidéo et des données de grossesse, prédisant des résultats à des taux dépassant les embryologistes humains lors des tests initiaux.",
+      "heading_de": "Anfängliches Versprechen",
+      "body_de": "Medizinische Forscher erforschen Automatisierung, um Spermien zu untersuchen, Eizellen zu analysieren und Fruchtbarkeitsbehandlungen zu personalisieren. Christos Venetis, Gynäkologe an der Aristoteles-Universität Thessaloniki, half in den 2010er Jahren bei der Entwicklung eines Embryonenbewertungswerkzeugs namens Ivy. Das System analysierte Videomaterial und Schwangerschaftsdaten und sagte Ergebnisse bei Tests voraus, die menschliche Embryologen übertrafen.",
+      "heading_es": "Promesa inicial",
+      "body_es": "Los investigadores médicos exploran la automatización para examinar espermatozoides, analizar óvulos y personalizar los tratamientos de fertilidad. Christos Venetis, ginecólogo de la Universidad Aristóteles de Salónica, ayudó a desarrollar una herramienta de evaluación de embriones llamada Ivy en la década de 2010. El sistema analizó grabaciones de video y datos de embarazos, prediciendo resultados a tasas que superaron a los embriólogos humanos durante las pruebas iniciales."
+    },
+    {
+      "heading_en": "Trial results",
+      "heading_vi": "Kết quả thử nghiệm",
+      "body_en": "A randomized trial involving 1,066 people delivered a different conclusion. Patients treated with the AI tool achieved a pregnancy rate of 46.5%, while the control group reached 48.2%. The technology operated faster than human workers, yet it failed to generate superior medical results. Venetis warned that repeatedly adopting marginally inferior models triggers a gradual decline in overall efficacy known as biocreep.",
+      "body_vi": "Một thử nghiệm ngẫu nhiên với 1.066 người tham gia lại đưa ra kết luận khác. Bệnh nhân được điều trị bằng công cụ trí tuệ nhân tạo đạt tỷ lệ mang thai 46.5%, trong khi nhóm đối chứng đạt 48.2%. Công nghệ này vận hành nhanh hơn con người nhưng không tạo ra kết quả y tế vượt trội. Venetis cảnh báo rằng việc liên tục áp dụng các mô hình kém hơn một chút sẽ dẫn đến sự suy giảm dần về hiệu quả tổng thể, hiện tượng được gọi là sự trượt dốc sinh học (*biocreep*).",
+      "heading_fr": "Résultats des essais",
+      "body_fr": "Un essai randomisé portant sur 1 066 personnes a abouti à une conclusion différente. Les patients traités avec l'outil d'IA ont atteint un taux de grossesse de 46,5 %, tandis que le groupe témoin a atteint 48,2 %. La technologie a fonctionné plus rapidement que les opérateurs humains, mais elle n'a pas réussi à générer de meilleurs résultats médicaux. Venetis a averti que l'adoption répétée de modèles légèrement inférieurs déclenche un déclin progressif de l'efficacité globale connu sous le nom de biocreep.",
+      "heading_de": "Studienergebnisse",
+      "body_de": "Eine randomisierte Studie mit 1.066 Personen brachte ein anderes Ergebnis. Patienten, die mit dem KI-Werkzeug behandelt wurden, erzielten eine Schwangerschaftsrate von 46,5%, während die Kontrollgruppe 48,2% erreichte. Die Technologie arbeitete schneller als menschliche Arbeitskräfte, versäumte es jedoch, überlegene medizinische Ergebnisse zu erzielen. Venetis warnte, dass die wiederholte Einführung geringfügig schlechterer Modelle einen allmählichen Rückgang der Gesamtwirksamkeit auslöst, der als Biocreep bekannt ist.",
+      "heading_es": "Resultados de los ensayos",
+      "body_es": "Un ensayo aleatorizado con 1.066 personas arrojó una conclusión diferente. Los pacientes tratados con la herramienta de IA lograron una tasa de embarazo del 46,5 %, mientras que el grupo de control alcanzó el 48,2 %. La tecnología operó más rápido que los trabajadores humanos, pero no generó resultados médicos superiores. Venetis advirtió que adoptar repetidamente modelos ligeramente inferiores desencadena un declive gradual de la eficacia general conocido como biocreep."
+    },
+    {
+      "heading_en": "Chatbot errors",
+      "heading_vi": "Lỗi của chatbot",
+      "body_en": "Chatbots also generate widespread misinformation. In an unpublished study, Venetis found that fifteen tested bots exhibited an 85% hallucination rate when answering questions about pregnancy chances based on age and frozen eggs. Helen O’Neill, a reproductive geneticist at University College London, reported that commercial systems like Anthropic's Claude and Google's Mistral invented false evidence over half the time when questioned about women's health symptoms.",
+      "body_vi": "Các hệ thống trò chuyện tự động (*chatbots*) cũng tạo ra nhiều thông tin sai lệch rộng rãi. Trong một nghiên cứu chưa được công bố, Venetis phát hiện ra rằng mười lăm bot được kiểm tra có tỷ lệ bịa đặt thông tin (*hallucination*) lên tới 85% khi trả lời các câu hỏi về cơ hội mang thai dựa trên độ tuổi và số trứng đã đông lạnh. Helen O'Neill, nhà di truyền học sinh sản tại Đại học Luân Đôn, báo cáo rằng các hệ thống thương mại như Claude của Anthropic và Mistral của Google đã bịa ra bằng chứng sai lệch hơn một nửa số lần khi được hỏi về các triệu chứng sức khỏe phụ nữ.",
+      "heading_fr": "Erreurs des agents conversationnels",
+      "body_fr": "Les agents conversationnels génèrent également une désinformation généralisée. Dans une étude non publiée, Venetis a constaté que quinze robots testés présentaient un taux d'hallucination de 85 % lorsqu'ils répondaient à des questions sur les chances de grossesse en fonction de l'âge et des ovocytes congelés. Helen O’Neill, généticienne de la reproduction à l'University College London, a indiqué que des systèmes commerciaux comme Claude d'Anthropic et Mistral de Google inventaient de fausses preuves plus de la moitié du temps lorsqu'ils étaient interrogés sur les symptômes de santé des femmes.",
+      "heading_de": "Chatbot-Fehler",
+      "body_de": "Chatbots erzeugen zudem verbreitete Falschinformationen. In einer unveröffentlichten Studie stellte Venetis fest, dass fünfzehn getestete Bots eine Halluzinationsrate von 85% aufwiesen, wenn sie Fragen zu Schwangerschaftschancen basierend auf Alter und eingefrorenen Eizellen beantworteten. Helen O’Neill, Fortpflanzungsgenetikerin am University College London, berichtete, dass kommerzielle Systeme wie Anthropic Claude und Google Mistral in über der Hälfte der Fälle falsche Beweise erfanden, wenn sie zu Gesundheitssymptomen von Frauen befragt wurden.",
+      "heading_es": "Errores de los chatbots",
+      "body_es": "Los chatbots también generan desinformación generalizada. En un estudio no publicado, Venetis descubrió que quince bots probados mostraban una tasa de alucinación del 85 % al responder preguntas sobre las probabilidades de embarazo basadas en la edad y óvulos congelados. Helen O’Neill, genetista reproductiva del University College de Londres, informó que sistemas comerciales como Claude de Anthropic y Mistral de Google inventaron pruebas falsas más de la mitad de las veces al ser interrogados sobre síntomas de salud femenina."
+    },
+    {
+      "heading_en": "System limits",
+      "heading_vi": "Giới hạn hệ thống",
+      "body_en": "Jacques Cohen, chief science officer at Conceivable Life Sciences, aims to automate the entire procedure. Even so, he cautioned that these advantages remain unproven. Alex Deng from the UK National Health Service emphasized that technology functions strictly as a supporting instrument, noting that automated platforms cannot replace traditional medical treatments and surgical interventions.",
+      "body_vi": "Jacques Cohen, giám đốc khoa học tại Conceivable Life Sciences, đặt mục tiêu tự động hóa toàn bộ quy trình. Mặc dù vậy, ông cảnh báo rằng những lợi thế này vẫn chưa được chứng minh. Alex Deng từ Cơ quan Y tế Quốc gia Anh nhấn mạnh rằng công nghệ chỉ đóng vai trò là công cụ hỗ trợ, lưu ý rằng các nền tảng tự động không thể thay thế các phương pháp điều trị y tế truyền thống và phẫu thuật can thiệp.",
+      "heading_fr": "Limites du système",
+      "body_fr": "Jacques Cohen, directeur scientifique de Conceivable Life Sciences, vise à automatiser toute la procédure. Malgré tout, il a averti que ces avantages restent non prouvés. Alex Deng du NHS britannique a souligné que la technologie fonctionne strictement comme un instrument de soutien, notant que les plateformes automatisées ne peuvent pas remplacer les traitements médicaux traditionnels et les interventions chirurgicales.",
+      "heading_de": "Systemgrenzen",
+      "body_de": "Jacques Cohen, Chief Science Officer bei Conceivable Life Sciences, strebt an, den gesamten Eingriff zu automatisieren. Dennoch warnte er, dass diese Vorteile unbewiesen bleiben. Alex Deng vom britischen National Health Service betonte, dass Technologie streng als unterstützendes Instrument fungiert, und wies darauf hin, dass automatisierte Plattformen herkömmliche medizinische Behandlungen und chirurgische Eingriffe nicht ersetzen können.",
+      "heading_es": "Límites del sistema",
+      "body_es": "Jacques Cohen, director científico de Conceivable Life Sciences, pretende automatizar todo el procedimiento. Aun así, advirtió que estas ventajas siguen sin demostrarse. Alex Deng, del Servicio Nacional de Salud del Reino Unido, subrayó que la tecnología funciona estrictamente como un instrumento de apoyo y señaló que las plataformas automatizadas no pueden reemplazar los tratamientos médicos tradicionales ni las intervenciones quirúrgicas."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT Technology Review (2026)",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1601698462586-4831feb10177?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTZ8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1601698462586-4831feb10177?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTZ8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Jayson Hinrichsen",
+    "authorUrl": "https://unsplash.com/@jayson_hinrichsen?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/UBxsyJ4xq1A",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/UBxsyJ4xq1A/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTZ8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797078613/pagemoor/covers/artificial-intelligence-is-infiltrating-ivf-but-does-it-actu-25196.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797078614/pagemoor/covers/artificial-intelligence-is-infiltrating-ivf-but-does-it-actu-25196-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-25196/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Jessica Hamzelou"
+    ],
+    "originalTitle": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "originalUrl": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping",
+    "publisher": "MIT Technology Review",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Ask your clinic if they use automated embryo assessment tools during treatment.",
+      "Request peer-reviewed success rates for any software system your provider mentions.",
+      "Consult independent medical specialists to verify statistics provided by automated chatbots."
+    ],
+    "vi": [
+      "Hỏi phòng khám của bạn xem họ có sử dụng công cụ đánh giá phôi tự động trong quá trình điều trị hay không.",
+      "Yêu cầu cung cấp tỷ lệ thành công đã được đồng nghiệp phản biện cho bất kỳ phần mềm nào mà nhà cung cấp nhắc đến.",
+      "Tham khảo ý kiến các chuyên gia y tế độc lập để xác minh số liệu do các chatbot tự động cung cấp."
+    ],
+    "fr": [
+      "Demandez à votre clinique si elle utilise des outils automatisés d'évaluation des embryons pendant le traitement.",
+      "Exigez les taux de réussite évalués par des pairs pour tout logiciel mentionné par votre prestataire.",
+      "Consultez des spécialistes médicaux indépendants pour vérifier les statistiques fournies par les robots conversationnels automatisés."
+    ],
+    "de": [
+      "Frage in deiner Klinik nach, ob während der Behandlung automatisierte Werkzeuge zur Embryonenbewertung eingesetzt werden.",
+      "Fordere von deinem Anbieter begutachtete Erfolgsraten für jede erwähnte Software an.",
+      "Konsultiere unabhängige medizinische Spezialisten, um Statistiken von automatisierten Chatbots zu überprüfen."
+    ],
+    "es": [
+      "Pregunta a tu clínica si utiliza herramientas automatizadas de evaluación de embriones durante el tratamiento.",
+      "Solicita tasas de éxito revisadas por pares para cualquier sistema de software que mencione tu proveedor.",
+      "Consulta a especialistas médicos independientes para verificar las estadísticas proporcionadas por chatbots automatizados."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1601698462586-4831feb10177?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTZ8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1601698462586-4831feb10177?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTZ8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Jayson Hinrichsen",
+      "authorUrl": "https://unsplash.com/@jayson_hinrichsen?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/UBxsyJ4xq1A",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/UBxsyJ4xq1A/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTZ8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1665725045018-d734fe11e46d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTV8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1665725045018-d734fe11e46d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTV8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Pramod Tiwari",
+      "authorUrl": "https://unsplash.com/@pramodtiwari?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/vuN2nAQCg3k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/vuN2nAQCg3k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTV8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1601586051939-2c21fb9c2216?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1601586051939-2c21fb9c2216?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Jayson Hinrichsen",
+      "authorUrl": "https://unsplash.com/@jayson_hinrichsen?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/yEWFIgAal58",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/yEWFIgAal58/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1761857352384-aaae23a714a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1761857352384-aaae23a714a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Resource Database",
+      "authorUrl": "https://unsplash.com/@resourcedatabase?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/OobcCeOAH1k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/OobcCeOAH1k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBpcyUyMGluZmlsdHJhdGluZyUyMElWRiUyQyUyMGJ1dCUyMGRvZXMlMjBpdCUyMGFjdHVhbGx5JTIwaGVscCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzA3ODEzNnww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoQABwAPu1Ct1apoqakGAEwHYliAJ0AId+Dh8cEgutB7AAA/uvO4h7A0Fu4c0yNLN2wNrxL4WNquLsK/cTUyekpl9ZdE6IHgsxzZJN2b8dDqEBqH93vsthbUryQFzC9lRWCiDL2hjX9tO5Slv/WH8AA",
+  "dominant": "#3a2a2c",
+  "glossary": {
+    "en": {
+      "ivf": "In vitro fertilization, a medical procedure used to help with fertility.",
+      "embryologist": "A specialist who studies embryos and handles fertility laboratory procedures.",
+      "randomized trial": "A scientific study where participants are divided by chance into different groups.",
+      "control group": "The group in an experiment that does not receive the new treatment being tested.",
+      "biocreep": "A gradual decline in overall efficacy caused by adopting marginally inferior models.",
+      "hallucination rate": "The frequency with which an AI generates false or fabricated information.",
+      "geneticist": "A scientist who studies genes, heredity, and variation in living organisms.",
+      "anthropic's claude": "A commercial artificial intelligence chatbot system.",
+      "google's mistral": "A commercial artificial intelligence software platform."
+    },
+    "vi": {
+      "thụ tinh ống nghiệm": "Phương pháp hỗ trợ sinh sản bằng cách kết hợp trứng và tinh trùng bên ngoài cơ thể.",
+      "trí tuệ nhân tạo": "Công nghệ mô phỏng quá trình suy nghĩ và học tập của con người bằng máy tính.",
+      "thử nghiệm lâm sàng": "Nghiên cứu y học thực hiện trên người nhằm đánh giá hiệu quả của phương pháp điều trị.",
+      "chuyên viên phôi học": "Người chuyên môn xử lý và nuôi cấy phôi trong các phòng thí nghiệm y tế.",
+      "nhóm đối chứng": "Nhóm không nhận can thiệp mới để so sánh kết quả với nhóm thử nghiệm.",
+      "biocreep": "Hiện tượng suy giảm dần hiệu quả tổng thể do áp dụng các mô hình kém tối ưu.",
+      "chatbots": "Chương trình máy tính được thiết kế để trò chuyện và phản hồi tự động với người dùng.",
+      "hallucination": "Lỗi AI tự bịa đặt thông tin sai lệch nhưng trình bày như thật.",
+      "nhà di truyền học": "Chuyên gia nghiên cứu về gen, di truyền và các bệnh lý liên quan.",
+      "tự động hóa": "Việc sử dụng máy móc để thực hiện công việc thay cho con người."
+    },
+    "fr": {
+      "fiv": "Technique de procréation médicalement assistée consistant à féconder un ovocyte hors du corps.",
+      "embryologiste": "Spécialiste qui étudie et manipule les cellules reproductrices et les embryons.",
+      "essai randomisé": "Étude scientifique où les participants sont répartis au hasard entre différents groupes de traitement.",
+      "biocreep": "Déclin progressif de l'efficacité globale provoqué par l'adoption de modèles légèrement inférieurs.",
+      "hallucination": "Erreur générée par une intelligence artificielle qui invente une information fausse avec assurance.",
+      "généticienne": "Scientifique spécialiste de la génétique et de l'hérédité.",
+      "ovocyte": "Cellule reproductrice féminine avant sa fécondation.",
+      "nhs": "Service public de santé au Royaume-Uni."
+    },
+    "de": {
+      "ivf": "Künstliche Befruchtung außerhalb des Körpers",
+      "biocreep": "Allmählicher Rückgang der Gesamtwirksamkeit durch schlechtere Modelle",
+      "halluzinationsrate": "Häufigkeit von erfundenen oder falschen KI-Antworten",
+      "gynäkologe": "Facharzt für Frauenheilkunde",
+      "embryologen": "Spezialisten für die Entwicklung von Embryonen",
+      "kontrollgruppe": "Vergleichsgruppe in einer wissenschaftlichen Studie",
+      "fortpflanzungsgenetikerin": "Wissenschaftlerin für Genetik in der Reproduktionsmedizin",
+      "chief science officer": "Leiter der wissenschaftlichen Forschung eines Unternehmens"
+    },
+    "es": {
+      "fiv": "Fecundación in vitro, un tratamiento de fertilidad asistida.",
+      "inteligencia artificial": "Sistemas computacionales que imitan funciones cognitivas humanas.",
+      "embriones": "Organismos en las primeras etapas de desarrollo tras la fecundación.",
+      "embriólogos": "Especialistas científicos en el desarrollo y estudio de embriones.",
+      "ensayo aleatorizado": "Estudio científico donde los participantes se asignan al azar.",
+      "biocreep": "Declive gradual de la eficacia general al adoptar modelos inferiores.",
+      "chatbots": "Programas informáticos diseñados para simular conversaciones humanas.",
+      "alucinación": "Error en el que un modelo genera información falsa o inventada.",
+      "genetista": "Científico especializado en el estudio de la genética y la herencia.",
+      "claude de anthropic": "Sistema comercial de inteligencia artificial conversacional.",
+      "mistral": "Plataforma tecnológica y de inteligencia artificial mencionada."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-12T12:13:31.279Z"
+}

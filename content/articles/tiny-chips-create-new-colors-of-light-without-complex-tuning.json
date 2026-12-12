@@ -1,0 +1,246 @@
+{
+  "slug": "tiny-chips-create-new-colors-of-light-without-complex-tuning",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=tiny-chips-create-new-colors-of-light-without-complex-tuning",
+  "category": "technology",
+  "tags": [
+    "photonics",
+    "lasers",
+    "physics",
+    "chips"
+  ],
+  "title": {
+    "en": "Tiny Chips Create New Colors of Light Without Complex Tuning",
+    "vi": "Vi mạch siêu nhỏ tạo ra màu ánh sáng mới mà không cần tinh chỉnh phức tạp",
+    "fr": "Des puces miniatures créent de nouvelles couleurs de lumière sans réglage complexe",
+    "de": "Winzige Chips erzeugen neue Lichtfarben ohne komplexe Abstimmung",
+    "es": "Pequeños chips crean nuevos colores de luz sin ajustes complejos"
+  },
+  "hook": {
+    "en": "Researchers have designed miniature photonic chips that reliably transform a single infrared laser beam into red, green, and blue light. Published in Science, this breakthrough bypasses decades of engineering hurdles by eliminating the need for active heaters or hyper-precise manufacturing tolerances, offering a simpler path toward advanced quantum computers and ultra-precise clocks.",
+    "vi": "Các nhà nghiên cứu đã thiết kế các vi mạch quang tử thu nhỏ có khả năng biến đổi đáng tin cậy một chùm tia laser hồng ngoại duy nhất thành ánh sáng đỏ, xanh lục và xanh lam. Được công bố trên tạp chí Science, bước đột phá này vượt qua nhiều thập kỷ rào cản kỹ thuật bằng cách loại bỏ sự cần thiết của các bộ gia nhiệt hoạt động hoặc dung sai sản xuất cực kỳ chính xác.",
+    "fr": "Des chercheurs ont conçu des puces photoniques miniatures qui transforment de manière fiable un unique faisceau laser infrarouge en lumière rouge, verte et bleue. Publiée dans Science, cette percée contourne des décennies d'obstacles techniques en éliminant le besoin de chauffages actifs ou de tolérances de fabrication ultra-précises, offrant une voie plus simple vers des ordinateurs quantiques avancés et des horloges ultra-précises.",
+    "de": "Forscher haben miniaturisierte photonische Chips entwickelt, die einen einzelnen Infrarot-Laserstrahl zuverlässig in rotes, grünes und blaues Licht umwandeln. Dieser in *Science* veröffentlichte Durchbruch umgeht jahrzehntelange ingenieurtechnische Hürden, indem er aktive Heizungen oder hyperpräzise Fertigungstoleranzen überflüssig macht, und bietet einen einfacheren Weg zu fortschrittlichen Quantencomputern und ultrapräzisen Uhren.",
+    "es": "Investigadores han diseñado chips fotónicos en miniatura que transforman de manera confiable un solo rayo láser infrarrojo en luz roja, verde y azul. Publicado en Science, este avance supera décadas de obstáculos de ingeniería al eliminar la necesidad de calentadores activos o tolerancias de fabricación hiperprecisas, ofreciendo un camino más simple hacia computadoras cuánticas avanzadas y relojes ultraprecisos."
+  },
+  "sections": [
+    {
+      "heading_en": "Manipulating Light on a Chip",
+      "heading_vi": "Thao tác ánh sáng trên vi mạch",
+      "body_en": "Scientists at the Joint Quantum Institute developed photonic devices that direct and combine streams of light much like electronic components handle electrons. Transforming laser light into multiple new frequencies requires nonlinear optical interactions. These effects change the optical behavior of the device itself when light becomes sufficiently concentrated, producing frequencies absent from the original beam . {source}",
+      "body_vi": "Các nhà khoa học tại Viện Lượng tử Liên hợp (*Joint Quantum Institute*) đã phát triển các thiết bị quang tử định hướng và kết hợp các luồng ánh sáng tương tự cách các linh kiện điện tử xử lý các electron. Việc chuyển đổi ánh sáng laser thành nhiều tần số mới đòi hỏi các tương tác quang học phi tuyến tính (*nonlinear optical interactions*). Các hiệu ứng này làm thay đổi hành vi quang học của chính thiết bị khi ánh sáng tập trung đủ mức.",
+      "heading_fr": "Manipuler la lumière sur une puce",
+      "body_fr": "Des scientifiques du Joint Quantum Institute ont développé des dispositifs photoniques qui dirigent et combinent des flux de lumière tout comme les composants électroniques gèrent les électrons. Transformer la lumière laser en plusieurs nouvelles fréquences nécessite des interactions optiques non linéaires. Ces effets modifient le comportement optique du dispositif lui-même lorsque la lumière devient suffisamment concentrée, produisant des fréquences absentes du faisceau d'origine . {source}",
+      "heading_de": "Lichtmanipulation auf einem Chip",
+      "body_de": "Wissenschaftler am Joint Quantum Institute entwickelten photonische Geräte, die Lichtströme ähnlich leiten und kombinieren wie elektronische Bauteile Elektronen. Die Umwandlung von Laserlicht in mehrere neue Frequenzen erfordert nichtlineare optische Wechselwirkungen. Diese Effekte verändern das optische Verhalten des Geräts selbst, wenn das Licht ausreichend konzentriert wird, wodurch Frequenzen erzeugt werden, die im Ursprungsstrahl fehlen . {source}",
+      "heading_es": "Manipulación de la luz en un chip",
+      "body_es": "Científicos del Instituto Cuántico Conjunto desarrollaron dispositivos fotónicos que dirigen y combinan flujos de luz de manera muy similar a como los componentes electrónicos manejan los electrones. Transformar la luz láser en múltiples frecuencias nuevas requiere interacciones ópticas no lineales. Estos efectos cambian el comportamiento óptico del dispositivo mismo cuando la luz se concentra lo suficiente, produciendo frecuencias ausentes en el haz original . {source}"
+    },
+    {
+      "heading_en": "Overcoming Rigid Alignment Rules",
+      "heading_vi": "Vượt qua các quy tắc căn chỉnh cứng nhắc",
+      "body_en": "Historically, generating multiple frequencies simultaneously demanded strict frequency-phase matching conditions. Even nanometer-scale manufacturing flaws disrupted these requirements, forcing engineers to use miniature heaters for active adjustments. Mohammad Hafezi and colleagues found that arranging hundreds of microscopic rings into an array naturally creates two distinct timescales, making the conversion process far more forgiving.",
+      "body_vi": "Trước đây, việc tạo ra nhiều tần số đồng thời đòi hỏi các điều kiện khớp pha tần số nghiêm ngặt. Ngay cả các lỗi sản xuất ở quy mô nanomet cũng làm gián đoạn các yêu cầu này, buộc các kỹ sư phải sử dụng các bộ gia nhiệt thu nhỏ để điều chỉnh chủ động. Mohammad Hafezi và các đồng nghiệp nhận thấy rằng việc sắp xếp hàng trăm vòng kính hiển vi thành một mảng tự nhiên tạo ra hai thang thời gian riêng biệt.",
+      "heading_fr": "Surmonter des règles d'alignement rigides",
+      "body_fr": "Historiquement, générer plusieurs fréquences simultanément exigeait des conditions strictes d'accord de phase et de fréquence. Même des défauts de fabrication à l'échelle nanométrique perturbaient ces exigences, forçant les ingénieurs à utiliser des chauffages miniatures pour des ajustements actifs. Mohammad Hafezi et ses collègues ont découvert que l'agencement de centaines de anneaux microscopiques en un réseau crée naturellement deux échelles de temps distinctes, rendant le processus de conversion beaucoup plus tolérant.",
+      "heading_de": "Überwindung starrer Ausrichtungsregeln",
+      "body_de": "Historisch gesehen erforderte die gleichzeitige Erzeugung mehrerer Frequenzen strenge Frequenz-Phasen-Bedingungen. Selbst Fertigungsfehler im Nanometerbereich störten diese Anforderungen, was Ingenieure zwang, Miniaturheizungen für aktive Anpassungen zu verwenden. Mohammad Hafezi und Kollegen fanden heraus, dass die Anordnung Hunderter mikroskopisch kleiner Ringe in einem Array von Natur aus zwei unterschiedliche Zeitskalen erzeugt, wodurch der Konversionsprozess deutlich toleranter wird.",
+      "heading_es": "Superando reglas de alineación rígidas",
+      "body_es": "Históricamente, generar múltiples frecuencias simultáneamente exigía estrictas condiciones de coincidencia de frecuencia y fase. Incluso los defectos de fabricación a escala nanométrica interrumpían estos requisitos, obligando a los ingenieros a usar calentadores en miniatura para ajustes activos. Mohammad Hafezi y sus colegas descubrieron que organizar cientos de anillos microscópicos en una matriz crea naturalmente dos escalas de tiempo distintas, haciendo que el proceso de conversión sea mucho más tolerante."
+    },
+    {
+      "heading_en": "Reliable Multi-Color Output",
+      "heading_vi": "Đầu ra đa màu đáng tin cậy",
+      "body_en": "Testing six identical chips fabricated on the same wafer revealed that every single device successfully produced second, third, and fourth harmonics from a 190 terahertz incoming laser. Mahmoud Jalali Mehrabad noted that the arrays work passively across a broad range of frequencies without requiring any thermal compensation, addressing a longstanding obstacle in laser physics.",
+      "body_vi": "Việc thử nghiệm sáu con chip giống hệt nhau được chế tạo trên cùng một tấm wafer cho thấy mọi thiết bị đều tạo ra thành công sóng hài bậc hai, bậc ba và bậc tư từ tia laser đầu vào 190 terahertz (*terahertz*). Mahmoud Jalali Mehrabad lưu ý rằng các mảng hoạt động thụ động trên một dải tần số rộng mà không cần bù nhiệt.",
+      "heading_fr": "Une sortie multicolore fiable",
+      "body_fr": "Le test de six puces identiques fabriquées sur la même plaque a révélé que chaque dispositif a produit avec succès des deuxième, troisième et quatrième harmoniques à partir d'un laser incident de 190 térahertz. Mahmoud Jalali Mehrabad a noté que les réseaux fonctionnent de manière passive sur une large gamme de fréquences sans nécessiter de compensation thermique, répondant à un obstacle de longue date en physique des lasers.",
+      "heading_de": "Zuverlässige mehrfarbige Ausgabe",
+      "body_de": "Tests mit sechs identischen Chips, die auf demselben Wafer gefertigt wurden, zeigten, dass jedes einzelne Gerät erfolgreich zweite, dritte und vierte Harmonische aus einem einkehrenden 190-Terahertz-Laser erzeugte. Mahmoud Jalali Mehrabad stellte fest, dass die Arrays passiv über einen breiten Frequenzbereich hinweg arbeiten, ohne thermische Kompensation zu erfordern, was ein langjähriges Hindernis in der Laserphysik beseitigt.",
+      "heading_es": "Salida multicolor confiable",
+      "body_es": "Probar seis chips idénticos fabricados en la misma oblea reveló que cada uno de los dispositivos produjo con éxito segundo, tercer y cuarto armónicos a partir de un láser entrante de 190 terahercios. Mahmoud Jalali Mehrabad señaló que las matrices funcionan de forma pasiva en un amplio rango de frecuencias sin requerir ninguna compensación térmica, abordando un obstáculo de larga data en la física de láseres."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1610279226599-1f89934c1d08?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFRpbnklMjBDaGlwcyUyMENyZWF0ZSUyME5ldyUyMENvbG9ycyUyMG9mJTIwTGlnaHQlMjBXaXRob3V0JTIwQ29tcGxleCUyMFR1bmluZyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5Njk5MDY5NHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1610279226599-1f89934c1d08?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFRpbnklMjBDaGlwcyUyMENyZWF0ZSUyME5ldyUyMENvbG9ycyUyMG9mJTIwTGlnaHQlMjBXaXRob3V0JTIwQ29tcGxleCUyMFR1bmluZyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5Njk5MDY5NHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "FlyD",
+    "authorUrl": "https://unsplash.com/@flyd2069?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/jc3vEFOwZRk",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/jc3vEFOwZRk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFRpbnklMjBDaGlwcyUyMENyZWF0ZSUyME5ldyUyMENvbG9ycyUyMG9mJTIwTGlnaHQlMjBXaXRob3V0JTIwQ29tcGxleCUyMFR1bmluZyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5Njk5MDY5NHww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796991209/pagemoor/covers/tiny-chips-create-new-colors-of-light-without-complex-tuning-5713.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1796991210/pagemoor/covers/tiny-chips-create-new-colors-of-light-without-complex-tuning-5713-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-5713/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review the 190 terahertz frequency standard used in telecommunications.",
+      "Examine how photonic crystal resonators trap light in loops.",
+      "Compare passive array designs against active thermal tuning methods."
+    ],
+    "vi": [
+      "Xem lại tiêu chuẩn tần số 190 terahertz được sử dụng trong viễn thông.",
+      "Khảo sát cách các cộng hưởng tinh thể quang tử giữ ánh sáng trong các vòng lặp.",
+      "So sánh các thiết kế mảng thụ động với các phương pháp điều chỉnh nhiệt chủ động."
+    ],
+    "fr": [
+      "Examiner la norme de fréquence de 190 térahertz utilisée dans les télécommunications.",
+      "Analyser comment les résonateurs à cristal photonique piègent la lumière en boucles.",
+      "Comparer les conceptions de réseaux passifs aux méthodes de réglage thermique actif."
+    ],
+    "de": [
+      "Überprüfe den in der Telekommunikation verwendeten 190-Terahertz-Frequenzstandard.",
+      "Untersuche, wie photonische Kristallresonatoren Licht in Schleifen einfangen.",
+      "Vergleiche passive Array-Designs mit aktiven thermischen Abstimmungsmethoden."
+    ],
+    "es": [
+      "Revisa el estándar de frecuencia de 190 terahercios utilizado en telecomunicaciones.",
+      "Examina cómo los resonadores de cristal fotónico atrapan la luz en bucles.",
+      "Compara los diseños de matrices pasivas con los métodos de sintonización térmica activa."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1610279226599-1f89934c1d08?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFRpbnklMjBDaGlwcyUyMENyZWF0ZSUyME5ldyUyMENvbG9ycyUyMG9mJTIwTGlnaHQlMjBXaXRob3V0JTIwQ29tcGxleCUyMFR1bmluZyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5Njk5MDY5NHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1610279226599-1f89934c1d08?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFRpbnklMjBDaGlwcyUyMENyZWF0ZSUyME5ldyUyMENvbG9ycyUyMG9mJTIwTGlnaHQlMjBXaXRob3V0JTIwQ29tcGxleCUyMFR1bmluZyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5Njk5MDY5NHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "FlyD",
+      "authorUrl": "https://unsplash.com/@flyd2069?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/jc3vEFOwZRk",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/jc3vEFOwZRk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFRpbnklMjBDaGlwcyUyMENyZWF0ZSUyME5ldyUyMENvbG9ycyUyMG9mJTIwTGlnaHQlMjBXaXRob3V0JTIwQ29tcGxleCUyMFR1bmluZyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5Njk5MDY5NHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1579154392013-64f6ab5c2aa3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8VGlueSUyMENoaXBzJTIwQ3JlYXRlJTIwTmV3JTIwQ29sb3JzJTIwb2YlMjBMaWdodCUyMFdpdGhvdXQlMjBDb21wbGV4JTIwVHVuaW5nJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2OTkwNjk0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1579154392013-64f6ab5c2aa3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8VGlueSUyMENoaXBzJTIwQ3JlYXRlJTIwTmV3JTIwQ29sb3JzJTIwb2YlMjBMaWdodCUyMFdpdGhvdXQlMjBDb21wbGV4JTIwVHVuaW5nJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2OTkwNjk0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "National Cancer Institute",
+      "authorUrl": "https://unsplash.com/@nci?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/JaoGCqzPgI0",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/JaoGCqzPgI0/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8VGlueSUyMENoaXBzJTIwQ3JlYXRlJTIwTmV3JTIwQ29sb3JzJTIwb2YlMjBMaWdodCUyMFdpdGhvdXQlMjBDb21wbGV4JTIwVHVuaW5nJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2OTkwNjk0fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1643642969389-6db6b7a0fa56?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFRpbnklMjBDaGlwcyUyMENyZWF0ZSUyME5ldyUyMENvbG9ycyUyMG9mJTIwTGlnaHQlMjBXaXRob3V0JTIwQ29tcGxleCUyMFR1bmluZyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5Njk5MDY5NHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1643642969389-6db6b7a0fa56?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFRpbnklMjBDaGlwcyUyMENyZWF0ZSUyME5ldyUyMENvbG9ycyUyMG9mJTIwTGlnaHQlMjBXaXRob3V0JTIwQ29tcGxleCUyMFR1bmluZyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5Njk5MDY5NHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "engin akyurt",
+      "authorUrl": "https://unsplash.com/@enginakyurt?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Q660Btkw6Vk",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Q660Btkw6Vk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFRpbnklMjBDaGlwcyUyMENyZWF0ZSUyME5ldyUyMENvbG9ycyUyMG9mJTIwTGlnaHQlMjBXaXRob3V0JTIwQ29tcGxleCUyMFR1bmluZyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5Njk5MDY5NHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1669303276986-52bb6f0eece4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8VGlueSUyMENoaXBzJTIwQ3JlYXRlJTIwTmV3JTIwQ29sb3JzJTIwb2YlMjBMaWdodCUyMFdpdGhvdXQlMjBDb21wbGV4JTIwVHVuaW5nJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2OTkwNjk0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1669303276986-52bb6f0eece4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8VGlueSUyMENoaXBzJTIwQ3JlYXRlJTIwTmV3JTIwQ29sb3JzJTIwb2YlMjBMaWdodCUyMFdpdGhvdXQlMjBDb21wbGV4JTIwVHVuaW5nJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2OTkwNjk0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Ian Talmacs",
+      "authorUrl": "https://unsplash.com/@iantalmacs?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/naDtLMKXGDs",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/naDtLMKXGDs/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8VGlueSUyMENoaXBzJTIwQ3JlYXRlJTIwTmV3JTIwQ29sb3JzJTIwb2YlMjBMaWdodCUyMFdpdGhvdXQlMjBDb21wbGV4JTIwVHVuaW5nJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk2OTkwNjk0fDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAADQBACdASoQABwAA4BaJbACdMoMYJmzsnNfgiwGMCZsMFaZkU5izstIyV9bnXk8AAD+98e6bRHagIproJumpdQS3rAKO9a/I1SZTRk+NolRa63xrIQeL7wQYEaTF1H6bX5cwWycW+MueZ8BbWk0wEZg0Hthq/9O0AZiRQKjXdFfwhbFzHJG7jOeUPzbsL+vFW/lLwAaNrfk+3+poxIAk03wy9v9i3RPfIKNMwA932ivyZ7PJxDEFAZx9nztmaR16GBcIWAJfAU6tVOkPt0g8q8yTocpEzjp1S+GsADF+2bD+J8pZTjFpNBgxkQdoeUAAAA=",
+  "dominant": "#182224",
+  "glossary": {
+    "en": {
+      "photonic chips": "Miniature devices that direct and combine streams of light much like electronic components handle electrons.",
+      "infrared laser beam": "A beam of light with a frequency of 190 terahertz used in the conversion process.",
+      "nonlinear optical interactions": "Effects that change the optical behavior of the device when light becomes sufficiently concentrated.",
+      "frequency-phase matching conditions": "Strict rules historically demanded for generating multiple frequencies simultaneously.",
+      "nanometer-scale": "Extremely microscopic measurements where manufacturing flaws previously disrupted requirements.",
+      "mohammad hafezi": "A researcher who worked with colleagues to arrange microscopic rings into an array.",
+      "second, third, and fourth harmonics": "New multi-color outputs produced from a single incoming laser beam.",
+      "mahmoud jalali mehrabad": "A scientist who noted that the arrays work passively across a broad range of frequencies.",
+      "thermal compensation": "Active adjustments using miniature heaters that are no longer required for these chips."
+    },
+    "vi": {
+      "vi mạch quang tử": "Linh kiện tích hợp xử lý tín hiệu ánh sáng thay vì dòng điện tử.",
+      "quang học phi tuyến tính": "Hiệu ứng thay đổi tần số ánh sáng khi cường độ ánh sáng rất mạnh.",
+      "khớp pha tần số": "Điều kiện kỹ thuật đồng bộ sóng ánh sáng để tạo ra tần số mới.",
+      "nanomet": "Đơn vị đo lường cực nhỏ bằng một phần nghìn micromet.",
+      "bộ gia nhiệt": "Thiết bị tạo nhiệt lượng để điều chỉnh thủ công các đặc tính vật lý.",
+      "vòng kính hiển vi": "Cấu trúc dạng vòng nhỏ được sắp xếp thành mảng trên vi mạch.",
+      "sóng hài bậc hai": "Tần số ánh sáng mới gấp đôi tần số của chùm tia laser ban đầu.",
+      "terahertz": "Đơn vị đo tần số rất cao tương đương một nghìn tỷ héc-tô.",
+      "mảng hoạt động thụ động": "Hệ thống vận hành ổn định mà không cần nguồn nhiệt bù trừ ngoài."
+    },
+    "fr": {
+      "puces photoniques": "Dispositifs miniaturisés qui manipulent la lumière au lieu de l'électricité pour traiter l'information.",
+      "faisceau laser": "Flux de lumière hautement concentré et cohérent émis par une source stimulée.",
+      "interactions optiques": "Phénomènes modifiant les propriétés de la lumière lorsqu'elle traverse un matériau particulier.",
+      "fréquences": "Nombre d'oscillations d'une onde lumineuse par unité de temps.",
+      "échelle nanométrique": "Dimension extrêmement petite de l'ordre du milliardième de mètre.",
+      "harmoniques": "Fréquences multiples de la fréquence fondamentale produites lors d'une conversion non linéaire.",
+      "térahertz": "Unité de mesure de fréquence égale à mille milliards de hertz.",
+      "compensation thermique": "Correction active de la température pour stabiliser le fonctionnement d'un système."
+    },
+    "de": {
+      "photonische chips": "Mikrochips, die Licht anstelle von Elektronen zur Datenverarbeitung und Signalübertragung nutzen.",
+      "laserstrahl": "Ein gebündelter, intensiver Lichtstrahl mit einer bestimmten Wellenlänge.",
+      "frequenzen": "Die Schwingungszahl von Licht- oder Radiowellen pro Sekunde.",
+      "mohammad hafezi": "Ein an der Forschung beteiligter Wissenschaftler.",
+      "wafer": "Eine dünne Scheibe aus Halbleitermaterial zur Herstellung von Chips.",
+      "harmonische": "Vielfache einer Grundfrequenz in der Wellenlehre.",
+      "terahertz": "Eine Maßeinheit für extrem hohe Frequenzen.",
+      "mahmoud jalali mehrabad": "Ein beteiligter Forscher des Projekts.",
+      "laserphysik": "Ein Teilgebiet der Physik, das sich mit Lasern beschäftigt."
+    },
+    "es": {
+      "fotónicos": "Relativo a la fotónica, la ciencia y tecnología que genera y controla la luz.",
+      "infrarrojo": "Radiación electromagnética con longitud de onda mayor que la luz visible.",
+      "frecuencias": "Número de oscilaciones o ciclos de una onda por unidad de tiempo.",
+      "nanométrica": "Medida a escala de la nanometría, equivalente a la milmillonésima parte de un metro.",
+      "matriz": "Arreglo ordenado de elementos geométricos interconectados.",
+      "oblea": "Fina rodaja de material semiconductor usada para fabricar microchips.",
+      "armónicos": "Frecuencias múltiplos enteros de una frecuencia fundamental.",
+      "terahercios": "Unidad de frecuencia equivalente a un billón de hercios."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-11T11:53:43.774Z"
+}
