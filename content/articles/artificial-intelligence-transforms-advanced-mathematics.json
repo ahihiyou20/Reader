@@ -1,0 +1,263 @@
+{
+  "slug": "artificial-intelligence-transforms-advanced-mathematics",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=artificial-intelligence-transforms-advanced-mathematics",
+  "category": "technology",
+  "tags": [
+    "mathematics",
+    "artificial intelligence",
+    "topology",
+    "number theory"
+  ],
+  "title": {
+    "en": "Artificial Intelligence Transforms Advanced Mathematics",
+    "vi": "Trí tuệ nhân tạo chuyển đổi toán học cấp cao",
+    "fr": "L'intelligence artificielle transforme les mathématiques avancées",
+    "de": "Künstliche Intelligenz verändert die höhere Mathematik",
+    "es": "La inteligencia artificial transforma las matemáticas avanzadas"
+  },
+  "hook": {
+    "en": "Artificial intelligence models have abruptly resolved several major open questions across topology, analysis, algebraic geometry, and number theory. This sudden wave of automated discoveries is fundamentally changing how mathematical research unfolds, leaving researchers both startled and inspired by the unprecedented speed of algorithmic proof generation.",
+    "vi": "Các mô hình trí tuệ nhân tạo đã giải quyết bất ngờ một số bài toán lớn chưa có lời giải trong các lĩnh vực tô-pô, giải tích, hình học đại số và lý thuyết số. Làn sóng khám phá tự động này đang thay đổi căn bản cách nghiên cứu toán học diễn ra.",
+    "fr": "Des modèles d'intelligence artificielle ont résolu soudainement plusieurs grandes questions ouvertes en topologie, en analyse, en géométrie algébrique et en théorie des nombres. Cette vague soudaine de découvertes automatisées boulevoie fondamentalement la recherche mathématique, laissant les chercheurs à la fois stupéfaits et inspirés par la vitesse inédite de génération de preuves algorithmiques.",
+    "de": "Künstliche Intelligenzmodelle haben überraschend mehrere große offene Fragen in der Topologie, Analysis, algebraischen Geometrie und Zahlentheorie gelöst. Diese plötzliche Welle automatisierter Entdeckungen verändert grundlegend, wie mathematische Forschung abläuft, und versetzt Forscher angesichts der beispiellosen Geschwindigkeit der algorithmischen Beweisgenerierung in Staunen und Begeisterung.",
+    "es": "Los modelos de inteligencia artificial han resuelto de forma abrupta varias grandes preguntas abiertas en topología, análisis, geometría algebraica y teoría de números. Esta repentina ola de descubrimientos automatizados está cambiando fundamentalmente cómo se desarrolla la investigación matemática, dejando a los investigadores tanto desconcertados como inspirados por la velocidad sin precedentes en la generación de demostraciones algorítmicas."
+  },
+  "sections": [
+    {
+      "heading_en": "Invariant Subspaces",
+      "heading_vi": "Không gian con bất biến",
+      "body_en": "Anthropic researchers found a counterexample to the invariant subspace problem on December 2 {source}. Terence Tao notes that while the topic lost recent focus, it remains a historical baseline in functional analysis. The new work provides an infinite-dimensional space where no non-trivial invariant subspace exists, relying on persistent experimentation rather than complex machinery.",
+      "body_vi": "Các nhà nghiên cứu tại Anthropic đã tìm ra một phản ví dụ cho bài toán không gian con bất biến vào ngày 2 tháng 12 {source}. Terence Tao lưu ý rằng không gian vô hạn chiều này không chứa không gian con bất biến nào ngoài điểm tầm thường.",
+      "heading_fr": "Sous-espaces invariants",
+      "body_fr": "Des chercheurs d'Anthropic ont trouvé un contre-exemple au problème du sous-espace invariant le 2 décembre {source}. Terence Tao note que si le sujet avait perdu de son intérêt récemment, il demeure une référence historique en analyse fonctionnelle. Ce nouveau travail fournit un espace de dimension infinie où il n'existe aucun sous-espace invariant non trivial, reposant sur de l'expérimentation persistante plutôt que sur des mécanismes complexes.",
+      "heading_de": "Invarianten Unterräume",
+      "body_de": "Forscher von Anthropic fanden am 2. Dezember ein Gegenbeispiel zum Problem des invarianten Unterraums {source}. Terence Tao merkt an, dass das Thema zwar kürzlich an Fokus verloren hat, aber ein historischer Ausgangspunkt in der Funktionalanalysis bleibt. Die neue Arbeit liefert einen unendlichdimensionalen Raum, in dem kein nicht-trivialer Invarianter Unterraum existiert, und stützt sich dabei auf beharrliches Experimentieren statt auf komplexe Maschinerie.",
+      "heading_es": "Subespacios invariantes",
+      "body_es": "Investigadores de Anthropic hallaron un contraejemplo al problema del subespacio invariante el 2 de diciembre {source}. Terence Tao señala que, aunque el tema perdió foco recientemente, sigue siendo una base histórica en el análisis funcional. El nuevo trabajo proporciona un espacio de dimensión infinita donde no existe ningún subespacio invariante no trivial, basándose en la experimentación persistente en lugar de en maquinaria compleja."
+    },
+    {
+      "heading_en": "Four-Dimensional Spheres",
+      "heading_vi": "Mặt cầu bốn chiều",
+      "body_en": "OpenAI disproved the smooth Poincaré conjecture in four dimensions on December 4 {source}. The result demonstrates that an exotic four-dimensional shape is homotopy equivalent to a sphere yet cannot be smoothly deformed into one. The firm also formalized Michael Freedman's 1981 theorem, reducing the logic to computer-checkable steps.",
+      "body_vi": "OpenAI đã bác bỏ giả thuyết Poincaré mịn trong không gian bốn chiều vào ngày 4 tháng 12 {source}. Kết quả chỉ ra một hình dạng kỳ lạ có tính đồng lu homotopy tương đương với mặt cầu nhưng không thể biến dạng mượt mà thành nó.",
+      "heading_fr": "Sphères en quatre dimensions",
+      "body_fr": "OpenAI a réfuté la conjecture de Poincaré lisse en quatre dimensions le 4 décembre {source}. Le résultat démontre qu'une forme quadridimensionnelle exotique est homotope à une sphère tout en ne pouvant pas y être déformée de manière lisse. L'entreprise a également formalisé le théorème de Michael Freedman de 1981, réduisant la logique à des étapes vérifiables par ordinateur.",
+      "heading_de": "Vierdimensionale Sphären",
+      "body_de": "OpenAI widerlegte am 4. Dezember die glatte Poincaré-Vermutung in vier Dimensionen {source}. Das Ergebnis zeigt, dass eine exotische vierdimensionale Form homotopieäquivalent zu einer Sphäre ist, sich jedoch nicht glatt in eine solche verformen lässt. Die Firma formalisierte zudem den Satz von Michael Freedman aus dem Jahr 1981 und reduzierte die Logik auf computerprüfbare Schritte.",
+      "heading_es": "Esferas tetradimensionales",
+      "body_es": "OpenAI refutó la conjetura de Poincaré suave en cuatro dimensiones el 4 de diciembre {source}. El resultado demuestra que una forma tetradimensional exótica es homotópicamente equivalente a una esfera, pero no se puede deformar suavemente en una. La empresa también formalizó el teorema de Michael Freedman de 1981, reduciendo la lógica a pasos comprobables por computadora."
+    },
+    {
+      "heading_en": "Resolution of Singularities",
+      "heading_vi": "Giải quyết các điểm kỳ dị",
+      "body_en": "János Kollár and Bhargav Bhatt received 4.5 million lines of Lean code on December 6 {source} proving that singularities can always be resolved in an exceptionally general context. The anonymous author resolved a foundational algebraic geometry challenge that researchers previously considered out of reach for decades.",
+      "body_vi": "János Kollár và Bhargav Bhatt đã nhận được 4,5 triệu dòng mã nguồn Lean vào ngày 6 tháng 12 {source} chứng minh rằng các điểm kỳ dị luôn có thể được giải quyết trong một bối cảnh hình học đại số (*algebraic geometry*) rộng lớn.",
+      "heading_fr": "Résolution des singularités",
+      "body_fr": "János Kollár et Bhargav Bhatt ont reçu 4,5 millions de lignes de code Lean le 6 décembre {source} prouvant que les singularités peuvent toujours être résolues dans un contexte exceptionnellement général. L'auteur anonyme a résolu un défi fondamental de géométrie algébrique que les chercheurs jugeaient auparavant hors de portée depuis des décennies.",
+      "heading_de": "Auflösung von Singularitäten",
+      "body_de": "János Kollár und Bhargav Bhatt erhielten am 6. Dezember 4,5 Millionen Zeilen Lean-Code {source}, die beweisen, dass Singularitäten in einem außergewöhnlich allgemeinen Kontext stets aufgelöst werden können. Der anonyme Autor löste eine fundamentale Herausforderung der algebraischen Geometrie, die Forscher zuvor jahrzehntelang für unerreichbar hielten.",
+      "heading_es": "Resolución de singularidades",
+      "body_es": "János Kollár y Bhargav Bhatt recibieron 4,5 millones de líneas de código en Lean el 6 de diciembre {source}, demostrando que las singularidades siempre se pueden resolver en un contexto excepcionalmente general. El autor anónimo resolvió un desafío fundamental de la geometría algebraica que los investigadores consideraban inalcanzable durante décadas."
+    },
+    {
+      "heading_en": "Number Theory Breakthroughs",
+      "heading_vi": "Bước đột phá lý thuyết số",
+      "body_en": "Levent Alpöge announced solutions to eight number theory problems on December 7 {source} using Claude, including the abc conjecture. He formulated a new definition that unlocked these proofs, though the full verification documents remain pending on his website alongside forty-one formal theorem statements.",
+      "body_vi": "Levent Alpöge đã công bố các lời giải cho tám bài toán lý thuyết số (*number theory*) vào ngày 7 tháng 12 {source} nhờ sự hỗ trợ của mô hình Claude, bao gồm cả phỏng đoán abc nổi tiếng.",
+      "heading_fr": "Percées en théorie des nombres",
+      "body_fr": "Levent Alpöge a annoncé des solutions à huit problèmes de théorie des nombres le 7 décembre {source} à l'aide de Claude, incluant la conjecture abc. Il a formulé une nouvelle définition qui a débloqué ces preuves, bien que les documents de vérification complets restent en attente sur son site web aux côtés de quarante et un énoncés de théorèmes formalisés.",
+      "heading_de": "Durchbrüche in der Zahlentheorie",
+      "body_de": "Levent Alpöge kündigte am 7. Dezember unter Verwendung von Claude Lösungen für acht Zahlentheorie-Probleme an {source}, darunter die abc-Vermutung. Er formulierte eine neue Definition, die diese Beweise ermöglichte, obwohl die vollständigen Verifizierungsdokumente nebst einundvierzig formalen Satzbehauptungen noch auf seiner Website ausstehen.",
+      "heading_es": "Avances en teoría de números",
+      "body_es": "Levent Alpöge anunció soluciones a ocho problemas de teoría de números el 7 de diciembre {source} utilizando Claude, incluida la conjetura abc. Formuló una nueva definición que destrabó estas demostraciones, aunque los documentos de verificación completa siguen pendientes en su sitio web junto con cuarenta y un enunciados de teoremas formales."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "Quanta Magazine (2026)",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1669081384230-db2bb0791251?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMFRyYW5zZm9ybXMlMjBBZHZhbmNlZCUyME1hdGhlbWF0aWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1MTIwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1669081384230-db2bb0791251?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMFRyYW5zZm9ybXMlMjBBZHZhbmNlZCUyME1hdGhlbWF0aWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1MTIwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Sufyan",
+    "authorUrl": "https://unsplash.com/@blenderdesigner?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/Waxe7Mv9QVw",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/Waxe7Mv9QVw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMFRyYW5zZm9ybXMlMjBBZHZhbmNlZCUyME1hdGhlbWF0aWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1MTIwfDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797246575/pagemoor/covers/artificial-intelligence-transforms-advanced-mathematics-23087.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797246576/pagemoor/covers/artificial-intelligence-transforms-advanced-mathematics-23087-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-23087/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Konstantin Kakaes December 11",
+      "2026"
+    ],
+    "originalTitle": "The AI Avalanche Continues to Sweep Over Math",
+    "originalUrl": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211",
+    "publisher": "Quanta Magazine",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review recent automated mathematical proofs online",
+      "Test automated verification tools on simple logic problems",
+      "Read expert commentary regarding the latest AI proofs"
+    ],
+    "vi": [
+      "Xem lại các chứng minh toán học tự động gần đây trực tuyến",
+      "Kiểm tra các công cụ xác minh tự động trên các bài toán logic đơn giản",
+      "Đọc các bình luận chuyên gia về các chứng minh AI mới nhất"
+    ],
+    "fr": [
+      "Consulter les preuves mathématiques automatisées récentes en ligne",
+      "Tester des outils de vérification automatisée sur des problèmes de logique simples",
+      "Lire les commentaires d'experts concernant les dernières preuves par IA"
+    ],
+    "de": [
+      "Online aktuelle automatisierte mathematische Beweise prüfen",
+      "Automatisierte Verifizierungswerkzeuge an einfachen Logikproblemen testen",
+      "Expertenkommentare zu den neuesten KI-Beweisen lesen"
+    ],
+    "es": [
+      "Revisar demostraciones matemáticas automatizadas recientes en línea",
+      "Probar herramientas de verificación automatizada en problemas lógicos sencillos",
+      "Leer comentarios de expertos sobre las últimas demostraciones de IA"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1669081384230-db2bb0791251?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMFRyYW5zZm9ybXMlMjBBZHZhbmNlZCUyME1hdGhlbWF0aWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1MTIwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1669081384230-db2bb0791251?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMFRyYW5zZm9ybXMlMjBBZHZhbmNlZCUyME1hdGhlbWF0aWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1MTIwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Sufyan",
+      "authorUrl": "https://unsplash.com/@blenderdesigner?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Waxe7Mv9QVw",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Waxe7Mv9QVw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMFRyYW5zZm9ybXMlMjBBZHZhbmNlZCUyME1hdGhlbWF0aWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1MTIwfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1601586051939-2c21fb9c2216?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMFRyYW5zZm9ybXMlMjBBZHZhbmNlZCUyME1hdGhlbWF0aWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1MTIwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1601586051939-2c21fb9c2216?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMFRyYW5zZm9ybXMlMjBBZHZhbmNlZCUyME1hdGhlbWF0aWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1MTIwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Jayson Hinrichsen",
+      "authorUrl": "https://unsplash.com/@jayson_hinrichsen?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/yEWFIgAal58",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/yEWFIgAal58/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMFRyYW5zZm9ybXMlMjBBZHZhbmNlZCUyME1hdGhlbWF0aWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1MTIwfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1609697299491-69d2d5ed2c36?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBUcmFuc2Zvcm1zJTIwQWR2YW5jZWQlMjBNYXRoZW1hdGljcyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NzI0NTEyMHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1609697299491-69d2d5ed2c36?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBUcmFuc2Zvcm1zJTIwQWR2YW5jZWQlMjBNYXRoZW1hdGljcyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NzI0NTEyMHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Mahmoud Amer",
+      "authorUrl": "https://unsplash.com/@amervisualz?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Ia7I7oMnvcA",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Ia7I7oMnvcA/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBUcmFuc2Zvcm1zJTIwQWR2YW5jZWQlMjBNYXRoZW1hdGljcyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NzI0NTEyMHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1619324786147-702fd4261b42?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTR8fEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBUcmFuc2Zvcm1zJTIwQWR2YW5jZWQlMjBNYXRoZW1hdGljcyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NzI0NTEyMHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1619324786147-702fd4261b42?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTR8fEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBUcmFuc2Zvcm1zJTIwQWR2YW5jZWQlMjBNYXRoZW1hdGljcyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NzI0NTEyMHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Ryunosuke Kikuno",
+      "authorUrl": "https://unsplash.com/@ryunosuke_kikuno?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/rOqMKx6ZzX8",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/rOqMKx6ZzX8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTR8fEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBUcmFuc2Zvcm1zJTIwQWR2YW5jZWQlMjBNYXRoZW1hdGljcyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NzI0NTEyMHww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdMoCGe1wRSCI0CYmPJeZKSGvnsAD+MN/9YwezqMWs9lUrZFvUsbL/Rs9CTLIGK4niG1ETpz6QNF+Hks9c8Lvr7Jo54phX4QfR8YwNgpZx8epLnIQNOPFRffGaLakMef51RF+xUWtlD9NpTDFXmFSL2m2JuwrcxaiavIMAnCrzN18qtmlkH057eUdDGAAAAA==",
+  "dominant": "#434838",
+  "glossary": {
+    "en": {
+      "topology": "A branch of mathematics studying properties preserved through continuous deformations.",
+      "analysis": "The branch of mathematics dealing with limits and related theories.",
+      "algebraic geometry": "A branch of mathematics studying zeroes of multivariate polynomials.",
+      "number theory": "A branch of pure mathematics devoted primarily to the study of the integers.",
+      "functional analysis": "A branch of mathematical analysis dealing with vector spaces.",
+      "smooth poincaré conjecture": "A famous mathematical problem concerning the classification of certain four-dimensional shapes.",
+      "homotopy": "A continuous deformation of one space or map into another.",
+      "lean code": "Computer code written for a specific interactive theorem prover software.",
+      "singularities": "Points where a mathematical object fails to be well-behaved.",
+      "abc conjecture": "A famous conjecture in number theory concerning relationships between integers."
+    },
+    "vi": {
+      "tô-pô": "Nhánh toán học nghiên cứu các tính chất bảo toàn khi biến dạng liên tục.",
+      "giải tích": "Phân nhánh toán học nghiên cứu giới hạn, hàm số và sự biến thiên.",
+      "hình học đại số": "Lĩnh vực toán học nghiên cứu hình học qua các nghiệm phương trình đa thức.",
+      "lý thuyết số": "Nhánh toán học thuần túy chuyên nghiên cứu các tính chất của số nguyên.",
+      "không gian con bất biến": "Không gian con không thay đổi dưới tác động của một toán tử tuyến tính.",
+      "phản ví dụ": "Một trường hợp thực tế bác bỏ một phỏng đoán hay định đề tổng quát.",
+      "giả thuyết poincaré mịn": "Bài toán hình học nổi tiếng về việc nhận dạng mặt cầu bốn chiều.",
+      "đồng lu": "Khái niệm tô-pô chỉ hai không gian có thể biến đổi liên tục lẫn nhau.",
+      "mã nguồn lean": "Ngôn ngữ lập trình và trợ lý chứng minh định lý toán học.",
+      "điểm kỳ dị": "Điểm tại đó một đối tượng toán học không có tính chất thông thường.",
+      "phỏng đoán abc": "Bài toán lớn trong lý thuyết số liên quan đến tổng và tích các số."
+    },
+    "fr": {
+      "topologie": "Branche des mathématiques étudiant les propriétés des figures et des espaces conservées par déformations continues.",
+      "analyse fonctionnelle": "Domaine des mathématiques qui étudie les espaces de fonctions et leurs opérateurs.",
+      "sous-espace invariant": "Sous-espace vectoriel stable par l'action d'un opérateur linéaire donné.",
+      "conjecture de poincaré": "Célèbre problème mathématique topologique portant sur la caractérisation de la sphère tridimensionnelle.",
+      "géométrie algébrique": "Branche des mathématiques étudiant les zéros de polynômes et leurs propriétés géométriques.",
+      "singularités": "Points où une entité mathématique, telle qu'une courbe ou une surface, perd ses propriétés de régularité.",
+      "conjecture abc": "Problème majeur de la théorie des nombres concernant les relations entre les facteurs premiers d'entiers.",
+      "théorèmes formalisés": "Énoncés mathématiques traduits dans un langage rigoureux compréhensible et vérifiable par un ordinateur."
+    },
+    "de": {
+      "topologie": "Ein Teilgebiet der Mathematik, das sich mit den Eigenschaften von Räumen befasst, die durch stetige Verformungen erhalten bleiben.",
+      "analysis": "Ein Hauptgebiet der Mathematik, das Grenzwerte, Ableitungen, Integrale und unendliche Reihen untersucht.",
+      "algebraischen geometrie": "Ein Teilgebiet der Mathematik, das Nullstellen von Polynomgleichungen geometrisch untersucht.",
+      "zahlentheorie": "Ein Zweig der reinen Mathematik, der die Eigenschaften der ganzen Zahlen erforscht.",
+      "funktionalanalysis": "Ein Teilgebiet der Analysis, das Vektorräume und darauf definierte Abbildungen untersucht.",
+      "poincaré-vermutung": "Ein berühmtes mathematisches Problem über die Beschaffenheit bestimmter dreidimensionaler und höherdimensionaler Räume.",
+      "abc-vermutung": "Eine bedeutende Vermutung in der Zahlentheorie über die Beziehungen zwischen den Primfaktoren von ganzen Zahlen.",
+      "lean-code": "Quellcode in der Programmiersprache und dem Beweisassistenten Lean zur computergestützten Formalisierung von Mathematik."
+    },
+    "es": {
+      "topología": "Rama de las matemáticas que estudia las propiedades de los cuerpos que permanecen inalteradas por deformaciones continuas.",
+      "análisis": "Parte de las matemáticas que estudia las funciones, los límites y las series.",
+      "geometría algebraica": "Rama de la matemática que combina el álgebra abstracta con la geometría.",
+      "teoría de números": "Rama de las matemáticas puras que estudia las propiedades de los números, en particular los enteros.",
+      "contraejemplo": "Ejemplo que prueba la falsedad de una proposición general.",
+      "análisis funcional": "Rama del análisis matemático que estudia los espacios vectoriales normados y los operadores.",
+      "espacio de dimensión infinita": "Espacio matemático que requiere un número infinito de coordenadas para definir un punto.",
+      "homotópicamente equivalente": "Propiedad de dos espacios topológicos que pueden deformarse el uno en el otro de manera continua.",
+      "teorema": "Proposición matemática cuya verdad se demuestra mediante un razonamiento lógico.",
+      "conjetura abc": "Conjetura en teoría de números formulada originalmente por David Masser y Joseph Oesterlé."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-14T10:44:36.350Z"
+}
