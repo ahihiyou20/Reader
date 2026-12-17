@@ -1,0 +1,239 @@
+{
+  "slug": "why-ai-has-not-truly-solved-protein-folding",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=why-ai-has-not-truly-solved-protein-folding",
+  "category": "science",
+  "tags": [
+    "biology",
+    "artificial intelligence",
+    "proteins",
+    "science"
+  ],
+  "title": {
+    "en": "Why AI has not truly solved protein folding",
+    "vi": "Ly do tri tue nhan tao chua thuc su giai quyet duoc van de cuon protein",
+    "fr": "Pourquoi l'IA n'a pas vraiment résolu le repliement des protéines",
+    "de": "Warum KI das Proteinfalten nicht wirklich gelöst hat",
+    "es": "Por qué la inteligencia artificial no ha resuelto el plegamiento de proteínas"
+  },
+  "hook": {
+    "en": "Artificial intelligence tools dominate scientific headlines with promises of solving major mysteries. Yet examining the celebrated prediction of protein structures reveals a different reality. While models achieve remarkable accuracy in forecasting shapes from amino acid sequences, understanding the underlying mechanisms of biology remains an ongoing human endeavor rather than a finished task.",
+    "vi": "Cac cong cu tri tue nhan tao [*artificial intelligence*] chiem linh cac tieu de khoa hoc voi loi hua hen giai quyet nhung bi an lon. Tuy nhien, viec xem xet viec du doan cau truc protein duoc ca ngung lai mo ra mot thuc te khac. Trong khi cac mo hinh dat duoc do chinh xac dang kinh ngac trong viec du doan hinh dang tu trinh tu axit amin, viec hieu ro cac co che nen tang cua sinh hoc van la mot no luc tiep tuc cua con nguoi hon la mot nhiem vu da hoan thanh.",
+    "fr": "Les outils d'intelligence artificielle dominent les actualités scientifiques avec la promesse de résoudre de grands mystères. Pourtant, l'examen de la prédiction célèbre des structures protéiques révèle une réalité différente. Alors que les modèles atteignent une précision remarquable pour prévoir des formes à partir de séquences d'acides aminés, la compréhension des mécanismes biologiques sous-jacents reste une entreprise humaine en cours plutôt qu'une tâche achevée.",
+    "de": "Werkzeuge der künstlichen Intelligenz dominieren wissenschaftliche Schlagzeilen mit dem Versprechen, große Rätsel zu lösen. Doch eine Untersuchung der gefeierten Vorhersage von Proteinstrukturen offenbart eine andere Realität. Während Modelle eine bemerkenswerte Genauigkeit bei der Vorhersage von Formen aus Aminosäuresequenzen erreichen, bleibt das Verständnis der zugrundeliegenden Mechanismen der Biologie ein fortlaufendes menschliches Unterfangen statt einer abgeschlossenen Aufgabe.",
+    "es": "Las herramientas de inteligencia artificial dominan los titulares científicos con promesas de resolver grandes misterios. Sin embargo, al examinar la celebrada predicción de estructuras proteicas se revela una realidad diferente. Aunque los modelos alcanzan una precisión notable al pronosticar formas a partir de secuencias de aminoácidos, comprender los mecanismos biológicos subyacentes sigue siendo un esfuerzo humano continuo y no una tarea terminada."
+  },
+  "sections": [
+    {
+      "heading_en": "The structural breakthrough",
+      "heading_vi": "Dot pha ve cau truc",
+      "body_en": "Google DeepMind developed AlphaFold, an algorithm that predicts three-dimensional protein shapes from amino acid sequences {source}. This achievement earned lead researchers half of the 2024 Nobel Prize in chemistry. Decades of experimental work provided the extensive training data required for the model to succeed.",
+      "body_vi": "Google DeepMind da phat trien AlphaFold, mot thuat toan du doan hinh dang protein ba chieu tu trinh tu axit amin {source}. Thanh tuu nay mang lai cho cac nha nghien cuu dan dau mot nua Giai Nobel Hoa hoc nam 2024. Hang thap ky lam viec thuc nghiem da cung cấp du lieu huan luyen phong phu ma mo hinh can de thanh cong.",
+      "heading_fr": "La percée structurelle",
+      "body_fr": "Google DeepMind a développé AlphaFold, un algorithme qui prédit les formes protéiques tridimensionnelles à partir de séquences d'acides aminés {source}. Cette réalisation a valu aux chercheurs principaux la moitié du prix Nobel de chimie 2024. Des décennies de travail expérimental ont fourni les vastes données d'entraînement nécessaires au succès du modèle.",
+      "heading_de": "Der strukturelle Durchbruch",
+      "body_de": "Google DeepMind entwickelte AlphaFold, einen Algorithmus, der dreidimensionale Proteinformen aus Aminosäuresequenzen vorhersagt {source}. Diese Leistung brachte den führenden Forschern die Hälfte des Chemie-Nobelpreises 2024 ein. Jahrzehntelange experimentelle Arbeit lieferte die umfangreichen Trainingsdaten, die das Modell für seinen Erfolg benötigte.",
+      "heading_es": "El avance estructural",
+      "body_es": "Google DeepMind desarrolló AlphaFold, un algoritmo que predice formas tridimensionales de proteínas a partir de secuencias de aminoácidos {source}. Este logro hizo que los investigadores principales ganaran la mitad del Premio Nobel de Química de 2024. Décadas de trabajo experimental proporcionaron los amplios datos de entrenamiento necesarios para que el modelo tuviera éxito."
+    },
+    {
+      "heading_en": "Limits of prediction",
+      "heading_vi": "Gioi han cua du doan",
+      "body_en": "Despite impressive predictions, the tool does not address the biophysical forces driving the folding process. Blind spots persist for transmembrane proteins and intrinsically unstructured variants. Anfinsen's dogma assumes a simple one-to-one correspondence between sequence and shape, yet actual biological systems exhibit far greater complexity.",
+      "body_vi": "Bat chap cac du doan an tuong, cong cu nay khong giai quyet cac luc ly sinh thuc day qua trinh cuon. Cac diem mu van ton tai doi voi protein xuyen mang va cac bien the vo dinh hinh. Giai thuyet cua Anfinsen gia dinh su tuong ung mot-mot don gian giua trinh tu va hinh dang, nhung cac he thong sinh hoc thuc te bieu hien do phuc tap lon hon nhieu.",
+      "heading_fr": "Limites de la prédiction",
+      "body_fr": "Malgré des prédictions impressionnantes, l'outil n'aborde pas les forces biophysiques qui pilotent le processus de repliement. Des angles morts persistent pour les protéines transmembranaires et les variants intrinsèquement non structurés. Le dogme d'Anfinsen suppose une correspondance simple biunivoque entre séquence et forme, pourtant les systèmes biologiques réels affichent une complexité bien supérieure.",
+      "heading_de": "Grenzen der Vorhersage",
+      "body_de": "Trotz beeindruckender Vorhersagen berücksichtigt das Werkzeug nicht die biophysikalischen Kräfte, die den Faltungsprozess antreiben. Blinde Flecken bestehen bei Transmembranproteinen und intrinsisch unstrukturierten Varianten. Anfinsens Dogma setzt eine einfache Eins-zu-eins-Entsprechung zwischen Sequenz und Form voraus, doch tatsächliche biologische Systeme weisen eine weit größere Komplexität auf.",
+      "heading_es": "Límites de la predicción",
+      "body_es": "A pesar de las impresionantes predicciones, la herramienta no aborda las fuerzas biofísicas que impulsan el proceso de plegamiento. Persisten puntos ciegos para las proteínas transmembrana y las variantes intrínsecamente desestructuradas. El dogma de Anfinsen asume una correspondencia simple de uno a uno entre secuencia y forma, pero los sistemas biológicos reales exhiben una complejidad mucho mayor."
+    },
+    {
+      "heading_en": "A scientific tool",
+      "heading_vi": "Mot cong cu khoa hoc",
+      "body_en": "Predicting shapes accelerates drug development and biological research significantly. However, interpreting results and deciding what questions to investigate require human insight. Expecting technology to independently resolve all scientific mysteries ignores the delicate conditions that allowed this single breakthrough to happen.",
+      "body_vi": "Viec du doan hinh dang giup tang toc qua trinh phat trien thuoc va nghien cuu sinh hoc dang he. Tuy nhien, viec dien giai ket qua va quyet dinh nhung cau hoi nao can nghien cuu doi hoi su nhin nhan cua con nguoi. Ky vong cong nghe tu giai quyet tat ca bi an khoa hoc bo qua cac dieu kien mong manh da tao nen dot pha nay.",
+      "heading_fr": "Un outil scientifique",
+      "body_fr": "Prédire des formes accélère considérablement le développement de médicaments et la recherche biologique. Cependant, interpréter les résultats et décider quelles questions étudier exigent du discernement humain. Attendre de la technologie qu'elle résolve de manière autonome tous les mystères scientifiques ignore les conditions délicates qui ont permis à cette seule percée de se produire.",
+      "heading_de": "Ein wissenschaftliches Werkzeug",
+      "body_de": "Die Vorhersage von Formen beschleunigt die Medikamentenentwicklung und die biologische Forschung erheblich. Die Interpretation von Ergebnissen und die Entscheidung, welche Fragen untersucht werden sollen, erfordern jedoch menschliches Feingefühl. Zu erwarten, dass Technologie alle wissenschaftlichen Rätsel eigenständig löst, ignoriert die empfindlichen Bedingungen, die diesen einen Durchbruch überhaupt erst ermöglicht haben.",
+      "heading_es": "Una herramienta científica",
+      "body_es": "Predecir formas acelera significativamente el desarrollo de fármacos y la investigación biológica. Sin embargo, interpretar los resultados y decidir qué preguntas investigar requiere perspicacia humana. Esperar que la tecnología resuelva de manera independiente todos los misterios científicos ignora las delicadas condiciones que permitieron que ocurriera este único avance."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "aeon.co (2026)",
+      "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1675636999409-b9cbdf84448f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8V2h5JTIwQUklMjBoYXMlMjBub3QlMjB0cnVseSUyMHNvbHZlZCUyMHByb3RlaW4lMjBmb2xkaW5nJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NTE4fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1675636999409-b9cbdf84448f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8V2h5JTIwQUklMjBoYXMlMjBub3QlMjB0cnVseSUyMHNvbHZlZCUyMHByb3RlaW4lMjBmb2xkaW5nJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NTE4fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Shubham Dhage",
+    "authorUrl": "https://unsplash.com/@theshubhamdhage?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/zJkWDcbHli0",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/zJkWDcbHli0/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8V2h5JTIwQUklMjBoYXMlMjBub3QlMjB0cnVseSUyMHNvbHZlZCUyMHByb3RlaW4lMjBmb2xkaW5nJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NTE4fDA"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Gregor Greslehner"
+    ],
+    "originalTitle": "AI is a good scientific tool – no more, but also no less",
+    "originalUrl": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+    "publisher": "aeon.co",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Identify a specific protein involved in your research topic.",
+      "Search public databases for its experimentally determined amino acid sequence.",
+      "Compare predicted structural models with known laboratory observations."
+    ],
+    "vi": [
+      "Xac dinh mot protein cu the lien quan den chu de nghien cuu cua ban.",
+      "Tim kiem trong cac co so du lieu cong khai trinh tu axit amin da xac dinh thuc nghiem cua no.",
+      "So sanh cac mo hinh cau truc du doan voi cac quan sat phong thich da biet."
+    ],
+    "fr": [
+      "Identifiez une protéine spécifique impliquée dans votre sujet de recherche.",
+      "Recherchez dans les bases de données publiques sa séquence d'acides aminés déterminée expérimentalement.",
+      "Comparez les modèles structurels prédits avec les observations de laboratoire connues."
+    ],
+    "de": [
+      "Identifiziere ein spezifisches Protein, das an deinem Forschungsthema beteiligt ist.",
+      "Durchsuche öffentliche Datenbanken nach seiner experimentell ermittelten Aminosäuresequenz.",
+      "Vergleiche vorhergesagte Strukturmodelle mit bekannten Laborbeobachtungen."
+    ],
+    "es": [
+      "Identifica una proteína específica involucrada en tu tema de investigación.",
+      "Busca en bases de datos públicas su secuencia de aminoácidos determinada experimentalmente.",
+      "Compara los modelos estructurales predichos con las observaciones de laboratorio conocidas."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1675636999409-b9cbdf84448f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8V2h5JTIwQUklMjBoYXMlMjBub3QlMjB0cnVseSUyMHNvbHZlZCUyMHByb3RlaW4lMjBmb2xkaW5nJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NTE4fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1675636999409-b9cbdf84448f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8V2h5JTIwQUklMjBoYXMlMjBub3QlMjB0cnVseSUyMHNvbHZlZCUyMHByb3RlaW4lMjBmb2xkaW5nJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NTE4fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Shubham Dhage",
+      "authorUrl": "https://unsplash.com/@theshubhamdhage?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/zJkWDcbHli0",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/zJkWDcbHli0/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8V2h5JTIwQUklMjBoYXMlMjBub3QlMjB0cnVseSUyMHNvbHZlZCUyMHByb3RlaW4lMjBmb2xkaW5nJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NTE4fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1691318110143-ebd82d266740?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8V2h5JTIwQUklMjBoYXMlMjBub3QlMjB0cnVseSUyMHNvbHZlZCUyMHByb3RlaW4lMjBmb2xkaW5nJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NTE4fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1691318110143-ebd82d266740?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8V2h5JTIwQUklMjBoYXMlMjBub3QlMjB0cnVseSUyMHNvbHZlZCUyMHByb3RlaW4lMjBmb2xkaW5nJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NTE4fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Warren Umoh",
+      "authorUrl": "https://unsplash.com/@warrenumoh?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/KxwkcAe5Cpc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/KxwkcAe5Cpc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8V2h5JTIwQUklMjBoYXMlMjBub3QlMjB0cnVseSUyMHNvbHZlZCUyMHByb3RlaW4lMjBmb2xkaW5nJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NTE4fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1589829068083-7cbcc8f6eed4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fFdoeSUyMEFJJTIwaGFzJTIwbm90JTIwdHJ1bHklMjBzb2x2ZWQlMjBwcm90ZWluJTIwZm9sZGluZyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzQ3NzUxOHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1589829068083-7cbcc8f6eed4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fFdoeSUyMEFJJTIwaGFzJTIwbm90JTIwdHJ1bHklMjBzb2x2ZWQlMjBwcm90ZWluJTIwZm9sZGluZyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzQ3NzUxOHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Matt Ridley",
+      "authorUrl": "https://unsplash.com/@mattwridley?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/-25h6ZmstiY",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/-25h6ZmstiY/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fFdoeSUyMEFJJTIwaGFzJTIwbm90JTIwdHJ1bHklMjBzb2x2ZWQlMjBwcm90ZWluJTIwZm9sZGluZyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzQ3NzUxOHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1674897506953-2b586496c53c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fFdoeSUyMEFJJTIwaGFzJTIwbm90JTIwdHJ1bHklMjBzb2x2ZWQlMjBwcm90ZWluJTIwZm9sZGluZyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzQ3NzUxOHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1674897506953-2b586496c53c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fFdoeSUyMEFJJTIwaGFzJTIwbm90JTIwdHJ1bHklMjBzb2x2ZWQlMjBwcm90ZWluJTIwZm9sZGluZyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzQ3NzUxOHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Brew Cat",
+      "authorUrl": "https://unsplash.com/@brewcat?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/tkfEBEGnpGs",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/tkfEBEGnpGs/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fFdoeSUyMEFJJTIwaGFzJTIwbm90JTIwdHJ1bHklMjBzb2x2ZWQlMjBwcm90ZWluJTIwZm9sZGluZyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzQ3NzUxOHww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABwBACdASoQABwAPu1kqk4ppaQiMAgBMB2JbACxJUAA4FHloL8e2Mw47vpKeAD+8qQOBKj57xYDQkZVSXNoeq981K8naM8jCA+jGxdRz6ZMWSKqLYGPA5yT/brMkt3MvuWXgT1lXad09M6WVZkvteTOO48qAtnok+X7i33kG/f15S7/+lSHs8+dxKriAAAA",
+  "dominant": "#182835",
+  "glossary": {
+    "en": {
+      "artificial intelligence": "Computer systems designed to perform tasks typically requiring human intellect.",
+      "amino acid sequences": "The specific order of building blocks that make up proteins.",
+      "alphafold": "An algorithm developed by Google DeepMind that predicts protein shapes.",
+      "nobel prize in chemistry": "A prestigious international award recognizing groundbreaking achievements in chemistry.",
+      "biophysical forces": "Physical and chemical forces operating within biological systems.",
+      "transmembrane proteins": "Proteins that span across biological cell membranes.",
+      "intrinsically unstructured variants": "Proteins that lack a fixed or ordered three-dimensional structure.",
+      "anfinsen's dogma": "A biochemical hypothesis linking a protein's amino acid sequence to its final shape."
+    },
+    "vi": {
+      "tri tue nhan tao": "He thong may tinh mo phong tri thue con nguoi.",
+      "cau truc protein": "Hinh dang khong gian ba chieu cua phan tu protein.",
+      "axit amin": "Cac don vi co ban cau tao nen protein.",
+      "alphafold": "Thuat toan tri tue nhan tao du doan cau truc protein.",
+      "giai nobel hoa hoc": "Giai thuong khoa hoc danh gia toan cau.",
+      "luc ly sinh": "Cac tuong tac vat ly trong he thong sinh hoc.",
+      "protein xuyen mang": "Protein nam ben trong mang te bao.",
+      "bien the vo dinh hinh": "Cac dang protein khong co cau truc co dinh.",
+      "giai thuyet cua anfinsen": "Ly thuyet ve moi quan he giua trinh tu va cau truc protein.",
+      "phat trien thuoc": "Qua trinh nghien cuu va tao ra duoc pham moi."
+    },
+    "fr": {
+      "protéines": "Grandes molécules biologiques formées d'acides aminés.",
+      "intelligence artificielle": "Systèmes informatiques simulant l'intelligence humaine.",
+      "alphafold": "Algorithme de prédiction des structures protéiques développé par Google DeepMind.",
+      "prix nobel de chimie": "Prestigieuse récompense scientifique internationale décernée en chimie.",
+      "forces biophysiques": "Interactions physiques régissant les structures biologiques.",
+      "protéines transmembranaires": "Protéines traversant les membranes cellulaires.",
+      "dogme d'anfinsen": "Principe reliant la séquence d'une protéine à sa forme tridimensionnelle.",
+      "développement de médicaments": "Processus de création et de test de nouveaux traitements thérapeutiques."
+    },
+    "de": {
+      "aminosäuresequenzen": "Die Reihenfolge von Bausteinen, aus denen Proteine aufgebaut sind.",
+      "alphafold": "Ein KI-Algorithmus zur Vorhersage von Proteinstrukturen.",
+      "transmembranproteinen": "Proteine, die durch Zellmembranen hindurchragen.",
+      "anfinsens dogma": "Die Annahme, dass die Aminosäuresequenz die dreidimensionale Form bestimmt.",
+      "biophysikalischen": "Die physikalischen Prinzipien biologischer Prozesse betreffend.",
+      "nobelpreises": "Eine hoch angesehene internationale Auszeichnung für herausragende Leistungen.",
+      "algorithmus": "Eine rechenbasierte Handlungsanweisung zur Lösung von Problemen.",
+      "modelle": "Computergestützte Nachbildungen realer Systeme oder Prozesse."
+    },
+    "es": {
+      "aminoácidos": "Compuestos orgánicos que se combinan para formar proteínas.",
+      "alphafold": "Algoritmo de inteligencia artificial desarrollado por Google DeepMind.",
+      "biofísicas": "Relativo a la aplicación de la física a los sistemas biológicos.",
+      "transmembrana": "Proteínas que cruzan las membranas celulares.",
+      "dogma": "Principio aceptado como verdad establecida en una ciencia.",
+      "secuencia": "Orden lineal de los elementos químicos en una macromolécula.",
+      "algoritmo": "Conjunto de instrucciones detalladas para resolver un cálculo.",
+      "perspicacia": "Capacidad humana para comprender asuntos complejos con claridad."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-17T03:11:07.724Z"
+}
