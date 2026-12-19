@@ -1,0 +1,253 @@
+{
+  "slug": "monkeys-solve-computer-science-puzzles-using-brain-algorithm",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=monkeys-solve-computer-science-puzzles-using-brain-algorithm",
+  "category": "science",
+  "tags": [
+    "neuroscience",
+    "algorithms",
+    "decision making",
+    "monkeys"
+  ],
+  "title": {
+    "en": "Monkeys Solve Computer Science Puzzles Using Brain Algorithms",
+    "vi": "Khỉ giải quyết bài toán khoa học máy tính bằng thuật toán não bộ",
+    "fr": "Des singes résolvent des énigmes informatiques grâce à des algorithmes cérébraux",
+    "de": "Affen lösen Informatik-Rätsel mit Gehirnalgorithmen",
+    "es": "Los monos resuelven acertijos de informática mediante algoritmos cerebrales"
+  },
+  "hook": {
+    "en": "Deciding how to allocate resources under strict limits is a daily challenge known as the knapsack problem. Neuroscientists recorded individual brain cells in monkeys and discovered that biological neural circuits track the same computational quantity that computer programs rely on to solve this puzzle {source}.",
+    "vi": "Quyết định phân bổ nguồn lực trong giới hạn nghiêm ngặt là thử thách quen thuộc gọi là bài toán cái túi (*knapsack problem*). Các nhà thần kinh học đã ghi nhận hoạt động của từng tế bào não ở loài khỉ và phát hiện các mạch thần kinh sinh học theo dõi cùng một đại lượng tính toán mà chương trình máy tính dựa vào để giải quyết câu đố này {source}.",
+    "fr": "Décider comment allouer des ressources sous des limites strictes est un défi quotidien connu sous le nom de problème du sac à dos. Des neuroscientifiques ont enregistré des cellules cérébrales individuelles chez des singes et ont découvert que les circuits neuronaux biologiques suivent la même quantité computationnelle sur laquelle les programmes informatiques s'appuient pour résoudre cette énigme {source}.",
+    "de": "Die Entscheidung, wie Ressourcen unter strengen Grenzen zugewiesen werden sollen, ist eine alltägliche Herausforderung, die als Rucksackproblem bekannt ist. Neurowissenschaftler zeichneten einzelne Gehirnzellen bei Affen auf und entdeckten, dass biologische neuronale Schaltkreise dieselbe Rechengröße verfolgen, auf die Computerprogramme angewiesen sind, um dieses Rätsel zu lösen {source}.",
+    "es": "Decidir cómo asignar recursos bajo límites estrictos es un desafío cotidiano conocido como el problema de la mochila. Los neurocientíficos registraron células cerebrales individuales en monos y descubrieron que los circuitos neuronales biológicos rastrean la misma cantidad computacional en la que confían los programas de computadora para resolver este acertijo {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "Testing Intuitive Choice",
+      "heading_vi": "Kiểm tra lựa chọn trực giác",
+      "body_en": "Researchers trained two rhesus macaques to select combinations of icons on a touchscreen without exceeding a specific liquid reward limit. In 2023, William Stauffer showed these animals could handle such tasks without symbolic arithmetic. Most of the time, the animals grabbed the most valuable item first, matching a simple computer strategy. Yet on thirty percent of trials, they spent more time evaluating combinations using advanced methods.",
+      "body_vi": "Các nhà nghiên cứu huấn luyện hai con khỉ rực rỡ (*rhesus macaques*) chọn các tổ hợp biểu tượng trên màn hình cảm ứng mà không vượt quá giới hạn phần thưởng chất lỏng cụ thể. Năm 2023, William Stauffer cho thấy các con vật này có thể xử lý các nhiệm vụ như vậy mà không cần số học ký hiệu. Phần lớn thời gian, chúng chộp lấy vật có giá trị nhất trước, khớp với chiến lược máy tính đơn giản.",
+      "heading_fr": "Tester le choix intuitif",
+      "body_fr": "Des chercheurs ont entraîné deux macaques rhésus à sélectionner des combinaisons d'icônes sur un écran tactile sans dépasser une limite spécifique de récompense liquide. En 2023, William Stauffer a montré que ces animaux pouvaient gérer de telles tâches sans arithmétique symbolique. La plupart du temps, les animaux ont saisi l'article le plus précieux en premier, correspondant à une stratégie informatique simple. Pourtant, lors de trente pour cent des essais, ils ont passé plus de temps à évaluer des combinaisons en utilisant des méthodes avancées.",
+      "heading_de": "Intuitive Wahl testen",
+      "body_de": "Forscher trainierten zwei Rhesusaffen, Kombinationen von Symbolen auf einem Touchscreen auszuwählen, ohne ein bestimmtes Flüssigkeitsbelohnungslimit zu überschreiten. Im Jahr 2023 zeigte William Stauffer, dass diese Tiere solche Aufgaben ohne symbolische Arithmetik bewältigen konnten. Meistens schnappten sich die Tiere zuerst den wertvollsten Gegenstand, was einer einfachen Computerstrategie entsprach. Doch bei dreißig Prozent der Versuche verbrachten sie mehr Zeit damit, Kombinationen mit fortschrittlichen Methoden zu bewerten.",
+      "heading_es": "Prueba de elección intuitiva",
+      "body_es": "Los investigadores entrenaron a dos macacos Rhesus para seleccionar combinaciones de iconos en una pantalla táctil sin superar un límite específico de recompensa líquida. En 2023, William Stauffer demostró que estos animales podían manejar tales tareas sin aritmética simbólica. La mayoría de las veces, los animales agarraban primero el artículo más valioso, lo que coincide con una estrategia informática simple. Sin embargo, en el treinta por ciento de los ensayos, pasaron más tiempo evaluando combinaciones utilizando métodos avanzados."
+    },
+    {
+      "heading_en": "Tracking the Upper Bound",
+      "heading_vi": "Theo dõi giới hạn trên",
+      "body_en": "To prevent memorization, the team replaced the icon sets frequently. Eye-tracking revealed that the animals monitored an optimistic estimate called the upper bound (*upper bound*). Their gaze lingered on items that raised this metric. This metric tells an algorithm when to stop searching through every possible combination.",
+      "body_vi": "Để ngăn chặn việc ghi nhớ, nhóm nghiên cứu thay đổi các bộ biểu tượng thường xuyên. Việc theo dõi mắt tiết lộ rằng các con vật giám sát một ước tính lạc quan gọi là giới hạn trên (*upper bound*). Ánh mắt chúng dừng lại ở các mục làm tăng chỉ số này. Chỉ số này cho thuật toán biết khi nào nên dừng tìm kiếm qua mọi tổ hợp có thể.",
+      "heading_fr": "Suivre la borne supérieure",
+      "body_fr": "Pour empêcher la mémorisation, l'équipe a remplacé fréquemment les ensembles d'icônes. Le suivi oculaire a révélé que les animaux surveillaient une estimation optimiste appelée la borne supérieure (*upper bound*). Leur regard s'attardait sur les éléments qui augmentaient cette métrique. Cette métrique indique à un algorithme quand cesser de chercher parmi toutes les combinaisons possibles.",
+      "heading_de": "Verfolgung der oberen Schranke",
+      "body_de": "Um das Auswendiglernen zu verhindern, tauschte das Team die Symbolsets häufig aus. Die Blickerfassung ergab, dass die Tiere eine optimistische Schätzung überwachten, die als obere Schranke (*upper bound*) bezeichnet wird. Ihr Blick verweilte auf Elementen, die diese Metrik erhöhten. Diese Metrik teilt einem Algorithmus mit, wann er die Suche nach jeder möglichen Kombination abbrechen soll.",
+      "heading_es": "Seguimiento del límite superior",
+      "body_es": "Para evitar la memorización, el equipo reemplazó los conjuntos de iconos con frecuencia. El seguimiento ocular reveló que los animales monitoreaban una estimación optimista llamada límite superior (*upper bound*). Su mirada se detenía en los elementos que elevaban esta métrica. Esta métrica le indica a un algoritmo cuándo dejar de buscar en cada combinación posible."
+    },
+    {
+      "heading_en": "Neural Activity Profiles",
+      "heading_vi": "Hồ sơ hoạt động thần kinh",
+      "body_en": "Recording from 202 neurons in the dorsolateral prefrontal cortex revealed two distinct functional populations. One group fired brief bursts when the animal looked at an item that raised the optimistic estimate. A second group built up activity gradually during deliberation. When the second group tracked the estimate less faithfully, the animals received smaller rewards.",
+      "body_vi": "Việc ghi nhận từ 202 tế bào thần kinh ở vùng vỏ não trước trán bên lưng (*dorsolateral prefrontal cortex*) tiết lộ hai nhóm chức năng riêng biệt. Một nhóm phát ra các đợt ngắn khi con vật nhìn vào một mục làm tăng ước tính lạc quan. Nhóm thứ hai tích lũy hoạt động dần dần trong quá trình suy tính. Khi nhóm thứ hai theo dõi ước tính kém chính xác hơn, các con vật nhận được phần thưởng nhỏ hơn.",
+      "heading_fr": "Profils d'activité neuronale",
+      "body_fr": "L'enregistrement de 202 neurones dans le cortex préfrontal dorsolatéral a révélé deux populations fonctionnelles distinctes. Un premier groupe a déclenché de brèves rafales lorsque l'animal regardait un élément augmentant l'estimation optimiste. Un deuxième groupe a développé son activité progressivement pendant la délibération. Lorsque le deuxième groupe suivait l'estimation moins fidèlement, les animaux recevaient des récompenses moindres.",
+      "heading_de": "Neuronale Aktivitätsprofile",
+      "body_de": "Die Aufzeichnung von 202 Neuronen im dorsolateralen präfrontalen Kortex enthüllte zwei unterschiedliche funktionelle Populationen. Eine Gruppe feuerte kurze Salven, als das Tier ein Element betrachtete, das die optimistische Schätzung erhöhte. Eine zweite Gruppe baute während der Beratung schrittweise Aktivität auf. Wenn die zweite Gruppe der Schätzung weniger treu folgte, erhielten die Tiere geringere Belohnungen.",
+      "heading_es": "Perfiles de actividad neural",
+      "body_es": "El registro de 202 neuronas en la corteza prefrontal dorsolateral reveló dos poblaciones funcionales distintas. Un grupo disparó breves ráfagas cuando el animal miró un elemento que elevaba la estimación optimista. Un segundo grupo acumuló actividad gradualmente durante la deliberación. Cuando el segundo grupo rastreó la estimación con menos fidelidad, los animales recibieron recompensas menores."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "Ars Technica (2026)",
+      "url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1554457945-ba5df6648602?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1554457945-ba5df6648602?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Quinten de Graaf",
+    "authorUrl": "https://unsplash.com/@quinten149?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/1KkTIBhf8sM",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/1KkTIBhf8sM/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797477978/pagemoor/covers/monkeys-solve-computer-science-puzzles-using-brain-algorithm-200307.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797477979/pagemoor/covers/monkeys-solve-computer-science-puzzles-using-brain-algorithm-200307-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-200307/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Jacek Krywko"
+    ],
+    "originalTitle": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+    "originalUrl": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms",
+    "publisher": "Ars Technica",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Your brain acts like a financial planner juggling budget limits by testing multiple options at once. How can you break down your next complex decision into smaller tested combinations? [p:Tracking upper limits helps you decide when to stop searching for better choices.]",
+    "vi": "Bộ não của bạn hoạt động giống như một nhà hoạch định tài chính đang cân bằng giới hạn ngân sách bằng cách thử nghiệm nhiều lựa chọn cùng lúc. Làm thế nào bạn có thể chia nhỏ quyết định phức tạp tiếp theo thành các tổ hợp nhỏ được kiểm tra?",
+    "fr": "Votre cerveau agit comme un planificateur financier jonglant avec des limites budgétaires en testant plusieurs options à la fois. Comment pouvez-vous décomposer votre prochaine décision complexe en de plus petites combinaisons testées ? [p:Le suivi des limites supérieures vous aide à décider quand arrêter de chercher de meilleurs choix.]",
+    "de": "Dein Gehirn verhält sich wie ein Finanzplaner, der Budgetgrenzen jongliert, indem er mehrere Optionen gleichzeitig testet. Wie kannst du deine nächste komplexe Entscheidung in kleinere, getestete Kombinationen zerlegen? [p:Die Verfolgung oberer Grenzen hilft dir zu entscheiden, wann du die Suche nach besseren Auswahlmöglichkeiten einstellen solltest.]",
+    "es": "Tu cerebro actúa como un planificador financiero que hace malabarismos con los límites presupuestarios al probar múltiples opciones a la vez. ¿Cómo puedes dividir tu próxima decisión compleja en combinaciones más pequeñas probadas? [p:El seguimiento de los límites superiores te ayuda a decidir cuándo dejar de buscar mejores opciones.]"
+  },
+  "applySteps": {
+    "en": [
+      "Identify a resource limit for a daily task",
+      "List five possible combinations of items",
+      "Select the best option within your limit"
+    ],
+    "vi": [
+      "Xác định giới hạn nguồn lực cho một nhiệm vụ hàng ngày",
+      "Liệt kê năm tổ hợp mục có thể",
+      "Chọn lựa chọn tốt nhất trong giới hạn của bạn"
+    ],
+    "fr": [
+      "Identifier une limite de ressource pour une tâche quotidienne",
+      "Lister cinq combinaisons possibles d'éléments",
+      "Sélectionner la meilleure option dans votre limite"
+    ],
+    "de": [
+      "Identifiziere ein Ressourcenlimit für eine tägliche Aufgabe",
+      "Liste fünf mögliche Kombinationen von Gegenständen auf",
+      "Wähle die beste Option innerhalb deines Limits"
+    ],
+    "es": [
+      "Identifica un límite de recursos para una tarea diaria",
+      "Enumera cinco combinaciones posibles de elementos",
+      "Selecciona la mejor opción dentro de tu límite"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1554457945-ba5df6648602?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1554457945-ba5df6648602?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Quinten de Graaf",
+      "authorUrl": "https://unsplash.com/@quinten149?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/1KkTIBhf8sM",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/1KkTIBhf8sM/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1576137789023-9317c1e386c9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1576137789023-9317c1e386c9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "shahir shah",
+      "authorUrl": "https://unsplash.com/@shahirshah?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Po3DT3AjQug",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Po3DT3AjQug/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1652858276234-e512d7ff507c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1652858276234-e512d7ff507c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Georgi Kalaydzhiev",
+      "authorUrl": "https://unsplash.com/@jorok?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/dMbY6IDk6CQ",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/dMbY6IDk6CQ/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1731009315037-57652e3b84b7?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1731009315037-57652e3b84b7?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Jaman Asad",
+      "authorUrl": "https://unsplash.com/@asadsnapper?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/D_raOGZhPEQ",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/D_raOGZhPEQ/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TW9ua2V5cyUyMFNvbHZlJTIwQ29tcHV0ZXIlMjBTY2llbmNlJTIwUHV6emxlcyUyMFVzaW5nJTIwQnJhaW4lMjBBbGdvcml0aG1zJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3NDc3NjAyfDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACwAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JZQDE2Gle0+Pg1q/EgAD++RMGs3EJfEfKlzb0h7slkuTPNVh627NmFJay6Mk0EmqmAoLZY0EFgJkslXRd5Kb7JkFGjQmiCYGhxZlpF5bXv6YAAAA=",
+  "dominant": "#393433",
+  "glossary": {
+    "en": {
+      "knapsack problem": "A computational challenge of allocating resources under strict limits.",
+      "neural circuits": "Interconnected networks of biological brain cells.",
+      "rhesus macaques": "A species of monkey frequently used in behavioral research.",
+      "symbolic arithmetic": "Doing math using abstract symbols like numbers.",
+      "upper bound": "An optimistic estimate used to determine when to stop searching.",
+      "dorsolateral prefrontal cortex": "A region of the brain involved in decision making and planning.",
+      "functional populations": "Groups of neurons with specialized roles.",
+      "deliberation": "The process of carefully weighing options before deciding."
+    },
+    "vi": {
+      "bài toán cái túi": "Bài toán tối ưu hóa chọn tập hợp vật phẩm sao cho tổng giá trị lớn nhất mà không vượt quá trọng lượng cho phép.",
+      "nhà thần kinh học": "Nhà khoa học nghiên cứu về hệ thần kinh và bộ não.",
+      "mạch thần kinh": "Tập hợp các tế bào thần kinh liên kết với nhau để xử lý thông tin.",
+      "thuật toán": "Tập hợp các bước hữu hạn để giải quyết một vấn đề tính toán.",
+      "rhesus macaques": "Một loài khỉ thuộc chi Ma-cốt thường dùng trong thí nghiệm sinh học.",
+      "số học ký hiệu": "Hệ thống tính toán sử dụng các ký hiệu toán học chính thức.",
+      "giới hạn trên": "Giá trị ước tính tối đa trong toán học để hướng dẫn tìm kiếm giải pháp.",
+      "vỏ não trước trán bên lưng": "Vùng não chịu trách nhiệm về lập kế hoạch, ra quyết định và kiểm soát nhận thức.",
+      "tế bào thần kinh": "Tế bào chuyên biệt truyền dẫn tín hiệu điện và hóa học trong cơ thể."
+    },
+    "fr": {
+      "problème du sac à dos": "Problème d'optimisation consistant à choisir des objets pour maximiser la valeur totale sans dépasser un poids limite.",
+      "macaques rhésus": "Espèce de singes d'ancien monde fréquemment utilisée en recherche biomédicale et comportementale.",
+      "arithmétique symbolique": "Manipulation de symboles abstraits et de chiffres pour effectuer des calculs mathématiques explicites.",
+      "borne supérieure": "Estimation mathématique maximale servant à borner les valeurs possibles lors d'une recherche algorithmique.",
+      "suivi oculaire": "Technique d'enregistrement du mouvement des yeux pour analyser le point de regard d'un sujet.",
+      "cortex préfrontal": "Région du cerveau impliquée dans la planification, la prise de décision et le contrôle cognitif.",
+      "neurones": "Cellules excitables du système nerveux spécialisées dans le traitement et la transmission d'informations.",
+      "algorithme": "Suite finie et ordonnée d'instructions ou d'opérations permettant de résoudre un problème."
+    },
+    "de": {
+      "rucksackproblem": "Optimierungsaufgabe zur Auswahl wertvoller Gegenstände unter Einhaltung eines festen Limits",
+      "neurowissenschaftler": "Forscher, die das Nervensystem und das Gehirn untersuchen",
+      "rhesusaffen": "Eine in der Hirnforschung oft verwendete Affenart",
+      "william stauffer": "Wissenschaftler, der 2023 das Verhalten der Tiere untersuchte",
+      "arithmetik": "Teilgebiet der Mathematik, das sich mit Rechenoperationen befasst",
+      "blickerfassung": "Technik zur Messung der Augenbewegungen und Blickrichtung",
+      "metrik": "Ein Messwert oder Maßstab zur Quantifizierung bestimmter Eigenschaften",
+      "algorithmus": "Eindeutige Handlungsvorschrift zur Lösung eines Problems",
+      "neuronen": "Nervenzellen zur Weiterleitung von Informationen",
+      "dorsolateralen präfrontalen kortex": "Hirnareal, das an Planung und Entscheidungsfindung beteiligt ist"
+    },
+    "es": {
+      "macacos": "Especie de primates utilizada en investigación científica por su alta capacidad cognitiva.",
+      "aritmética": "Rama de la matemática que estudia los números y las operaciones básicas.",
+      "algoritmo": "Conjunto ordenado de operaciones sistemáticas que permite hacer un cálculo.",
+      "métrica": "Sistema de medida empleado para cuantificar una característica o rendimiento.",
+      "corteza prefrontal": "Región del cerebro anterior involucrada en la planificación y la toma de decisiones.",
+      "neuronas": "Células del sistema nervioso que transmiten información mediante impulsos.",
+      "deliberación": "Proceso de reflexionar sobre los pros y los contras antes de decidir.",
+      "recompensas": "Estímulos positivos otorgados para reforzar una conducta determinada."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-17T03:08:07.724Z"
+}

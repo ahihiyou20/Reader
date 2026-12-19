@@ -1,0 +1,257 @@
+{
+  "slug": "cleaning-quantum-noise-by-stacking-imperfect-states",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=cleaning-quantum-noise-by-stacking-imperfect-states",
+  "category": "technology",
+  "tags": [
+    "quantum computing",
+    "qubits",
+    "quantum noise",
+    "physics",
+    "mit"
+  ],
+  "title": {
+    "en": "Cleaning Quantum Noise by Stacking Imperfect States",
+    "vi": "Làm sạch nhiễu lượng tử bằng cách xếp chồng các trạng thái lỗi",
+    "fr": "Nettoyer le bruit quantique en empilant des états imparfaits",
+    "de": "Quantenrauschen durch das Stapeln unvollkommener Zustände bereinigen",
+    "es": "Limpieza de ruido cuántico apilando estados imperfectos"
+  },
+  "hook": {
+    "en": "Quantum processors gain computational speed through superposition, yet stray environmental disturbances easily ruin these sensitive physical states. Any direct observation to inspect errors instantly collapses the data. Physicists at MIT resolved this standoff by building a protocol that discards random interference without measuring the underlying quantum states, achieving cleaner outputs on existing hardware.",
+    "vi": "Bộ xử lý lượng tử đạt tốc độ tính toán vượt trội nhờ hiện tượng chồng chập, nhưng những xáo trộn môi trường rất dễ phá hủy trạng thái mong manh này. Mọi phép đo trực tiếp để kiểm tra lỗi đều làm sụp đổ dữ liệu. Các nhà vật lý tại MIT giải quyết bế tắc này bằng cách loại bỏ nhiễu ngẫu nhiên mà không cần đo đạc trạng thái lượng tử.",
+    "fr": "Les processeurs quantiques gagnent en vitesse de calcul grâce à la superposition, mais des perturbations environnementales parasites détruisent facilement ces états physiques fragiles. Toute observation directe pour inspecter les erreurs détruit instantanément les données. Des physiciens du MIT ont résolu ce dilemme en créant un protocole qui élimine les interférences aléatoires sans mesurer les états quantiques sous-jacents, obtenant ainsi des résultats plus propres sur le matériel existant.",
+    "de": "Quantenprozessoren gewinnen Rechengeschwindigkeit durch Superposition, doch unerwünschte Umwelteinflüsse ruinieren diese empfindlichen physikalischen Zustände leicht. Jede direkte Beobachtung zur Fehlerprüfung lässt die Daten sofort kollabieren. Physiker am MIT lösten dieses Dilemma, indem sie ein Protokoll entwickelten, das zufällige Störungen verwirft, ohne die zugrundeliegenden Quantenzustände zu messen, und so auf bestehender Hardware sauberere Ergebnisse erzielt.",
+    "es": "Los procesadores cuánticos ganan velocidad de cálculo mediante la superposición, pero las perturbaciones ambientales parásitas arruinan fácilmente estos delicados estados físicos. Cualquier observación directa para inspeccionar errores destruye los datos de inmediato. Unos físicos del MIT resolvieron este dilema creando un protocolo que descarta la interferencia aleatoria sin medir los estados cuánticos subyacentes, logrando resultados más limpios en el hardware actual."
+  },
+  "sections": [
+    {
+      "heading_en": "The cost of quantum noise",
+      "heading_vi": "Cái giá của nhiễu lượng tử",
+      "body_en": "Qubits store information across multiple states simultaneously, but environmental interactions cause cascading errors across neighboring particles {source}. Standard **quantum error correction** prevents this decay by encoding one logical qubit into many physical qubits before computation starts. This established safeguard demands complex circuit alterations and deep advance knowledge of the error environment, which limits its reach when states remain hard to characterize.",
+      "body_vi": "Qubit lưu trữ thông tin đồng thời trên nhiều trạng thái, nhưng tương tác với môi trường dễ gây lỗi dây chuyền giữa các hạt lân cận {source}. Phương pháp **sửa lỗi lượng tử** (*quantum error correction*) truyền thống ngăn suy thoái bằng cách mã hóa một qubit logic vào nhiều qubit vật lý từ trước khi tính toán. Kỹ thuật này đòi hỏi thiết kế lại mạch phức tạp và cần hiểu rõ loại nhiễu ngay từ đầu.",
+      "heading_fr": "Le coût du bruit quantique",
+      "body_fr": "Les qubits stockent l'information sur plusieurs états simultanément, mais les interactions environnementales provoquent des erreurs en cascade sur les particules voisines {source}. La **correction d'erreurs quantiques** standard prévient cette dégradation en encodant un qubit logique dans de nombreux qubits physiques avant le début du calcul. Cette mesure de protection établie exige des modifications complexes des circuits et une connaissance approfondie et préalable de l'environnement des erreurs, ce qui limite sa portée lorsque les états restent difficiles à caractériser.",
+      "heading_de": "Die Kosten des Quantenrauschens",
+      "body_de": "Qubits speichern Informationen gleichzeitig in mehreren Zuständen, doch Wechselwirkungen mit der Umwelt verursachen kaskadenartige Fehler bei benachbarten Teilchen {source}. Die klassische **Quantenfehlerkorrektur** verhindert diesen Zerfall, indem sie ein logisches Qubit in viele physikalische Qubits codiert, bevor die Berechnung beginnt. Diese bewährte Schutzmaßnahme erfordert komplexe Schaltungsänderungen und tiefgehende Vorkenntnisse über die Fehlerumgebung, was ihre Reichweite einschränkt, wenn Zustände schwer zu charakterisieren sind.",
+      "heading_es": "El costo del ruido cuántico",
+      "body_es": "Los cúbits almacenan información en múltiples estados de manera simultánea, pero las interacciones ambientales provocan errores en cascada en las partículas vecinas {source}. La **corrección de errores cuánticos** estándar evita este deterioro codificando un cúbit lógico en muchos cúbits físicos antes de que empiece el cálculo. Esta medida de protección ya establecida exige modificaciones complejas en los circuitos y un conocimiento previo y profundo del entorno de errores, lo cual limita su alcance cuando los estados son difíciles de caracterizar."
+    },
+    {
+      "heading_en": "Overlaying multiple copies",
+      "heading_vi": "Xếp chồng nhiều bản sao",
+      "body_en": "MIT researchers Zhaoyi Li, Isaac Chuang, and their colleagues introduced [y:quantum purity amplification], a concept discussed since the 1990s. The protocol runs identical quantum circuits several times to yield multiple copies of the target state. Because disturbances hit each run unpredictably, a mathematical symmetrization process merges the results. The system [p:identifies shared features] across the copies and discards mismatched fluctuations as noise, without performing direct measurements.",
+      "body_vi": "Nhóm nghiên cứu tại MIT gồm Zhaoyi Li, Isaac Chuang cùng các cộng sự áp dụng kỹ thuật [y:khuếch đại độ thuần khiết lượng tử] (*quantum purity amplification*). Giao thức này chạy các mạch lượng tử tương tự nhiều lần để tạo ra nhiều bản sao của cùng một trạng thái. Do nhiễu xuất hiện ngẫu nhiên ở mỗi lần chạy, quy trình đối xứng hóa toán học sẽ ghép các bản sao lại. Hệ thống [p:nhận diện đặc điểm chung] giữa các bản sao rồi lọc bỏ sai lệch mà không cần đo trực tiếp.",
+      "heading_fr": "Superposer plusieurs copies",
+      "body_fr": "Les chercheurs du MIT Zhaoyi Li, Isaac Chuang et leurs collègues ont introduit [y:l'amplification de pureté quantique], un concept évoqué depuis les années 1990. Le protocole exécute plusieurs fois des circuits quantiques identiques pour produire plusieurs copies de l'état cible. Étant donné que les perturbations touchent chaque exécution de manière imprévisible, un processus de symétrization mathématique fusionne les résultats. Le système [p:identifie les caractéristiques partagées] entre les copies et rejette les fluctuations discordantes comme du bruit, sans effectuer de mesures directes.",
+      "heading_de": "Überlagerung mehrerer Kopien",
+      "body_de": "Die MIT-Forscher Zhaoyi Li, Isaac Chuang und ihre Kollegen stellten [y:Quantenreinheitsverstärkung] vor, ein Konzept, das seit den 1990er Jahren diskutiert wird. Das Protokoll führt identische Quantenschaltkreise mehrmals aus, um mehrere Kopien des Zielzustands zu erzeugen. Da Störungen jeden Durchlauf unvorhersehbar treffen, führt ein mathematischer Symmetrisierungsprozess die Ergebnisse zusammen. Das System [p:identifiziert gemeinsame Merkmale] über die Kopien hinweg und verwirft abweichende Fluktuationen als Rauschen, ohne direkte Messungen durchzuführen.",
+      "heading_es": "Superposición de múltiples copias",
+      "body_es": "Los investigadores del MIT Zhaoyi Li, Isaac Chuang y sus colegas presentaron la [y:amplificación de pureza cuántica], un concepto analizado desde la década de 1990. El protocolo ejecuta circuitos cuánticos idénticos varias veces para producir múltiples copias del estado de interés. Debido a que las perturbaciones afectan cada ejecución de forma impredecible, un proceso matemático de simetrización fusiona los resultados. El sistema [p:identifica características compartidas] entre las copias y descarta las fluctuaciones discordantes como ruido, sin realizar mediciones directas."
+    },
+    {
+      "heading_en": "Verification on cloud hardware",
+      "heading_vi": "Thử nghiệm trên phần cứng đám mây",
+      "body_en": "The team ran tests on IBM superconducting chips Boston and Marrakesh, which contain 156 transmon qubits each. Applying the sequence to five copies of a two-qubit state **boosted fidelity by up to about 10 percentage points**. The method functions on outputs after computation concludes, and the physicists plan to test the sequence on arrays of trapped ions and neutral atoms.",
+      "body_vi": "Nhóm thử nghiệm trên các vi xử lý siêu dẫn Boston và Marrakesh của IBM với 156 qubit transmon mỗi chip. Khi triển khai trên năm bản sao của trạng thái hai qubit, giao thức **tăng độ chuẩn xác lên tới khoảng 10 điểm phần trăm**. Phương pháp này xử lý kết quả sau khi phép tính hoàn tất, và nhóm nghiên cứu dự định tiếp tục thử nghiệm trên mảng nguyên tử trung hòa cùng ion bẫy.",
+      "heading_fr": "Vérification sur le matériel cloud",
+      "body_fr": "L'équipe a effectué des tests sur les puces supraconductrices Boston et Marrakesh d'IBM, qui contiennent chacune 156 qubits transmon. L'application de la séquence à cinq copies d'un état à deux qubits a **augmenté la fidélité de près de 10 points de pourcentage**. La méthode fonctionne sur les résultats une fois le calcul terminé, et les physiciens prévoient de tester la séquence sur des réseaux d'ions piégés et d'atomes neutres.",
+      "heading_de": "Überprüfung auf Cloud-Hardware",
+      "body_de": "Das Team führte Tests auf den supraleitenden IBM-Chips Boston und Marrakesh durch, die jeweils 156 Transmon-Qubits enthalten. Die Anwendung der Sequenz auf fünf Kopien eines Zustands mit zwei Qubits **steigerte die Fiduzialität um bis zu etwa zehn Prozentpunkte**. Die Methode funktioniert bei Ausgaben nach Abschluss der Berechnung, und die Physiker planen, die Sequenz an Arrays aus gefangenen Ionen und neutralen Atomen zu testen.",
+      "heading_es": "Verificación en hardware de la nube",
+      "body_es": "El equipo realizó pruebas en los chips superconductores de IBM llamados Boston y Marrakesh, que contienen 156 cúbits de transmón cada uno. Al aplicar la secuencia a cinco copias de un estado de dos cúbits, **la fidelidad aumentó hasta en unos 10 puntos porcentuales**. El método funciona en los resultados una vez concluido el cálculo, y los físicos planean probar la secuencia en matrices de iones atrapados y átomos neutros."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT News | Massachusetts Institute of Technology (2026)",
+      "url": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1659959103888-ea4ab754e6f6?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1659959103888-ea4ab754e6f6?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Max Petrunin",
+    "authorUrl": "https://unsplash.com/@mvogulov?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/n5GgAs1_RXQ",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/n5GgAs1_RXQ/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797246735/pagemoor/covers/cleaning-quantum-noise-by-stacking-imperfect-states-178908.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797246736/pagemoor/covers/cleaning-quantum-noise-by-stacking-imperfect-states-178908-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-178908/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Jennifer Chu | MIT News"
+    ],
+    "originalTitle": "A new protocol “purifies” qubits to preserve their fragile states",
+    "originalUrl": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+    "publisher": "MIT News | Massachusetts Institute of Technology",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Like stacking five blurry photos of a landmark to expose the sharp structure underneath, this protocol extracts a reliable signal out of corrupted quantum states. [p:Can post-computation filtering resolve noise bottlenecks faster] than engineering complex physical shields inside tomorrow's computers?",
+    "vi": "Giống như việc xếp chồng năm bức ảnh mờ của cùng một cảnh vật để lộ ra chi tiết sắc nét, giao thức này trích xuất tín hiệu chuẩn xác từ các trạng thái lượng tử bị lỗi. [p:Liệu việc lọc dữ liệu sau tính toán có giải quyết tắc nghẽn do nhiễu nhanh hơn] cách tạo vỏ bọc vật lý phức tạp bên trong máy tính?",
+    "fr": "À l'instar de l'empilement de cinq photos floues d'un monument pour révéler la structure nette sous-jacente, ce protocole extrait un signal fiable d'états quantiques corrompus. [p:Le filtrage post-calcul peut-il résoudre les goulets d'étranglement dus au bruit plus rapidement] que la conception de blindages physiques complexes dans les ordinateurs de demain ?",
+    "de": "Wie das Stapeln von fünf verschwommenen Fotos eines Wahrzeichens, um die scharfe Struktur darunter freizulegen, extrahiert dieses Protokoll ein verlässliches Signal aus beschädigten Quantenzuständen. [p:Kann eine Filterung nach der Berechnung Rauschengpässe schneller lösen] als das Konstruieren komplexer physikalischer Abschirmungen in den Computern von morgen?",
+    "es": "Al igual que apilar cinco fotos borrosas de un monumento para revelar su estructura nítida, este protocolo extrae una señal confiable a partir de estados cuánticos corrompidos. [p:¿Puede el filtrado posterior al cálculo resolver los cuellos de botella del ruido] más rápido que diseñar escudos físicos complejos dentro de las computadoras del mañana?"
+  },
+  "applySteps": {
+    "en": [
+      "Identify independent noisy samples of the same signal to prepare for mathematical comparison.",
+      "Isolate features that remain identical across every copy while marking divergent data as interference.",
+      "Discard the conflicting variations to retain an unmeasured, higher-fidelity output."
+    ],
+    "vi": [
+      "Xác định các mẫu tín hiệu độc lập có nhiễu của cùng một trạng thái để chuẩn bị đối chiếu.",
+      "Phân lập các đặc tính trùng khớp giữa mọi bản sao và đánh dấu những điểm sai lệch là tạp âm.",
+      "Loại bỏ các biến thiên sai lệch để giữ lại kết quả thuần khiết hơn mà không làm sụp đổ trạng thái."
+    ],
+    "fr": [
+      "Identifier des échantillons bruyants indépendants du même signal pour préparer la comparaison mathématique.",
+      "Isoler les caractéristiques qui restent identiques dans chaque copie tout en marquant les données divergentes comme des interférences.",
+      "Écarter les variations contradictoires pour conserver un résultat non mesuré et de plus haute fidélité."
+    ],
+    "de": [
+      "Identifiziere unabhängige, rauschbehaftete Proben desselben Signals, um sie auf den mathematischen Vergleich vorzubereiten.",
+      "Isoliere Merkmale, die über jede Kopie hinweg identisch bleiben, während abweichende Daten als Interferenzen markiert werden.",
+      "Verwirf die widersprüchlichen Variationen, um eine ungemessene Ausgabe höherer Güte beizubehalten."
+    ],
+    "es": [
+      "Identificar muestras ruidosas e independientes de la misma señal para prepararlas de cara a su comparación matemática.",
+      "Aislar las características que permanecen idénticas en cada copia mientras se marcan los datos divergentes como interferencia.",
+      "Descartar las variaciones conflictivas para conservar un resultado no medido y de mayor fidelidad."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1659959103888-ea4ab754e6f6?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1659959103888-ea4ab754e6f6?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Max Petrunin",
+      "authorUrl": "https://unsplash.com/@mvogulov?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/n5GgAs1_RXQ",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/n5GgAs1_RXQ/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1676911809746-85d90edbbe4a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1676911809746-85d90edbbe4a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Shubham Dhage",
+      "authorUrl": "https://unsplash.com/@shubhudi?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/lY0-Y3kX5ps",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/lY0-Y3kX5ps/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1681908571122-97f349e1ace0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1681908571122-97f349e1ace0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Planet Volumes",
+      "authorUrl": "https://unsplash.com/@planetvolumes?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/7dRmpT3vxV8",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/7dRmpT3vxV8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1719496175596-7da518b2e1e3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1719496175596-7da518b2e1e3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Steve A Johnson",
+      "authorUrl": "https://unsplash.com/@steve_j?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/lvdzxaQw9VA",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/lvdzxaQw9VA/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8Q2xlYW5pbmclMjBRdWFudHVtJTIwTm9pc2UlMjBieSUyMFN0YWNraW5nJTIwSW1wZXJmZWN0JTIwU3RhdGVzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3MjQ1ODAzfDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdMoRisIS0NzD1C5WBQYAA+danjr3/dpGGTz0BdSSd13PfEd74JSYnzhD1ONqUccNRwQCX+rmbVtHttuQ4kKq/sFvYXFNtYWRkmAAv0aBJtQVD4ZO9TmxjebE0EASDpgIQgAA=",
+  "dominant": "#3f358a",
+  "publishAt": "2026-12-14T10:39:36.350Z",
+  "ai": {
+    "fields": [
+      "summary",
+      "vi",
+      "keyPoint",
+      "applySteps",
+      "en",
+      "fr",
+      "de",
+      "es"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "glossary": {
+    "en": {
+      "quantum processors": "Hardware that uses quantum mechanics to process complex data computations.",
+      "superposition": "A fundamental principle where a physical system exists in multiple states simultaneously.",
+      "qubits": "Basic units of quantum information analogous to classical computing bits.",
+      "quantum error correction": "Methods used in quantum computing to protect information from environmental noise.",
+      "logical qubit": "An abstract unit of quantum information protected against errors by many physical qubits.",
+      "quantum purity amplification": "A protocol merging multiple copies of a state to eliminate noise without measurement.",
+      "symmetrization": "A mathematical process aligning shared features across multiple experimental results.",
+      "superconducting chips": "Processor hardware utilizing electrical circuits with zero resistance at very low temperatures.",
+      "transmon qubits": "A type of superconducting qubit designed to reduce sensitivity to charge noise.",
+      "fidelity": "A measure of how closely an experimental quantum state matches the target state.",
+      "trapped ions": "Charged atomic particles confined by electromagnetic fields to serve as qubits.",
+      "neutral atoms": "Uncharged atoms held in optical lattices used for quantum processing experiments."
+    },
+    "vi": {
+      "qubit": "Đơn vị thông tin lượng tử cơ bản trong máy tính lượng tử.",
+      "sửa lỗi lượng tử": "Kỹ thuật ngăn chặn sự suy thoái dữ liệu trong hệ thống lượng tử.",
+      "qubit logic": "Đơn vị thông tin được bảo vệ bằng cách mã hóa qua nhiều qubit vật lý.",
+      "qubit vật lý": "Phần cứng thực tế lưu trữ thông tin lượng tử.",
+      "khuếch đại độ thuần khiết lượng tử": "Giao thức giúp làm sạch tín hiệu lượng tử khỏi các nhiễu loạn.",
+      "đối xứng hóa toán học": "Quy trình tính toán để ghép các bản sao trạng thái lại với nhau.",
+      "vi xử lý siêu dẫn": "Chip máy tính sử dụng mạch siêu dẫn để vận hành các qubit.",
+      "qubit transmon": "Một loại qubit siêu dẫn phổ biến được thiết kế để giảm thiểu nhiễu.",
+      "ion bẫy": "Công nghệ giữ các ion bằng điện trường để tạo thành qubit.",
+      "nguyên tử trung hòa": "Hệ thống nguyên tử được giữ bằng bẫy quang học làm nền tảng tính toán."
+    },
+    "fr": {
+      "qubits": "Unités fondamentales d'information dans l'informatique quantique.",
+      "correction d'erreurs quantiques": "Méthode traditionnelle protégeant l'information quantique contre les perturbations.",
+      "amplification de pureté quantique": "Concept augmentant la qualité des états quantiques par recoupement.",
+      "symétrization": "Opération mathématique rendant les résultats invariants par permutation.",
+      "puces supraconductrices": "Circuits électroniques fonctionnant à très basse température.",
+      "qubits transmon": "Type spécifique de qubits supraconducteurs résistants au bruit.",
+      "fidélité": "Mesure de la ressemblance entre un état quantique obtenu et l'état idéal.",
+      "ions piégés": "Technologie utilisant des ions confinés par des champs électromagnétiques."
+    },
+    "de": {
+      "qubits": "Die grundlegenden Informationseinheiten in Quantencomputern.",
+      "quantenfehlerkorrektur": "Verfahren zum Schutz vor Datenverlusten durch Umwelteinflüsse.",
+      "quantenreinheitsverstärkung": "Ein Konzept zur Bereinigung von Zuständen durch mehrfache Kopien.",
+      "symmetrisierungsprozess": "Mathematischer Abgleich mehrerer identischer Berechnungsergebnisse.",
+      "fluktuationen": "Unvorhersehbare und schwankende Störungen im System.",
+      "transmon-qubits": "Spezielle supraleitende Bausteine auf modernen Prozessoren.",
+      "fiduzialität": "Ein Maß für die Zuverlässigkeit und Genauigkeit von Ausgaben.",
+      "quantenprozessoren": "Prozessoren, die quantenmechanische Effekte zur Berechnung nutzen."
+    },
+    "es": {
+      "cúbits": "Unidades básicas de información cuántica que pueden existir en múltiples estados a la vez.",
+      "corrección de errores cuánticos": "Método para proteger la información cuántica contra la degradación ambiental mediante la redundancia de datos.",
+      "amplificación de pureza cuántica": "Técnica matemática que resalta las características válidas combinando múltiples copias de estados cuánticos.",
+      "simetrización": "Proceso matemático para alinear y combinar propiedades compartidas entre diferentes conjuntos de datos.",
+      "fidelidad": "Medida de precisión que indica qué tan bien un estado cuántico coincide con el original deseado.",
+      "cúbits de transmón": "Tipo de circuito superconductor ampliamente utilizado para construir procesadores cuánticos actuales.",
+      "iones atrapados": "Átomos cargados mantenidos en su sitio mediante campos electromagnéticos para procesar información cuántica.",
+      "superposición": "Principio cuántico que permite a un sistema estar en varios estados posibles de manera simultánea."
+    }
+  }
+}

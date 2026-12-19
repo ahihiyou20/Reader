@@ -1,0 +1,254 @@
+{
+  "slug": "the-quest-for-universal-antivenom",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=the-quest-for-universal-antivenom",
+  "category": "health",
+  "tags": [
+    "antivenom",
+    "toxins",
+    "medical research",
+    "snakes"
+  ],
+  "title": {
+    "en": "The Quest for Universal Antivenom",
+    "vi": "Hành Trình Tìm Kiếm Huyết Thanh Kháng Nọc Đa Năng",
+    "fr": "La Quête d'un Antivenin Universel",
+    "de": "Die Suche nach dem universellen Gegengift",
+    "es": "La búsqueda del antiveneno universal"
+  },
+  "hook": {
+    "en": "Traditional antivenom production relies on farming animals and carries severe risks of allergic shock. Researchers are now developing synthetic treatments in laboratories to neutralize lethal toxins without animal hosts, offering hope for a safer global standard.",
+    "vi": "Quá trình sản xuất huyết thanh kháng nọc truyền thống phụ thuộc vào việc nuôi động vật và tiềm ẩn nguy cơ sốc phản vệ nghiêm trọng. Các nhà nghiên cứu đang phát triển phương pháp tổng hợp trong phòng thí nghiệm để vô hiệu hóa độc tố mà không cần vật chủ là động vật, thắp lên hy vọng về một tiêu chuẩn an toàn hơn trên toàn cầu.",
+    "fr": "La production traditionnelle d'antivenin repose sur l'élevage d'animaux et comporte des risques graves de choc allergique. Des chercheurs développent actuellement des traitements synthétiques en laboratoire pour neutraliser les toxines mortelles sans hôtes animaux, offrant l'espoir d'une norme mondiale plus sûre.",
+    "de": "Die herkömmliche Herstellung von Gegengiften basiert auf der Haltung von Tieren und birgt ein schweres Risiko eines allergischen Schocks. Forscher entwickeln nun synthetische Behandlungen im Labor, um tödliche Toxine ohne tierische Wirte zu neutralisieren, was Hoffnung auf einen sichereren globalen Standard bietet.",
+    "es": "La producción tradicional de antiveneno depende de la crianza de animales y conlleva graves riesgos de shock alérgico. Los investigadores ahora están desarrollando tratamientos sintéticos en laboratorios para neutralizar toxinas letales sin huéspedes animales, ofreciendo esperanza para un estándar global más seguro."
+  },
+  "sections": [
+    {
+      "heading_en": "The Cost of Production",
+      "heading_vi": "Chi Phí Sản Xuất",
+      "body_en": "Traditional antivenom is manufactured by injecting small amounts of venom into horses, sheep, or cows to trigger antibody production {source}. This method remains expensive and requires specialized facilities to handle dangerous creatures like snakes, spiders, and scorpions safely.",
+      "body_vi": "Huyết thanh kháng nọc truyền thống được sản xuất bằng cách tiêm một lượng nhỏ nọc độc vào ngựa, cừu hoặc bò để kích thích tạo kháng thể {source}. Phương pháp này vẫn tốn kém và đòi hỏi các cơ sở chuyên biệt để xử lý các sinh vật nguy hiểm như rắn, nhện và bọ cạp một cách an toàn.",
+      "heading_fr": "Le Coût de la Production",
+      "body_fr": "L'antivenin traditionnel est fabriqué en injectant de petites quantités de venin à des chevaux, des moutons ou des vaches pour déclencher la production d'anticorps {source}. Cette méthode reste coûteuse et nécessite des installations spécialisées pour manipuler en toute sécurité des créatures dangereuses comme les serpents, les araignées et les scorpions.",
+      "heading_de": "Die Kosten der Produktion",
+      "body_de": "Herkömmliches Gegengift wird hergestellt, indem kleine Mengen Gift in Pferde, Schafe oder Kühe injiziert werden, um die Antikörperproduktion auszulösen {source}. Diese Methode bleibt teuer und erfordert spezialisierte Einrichtungen, um gefährliche Kreaturen wie Schlangen, Spinnen und Skorpione sicher zu handhaben.",
+      "heading_es": "El costo de la producción",
+      "body_es": "El antiveneno tradicional se fabrica inyectando pequeñas cantidades de veneno en caballos, ovejas o vacas para desencadenar la producción de anticuerpos {source}. Este método sigue siendo costoso y requiere instalaciones especializadas para manejar criaturas peligrosas como serpientes, arañas y escorpiones de forma segura."
+    },
+    {
+      "heading_en": "Risks of Animal Antibodies",
+      "heading_vi": "Rủi Ro Từ Kháng Thể Động Vật",
+      "body_en": "Because animal proteins form the basis of conventional treatments, about a quarter of patients experience allergic reactions. These immune responses can trigger fatal anaphylaxis, forcing physicians to wait for visible symptoms before administering treatment.",
+      "body_vi": "Vì protein động vật là nền tảng của các phương pháp điều trị thông thường, khoảng một phần tư bệnh nhân gặp phải phản ứng dị ứng. Các phản ứng miễn dịch này có thể gây sốc phản vệ tử vong, buộc các bác sĩ phải chờ các triệu chứng xuất hiện rõ ràng trước khi tiêm thuốc.",
+      "heading_fr": "Les Risques des Anticorps Animaux",
+      "body_fr": "Puisque les protéines animales constituent la base des traitements conventionnels, environ un quart des patients subissent des réactions allergiques. Ces réponses immunitaires peuvent déclencher une anaphylaxie fatale, obligeant les médecins à attendre l'apparition de symptômes visibles avant d'administrer le traitement.",
+      "heading_de": "Risiken tierischer Antikörper",
+      "body_de": "Da tierische Proteine die Grundlage konventioneller Behandlungen bilden, erleidet etwa ein Viertel der Patienten allergische Reaktionen. Diese Immunreaktionen können eine tödliche Anaphylaxie auslösen, was Ärzte dazu zwingt, auf sichtbare Symptome zu warten, bevor sie die Behandlung verabreichen.",
+      "heading_es": "Riesgos de los anticuerpos animales",
+      "body_es": "Debido a que las proteínas animales forman la base de los tratamientos convencionales, aproximadamente una cuarta parte de los pacientes experimentan reacciones alérgicas. Estas respuestas inmunitarias pueden desencadenar una anafilaxia fatal, obligando a los médicos a esperar síntomas visibles antes de administrar el tratamiento."
+    },
+    {
+      "heading_en": "Laboratory Breakthroughs",
+      "heading_vi": "Bước Đột Phá Trong Phòng Thí Nghiệm",
+      "body_en": "Researchers are testing laboratory-grown cells to produce synthetic versions of long-chain three-finger alpha-neurotoxins. Testing against billions of artificial human antibodies identified an effective candidate named 95Mat5, which successfully protected mice from lethal neurotoxin doses.",
+      "body_vi": "Các nhà nghiên cứu đang thử nghiệm các tế bào nuôi cấy trong phòng thí nghiệm để tạo ra các phiên bản tổng hợp của chất độc thần kinh alpha chuỗi dài ba ngón. Quá trình thử nghiệm với hàng tỷ kháng thể nhân tạo của con người đã xác định được ứng viên hiệu quả mang tên 95Mat5, giúp bảo vệ chuột khỏi liều độc tố gây chết người.",
+      "heading_fr": "Les Avancées en Laboratoire",
+      "body_fr": "Des chercheurs testent des cellules cultivées en laboratoire pour produire des versions synthétiques d'alpha-neurotoxines à trois doigts à chaîne longue. Des tests menés contre des milliards d'anticorps humains artificiels ont permis d'identifier un candidat efficace nommé 95Mat5, qui a protégé avec succès des souris contre des doses mortelles de neurotoxines.",
+      "heading_de": "Labor-Durchbrüche",
+      "body_de": "Forscher testen im Labor gezüchtete Zellen, um synthetische Versionen von langkettigen Dreifinger-Alpha-Neurotoxinen herzustellen. Tests gegen Milliarden künstlicher menschlicher Antikörper identifizierten einen wirksamen Kandidaten namens 95Mat5, der Mäuse erfolgreich vor tödlichen Neurotoxindosen schützte.",
+      "heading_es": "Avances de laboratorio",
+      "body_es": "Los investigadores están probando células cultivadas en laboratorio para producir versiones sintéticas de alfanewrotoxinas de tres dedos de cadena larga. Las pruebas contra miles de millones de anticuerpos humanos artificiales identificaron un candidato eficaz llamado 95Mat5, que protegió con éxito a los ratones de dosis letales de neurotoxinas."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "JSTOR Daily (2026)",
+      "url": "https://daily.jstor.org/the-quest-for-a-universal-antivenom"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1511919359175-ddb373a9f42d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1511919359175-ddb373a9f42d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Nathan Dumlao",
+    "authorUrl": "https://unsplash.com/@nate_dumlao?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/-2rkM0zPX-c",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/-2rkM0zPX-c/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797561145/pagemoor/covers/the-quest-for-universal-antivenom-143379.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797561147/pagemoor/covers/the-quest-for-universal-antivenom-143379-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-143379/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Matthew Wills"
+    ],
+    "originalTitle": "The Quest for a Universal Antivenom",
+    "originalUrl": "https://daily.jstor.org/the-quest-for-a-universal-antivenom",
+    "publisher": "JSTOR Daily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Antivenom is like a custom key that only fits one specific lock, making broad protection difficult. How might universal lab-grown antibodies change emergency medical treatment in remote areas where venomous snakes are common? [p:Consider exploring synthetic alternatives for first aid.]",
+    "vi": "Huyết thanh kháng nọc giống như một chiếc chìa khóa riêng chỉ mở được một ổ khóa duy nhất, khiến việc bảo vệ diện rộng trở nên khó khăn. Kháng thể tổng hợp trong phòng thí nghiệm có thể thay đổi việc điều trị y tế khẩn cấp ra sao ở những vùng xa xôi? [p:Hãy cân nhắc tìm hiểu các phương pháp tổng hợp thay thế cho việc sơ cứu.]",
+    "fr": "L'antivenin est comme une clé sur mesure qui ne correspond qu'à une seule serrure spécifique, ce qui rend une protection globale difficile. Comment des anticorps universels cultivés en laboratoire pourraient-ils transformer les soins médicaux d'urgence dans les zones reculées où les serpents venimeux sont courants ? [p:Envisagez d'explorer des solutions de rechange synthétiques pour les premiers secours.]",
+    "de": "Gegengift ist wie ein maßgeschneidertes Schloss, das nur zu einem bestimmten Schlüssel passt, was einen breiten Schutz schwierig macht. Wie könnten universelle im Labor gezüchtete Antikörper die medizinische Notfallversorgung in abgelegenen Gebieten verändern, in denen Giftschlangen häufig sind? [p:Erwäge die Erforschung synthetischer Alternativen für die Erste Hilfe.]",
+    "es": "El antiveneno es como una llave personalizada que solo encaja en una cerradura específica, lo que dificulta una protección amplia. ¿Cómo podrían los anticuerpos universales cultivados en laboratorio cambiar el tratamiento médico de emergencia en áreas remotas donde las serpientes venenosas son comunes? [p:Considere explorar alternativas sintéticas para los primeros auxilios.]"
+  },
+  "applySteps": {
+    "en": [
+      "Identify venomous species present in your local geographic area.",
+      "Learn standard first aid protocols for treating animal bites.",
+      "Support public health initiatives funding universal antivenom research."
+    ],
+    "vi": [
+      "Xác định các loài độc có mặt tại khu vực địa lý của bạn.",
+      "Tìm hiểu các phác đồ sơ cứu chuẩn khi xử lý vết cắn của động vật.",
+      "Hỗ trợ các sáng kiến y tế công cộng tài trợ cho nghiên cứu huyết thanh phổ rộng."
+    ],
+    "fr": [
+      "Identifier les espèces venimeuses présentes dans votre zone géographique locale.",
+      "Apprendre les protocoles standard de premiers secours pour traiter les morsures d'animaux.",
+      "Soutenir les initiatives de santé publique finançant la recherche sur l'antivenin universel."
+    ],
+    "de": [
+      "Identifiziere die in deiner lokalen geografischen Region vorkommenden Giftarten.",
+      "Lerne die Standardprotokolle für die Erste Hilfe bei Tierbissen.",
+      "Unterstütze Initiativen der öffentlichen Gesundheit, die die Erforschung universeller Gegengifte finanzieren."
+    ],
+    "es": [
+      "Identifique las especies venenosas presentes en su área geográfica local.",
+      "Aprenda los protocolos estándar de primeros auxilios para tratar mordeduras de animales.",
+      "Apoye las iniciativas de salud pública que financian la investigación de antivenenos universales."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1511919359175-ddb373a9f42d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1511919359175-ddb373a9f42d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Nathan Dumlao",
+      "authorUrl": "https://unsplash.com/@nate_dumlao?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/-2rkM0zPX-c",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/-2rkM0zPX-c/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1655504481754-d6e2d674689b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1655504481754-d6e2d674689b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Lance Reis",
+      "authorUrl": "https://unsplash.com/@lancereis?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/1d75sQ_-F-U",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/1d75sQ_-F-U/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1596177827809-37a21c6dc576?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1596177827809-37a21c6dc576?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Nathan Dumlao",
+      "authorUrl": "https://unsplash.com/@nate_dumlao?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/b3pDhtja_Z4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/b3pDhtja_Z4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8VGhlJTIwUXVlc3QlMjBmb3IlMjBVbml2ZXJzYWwlMjBBbnRpdmVub20lMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzU2MDM0N3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1709510852963-6228ab316473?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFRoZSUyMFF1ZXN0JTIwZm9yJTIwVW5pdmVyc2FsJTIwQW50aXZlbm9tJTIwaGVhbHRofGVufDF8MXx8fDE3OTc1NjAzNDd8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1709510852963-6228ab316473?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFRoZSUyMFF1ZXN0JTIwZm9yJTIwVW5pdmVyc2FsJTIwQW50aXZlbm9tJTIwaGVhbHRofGVufDF8MXx8fDE3OTc1NjAzNDd8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Jon Tyson",
+      "authorUrl": "https://unsplash.com/@jontyson?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Y806bwgm0gc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Y806bwgm0gc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFRoZSUyMFF1ZXN0JTIwZm9yJTIwVW5pdmVyc2FsJTIwQW50aXZlbm9tJTIwaGVhbHRofGVufDF8MXx8fDE3OTc1NjAzNDd8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRg4BAABXRUJQVlA4WAoAAAAQAAAADwAAGwAAQUxQSBIAAAABD3Dg/4iIIBBIQt9/gYj+hy5WUDgg1gAAAJAEAJ0BKhAAHAA+7WKpTamlo6IwCAEwHYlqAL5JiyKz3onypKGFNebnF5G8SgDNpMjSQWPD1ZHfMeCSPbyGA/Jm95t2gLzA0xEo9ywLu4e+DsJTGylW8LBuBHOpIfVCeqwRoxVtO1BwfDC/1MabFzaorh6ilsg4rGLqwtET0xc1i1UgET2E+8MgJv1DPKwL+tnG1LUXmxtIuTR30D7oR/3gSaaNH31q/nzl2VOYAvj7gMIXd7EJ3TU1pVg1yaBS6A4QLtKLU5dyVyeMrYuEGAM/fIjwAAA=",
+  "dominant": "#373436",
+  "glossary": {
+    "en": {
+      "antivenom": "A treatment used to neutralize venom from animal bites.",
+      "allergic shock": "A severe, potentially life-threatening immune system reaction.",
+      "synthetic": "Artificially produced in a laboratory rather than from natural sources.",
+      "toxins": "Poisonous substances produced within living cells or organisms.",
+      "antibody": "A blood protein produced to counter specific foreign antigens.",
+      "animal proteins": "Proteins derived from animals that can provoke human immune reactions.",
+      "anaphylaxis": "A severe, life-threatening allergic reaction to a substance.",
+      "alpha-neurotoxins": "Venom components that disrupt the nervous system functions.",
+      "95mat5": "An artificial human antibody candidate tested against neurotoxins.",
+      "neurotoxin": "A poison that acts specifically on the nervous system."
+    },
+    "vi": {
+      "huyết thanh kháng nọc": "Thuốc điều trị vết cắn hoặc đốt của động vật có độc.",
+      "sốc phản vệ": "Phản ứng dị ứng nghiêm trọng, đe dọa tính mạng con người.",
+      "kháng thể": "Protein do hệ miễn dịch tạo ra để chống lại tác nhân lạ.",
+      "protein": "Phân tử sinh học cấu thành và duy trì hoạt động tế bào.",
+      "chất độc thần kinh": "Độc tố phá vỡ hoạt động của hệ thần kinh.",
+      "kháng thể nhân tạo": "Kháng thể được tạo ra bằng phương pháp kỹ thuật trong phòng thí nghiệm.",
+      "95mat5": "Tên của kháng thể nhân tạo giúp trung hòa độc tố.",
+      "phương pháp tổng hợp": "Cách tạo ra hợp chất nhân tạo không dùng nguồn gốc động vật."
+    },
+    "fr": {
+      "antivenin": "Médicament utilisé pour neutraliser le venin d'un animal.",
+      "anaphylaxie": "Réaction allergique grave et potentiellement mortelle.",
+      "neurotoxines": "Toxines qui ciblent spécifiquement le système nerveux.",
+      "anticorps": "Protéines du système immunitaire pour combattre les intrus.",
+      "95mat5": "Nom d'un candidat anticorps synthétique efficace.",
+      "protéines": "Grandes molécules biologiques essentielles aux organismes vivants.",
+      "cellules": "Unités de base de tous les êtres vivants.",
+      "toxines": "Substances vénéneuses produites par des organismes."
+    },
+    "de": {
+      "antikörperproduktion": "Die Bildung von Eiweißen im Körper zur Abwehr von Krankheitserregern oder Giften.",
+      "anaphylaxie": "Eine schwere, lebensbedrohliche allergische Reaktion des gesamten Körpers.",
+      "alpha-neurotoxinen": "Giftstoffe, die das Nervensystem schädigen.",
+      "95mat5": "Ein im Labor getesteter, künstlicher Antikörper gegen bestimmte Gifte.",
+      "gegengift": "Ein Heilmittel zur Neutralisation von tierischen oder pflanzlichen Giften.",
+      "toxine": "Giftstoffe biologischen Ursprungs.",
+      "synthetische behandlungen": "Künstlich im Labor hergestellte Medikamente.",
+      "immunreaktionen": "Abwehrreaktionen des Körpers gegen fremde Substanzen.",
+      "neurotoxine": "Spezifische Giftstoffe, die Nervenzellen angreifen.",
+      "antikörper": "Vom Immunsystem gebildete Proteine zur Bekämpfung von Fremdkörpern."
+    },
+    "es": {
+      "antiveneno": "Medicamento utilizado para neutralizar los efectos del veneno de animales.",
+      "anticuerpos": "Proteínas del sistema inmunitario que identifican y neutralizan sustancias extrañas.",
+      "anafilaxia": "Reacción alérgica grave, repentina y potencialmente mortal.",
+      "alfanewrotoxinas": "Sustancias tóxicas que afectan el sistema nervioso.",
+      "95mat5": "Anticuerpo artificial candidato para neutralizar toxinas letales.",
+      "huéspedes": "Animales utilizados para albergar el proceso de producción biológica.",
+      "sintéticos": "Productos elaborados artificialmente en un laboratorio.",
+      "toxinas": "Sustancias venenosas producidas por organismos vivos."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-18T02:17:37.448Z"
+}
