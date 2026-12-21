@@ -1,0 +1,253 @@
+{
+  "slug": "autonomous-labs-combine-robotics-and-ai-to-accelerate-materi",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=autonomous-labs-combine-robotics-and-ai-to-accelerate-materi",
+  "category": "technology",
+  "tags": [
+    "artificial intelligence",
+    "robotics",
+    "materials science",
+    "automation"
+  ],
+  "title": {
+    "en": "Autonomous Labs Combine Robotics and AI to Accelerate Material Discovery",
+    "vi": "Phòng thí nghiệm tự trị kết hợp robot và trí tuệ nhân tạo để tăng tốc phát hiện vật liệu",
+    "fr": "Des laboratoires autonomes associent robotique et IA pour accélérer la découverte de matériaux",
+    "de": "Autonome Labore kombinieren Robotik und KI zur Beschleunigung der Materialforschung",
+    "es": "Laboratorios autónomos combinan robótica e IA para acelerar el descubrimiento de materiales"
+  },
+  "hook": {
+    "en": "Researchers are merging robotics with artificial intelligence to build self-driving laboratories that autonomously plan and execute experiments. These systems aim to bypass decades-long development timelines for clean energy materials, though major data gaps and hardware challenges remain.",
+    "vi": "Các nhà nghiên cứu đang kết hợp robot với trí tuệ nhân tạo để xây dựng các phòng thí nghiệm tự lái có khả năng tự lên kế hoạch và thực hiện thí nghiệm. Những hệ thống này nhằm vượt qua thời gian phát triển kéo dài nhiều thập kỷ đối với vật liệu năng lượng sạch, mặc dù vẫn còn những khoảng trống dữ liệu lớn và thách thức về phần cứng.",
+    "fr": "Des chercheurs unissent la robotique et l'intelligence artificielle pour créer des laboratoires autonomes qui planifient et exécutent des expériences. Ces systèmes visent à contourner des décennies de développement pour les matériaux d'énergie propre, bien que de graves lacunes de données et des défis matériels persistent.",
+    "de": "Forscher verbinden Robotik mit künstlicher Intelligenz, um selbstfahrende Labore zu bauen, die Experimente autonom planen und ausführen. Diese Systeme zielen darauf ab, jahrzehntelange Entwicklungszeiten für saubere Energiematerialien zu umgehen, obwohl große Datenlücken und Hardware-Herausforderungen bestehen bleiben.",
+    "es": "Los investigadores están uniendo la robótica con la inteligencia artificial para construir laboratorios de conducción autónoma que planean y ejecutan experimentos por sí mismos {source}. Estos sistemas buscan evitar cronogramas de desarrollo de décadas para materiales de energía limpia, aunque persisten importantes vacíos de datos y desafíos de hardware."
+  },
+  "sections": [
+    {
+      "heading_en": "The Closed-Loop Cycle",
+      "heading_vi": "Chu trình khép kín",
+      "body_en": "Self-driving laboratories operate as continuous flywheels powered by machine learning {source}. Given a specific objective, the system devises hypotheses, synthesizes samples, and characterizes properties. Results feed back into the models to guide subsequent tests automatically. This closed-loop process allows platforms to test billions of combinations without human intervention at every single step.",
+      "body_vi": "Các phòng thí nghiệm tự lái hoạt động như những bánh đà liên tục được cung cấp năng lượng bởi học máy (*machine learning*) {source}. Khi nhận được mục tiêu cụ thể, hệ thống sẽ đưa ra các giả thuyết, tổng hợp mẫu và mô tả đặc tính. Kết quả được đưa ngược trở lại các mô hình để tự động hướng dẫn các thử nghiệm tiếp theo. Quá trình khép kín này cho phép các nền tảng thử nghiệm hàng tỷ kết hợp mà không cần sự can thiệp của con người ở từng bước.",
+      "heading_fr": "Le cycle en boucle fermée",
+      "body_fr": "Les laboratoires autoguidés fonctionnent comme des volants continus alimentés par l'apprentissage automatique {source}. Étant donné un objectif précis, le système formule des hypothèses, synthétise des échantillons et caractérise des propriétés. Les résultats réinjectent les modèles pour guider automatiquement les tests suivants. Ce processus en boucle fermée permet aux plateformes de tester des milliards de combinaisons sans intervention humaine à chaque étape.",
+      "heading_de": "Der geschlossene Kreislauf",
+      "body_de": "Selbstfahrende Labore arbeiten als kontinuierliche Schwungräder, die durch maschinelles Lernen angetrieben werden {source}. Angesichts eines bestimmten Ziels entwirft das System Hypothesen, synthetisiert Proben und charakterisiert Eigenschaften. Die Ergebnisse fließen automatisch in die Modelle zurück, um nachfolgende Tests zu leiten. Dieser geschlossene Kreislauf ermöglicht es Plattformen, Milliarden von Kombinationen ohne menschliches Eingreifen bei jedem einzelnen Schritt zu testen.",
+      "heading_es": "El ciclo de bucle cerrado",
+      "body_es": "Los laboratorios de conducción autónoma operan como volantes continuos impulsados por aprendizaje automático {source}. Dado un objetivo específico, el sistema elabora hipótesis, sintetiza muestras y caracteriza propiedades. Los resultados se devuelven automáticamente a los modelos para guiar pruebas posteriores. Este proceso de bucle cerrado permite que las plataformas prueben miles de millones de combinaciones sin intervención humana en cada paso."
+    },
+    {
+      "heading_en": "Early Breakthroughs",
+      "heading_vi": "Những bước đột phá ban đầu",
+      "body_en": "Atinary Technologies partnered with dsm-firmenich to optimize a hydroformylation catalyst, reducing the required rhodium by ninety-seven percent within a month. Meanwhile, Radical AI utilized its System One facility to produce twelve hundred distinct samples, discovering over three hundred novel high-entropy alloys. Dunia Innovations formulated a catalytic ink for electrolyzers fifty times faster than conventional methods.",
+      "body_vi": "Công ty Atinary Technologies đã hợp tác với dsm-firmenich để tối ưu hóa chất xúc tác hydroformyl hóa (*hydroformylation*), giảm lượng rhodium cần thiết xuống chín mươi bảy phần trăm trong vòng một tháng. Trong khi đó, Radical AI đã sử dụng cơ sở System One để sản xuất một nghìn hai trăm mẫu riêng biệt, phát hiện hơn ba trăm hợp kim entropy cao (*high-entropy alloys*) mới lạ. Dunia Innovations đã pha chế loại mực xúc tác cho các thiết bị phân hủy nước nhanh hơn năm mươi lần so với các phương pháp thông thường.",
+      "heading_fr": "Premières avancées",
+      "body_fr": "Atinary Technologies s'est associée à dsm-firmenich pour optimiser un catalyseur d'hydroformylation, réduisant de quatre-vingt-dix-sept pour cent le rhodium requis en un mois. Pendant ce temps, Radical AI a exploité son installation System One pour fabriquer mille deux cents échantillons distincts, découvrant plus de trois cents nouveaux alliages à haute entropie. Dunia Innovations a formulé une encre catalytique pour électrolyseurs cinquante fois plus vite que les méthodes traditionnelles.",
+      "heading_de": "Frühe Durchbrüche",
+      "body_de": "Atinary Technologies tat sich mit dsm-firmenich zusammen, um einen Hydroformylierungskatalysator zu optimieren, wodurch das benötigte Rhodium innerhalb eines Monats um siebenundneunzig Prozent reduziert wurde. Unterdessen nutzte Radical AI seine Anlage System One, um zwöluhundert verschiedene Proben herzustellen und über dreihundert neuartige Hochenergielegierungen zu entdecken. Dunia Innovations formulierte eine katalytische Tinte für Elektrolyseure fünfzigmal schneller als herkömmliche Methoden.",
+      "heading_es": "Avances tempranos",
+      "body_es": "Atinary Technologies se asoció con dsm-firmenich para optimizar un catalizador de hidroformilación, reduciendo el rodio requerido en un noventa y siete por ciento en un mes. Mientras tanto, Radical AI utilizó su instalación System One para producir mil doscientas muestras distintas, descubriendo más de trescientas nuevas aleaciones de alta entropía. Dunia Innovations formuló una tinta catalítica para electrolizadores cincuenta veces más rápido que los métodos convencionales."
+    },
+    {
+      "heading_en": "Remaining Hurdles",
+      "heading_vi": "Những trở ngại còn lại",
+      "body_en": "Despite these successes, labs struggle with a shortage of complete experimental data and negative results in scientific literature. Most systems remain limited to simple, single-step syntheses. To address data scarcity, Dunia Innovations plans to launch GigaLab in twenty twenty-eight, a facility designed to generate terabytes of structured training data.",
+      "body_vi": "Bất chấp những thành công này, các phòng thí nghiệm vẫn vật lộn với tình trạng thiếu dữ liệu thực nghiệm toàn diện và các kết quả âm tính trong tài liệu khoa học. Hầu hết các hệ thống vẫn bị giới hạn ở các quá trình tổng hợp một bước đơn giản. Để giải quyết tình trạng khan hiếm dữ liệu, Dunia Innovations có kế hoạch ra mắt GigaLab vào năm hai nghìn không trăm hai mươi tám, một cơ sở được thiết kế để tạo ra lượng dữ liệu huấn luyện khổng lồ (*terabytes*).",
+      "heading_fr": "Obstacles persistants",
+      "body_fr": "Malgré ces succès, les laboratoires peinent face au manque de données expérimentales exhaustives et de résultats négatifs dans la littérature scientifique. La plupart des systèmes se limitent à des synthèses simples en une seule étape. Pour pallier la rareté des données, Dunia Innovations prévoit de lancer en deux mille vingt-huit GigaLab, une infrastructure conçue pour générer des téraoctets de données d'entraînement structurées.",
+      "heading_de": "Verbleibende Hürden",
+      "body_de": "Trotz dieser Erfolge kämpfen Labore mit einem Mangel an umfassenden experimentellen Daten und negativen Ergebnissen in der wissenschaftlichen Literatur. Die meisten Systeme bleiben auf einfache, einstufige Synthesen beschränkt. Um der Datenknappheit zu begegnen, plant Dunia Innovations im Jahr zweitausendachtundzwanzig den Start von GigaLab, einer Einrichtung, die Terabytes an strukturierten Trainingsdaten generieren soll.",
+      "heading_es": "Obstáculos restantes",
+      "body_es": "A pesar de estos éxitos, los laboratorios luchan contra la escasez de datos experimentales exhaustivos y resultados negativos en la literatura científica. La mayoría de los sistemas siguen limitados a síntesis simples de un solo paso. Para abordar la escasez de datos, Dunia Innovations planea lanzar GigaLab en dos mil veintiocho, una instalación diseñada para generar terabytes de datos de entrenamiento estructurados."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "nautil.us (2026)",
+      "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1553678324-f84674bd7b24?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1553678324-f84674bd7b24?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "David Levêque",
+    "authorUrl": "https://unsplash.com/@davidleveque?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/GpNOhig3LSU",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/GpNOhig3LSU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797819120/pagemoor/covers/autonomous-labs-combine-robotics-and-ai-to-accelerate-materi-181366.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797819121/pagemoor/covers/autonomous-labs-combine-robotics-and-ai-to-accelerate-materi-181366-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-181366/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Rachel Brazil"
+    ],
+    "originalTitle": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
+    "originalUrl": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766",
+    "publisher": "nautil.us",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "A self-driving lab functions like an autonomous chef that tastes its own cooking, adjusts the recipe instantly, and bakes thousands of test loaves overnight. [p:Can these automated systems eventually replace human intuition entirely, or will scientists remain essential guides?] Try setting up a simple automated feedback loop for one routine task today.",
+    "vi": "Phòng thí nghiệm tự lái hoạt động giống như một đầu bếp tự động tự nếm món ăn của chính mình, điều chỉnh công thức ngay lập tức và nướng hàng nghìn ổ bánh mì thử nghiệm qua đêm. [p:Liệu các hệ thống tự động này có thể thay thế hoàn toàn trực giác của con người không?] Hãy thử thiết lập một vòng phản hồi tự động đơn giản cho một công việc thường ngày ngay hôm nay.",
+    "fr": "Un laboratoire autonome fonctionne comme un chef autoguidé qui goûte sa propre cuisine, ajuste la recette sur-le-champ et cuit des milliers de pains de test pendant la nuit. [p:Ces systèmes automatisés peuvent-ils finir par remplacer complètement l'intuition humaine, ou les scientifiques resteront-ils des guides indispensables ?] Essayez de configurer une simple boucle de rétroaction automatisée pour une tâche routinière dès aujourd'hui.",
+    "de": "Ein selbstfahrendes Labor funktioniert wie ein autonomer Koch, der sein eigenes Essen probiert, das Rezept sofort anpasst und über Nacht Tausende von Testbroten backt. [p:Können diese automatisierten Systeme die menschliche Intuition schließlich vollständig ersetzen, oder bleiben Wissenschaftler unverzichtbare Wegweiser?] Versuchen Sie heute, eine einfache automatisierte Rückkopplungsschleife für eine Routinenaufgabe einzurichten.",
+    "es": "Un laboratorio autónomo funciona como un chef automatizado que prueba su propia comida, ajusta la receta al instante y hornea miles de panes de prueba durante la noche. [p:¿Podrán estos sistemas automatizados reemplazar por completo la intuición humana, o los científicos seguirán siendo guías esenciales?] Intente configurar un bucle de retroalimentación automatizado simple para una tarea rutinaria hoy mismo."
+  },
+  "applySteps": {
+    "en": [
+      "Identify one repetitive experimental or data-logging task in your workflow.",
+      "Draft a simple algorithmic script to process the output data automatically.",
+      "Review the automated results to refine your next testing hypothesis."
+    ],
+    "vi": [
+      "Xác định một công việc thí nghiệm hoặc ghi nhật ký dữ liệu lặp đi lặp lại trong quy trình làm việc của bạn.",
+      "Soạn thảo một tập lệnh thuật toán đơn giản để tự động xử lý dữ liệu đầu ra.",
+      "Xem lại các kết quả tự động để tinh chỉnh giả thuyết thử nghiệm tiếp theo của bạn."
+    ],
+    "fr": [
+      "Identifiez une tâche répétitive d'expérimentation ou d'enregistrement de données dans votre flux de travail.",
+      "Rédigez un script algorithmique simple pour traiter automatiquement les données de sortie.",
+      "Examinez les résultats automatisés pour affiner votre prochaine hypothèse de test."
+    ],
+    "de": [
+      "Identifizieren Sie eine repetitive experimentelle oder datenprotokollierende Aufgabe in Ihrem Arbeitsablauf.",
+      "Entwerfen Sie ein einfaches algorithmisches Skript, um die Ausgabedaten automatisch zu verarbeiten.",
+      "Überprüfen Sie die automatisierten Ergebnisse, um Ihre nächste Testhypothese zu verfeinern."
+    ],
+    "es": [
+      "Identifique una tarea repetitiva experimental o de registro de datos en su flujo de trabajo.",
+      "Redacte un guion algorítmico simple para procesar automáticamente los datos de salida.",
+      "Revise los resultados automatizados para refinar su próxima hipótesis de prueba."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1553678324-f84674bd7b24?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1553678324-f84674bd7b24?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "David Levêque",
+      "authorUrl": "https://unsplash.com/@davidleveque?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/GpNOhig3LSU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/GpNOhig3LSU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1667986292516-f27450ae75a9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1667986292516-f27450ae75a9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Sven Mieke",
+      "authorUrl": "https://unsplash.com/@sxoxm?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/KxEBySpHZA4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/KxEBySpHZA4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1794401500078-39d2d0372215?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1794401500078-39d2d0372215?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Cemrecan Yurtman",
+      "authorUrl": "https://unsplash.com/@cmrcn_?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/ejfRfsDQ6mw",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/ejfRfsDQ6mw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1794401533519-dc093f4dbfeb?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1794401533519-dc093f4dbfeb?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Cemrecan Yurtman",
+      "authorUrl": "https://unsplash.com/@cmrcn_?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/OcdkxXGz2ao",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/OcdkxXGz2ao/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QXV0b25vbW91cyUyMExhYnMlMjBDb21iaW5lJTIwUm9ib3RpY3MlMjBhbmQlMjBBSSUyMHRvJTIwQWNjZWxlcmF0ZSUyME1hdGVyaWFsJTIwRGlzY292ZXJ5JTIwdGVjaG5vbHxlbnwxfDF8fHwxNzk3ODE4NTgyfDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4WAoAAAAQAAAADwAAGwAAQUxQSBIAAAABD3Dg/4iIIBBIQt9/gYj+hy5WUDggxAAAADAEAJ0BKhAAHAA+7WKpTamlo6IwCAEwHYloALsBi3LVt3lPn4Eq0j9FoADd/kUBR3ZW9Jnjib2GuoZFrVd8AIijTgciKg/pVAuDNIA6JUggnNjPxBJV1Qyze/rK+9RwzN+jQDoStqQ2tPNZhmzquqN2xrTx5pMl9QvZP/af8QRO51w0M7Hhbpd2c4Hr9ye7tKv1nm+SoZh+agZWWVljzvS7s7x5GjW3ps+mwQ4sn7rUJu1fs6be5FjhULGtzzeiq5uc0AA=",
+  "dominant": "#6e6e72",
+  "glossary": {
+    "en": {
+      "machine learning": "AI systems that improve automatically through data.",
+      "closed-loop": "A continuous system where outputs feed back as new inputs.",
+      "atinary technologies": "A company that partners on catalyst optimization.",
+      "hydroformylation catalyst": "A substance that speeds up chemical reactions involving aldehydes.",
+      "rhodium": "A rare and costly chemical element used in catalysts.",
+      "radical ai": "An organization that uses automated facilities to produce material samples.",
+      "system one": "An automated facility used to produce distinct material samples.",
+      "high-entropy alloys": "Complex metallic materials made from multiple principal elements.",
+      "dunia innovations": "An enterprise focused on accelerating materials formulation.",
+      "electrolyzers": "Devices that use electricity to split water into hydrogen and oxygen.",
+      "gigalab": "A future facility designed to generate terabytes of structured data."
+    },
+    "vi": {
+      "học máy": "Trí tuệ nhân tạo giúp máy tính tự học từ dữ liệu.",
+      "hydroformyl hóa": "Phản ứng hóa học tạo ra aldehyde từ anken, khí tổng hợp và hydro.",
+      "rhodium": "Kim loại chuyển tiếp quý hiếm có màu trắng bạc.",
+      "hợp kim entropy cao": "Hợp kim chứa năm nguyên tố trở lên với tỷ lệ gần bằng nhau.",
+      "mực xúc tác": "Hỗn hợp dạng mực chứa chất xúc tác dùng trong chế tạo thiết bị.",
+      "phân hủy nước": "Quá trình tách nước thành hydro và oxy bằng năng lượng.",
+      "kết quả âm tính": "Dữ liệu thí nghiệm cho thấy giả thuyết ban đầu không đúng.",
+      "gigalab": "Cơ sở phòng thí nghiệm tương lai chuyên tạo ra lượng lớn dữ liệu."
+    },
+    "fr": {
+      "intelligence artificielle": "Technologies permettant aux machines d'imiter l'intelligence humaine pour résoudre des problèmes.",
+      "apprentissage automatique": "Sous-domaine de l'IA où les ordinateurs apprennent à partir de données sans programmation explicite.",
+      "catalyseur": "Substance qui accélère une réaction chimique sans être consommée elle-même.",
+      "hydroformylation": "Réaction chimique industrielle transformant des alcènes en aldéhydes.",
+      "rhodium": "Métal rare et précieux souvent employé comme catalyseur.",
+      "alliages à haute entropie": "Matériaux métalliques novateurs composés de plusieurs éléments en proportions égales.",
+      "électrolyseurs": "Dispositifs servant à décomposer l'eau en hydrogène et oxygène grâce au courant électrique.",
+      "téraoctets": "Unités de mesure de stockage informatique valant mille milliards d'octets."
+    },
+    "de": {
+      "robotik": "Wissenschaft und Technik zur Konstruktion und Steuerung von Robotern.",
+      "maschinelles lernen": "Teilgebiet der künstlichen Intelligenz, das Computer befähigt, aus Daten zu lernen.",
+      "synthetisiert": "Aus elementaren Bestandteilen künstlich erzeugt oder zusammengesetzt.",
+      "hydroformylierungskatalysator": "Ein Stoff, der chemische Reaktionen zur Herstellung von Aldehyden beschleunigt.",
+      "rhodium": "Ein seltenes, hartes und silberweißes Übergangsmetall.",
+      "hochenergielegierungen": "Metallische Werkstoffe aus mehreren Hauptelementen mit hoher Beständigkeit.",
+      "elektrolyseure": "Technische Anlagen zur Durchführung einer Wasserelektrolyse.",
+      "terabytes": "Eine Maßeinheit für digitale Speicherkapazität."
+    },
+    "es": {
+      "robótica": "Técnica que se utiliza para diseñar y construir robots y aparatos automatizados.",
+      "inteligencia artificial": "Simulación de procesos de inteligencia humana por parte de sistemas máquinas y computadoras.",
+      "aprendizaje automático": "Subcampo de la inteligencia artificial centrado en crear sistemas que aprenden a partir de datos.",
+      "hidroformilación": "Reacción química industrial importante para la conversión de alquenos en aldehídos.",
+      "catalizador": "Sustancia que aumenta la velocidad de una reacción química sin consumirse en el proceso.",
+      "rodio": "Elemento químico metálico raro y valioso utilizado frecuentemente como catalizador industrial.",
+      "electrolizadores": "Dispositivos tecnológicos que utilizan electricidad para descomponer el agua en hidrógeno y oxígeno.",
+      "algorítmico": "Relacionado con un conjunto ordenado y finito de operaciones que permite hallar una solución."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-21T01:58:49.015Z"
+}

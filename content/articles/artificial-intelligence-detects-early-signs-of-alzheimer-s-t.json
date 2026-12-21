@@ -1,0 +1,250 @@
+{
+  "slug": "artificial-intelligence-detects-early-signs-of-alzheimer-s-t",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=artificial-intelligence-detects-early-signs-of-alzheimer-s-t",
+  "category": "health",
+  "tags": [
+    "alzheimer's",
+    "artificial intelligence",
+    "healthcare",
+    "neuroscience"
+  ],
+  "title": {
+    "en": "Artificial Intelligence Detects Early Signs of Alzheimer's Through Speech",
+    "vi": "Trí tuệ nhân tạo phát hiện sớm dấu hiệu Alzheimer qua giọng nói",
+    "fr": "L'intelligence artificielle détecte les premiers signes d'Alzheimer par la parole",
+    "de": "Künstliche Intelligenz erkennt frühe Alzheimer-Anzeichen durch Sprache",
+    "es": "La Inteligencia Artificial Detecta Signos Tempranos de Alzheimer a Través del Habla"
+  },
+  "hook": {
+    "en": "More than 7 million older Americans live with Alzheimer's disease today. Researchers at Penn State have developed an artificial intelligence framework that analyzes speech transcripts to spot subtle cognitive decline years before traditional methods can catch it.",
+    "vi": "Hơn 7 triệu người cao tuổi tại Mỹ hiện đang sống chung với bệnh Alzheimer. Các nhà nghiên cứu tại Đại học Quốc gia Pennsylvania đã phát triển một hệ thống trí tuệ nhân tạo (*artificial intelligence*) phân tích bản ghi chép giọng nói để phát hiện sự suy giảm nhận thức tinh vi nhiều năm trước các phương pháp truyền thống.",
+    "fr": "Plus de 7 millions d'Américains âgés vivent aujourd'hui avec la maladie d'Alzheimer. Des chercheurs de Penn State ont développé un système d'intelligence artificielle qui analyse les transcriptions vocales pour repérer un déclin cognitif subtil des années avant que les méthodes traditionnelles ne puissent le détecter.",
+    "de": "Mehr als 7 Millionen ältere US-Amerikaner leben heute mit der Alzheimer-Krankheit. Forscher der Penn State haben ein System auf Basis künstlicher Intelligenz entwickelt, das Sprachabschriften analysiert, um subtilen kognitiven Abbau Jahre vor herkömmlichen Methoden zu erkennen.",
+    "es": "Más de 7 millones de adultos mayores en Estados Unidos viven hoy con la enfermedad de Alzheimer. Investigadores de Penn State han desarrollado un marco de inteligencia artificial que analiza transcripciones del discurso para detectar un sutil deterioro cognitivo años antes de que los métodos tradicionales puedan identificarlo."
+  },
+  "sections": [
+    {
+      "heading_en": "Limitations of Current Screening",
+      "heading_vi": "Hạn chế của sàng lọc hiện tại",
+      "body_en": "Conventional paper assessments require ten to fifteen minutes of staff time and can produce inconsistent results. These challenges are compounded by a nationwide shortage of geriatric specialists {source}.",
+      "body_vi": "Các bài đánh giá trên giấy thông truyền thống mất từ mười đến mười lăm phút nhân sự và có thể tạo ra kết quả không đồng nhất. Những thách thức này càng trầm trọng hơn do tình trạng thiếu hụt chuyên gia lão khoa trên toàn quốc {source}.",
+      "heading_fr": "Limites des dépistages actuels",
+      "body_fr": "Les évaluations papier conventionnelles exigent dix à quinze minutes de temps de personnel et peuvent produire des résultats incohérents. Ces difficultés sont exacerbées par une pénurie nationale de spécialistes en gériatrie {source}.",
+      "heading_de": "Grenzen der bisherigen Untersuchung",
+      "body_de": "Konventionelle Papiertests erfordern zehn bis fünfzehn Minuten Personalaufwand und können zu uneinheitlichen Ergebnissen führen. Diese Herausforderungen werden durch einen bundesweiten Mangel an Geriatriespezialisten noch verschärft {source}.",
+      "heading_es": "Limitaciones de las Evaluaciones Actuales",
+      "body_es": "Las evaluaciones convencionales en papel requieren de diez a quince minutos del personal y pueden producir resultados inconsistentes. Estos desafíos se agravan debido a una escasez nacional de especialistas en geriatría {source}."
+    },
+    {
+      "heading_en": "Adapting to Individual Patients",
+      "heading_vi": "Thích ứng với từng bệnh nhân",
+      "body_en": "Hui Yang and Kevin Mekulu are exploring agentic AI, which allows systems to independently plan and carry out complex tasks. An AI agent can tailor the screening process to an individual's responses rather than administering an identical test to everyone {source}.",
+      "body_vi": "Hui Yang và Kevin Mekulu đang khám phá trí tuệ nhân tạo tác tử (*agentic AI*), cho phép hệ thống tự lập kế hoạch và thực hiện các nhiệm vụ phức tạp. Một tác tử trí tuệ nhân tạo có thể điều chỉnh quá trình sàng lọc theo phản hồi của từng cá nhân thay vì áp dụng một bài kiểm tra giống hệt cho tất cả mọi người {source}.",
+      "heading_fr": "S'adapter aux patients individuels",
+      "body_fr": "Hui Yang et Kevin Mekulu explorent l'IA agentique, qui permet aux systèmes de planifier et d'exécuter de manière autonome des tâches complexes. Un agent d'IA peut adapter le processus de dépistage aux réponses d'un individu plutôt que d'administrer un test identique à tout le monde {source}.",
+      "heading_de": "Anpassung an einzelne Patienten",
+      "body_de": "Hui Yang und Kevin Mekulu erforschen agentenbasierte KI, die es Systemen ermöglicht, komplexe Aufgaben eigenständig zu planen und auszuführen. Ein KI-Agent kann den Screening-Prozess an die Antworten einer Person anpassen, anstatt allen denselben Test vorzulegen {source}.",
+      "heading_es": "Adaptación a Pacientes Individuales",
+      "body_es": "Hui Yang y Kevin Mekulu están explorando la inteligencia artificial agéntica, la cual permite a los sistemas planificar y ejecutar tareas complejos de forma independiente. Un agente de IA puede adaptar el proceso de evaluación a las respuestas de cada individuo en lugar de administrar una prueba idéntica a todos {source}."
+    },
+    {
+      "heading_en": "Analyzing Everyday Speech",
+      "heading_vi": "Phân tích giọng nói hàng ngày",
+      "body_en": "The research framework examines subtle patterns and transitions in speech. It looks for changes in word choice, repetition frequency, communication fluency, and language organization to reveal cognitive shifts long before noticeable symptoms emerge {source}.",
+      "body_vi": "Khung nghiên cứu kiểm tra các mẫu tinh vi và sự chuyển đổi trong giọng nói. Hệ thống tìm kiếm các thay đổi trong việc chọn từ, tần suất lặp lại, độ trôi chảy khi giao tiếp và cách tổ chức ngôn ngữ để hé lộ những biến đổi nhận thức từ lâu trước khi các triệu chứng rõ rệt xuất hiện {source}.",
+      "heading_fr": "Analyser la parole quotidienne",
+      "body_fr": "Le cadre de recherche examine les schémas subtils et les transitions dans la parole. Il recherche des changements dans le choix des mots, la fréquence des répétitions, la fluidité de la communication et l'organisation du langage pour révéler des changements cognitifs bien avant que des symptômes perceptibles n'apparaissent {source}.",
+      "heading_de": "Analyse alltäglicher Sprache",
+      "body_de": "Das Forschungsmodell untersucht subtile Muster und Übergänge in der Sprache. Es achtet auf Veränderungen bei der Wortwahl, der Wiederholungshäufigkeit, der Kommunikationsfluss und der Sprachorganisation, um kognitive Veränderungen lange vor dem Auftreten merklicher Symptome aufzudecken {source}.",
+      "heading_es": "Análisis del Discurso Cotidiano",
+      "body_es": "El marco de investigación examina patrones sutiles y transiciones en el habla. Busca cambios en la elección de palabras, frecuencia de repetición, fluidez comunicativa y organización del lenguaje para revelar cambios cognitivos mucho antes de que surjan síntomas notables {source}."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1761857352384-aaae23a714a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1761857352384-aaae23a714a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Resource Database",
+    "authorUrl": "https://unsplash.com/@resourcedatabase?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/OobcCeOAH1k",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/OobcCeOAH1k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797732348/pagemoor/covers/artificial-intelligence-detects-early-signs-of-alzheimer-s-t-119969.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797732349/pagemoor/covers/artificial-intelligence-detects-early-signs-of-alzheimer-s-t-119969-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-119969/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "AI could spot early signs of Alzheimer’s in under a minute",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Think of this technology as a sensitive thermometer for mental health, catching subtle temperature shifts before a fever begins. You can support your brain health today by practicing active listening and learning a new vocabulary word daily. How might early detection change your family's future planning?",
+    "vi": "Hãy hình dung công nghệ này như một chiếc nhiệt kế nhạy bén đối với sức khỏe tinh thần, phát hiện những thay đổi nhiệt độ tinh vi trước khi cơn sốt bắt đầu. Bạn có thể hỗ trợ sức khỏe não bộ ngay hôm nay bằng cách thực hành lắng nghe chủ động và học thêm một từ vựng mới mỗi ngày.",
+    "fr": "Considérez cette technologie comme un thermomètre sensible pour la santé mentale, détectant de subtiles variations de température avant qu'une fièvre ne commence. Vous pouvez soutenir la santé de votre cerveau aujourd'hui en pratiquant l'écoute active et en apprenant un nouveau mot de vocabulaire par jour. Comment un dépistage précoce pourrait-il modifier la planification future de votre famille ?",
+    "de": "Betrachte diese Technologie wie ein empfindliches Thermometer für die geistige Gesundheit, das subtile Temperaturwechsel auffängt, bevor Fieber ausbricht. Du kannst deine Gehirngesundheit heute unterstützen, indem du aktiv zuhörst und täglich ein neues Vokabelwort lernst. Wie könnte eine frühe Erkennung die Zukunftspläne deiner Familie verändern?",
+    "es": "Piense en esta tecnología como un termómetro sensible para la salud mental, que detecta cambios sutiles de temperatura antes de que comience la fiebre. Puede apoyar la salud de su cerebro hoy practicando la escucha activa y aprendiendo una nueva palabra de vocabulario diariamente. ¿Cómo podría la detección temprana cambiar la planificación futura de su familia?"
+  },
+  "applySteps": {
+    "en": [
+      "Record a short conversation daily to monitor speech patterns.",
+      "Practice cognitive exercises that challenge verbal fluency.",
+      "Consult a healthcare professional regarding memory concerns."
+    ],
+    "vi": [
+      "Ghi âm một đoạn hội thoại ngắn hàng ngày để theo dõi các mẫu giọng nói.",
+      "Thực hành các bài tập nhận thức thử thách độ lưu loát ngôn ngữ.",
+      "Tham khảo ý kiến chuyên gia y tế về các lo lắng liên quan đến trí nhớ."
+    ],
+    "fr": [
+      "Enregistrer une courte conversation chaque jour pour surveiller les schémas vocaux.",
+      "Pratiquer des exercices cognitifs qui mettent au défi la fluidité verbale.",
+      "Consulter un professionnel de la santé concernant les problèmes de mémoire."
+    ],
+    "de": [
+      "Nimm täglich ein kurzes Gespräch auf, um Sprachmuster zu überwachen.",
+      "Übe kognitive Übungen, die die sprachliche Geläufigkeit fordern.",
+      "Konsultiere bei Gedächtnissorgen eine medizinische Fachkraft."
+    ],
+    "es": [
+      "Grabe una conversación breve diariamente para monitorear los patrones del habla.",
+      "Practique ejercicios cognitivos que desafíen la fluidez verbal.",
+      "Consulte a un profesional de la salud con respecto a las preocupaciones sobre la memoria."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1761857352384-aaae23a714a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1761857352384-aaae23a714a4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Resource Database",
+      "authorUrl": "https://unsplash.com/@resourcedatabase?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/OobcCeOAH1k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/OobcCeOAH1k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1728675437273-d83d4cfaf938?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1728675437273-d83d4cfaf938?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Yuvraj Singh Parmar",
+      "authorUrl": "https://unsplash.com/@ysp_19?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/9GoOkNAEcCQ",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/9GoOkNAEcCQ/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1728675438130-4393f2e8fb2f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBEZXRlY3RzJTIwRWFybHklMjBTaWducyUyMG9mJTIwQWx6aGVpbWVyJTI3cyUyMFRocm91Z2glMjBTcGVlY2glMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzczMjIzMHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1728675438130-4393f2e8fb2f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBEZXRlY3RzJTIwRWFybHklMjBTaWducyUyMG9mJTIwQWx6aGVpbWVyJTI3cyUyMFRocm91Z2glMjBTcGVlY2glMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzczMjIzMHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Yuvraj Singh Parmar",
+      "authorUrl": "https://unsplash.com/@ysp_19?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/kHxeI1VV2uc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/kHxeI1VV2uc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fEFydGlmaWNpYWwlMjBJbnRlbGxpZ2VuY2UlMjBEZXRlY3RzJTIwRWFybHklMjBTaWducyUyMG9mJTIwQWx6aGVpbWVyJTI3cyUyMFRocm91Z2glMjBTcGVlY2glMjBoZWFsdGh8ZW58MXwxfHx8MTc5NzczMjIzMHww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1750365920056-d4b4ca73fbaa?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1750365920056-d4b4ca73fbaa?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Omar:. Lopez-Rincon",
+      "authorUrl": "https://unsplash.com/@procopiopi?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/8i9dzwZ_O4I",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/8i9dzwZ_O4I/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QXJ0aWZpY2lhbCUyMEludGVsbGlnZW5jZSUyMERldGVjdHMlMjBFYXJseSUyMFNpZ25zJTIwb2YlMjBBbHpoZWltZXIlMjdzJTIwVGhyb3VnaCUyMFNwZWVjaCUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3NzMyMjMwfDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JaQAD4xoC19N2lY32qgeSnqIwAPsj75LOjV10R0fWelgI5sWGZ0XHuaXGqRjmDYR391VGr+CF3uJE6bg8zwt5DDmyWm0VLj7VXmVjRk2YehYD7Aoy8weQPMO6thUUvfubDA0/fbVIiyqbot1y+zeCd7QyFhziXhCBKxTL8Cf9YpVCT8MIe/JmWR6SUeYrAAAAAA==",
+  "dominant": "#4d4d4d",
+  "glossary": {
+    "en": {
+      "artificial intelligence": "Computer systems designed to perform tasks that typically require human cognition and reasoning.",
+      "speech transcripts": "Written records created from spoken audio recordings.",
+      "cognitive decline": "The gradual worsening of mental functions like memory, focus, and reasoning.",
+      "geriatric specialists": "Medical professionals who focus on healthcare for older adults.",
+      "agentic ai": "Advanced artificial intelligence systems capable of independently planning and executing complex goals.",
+      "communication fluency": "The ability to speak easily, smoothly, and expressively without excessive hesitation.",
+      "cognitive shifts": "Changes or declines in mental processing and brain function over time.",
+      "verbal fluency": "The capacity to quickly retrieve and use words correctly in speech."
+    },
+    "vi": {
+      "alzheimer": "Bệnh lý thoái hóa thần kinh phổ biến gây suy giảm trí nhớ và nhận thức ở người cao tuổi.",
+      "trí tuệ nhân tạo": "Công nghệ mô phỏng các quá trình suy nghĩ và học tập của con người bằng máy tính.",
+      "suy giảm nhận thức": "Sự sụt giảm các chức năng tư duy, trí nhớ hoặc khả năng xử lý thông tin.",
+      "chuyên gia lão khoa": "Bác sĩ hoặc nhà nghiên cứu chuyên về các vấn đề sức khỏe của người cao tuổi.",
+      "trí tuệ nhân tạo tác tử": "Hệ thống AI có khả năng tự động lập kế hoạch và thực hiện các nhiệm vụ phức tạp.",
+      "khung nghiên cứu": "Hệ thống các phương pháp và nguyên tắc được sử dụng để tiến hành một đề tài khoa học.",
+      "biến đổi nhận thức": "Những thay đổi diễn ra trong cấu trúc tư duy và khả năng xử lý thông tin của não bộ.",
+      "lắng nghe chủ động": "Kỹ năng tập trung hoàn toàn, hiểu và ghi nhớ thông tin khi người khác đang giao tiếp."
+    },
+    "fr": {
+      "intelligence artificielle": "Technologie permettant aux machines de simuler l'intelligence humaine et d'accomplir des tâches complexes.",
+      "transcriptions vocales": "Conversion écrite de paroles prononcées.",
+      "déclin cognitif": "Diminution progressive des capacités intellectuelles, de la mémoire et du raisonnement.",
+      "gériatrie": "Branche de la médecine consacrée aux personnes âgées et à leurs maladies.",
+      "ia agentique": "Système d'intelligence artificielle capable de planifier et d'agir de façon autonome.",
+      "fluidité de la communication": "Capacité à s'exprimer aisément et sans interruption excessive.",
+      "exercices cognitifs": "Activités destinées à stimuler les fonctions cérébrales.",
+      "professionnel de la santé": "Personne qualifiée pour prodiguer des soins médicaux."
+    },
+    "de": {
+      "alzheimer-krankheit": "Eine fortschreitende Gehirnerkrankung, die das Gedächtnis und das Denken zerstört.",
+      "künstlicher intelligenz": "Die Simulation menschlicher Intelligenzprozesse durch Maschinen und Computersysteme.",
+      "kognitiven abbau": "Der fortschreitende Verlust von Denkleistungen und Gedächtnisfunktionen.",
+      "geriatriespezialisten": "Ärzte, die auf die Medizin älterer Menschen spezialisiert sind.",
+      "agentenbasierte": "Ein KI-Ansatz mit autonom handelnden Systemen.",
+      "screening-prozess": "Ein systematisches Untersuchungsverfahren zur Früherkennung.",
+      "sprachmuster": "Wiederkehrende Strukturen und Eigenheiten in der gesprochenen Sprache.",
+      "sprachliche geläufigkeit": "Die flüssige und mühelose Bildung von Wörtern und Sätzen."
+    },
+    "es": {
+      "inteligencia artificial": "Sistemas informáticos que simulan procesos cognitivos humanos para realizar tareas complejas.",
+      "deterioro cognitivo": "Pérdida o disminución de las funciones mentales como la memoria y el razonamiento.",
+      "especialistas en geriatría": "Médicos expertos en la salud y las enfermedades de los adultos mayores.",
+      "agéntica": "Característica de un sistema de IA capaz de actuar con autonomía para cumplir metas.",
+      "fluidez": "Capacidad de expresarse con facilidad y naturalidad, ya sea de forma oral o escrita.",
+      "marco": "Estructura conceptual o tecnológica de soporte para desarrollar investigaciones o software.",
+      "síntomas": "Señales o manifestaciones físicas o mentales de una enfermedad.",
+      "transcripciones": "Texto escrito que reproduce exactamente lo dicho en una conversación o discurso oral."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-20T01:47:16.161Z"
+}

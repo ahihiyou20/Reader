@@ -1,0 +1,248 @@
+{
+  "slug": "quantum-magnetic-sensor-enables-navigation-without-gps",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=quantum-magnetic-sensor-enables-navigation-without-gps",
+  "category": "technology",
+  "tags": [
+    "quantum sensors",
+    "navigation",
+    "gps",
+    "physics"
+  ],
+  "title": {
+    "en": "Quantum Magnetic Sensor Enables Navigation Without GPS",
+    "vi": "Cảm biến từ trường lượng tử cho phép điều hướng không cần GPS",
+    "fr": "Un capteur magnétique quantique permet la navigation sans GPS",
+    "de": "Quanten-Magnetsensor ermglicht Navigation ohne GPS",
+    "es": "Sensor magnético cuántico permite navegar sin GPS"
+  },
+  "hook": {
+    "en": "Researchers have built a new quantum magnetic sensor that allows aircraft and other platforms to navigate safely when satellite signals fail. GPS technology remains vulnerable to weather, interference, and intentional attacks, creating serious risks for aviation and defense. This new magnetic system {source} offers a reliable backup by reading the Earth's natural magnetic signals.",
+    "vi": "Các nhà nghiên cứu đã chế tạo một cảm biến từ trường lượng tử mới giúp máy bay và các phương tiện khác định vị an toàn khi tín hiệu vệ tinh gặp sự cố. Công nghệ định vị toàn cầu (*GPS*) vẫn dễ bị ảnh hưởng bởi thời tiết, nhiễu sóng và các cuộc tấn công có chủ ý, gây ra rủi ro lớn cho hàng ngành hàng không và quốc phòng. Hệ thống từ tính mới này {source} cung cấp một giải pháp thay thế đáng tin cậy bằng cách đọc các tín hiệu từ trường tự nhiên của Trái Đất.",
+    "fr": "Des chercheurs ont construit un nouveau capteur magnétique quantique qui permet aux aéronefs et autres plateformes de naviguer en toute sécurité lorsque les signaux satellites faillissent. La technologie GPS reste vulnérable aux intempéries, aux interférences et aux attaques intentionnelles, créant des risques sérieux pour l'aviation et la défense. Ce nouveau système magnétique {source} offre une alternative fiable en lisant les signaux magnétiques naturels de la Terre.",
+    "de": "Forschungsbereiche haben einen neuen quantenmechanischen Magnetsensor entwickelt, der Flugzeugen und anderen Plattformen eine sichere Navigation ermglicht, wenn Satellitensignale ausfallen. Die GPS-Technologie bleibt anfällig für Wetter, Störungen und gezielte Angriffe, was ernsthafte Risiken für die Luftfahrt und Verteidigung darstellt. Dieses neue magnetische System {source} bietet eine zuverlässige Rückfallebene durch das Lesen der natürlichen Magnetfelder der Erde.",
+    "es": "Investigadores han construido un nuevo sensor magnético cuántico que permite a las aeronaves y otras plataformas navegar con seguridad cuando las señales de satélite fallan. La tecnología GPS sigue siendo vulnerable a condiciones meteorológicas, interferencias y ataques intencionados, lo que crea riesgos graves para la aviación y la defensa. Este nuevo sistema magnético {source} ofrece una alternativa fiable al leer las señales magnéticas naturales de la Tierra."
+  },
+  "sections": [
+    {
+      "heading_en": "The Limits of Satellite Navigation",
+      "heading_vi": "Hạn chế của định vị vệ tinh",
+      "body_en": "Global positioning systems rely on radio signals from orbiting satellites to measure location. These signals face frequent disruption from weather, buildings, and intentional jamming tactics. In 2022, incidents at Dallas and Denver airports grounded aircraft for over 24 hours. Government entities now view this overreliance as a critical single point of failure.",
+      "body_vi": "Hệ thống định vị toàn cầu dựa vào tín hiệu vô tuyến từ các vệ tinh quay trên quỹ đạo để đo lường vị trí. Các tín hiệu này thường xuyên đối mặt với sự gián đoạn từ thời tiết, tòa án và các chiến thuật gây nhiễu có chủ ý. Vào năm 2022, các sự cố tại sân bay Dallas và Denver đã khiến máy bay phải hoãn chuyến trong hơn 24 giờ. Các cơ quan chính phủ hiện xem sự phụ thuộc quá mức này là một điểm yếu trọng yếu.",
+      "heading_fr": "Les limites de la navigation par satellite",
+      "body_fr": "Les systèmes de géolocalisation reposent sur des signaux radio provenant de satellites en orbite pour mesurer la position. Ces signaux font face à des perturbations fréquentes dues aux conditions météorologiques, aux bâtiments et aux tactiques de brouillage intentionnel. En 2022, des incidents aux aéroports de Dallas et de Denver ont cloué au sol des aéronefs pendant plus de 24 heures. Les entités gouvernementales considèrent désormais cette dépendance excessive comme un point de défaillance unique critique.",
+      "heading_de": "Die Grenzen der Satellitennavigation",
+      "body_de": "Globale Positionierungssysteme basieren auf Funksignalen von umlaufenden Satelliten zur Bestimmung des Standorts. Diese Signale sind häufig Störungen durch das Wetter, Gebäude und gezielte Störtaktiken ausgesetzt. Im Jahr 2022 fürten Zwischenfälle an den Flughäfen von Dallas und Denver dazu, dass Flugzeuge für über 24 Stunden am Boden bleiben mussten. Behörden betrachten diese Überreliance nun als einen kritischen Ausfallpunkt.",
+      "heading_es": "Los límites de la navegación por satélite",
+      "body_es": "Los sistemas de posicionamiento global dependen de señales de radio de satélites en órbita para medir la ubicación. Estas señales enfrentan interrupciones frecuentes debido al clima, los edificios y tácticas de interferencia intencionada. En 2022, incidentes en los aeropuertos de Dallas y Denver dejaron aviones en tierra por más de 24 horas. Las entidades gubernamentales ahora consideran esta excesiva dependencia como un punto único crítico de fallo."
+    },
+    {
+      "heading_en": "Vector Measurement Advantages",
+      "heading_vi": "Ưu điểm đo lường véc-tơ",
+      "body_en": "Magnetic navigation compares local magnetic fields to a permanent map of the Earth's crust. Older sensors measure only magnitude, which fails in areas with uniform magnetic fields. Lincoln Laboratory built the first vector sensor that measures both magnitude and direction without degrading. Flight tests in 2022 proved this vector device doubled accuracy over older systems.",
+      "body_vi": "Điều hướng từ tính so sánh từ trường cục bộ với bản đồ vĩnh cửu của lớp vỏ Trái Đất. Các cảm biến cũ chỉ đo biên độ, điều này thất bại ở các khu vực có từ trường đồng nhất. Phòng thí nghiệm Lincoln đã chế tạo cảm biến véc-tơ đầu tiên đo cả biên độ lẫn hướng mà không bị xuống cấp. Các thử nghiệm bay vào năm 2022 đã chứng minh thiết bị véc-tơ này mang lại độ chính xác gấp đôi so với các hệ thống cũ.",
+      "heading_fr": "Les avantages de la mesure vectorielle",
+      "body_fr": "La navigation magnétique compare les champs magnétiques locaux à une carte permanente de la croûte terrestre. Les anciens capteurs mesurent uniquement l'intensité, ce qui échoue dans les zones aux champs magnétiques uniformes. Le Lincoln Laboratory a construit le premier capteur vectoriel qui mesure à la fois l'intensité et la direction sans se dégrader. Des essais en vol en 2022 ont prouvé que cet appareil vectoriel doublait la précision par rapport aux anciens systèmes.",
+      "heading_de": "Vorteile der Vektormessung",
+      "body_de": "Die magnetische Navigation vergleicht lokale Magnetfelder mit einer permanenten Karte der Erdkruste. Ältere Sensoren messen lediglich den Betrag, was in Gebieten mit gleichförmigen Magnetfeldern versagt. Das Lincoln Laboratory konstruierte den ersten Vektorsensor, der sowohl Betrag als auch Richtung ohne Qualitätsverlust misst. Flugtests im Jahr 2022 bewiesen, dass dieses Vektorgerät die Genauigkeit im Vergleich zu älteren Systemen verdoppelte.",
+      "heading_es": "Ventajas de la medición vectorial",
+      "body_es": "La navegación magnética compara los campos magnéticos locales con un mapa permanente de la corteza terrestre. Los sensores más antiguos miden solo la magnitud, lo cual falla en áreas con campos magnéticos uniformes. El Laboratorio Lincoln construyó el primer sensor vectorial que mide tanto la magnitud como la dirección sin degradarse. Las pruebas de vuelo en 2022 demostraron que este dispositivo vectorial duplicó la precisión en comparación con los sistemas anteriores."
+    },
+    {
+      "heading_en": "Adapting for Real-World Use",
+      "heading_vi": "Thích ứng cho ứng dụng thực tế",
+      "body_en": "Starting in 2016, the team used diamond materials engineered with nitrogen-vacancy centers to build the sensor. The laboratory transitioned the technology to FEI in 2025 to prepare for military and industrial adoption. Collaborations with Leidos and the U.S. Army aim to improve algorithms and reduce the size of the device.",
+      "body_vi": "Bắt đầu từ năm 2016, nhóm đã sử dụng vật liệu kim cương được chế tạo có các tâm khuyết tật nitơ để xây dựng cảm biến. Phòng thí nghiệm đã chuyển giao công nghệ này cho công ty FEI vào năm 2025 để chuẩn bị áp dụng cho quân sự và công nghiệp. Các hoạt động hợp tác với Leidos và Lục quân Hoa Kỳ nhằm mục đích cải thiện thuật toán và thu nhỏ kích thước thiết bị.",
+      "heading_fr": "L'adaptation pour une utilisation réelle",
+      "body_fr": "À partir de 2016, l'équipe a utilisé des matériaux en diamant dotés de centres azote-lacune pour construire le capteur. Le laboratoire a transféré la technologie à FEI en 2025 pour préparer l'adoption militaire et industrielle. Des collaborations avec Leidos et l'U.S. Army visent à améliorer les algorithmes et à réduire la taille de l'appareil.",
+      "heading_de": "Anpassung für den praktischen Einsatz",
+      "body_de": "Ab 2016 verwendete das Team mit Stickstoff-Vakanz-Zentren modifizierte Diamantmaterialien, um den Sensor zu konstruieren. Das Labor übernahm die Technologie im Jahr 2025 an FEI, um die militärische und industrielle Einfÿhrung vorzubereiten. Partnerschaften mit Leidos und der U.S. Army zielen darauf ab, Algorithmen zu verbessern und die GerätegröÞere zu verringern.",
+      "heading_es": "Adaptación para el uso en el mundo real",
+      "body_es": "A partir de 2016, el equipo utilizó materiales de diamante diseñados con centros de vacantes de nitrógeno para construir el sensor. El laboratorio transfirió la tecnología a FEI en 2025 para preparar la adopción militar e industrial. Las colaboraciones con Leidos y el Ejército de los Estados Unidos buscan mejorar los algoritmos y reducir el tamaño del dispositivo."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT News | Massachusetts Institute of Technology (2026)",
+      "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1615153633888-da0f14b3c2fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1615153633888-da0f14b3c2fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Karthik Sridasyam",
+    "authorUrl": "https://unsplash.com/@karthik1324?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/Wpdah8LA6IU",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/Wpdah8LA6IU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797646712/pagemoor/covers/quantum-magnetic-sensor-enables-navigation-without-gps-28446.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797646713/pagemoor/covers/quantum-magnetic-sensor-enables-navigation-without-gps-28446-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-28446/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Anne McGovern | MIT Lincoln Laboratory"
+    ],
+    "originalTitle": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+    "originalUrl": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+    "publisher": "MIT News | Massachusetts Institute of Technology",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Identify alternative navigation methods for your daily commute",
+      "Review offline map options available on your mobile device",
+      "Test your offline navigation readiness without cellular data"
+    ],
+    "vi": [
+      "Xác định các phương pháp điều hướng thay thế cho việc di chuyển hàng ngày",
+      "Xem xét các tùy chọn bản đồ ngoại tuyến có sẵn trên thiết bị di động của bạn",
+      "Kiểm tra mức độ sẵn sàng điều hướng ngoại tuyến khi không có dữ liệu di động"
+    ],
+    "fr": [
+      "Identifiez des méthodes de navigation alternatives pour votre trajet quotidien",
+      "Consultez les options de cartes hors ligne disponibles sur votre appareil mobile",
+      "Testez votre préparation à la navigation hors ligne sans données cellulaires"
+    ],
+    "de": [
+      "Identifiziere alternative Navigationsmethoden für deinen täglichen Arbeitsweg",
+      "Prüfe auf deinem Mobilgerät verfügbare Offline-Kartenoptionen",
+      "Teste deine Offline-Navigationsbereitschaft ohne mobile Datenverbindung"
+    ],
+    "es": [
+      "Identifica métodos de navegación alternativos para tu desplazamiento diario.",
+      "Revisa las opciones de mapas sin conexión disponibles en tu dispositivo móvil.",
+      "Prueba tu preparación de navegación sin conexión a datos celulares."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1615153633888-da0f14b3c2fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1615153633888-da0f14b3c2fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Karthik Sridasyam",
+      "authorUrl": "https://unsplash.com/@karthik1324?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Wpdah8LA6IU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Wpdah8LA6IU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1562993610-121a6b465200?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1562993610-121a6b465200?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "capnsnap",
+      "authorUrl": "https://unsplash.com/@capnsnap?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/oKWHvYlKNKk",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/oKWHvYlKNKk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1634743556192-d19f0c69ff3a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1634743556192-d19f0c69ff3a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Erik Mclean",
+      "authorUrl": "https://unsplash.com/@introspectivedsgn?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/HJjc4uczOJU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/HJjc4uczOJU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UXVhbnR1bSUyME1hZ25ldGljJTIwU2Vuc29yJTIwRW5hYmxlcyUyME5hdmlnYXRpb24lMjBXaXRob3V0JTIwR1BTJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3NjQ2MTYzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1652510076706-636d4b641f37?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFF1YW50dW0lMjBNYWduZXRpYyUyMFNlbnNvciUyMEVuYWJsZXMlMjBOYXZpZ2F0aW9uJTIwV2l0aG91dCUyMEdQUyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NzY0NjE2M3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1652510076706-636d4b641f37?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFF1YW50dW0lMjBNYWduZXRpYyUyMFNlbnNvciUyMEVuYWJsZXMlMjBOYXZpZ2F0aW9uJTIwV2l0aG91dCUyMEdQUyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NzY0NjE2M3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Ivan Kazlouskij",
+      "authorUrl": "https://unsplash.com/@ivankazlouskij?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/_h4goEivSxc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/_h4goEivSxc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFF1YW50dW0lMjBNYWduZXRpYyUyMFNlbnNvciUyMEVuYWJsZXMlMjBOYXZpZ2F0aW9uJTIwV2l0aG91dCUyMEdQUyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5NzY0NjE2M3ww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBACdASoQABwAPu1iqU2ppaQiMAgBMB2JaQAD5CINS5zWVeYm7a9/blk/gAD+7UvhktnXY8RHm87P8fiKyAPySPLZVC3EHEt+4/Zi4veewcMxindiNTjuDK505glDky17XdbCnXZ1Uw/JOGui36M3tUIdSq1JNuOniGKXeLeTDPXZmRFad8vLKYKOUoMTc9T5oAAA",
+  "dominant": "#444648",
+  "glossary": {
+    "en": {
+      "quantum magnetic sensor": "A device measuring magnetic fields using quantum mechanics to determine location.",
+      "gps": "Global positioning system relying on orbiting satellites.",
+      "aviation": "The operation of aircraft.",
+      "global positioning systems": "Systems that use satellite radio signals to measure location.",
+      "jamming tactics": "Intentional interference with radio signals.",
+      "single point of failure": "A part whose failure causes the entire system to stop functioning.",
+      "vector measurement": "Measuring both magnitude and direction.",
+      "lincoln laboratory": "An organization that built the first vector sensor.",
+      "nitrogen-vacancy centers": "Engineered diamond materials used to build the sensor.",
+      "fei": "An entity that took over the technology in 2025.",
+      "leidos": "A collaborator working to improve algorithms."
+    },
+    "vi": {
+      "gps": "Hệ thống định vị toàn cầu dựa trên vệ tinh.",
+      "từ trường": "Vùng không gian chịu ảnh hưởng từ tính của Trái Đất.",
+      "véc-tơ": "Đại lượng có cả độ lớn và hướng.",
+      "biên độ": "Giá trị độ lớn của một tín hiệu.",
+      "vô tuyến": "Sóng điện từ dùng trong truyền thông tin.",
+      "quỹ đạo": "Đường đi của vật thể quay quanh không gian.",
+      "thuật toán": "Tập hợp quy tắc từng bước để giải quyết bài toán.",
+      "cảm biến": "Thiết bị phát hiện và đo lường tín hiệu vật lý."
+    },
+    "fr": {
+      "gps": "Système de positionnement par satellites permettant de géolocaliser un objet ou une personne sur Terre.",
+      "capteur": "Dispositif mesurant une grandeur physique pour la transformer en signal exploitable.",
+      "brouillage": "Action d'interférer intentionnellement avec des signaux de communication ou de navigation.",
+      "croûte terrestre": "Couche externe et solide de la structure de la Terre.",
+      "lincoln laboratory": "Centre de recherche en R&D financé par le département de la Défense des États-Unis.",
+      "vectoriel": "Qui est caractérisé par une direction, un sens et une intensité.",
+      "centres azote-lacune": "Défauts cristallins quantiques au sein du diamant utilisés pour la détection de précision.",
+      "algorithmes": "Suites d'instructions mathématiques permettant de résoudre un problème ou d'exécuter un traitement."
+    },
+    "de": {
+      "quanten-magnetsensor": "Ein höchst präziser Sensor zur Messung von Magnetfeldern auf Basis quantenmechanischer Prinzipien.",
+      "gps": "Globales Positionierungssystem zur weltweiten satellitengestützten Ortsbestimmung.",
+      "vektormessung": "Die gleichzeitige Erfassung von GröÞe und Richtung einer physikalischen GröÞe.",
+      "erdkruste": "Die feste äußere Gesteinsschicht unseres Planeten.",
+      "betrag": "Der absolute Zahlenwert einer physikalischen MessgröÞe ohne Berücksichtigung der Richtung.",
+      "algorithmen": "Eindeutige Rechenvorschriften zur Lösung von Problemen.",
+      "stickstoff-vakanz-zentren": "Gezielte Gitterfehler in Diamanten, die sich für magnetische Messungen eignen.",
+      "luftfahrt": "Der gesamte zivile und militärische Flugverkehr in der Luft."
+    },
+    "es": {
+      "gps": "Sistema de posicionamiento global mediante señales de satélite.",
+      "interferencias": "Alteraciones o bloqueos intencionados o naturales de las señales.",
+      "señales magnéticas": "Campos magnéticos naturales emitidos por la Tierra.",
+      "órbita": "Trayectoria que siguen los satélites alrededor del planeta.",
+      "magnitud": "Intensidad o medida de un campo magnético.",
+      "laboratorio lincoln": "Institución científica que construyó el primer sensor vectorial.",
+      "sensor vectorial": "Dispositivo que mide magnitud y dirección magnética.",
+      "vacantes de nitrógeno": "Imperfecciones en materiales de diamante usados en el sensor.",
+      "fei": "Empresa seleccionada para preparar la adopción militar e industrial.",
+      "algoritmos": "Conjuntos de instrucciones matemáticas para mejorar el sistema."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-19T02:04:37.142Z"
+}
