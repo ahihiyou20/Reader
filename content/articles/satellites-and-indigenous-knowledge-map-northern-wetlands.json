@@ -1,0 +1,227 @@
+{
+  "slug": "satellites-and-indigenous-knowledge-map-northern-wetlands",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=satellites-and-indigenous-knowledge-map-northern-wetlands",
+  "category": "science",
+  "tags": [
+    "wetlands",
+    "satellites",
+    "ecology",
+    "conservation"
+  ],
+  "title": {
+    "en": "Satellites and Indigenous Knowledge Map Northern Wetlands",
+    "vi": "Vệ tinh và tri thức bản địa lập bản đồ vùng ngập nước phía bắc",
+    "fr": "Des satellites et le savoir autochtone cartographient les zones humides du Nord",
+    "de": "Satelliten und indigenes Wissen kartieren Feuchtgebiete im Norden",
+    "es": "Satélites y conocimiento indígena mapean humedales del norte"
+  },
+  "hook": {
+    "en": "Researchers combined satellite data and local wisdom to map the Daly River catchment in northern Australia. This new method achieved an accuracy rate of ninety-eight percent by merging machine learning with Indigenous ecological insights, helping protect vulnerable species and support conservation management {source}.",
+    "vi": "Các nhà nghiên cứu kết hợp dữ liệu vệ tinh và tri thức địa phương để lập bản đồ lưu vực sông Daly ở miền bắc nước Úc. Phương pháp mới này đạt độ chính xác chín mươi tám phần trăm nhờ dung hợp học máy (*machine learning*) với hiểu biết sinh thái bản địa, giúp bảo vệ các loài dễ bị tổn thương và hỗ trợ quản lý bảo tồn {source}.",
+    "fr": "Des chercheurs ont combiné des données satellitaires et la sagesse locale pour cartographier le bassin de la rivière Daly, dans le nord de l'Australie. Cette nouvelle méthode a atteint un taux de précision de quatre-vingt-dix-huit pour cent en fusionnant l'apprentissage automatique et les connaissances écologiques autochtones, contribuant ainsi à protéger les espèces vulnérables et à soutenir la gestion de la conservation {source}.",
+    "de": "Forscher kombinierten Satellitendaten und lokales Wissen, um das Einzugsgebiet des Daly River im Norden Australiens zu kartieren. Diese neue Methode erreichte eine Genauigkeit von achtundneunzig Prozent, indem sie maschinelles Lernen mit indigenen ökologischen Erkenntnissen verknüpfte, was zum Schutz gefährdeter Arten und zur Unterstützung des Naturschutzes beiträgt {source}.",
+    "es": "Investigadores combinaron datos satelitales y sabiduría local para mapear la cuenca del río Daly en el norte de Australia. Este nuevo método logró una tasa de precisión del noventa y ocho por ciento al fusionar el aprendizaje automático con percepciones ecológicas indígenas, ayudando a proteger especies vulnerables y apoyar la gestión de conservación {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "The Mapping Challenge",
+      "heading_vi": "Thử thách lập bản đồ",
+      "body_en": "Northern Australia holds vast wetlands that sustain rare wildlife such as the largetooth sawfish and the pig-nosed turtle. Climate change and industrial water demands threaten these fragile ecosystems. Without detailed maps, conservation management remains difficult because satellite imagery alone fails to capture hidden areas beneath thick vegetation.",
+      "body_vi": "Miền bắc nước Úc sở hữu những vùng ngập nước rộng lớn duy trì sự sống cho động vật hoang dã quý hiếm như cá cưa răng lớn (*largetooth sawfish*) và rùa mũi lợn (*pig-nosed turtle*). Biến đổi khí hậu và nhu cầu nước công nghiệp đe dọa các hệ sinh thái mỏng manh này. Thiếu bản đồ chi tiết, công tác quản lý bảo tồn gặp nhiều khó khăn vì hình ảnh vệ tinh đơn thuần không thể ghi nhận các khu vực khuất dưới lớp thực vật dày.",
+      "heading_fr": "Le défi de la cartographie",
+      "body_fr": "Le nord de l'Australie abrite de vastes zones humides qui font vivre une faune rare telle que le poisson-scie tident and la tortue à nez de cochon. Le changement climatique et les demandes industrielles en eau menacent ces écosystèmes fragiles. Sans cartes détaillées, la gestion de la conservation reste difficile car l'imagerie satellitaire seule ne parvient pas à saisir les zones cachées sous une épaisse végétation.",
+      "heading_de": "Die Herausforderung der Kartierung",
+      "body_de": "Nordaustralien besitzt riesige Feuchtgebiete, die seltene Wildtiere wie den **Großzahn-Sägfisch** und die **Nasenschildkröte** erhalten. *Klimawandel* und industrielle Wassernachfragen gefährden diese fragilen Ökosysteme. Ohne detaillierte Karten bleibt das Naturschutzmanagement schwierig, da Satellitenbilder allein versteckte Bereiche unter dichter Vegetation nicht erfassen können.",
+      "heading_es": "El desafío del mapeo",
+      "body_es": "El norte de Australia alberga vastos humedales que sustentan fauna rara como el pez sierra de dientes grandes y la tortuga de nariz de cerdo. El cambio climático y las demandas industriales de agua amenazan estos ecosistemas frágiles. Sin mapas detallados, la gestión de conservación sigue siendo difícil porque las imágenes satelitales por sí solas no logran capturar áreas ocultas bajo vegetación densa."
+    },
+    {
+      "heading_en": "Merging Technologies",
+      "heading_vi": "Dung hợp công nghệ",
+      "body_en": "A study published in Remote Sensing Applications: Society and Environment describes how scientists fed data from Sentinel-1 and Sentinel-2 satellites into a random forest algorithm. Led by Charles Darwin University researcher Porni Mollick, the team classified seven wetland types and three non-wetland types by processing multi-sensor inputs.",
+      "body_vi": "Một nghiên cứu xuất bản trên tạp chí Remote Sensing Applications: Society and Environment mô tả cách các nhà khoa học đưa dữ liệu từ vệ tinh Sentinel-1 và Sentinel-2 vào thuật toán rừng ngẫu nhiên (*random forest*). Dưới sự dẫn dắt của nhà nghiên cứu Porni Mollick từ Đại học Charles Darwin, nhóm đã phân loại bảy dạng vùng ngập nước và ba dạng không ngập nước bằng cách xử lý đầu vào từ nhiều cảm biến.",
+      "heading_fr": "La fusion des technologies",
+      "body_fr": "Une étude publiée dans Remote Sensing Applications: Society and Environment décrit comment des scientifiques ont introduit des données provenant des satellites Sentinel-1 et Sentinel-2 dans un algorithme de forêt aléatoire. Dirigée par Porni Mollick, chercheuse à l'Université Charles Darwin, l'équipe a classé sept types de zones humides et trois types de zones non humides en traitant des entrées multi-capteurs.",
+      "heading_de": "Technologien zusammenführen",
+      "body_de": "Eine in *Remote Sensing Applications: Society and Environment* veröffentlichte Studie beschreibt, wie Wissenschaftler Daten von **Sentinel-1**- und **Sentinel-2**-Satelliten in einen **Random-Forest-Algorithmus** speisten. Unter der Leitung der Forscherin Porni Mollick von der Charles Darwin University klassifizierte das Team sieben Feuchtgebiets- und drei Nicht-Feuchtgebietstypen durch die Verarbeitung von Multisensor-Eingaben.",
+      "heading_es": "La fusión de tecnologías",
+      "body_es": "Un estudio publicado en Remote Sensing Applications: Society and Environment describe cómo los científicos alimentaron un algoritmo de bosque aleatorio con datos de los satélites Sentinel-1 y Sentinel-2. Dirigido por la investigadora de la Universidad Charles Darwin Porni Mollick, el equipo clasificó siete tipos de humedales y tres tipos de áreas no húmedas procesando entradas multisensoriales."
+    },
+    {
+      "heading_en": "Accuracy Boost",
+      "heading_vi": "Gia tăng độ chính xác",
+      "body_en": "The algorithm's results underwent multiple validations using traditional ecological knowledge from the Malak Malak Rangers. Incorporating local insights about floodplain extents and grass sedge swamps raised classification accuracy from eighty-nine percent to ninety-eight percent, surpassing the performance of satellite sensors operating independently.",
+      "body_vi": "Kết quả của thuật toán trải qua nhiều lần kiểm chứng sử dụng tri thức sinh thái truyền thống từ Kiểm lâm Malak Malak. Việc tích hợp những hiểu biết địa phương về phạm vi vùng ngập lũ và đầm lầy cỏ cói giúp nâng độ phân loại từ tám mươi chín phần trăm lên chín mươi tám phần trăm, vượt trội hiệu suất của các cảm biến vệ tinh hoạt động độc lập.",
+      "heading_fr": "Gain de précision",
+      "body_fr": "Les résultats de l'algorithme ont fait l'objet de multiples validations à l'aide des connaissances écologiques traditionnelles des gardes Malak Malak. L'intégration d'informations locales concernant l'étendue des plaines inondables et les marécages de laîches herbacées a fait passer la précision de la classification de quatre-vingt-neuf pour cent à quatre-vingt-dix-huit pour cent, surpassant les performances des capteurs satellitaires fonctionnant de manière autonome.",
+      "heading_de": "Genauigkeitsschub",
+      "body_de": "Die Ergebnisse des Algorithmus wurden durch traditionelles ökologisches Wissen der **Malak Malak Rangers** mehrfach validiert. Die Einbeziehung lokaler Erkenntnisse über Überschwemmungsgebiete und Riedgrassümpfe steigerte die Klassifizierungsgenauigkeit von neunundachtzig Prozent auf achtundneunzig Prozent und übertraf damit die Leistung von unabhängig arbeitenden Satellitensensoren.",
+      "heading_es": "Aumento de precisión",
+      "body_es": "Los resultados del algoritmo se sometieron a múltiples validaciones utilizando el conocimiento ecológico tradicional de los guardaparques Malak Malak. La incorporación de percepciones locales sobre extensiones de llanuras aluviales y pantanos de juncos elevó la precisión de la clasificación del ochenta y nueve por ciento al noventa y ocho por ciento, superando el rendimiento de los sensores satelitales que operan de forma independiente."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "Phys.org (2026)",
+      "url": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://picsum.photos/id/829/1080/1920",
+    "provider": "unsplash",
+    "author": "Drew Hays",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/e6Fi_FBMfY0",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797819258/pagemoor/covers/satellites-and-indigenous-knowledge-map-northern-wetlands-216720.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797819259/pagemoor/covers/satellites-and-indigenous-knowledge-map-northern-wetlands-216720-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-216720/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Charles Darwin University"
+    ],
+    "originalTitle": "Using satellites and traditional knowledge to map nature's grocery store",
+    "originalUrl": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
+    "publisher": "Phys.org",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review local environmental data sources",
+      "Consult traditional ecological insights",
+      "Compare satellite imagery with field observations"
+    ],
+    "vi": [
+      "Xem xét các nguồn dữ liệu môi trường địa phương",
+      "Tham vấn các hiểu biết sinh thái truyền thống",
+      "So sánh hình ảnh vệ tinh với quan sát thực địa"
+    ],
+    "fr": [
+      "Examiner les sources de données environnementales locales",
+      "Consulter les connaissances écologiques traditionnelles",
+      "Comparer l'imagerie satellitaire avec les observations sur le terrain"
+    ],
+    "de": [
+      "Lokale Umweltendatenquellen überprüfen",
+      "Traditionelle ökologische Erkenntnisse einholen",
+      "Satellitenbilder mit Feldbeobachtungen vergleichen"
+    ],
+    "es": [
+      "Revisar las fuentes de datos ambientales locales",
+      "Consultar las percepciones ecológicas tradicionales",
+      "Comparar las imágenes satelitales con las observaciones de campo"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/829/1080/1920",
+      "provider": "unsplash",
+      "author": "Drew Hays",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/e6Fi_FBMfY0"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/681/1080/1920",
+      "provider": "unsplash",
+      "author": "Axel  Antas-Bergkvist",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/OAVRFaEo8qE"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/683/1080/1920",
+      "provider": "unsplash",
+      "author": "ahmadreza sajadi",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/55xd_uiUYEE"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBACdASoQABwAPu1iqU2ppaQiMAgBMB2JbACdMoMYDiABY84xGckqKME7HjgA/oMqcT7vaQbiGn1XEWa497v8qCnA/gFSAbtFfgc4LOBbJDpqvKtvnZx/S4sc4m67xNMmEJ33/rXFXU/digg+C6iVrvntugwLUAHq7GCVghUdS80r9UhY779MdjXx68k+o+q1ZMrmBfk+WTofzBA1l92lgU4L/0ve0g2HGXfX6xkRYAAA",
+  "dominant": "#514c4d",
+  "glossary": {
+    "en": {
+      "daly river catchment": "An area of land in northern Australia drained by the Daly River.",
+      "indigenous ecological insights": "Traditional knowledge held by native peoples about local ecosystems and wildlife.",
+      "largetooth sawfish": "A rare wetland wildlife species found in northern Australia.",
+      "pig-nosed turtle": "An endangered freshwater turtle species inhabiting northern wetlands.",
+      "remote sensing applications: society and environment": "A scientific journal where the wetland mapping study was published.",
+      "sentinel-1 and sentinel-2": "Earth observation satellites used to gather environmental data from space.",
+      "random forest algorithm": "A machine learning method that uses multiple decision trees for data classification.",
+      "porni mollick": "A researcher at Charles Darwin University who led the mapping study.",
+      "multi-sensor inputs": "Data collected from several different satellite instruments simultaneously.",
+      "malak malak rangers": "An Indigenous ranger group providing traditional ecological knowledge for the project.",
+      "floodplain extents": "The geographical boundaries typically covered by overflowing river waters.",
+      "grass sedge swamps": "Specific types of wetland habitats dominated by grasses and sedges."
+    },
+    "vi": {
+      "vệ tinh": "Thiết bị nhân tạo bay quanh Trái Đất để thu thập dữ liệu quan sát không gian.",
+      "tri thức bản địa": "Hiểu biết truyền thống lâu đời của người dân địa phương về môi trường xung quanh.",
+      "lưu vực sông": "Vùng đất đai thu hút nước chảy chung vào một con sông chính.",
+      "học máy": "Lĩnh vực trí tuệ nhân tạo giúp máy tính tự học từ dữ liệu mà không cần lập trình thủ công.",
+      "cá cưa răng lớn": "Loài cá nước ngọt và mặn có phần mõm kéo dài hình chiếc cưa với răng lớn.",
+      "rùa mũi lợn": "Loài rùa nước ngọt độc đáo có chiếc mũi giống mũi heo.",
+      "sentinel-1": "Vệ tinh radar của cơ quan vũ trụ châu Âu chuyên chụp ảnh bề mặt Trái Đất.",
+      "sentinel-2": "Vệ tinh quang học của châu Âu ghi lại hình ảnh đa phổ về thảm thực vật.",
+      "rừng ngẫu nhiên": "Thuật toán học máy tạo ra nhiều cây quyết định để đưa ra dự đoán chính xác.",
+      "kiểm lâm": "Người làm công tác tuần tra, bảo vệ rừng và động vật hoang dã.",
+      "đầm lầy cỏ cói": "Vùng đất ngập nước đặc trưng với các loài thực vật thân cỏ phát triển mạnh."
+    },
+    "fr": {
+      "zones humides": "Écosystèmes saturés d'eau, essentiels pour la biodiversité et la régulation du cycle hydrologique.",
+      "apprentissage automatique": "Domaine de l'intelligence artificielle permettant aux ordinateurs d'apprendre à partir de données.",
+      "imagerie satellitaire": "Ensemble des techniques permettant de photographier la Terre depuis l'espace.",
+      "forêt aléatoire": "Algorithme de classification statistique combinant plusieurs arbres de décision.",
+      "plaines inondables": "Surfaces de terre plates adjacentes à un cours d'eau, sujettes aux inondations périodiques.",
+      "laîches": "Plantes herbacées vivaces souvent trouvées dans les milieux humides et marécageux.",
+      "écosystèmes": "Communauté d'êtres vivants en interaction avec leur environnement physique.",
+      "conservation": "Protection et gestion durable des ressources naturelles et de la biodiversité."
+    },
+    "de": {
+      "großzahn-sägfisch": "Eine seltene Tierart, die in den nordaustralischen Feuchtgebieten beheimatet ist und geschützt werden muss.",
+      "nasenschildkröte": "Eine gefährdete Schildkrötenart, die in den empfindlichen Ökosystemen des nördlichen Australiens lebt.",
+      "klimawandel": "Die langfristige Veränderung globaler oder regionaler Klimamuster, die fragile Ökosysteme bedroht.",
+      "sentinel-1": "Ein Erdbeobachtungssatellit der Europäischen Weltraumorganisation für Radaraufnahmen der Erdoberfläche.",
+      "sentinel-2": "Ein optischer Erdbeobachtungssatellit zur Überwachung von Vegetation und Landbedeckung.",
+      "random-forest-algorithmus": "Eine Methode des maschinellen Lernens, die auf mehreren Entscheidungsbäumen basiert.",
+      "malak malak rangers": "Indigene Landhüter, die traditionelles ökologisches Wissen zur Erhaltung ihrer Region einbringen.",
+      "klassifizierungsgenauigkeit": "Der Prozentsatz der korrekt zugeordneten Kategorien bei der Auswertung von Satellitendaten."
+    },
+    "es": {
+      "humedales": "Áreas de tierra inundadas o saturadas de agua que sostienen una rica diversidad de flora y fauna silvestre.",
+      "aprendizaje automático": "Rama de la inteligencia artificial que permite a los sistemas aprender y mejorar a partir de datos.",
+      "algoritmo": "Conjunto ordenado de operaciones sistemáticas que permite hacer un cálculo y hallar soluciones a problemas.",
+      "bosque aleatorio": "Algoritmo de aprendizaje supervisado que utiliza múltiples árboles de decisión para mejorar las predicciones.",
+      "multisensoriales": "Que involucra o utiliza múltiples sensores para capturar diversos tipos de datos simultáneamente.",
+      "llanuras aluviales": "Áreas de tierra llana junto a un río que se inundan cuando el caudal aumenta.",
+      "juncos": "Plantas herbáceas que crecen en terrenos húmedos o cerca del agua.",
+      "ecosistemas": "Sistemas生物ógicos constituidos por una comunidad de seres vivos y el medio natural en que viven."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-21T01:48:49.015Z"
+}
