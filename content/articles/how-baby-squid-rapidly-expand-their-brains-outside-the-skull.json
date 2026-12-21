@@ -13,13 +13,15 @@
     "en": "How Baby Squid Rapidly Expand Their Brains Outside the Skull",
     "vi": "Não mực con mở rộng nhanh chóng nhờ tế bào từ ngoài hộp sọ",
     "fr": "Comment les jeunes sépioles développent rapidement leur cerveau hors du crâne",
-    "de": "Wie junge Zwergtintenfische ihr Gehirn rasant außerhalb des Schädels vergrößern"
+    "de": "Wie junge Zwergtintenfische ihr Gehirn rasant außerhalb des Schädels vergrößern",
+    "es": "Cómo los calamares bebés expanden rápidamente sus cerebros fuera del cráneo"
   },
   "hook": {
     "en": "Unlike human brains that generate most nerve cells internally before birth, hummingbird bobtail squid expand their brains to over 200 times their initial size within months of hatching. Biologists tracked this rapid post-hatch explosion to determine where these cells originate and uncovered a surprising developmental route that bypassed long-standing assumptions about how animal nervous systems assemble.",
     "vi": "Khác với não người vốn tự tạo phần lớn tế bào thần kinh trước khi sinh, mực nang ruồi (*hummingbird bobtail squid*) tăng kích thước não hơn 200 lần chỉ vài tháng sau khi nở. Các nhà sinh vật học đã theo dõi đợt tăng trưởng bùng nổ này để tìm nguồn gốc tế bào, qua đó phát hiện một con đường phát triển khác biệt.",
     "fr": "À la différence du cerveau humain, qui produit la plupart de ses cellules nerveuses en interne avant la naissance, la sépiole colibri voit son cerveau multiplier sa taille par plus de 200 quelques mois à peine après l'éclosion. Des biologistes ont suivi cette fulgurante expansion post-éclosion pour déterminer l'origine de ces cellules et ont découvert une voie de développement surprenante qui bouscule les théories établies sur la formation du système nerveux animal.",
-    "de": "Anders als das menschliche Gehirn, das die meisten Nervenzellen vor der Geburt im Inneren bildet, vergrößern Kolibri-Zwergtintenfische ihr Gehirn innerhalb weniger Monate nach dem Schlüpfen auf mehr als das 200-Fache seiner Anfangsgröße. Biologen verfolgten diese rasante Wachstumsphase nach dem Schlupf, um den Ursprung der Zellen zu ermitteln, und stießen auf einen überraschenden Entwicklungsweg, der bisherige Annahmen über den Aufbau tierischer Nervensysteme auf den Kopf stellt."
+    "de": "Anders als das menschliche Gehirn, das die meisten Nervenzellen vor der Geburt im Inneren bildet, vergrößern Kolibri-Zwergtintenfische ihr Gehirn innerhalb weniger Monate nach dem Schlüpfen auf mehr als das 200-Fache seiner Anfangsgröße. Biologen verfolgten diese rasante Wachstumsphase nach dem Schlupf, um den Ursprung der Zellen zu ermitteln, und stießen auf einen überraschenden Entwicklungsweg, der bisherige Annahmen über den Aufbau tierischer Nervensysteme auf den Kopf stellt.",
+    "es": "A diferencia de los cerebros humanos que generan la mayoría de las neuronas internamente antes de nacer, los calamares colibrí de cola corta expanden sus cerebros a más de 200 veces su tamaño inicial a los pocos meses de eclosionar. Los biólogos rastrearon esta explosión rápida posterior a la eclosión para determinar de dónde se originan estas células y descubrieron una ruta de desarrollo sorprendente que pasó por alto las suposiciones de larga data sobre cómo se ensamblan los sistemas nerviosos animales."
   },
   "sections": [
     {
@@ -30,7 +32,9 @@
       "heading_fr": "Des neurones nés derrière les yeux",
       "body_fr": "Les jeunes sépioles colibris construisent leur cerveau en expansion grâce à de nouvelles cellules produites dans l'organe de la chambre antérieure situé derrière leurs yeux {source}. Lorsque des chercheurs ont ajouté un analogue fluorescent de la thymidine dans l'eau de mer des jeunes spécimens pour suivre les cellules en division, ils n'ont observé [y:aucune division cellulaire au sein du cerveau] après quatre heures. Les signaux luminescents sont plutôt apparus dans les tissus mous de l'œil, révélant que **de nouveaux neurones migrent vers le cerveau** depuis une pouponnière externe.",
       "heading_de": "Neuronen, die hinter den Augen entstehen",
-      "body_de": "Junge Kolibri-Zwergtintenfische bauen ihr wachsendes Gehirn mithilfe neuer Zellen auf, die im Vorderkammerorgan hinter ihren Augen gebildet werden {source}. Als Forschende dem Meerwasser junger Tintenfische ein fluoreszierendes Thymidin-Analogon zufügten, um sich teilende Zellen zu markieren, beobachteten sie nach vier Stunden [y:keinerlei Zellteilung im Gehirn]. Die leuchtenden Signale zeigten sich stattdessen im weichen Gewebe hinter den Augen – ein Beleg dafür, dass **neue Neuronen aus einer externen Brutstätte ins Gehirn wandern**."
+      "body_de": "Junge Kolibri-Zwergtintenfische bauen ihr wachsendes Gehirn mithilfe neuer Zellen auf, die im Vorderkammerorgan hinter ihren Augen gebildet werden {source}. Als Forschende dem Meerwasser junger Tintenfische ein fluoreszierendes Thymidin-Analogon zufügten, um sich teilende Zellen zu markieren, beobachteten sie nach vier Stunden [y:keinerlei Zellteilung im Gehirn]. Die leuchtenden Signale zeigten sich stattdessen im weichen Gewebe hinter den Augen – ein Beleg dafür, dass **neue Neuronen aus einer externen Brutstätte ins Gehirn wandern**.",
+      "heading_es": "Neuronas nacidas detrás de los ojos",
+      "body_es": "Los calamares colibrí de cola corta bebés construyen sus cerebros en expansión utilizando nuevas células hechas en el órgano de la cámara anterior detrás de sus ojos {source}. Cuando los investigadores agregaron un análogo de timidina fluorescente al agua de mar de los calamares para rastrear las células en división, observaron [y:ninguna división celular dentro del cerebro] después de cuatro horas. Las señales brillantes aparecieron en su lugar en el tejido ocular blando, lo que demuestra que **las nuevas neuronas viajan hacia el cerebro** desde un criadero externo."
     },
     {
       "heading_en": "Traveling Along Neural Highways",
@@ -40,7 +44,9 @@
       "heading_fr": "Voyage le long d'autoroutes neurales",
       "body_fr": "Plusieurs jours après avoir marqué les cellules en division, l'équipe les a suivies migrant vers la région sus-œsophagienne et le lobe optique des sépioles le long de deux voies distinctes. Le retrait de sections précises de l'organe a montré que [g:les tissus antérieurs bâtissent une région cérébrale] tandis que les tissus postérieurs en alimentent une autre. Les chercheurs ont proposé de nommer ces sites de production externes *fontes neurales*, ou fontaines neurales, car ils font jaillir un flux continu de cellules progénitrices pour nourrir les tissus en croissance.",
       "heading_de": "Wanderung über neuronale Autobahnen",
-      "body_de": "Einige Tage nach der Markierung der sich teilenden Zellen beobachtete das Team, wie sie über zwei getrennte Bahnen in die supraösophageale Region und den optischen Lappen der Tintenfische wanderten. Das Entfernen bestimmter Abschnitte des Organs zeigte, dass [g:vordere Gewebebereiche einen bestimmten Hirnteil aufbauen], während hintere Bereiche einen anderen versorgen. Die Forschenden schlugen vor, diese externen Produktionsstätten als *fontes neurales* (neuronale Quellen) zu bezeichnen, da sie unaufhörlich Ströme von Vorläuferzellen hervorbringen, die das wachsende Gewebe speisen."
+      "body_de": "Einige Tage nach der Markierung der sich teilenden Zellen beobachtete das Team, wie sie über zwei getrennte Bahnen in die supraösophageale Region und den optischen Lappen der Tintenfische wanderten. Das Entfernen bestimmter Abschnitte des Organs zeigte, dass [g:vordere Gewebebereiche einen bestimmten Hirnteil aufbauen], während hintere Bereiche einen anderen versorgen. Die Forschenden schlugen vor, diese externen Produktionsstätten als *fontes neurales* (neuronale Quellen) zu bezeichnen, da sie unaufhörlich Ströme von Vorläuferzellen hervorbringen, die das wachsende Gewebe speisen.",
+      "heading_es": "Viajando por carreteras neuronales",
+      "body_es": "Varios días después de etiquetar las células en división, el equipo las rastreó migrando hacia la región supraesofágica y el lóbulo óptico de los calamares a lo largo de dos vías distintas. La eliminación de secciones específicas del órgano mostró que [g:los tejidos frontales construyen un área cerebral] mientras que los tejidos posteriores suministran otra. Los biólogos propusieron llamar a estos sitios de producción externa *fontes neurales*, que significa fuentes neuronales, ya que brotan flujos continuos de células progenitoras para alimentar el tejido en crecimiento."
     },
     {
       "heading_en": "Unanswered Questions on Circuit Wiring",
@@ -50,7 +56,9 @@
       "heading_fr": "Des questions en suspens sur le câblage des circuits",
       "body_fr": "La neurogenèse des vertébrés s'achève en grande partie avant la naissance, tandis que les céphalopodes continuent d'intégrer des cellules cérébrales jusqu'à un stade avancé de leur maturité. Les biologistes ne comprennent toujours pas comment ces cellules migrantes s'intègrent dans les circuits neuronaux existants sans perturber le comportement, ni si cet organe continue de générer des cellules à l'âge adulte. On ignore également si d'autres céphalopodes, comme les poulpes ou les seiches, partagent des fontaines externes similaires pour édifier leur cerveau complexe.",
       "heading_de": "Offene Fragen zur neuronalen Verschaltung",
-      "body_de": "Während die Neurogenese bei Wirbeltieren größtenteils vor der Geburt abgeschlossen ist, bilden Cephalopoden bis weit in die Geschlechtsreife hinein neue Gehirnzellen. Biologen verstehen noch nicht, wie sich diese neu ankommenden Zellen in bestehende neuronale Schaltkreise integrieren, ohne das Verhalten der Tiere zu stören, oder ob das Organ auch im Erwachsenenalter weiterhin Zellen bildet. Ebenso ist unklar, ob andere Kopffüßer wie Kraken oder Sepien über ähnliche externe Quellen verfügen, um ihre komplexen Gehirne aufzubauen."
+      "body_de": "Während die Neurogenese bei Wirbeltieren größtenteils vor der Geburt abgeschlossen ist, bilden Cephalopoden bis weit in die Geschlechtsreife hinein neue Gehirnzellen. Biologen verstehen noch nicht, wie sich diese neu ankommenden Zellen in bestehende neuronale Schaltkreise integrieren, ohne das Verhalten der Tiere zu stören, oder ob das Organ auch im Erwachsenenalter weiterhin Zellen bildet. Ebenso ist unklar, ob andere Kopffüßer wie Kraken oder Sepien über ähnliche externe Quellen verfügen, um ihre komplexen Gehirne aufzubauen.",
+      "heading_es": "Preguntas sin respuesta sobre el cableado de circuitos",
+      "body_es": "La neurogénesis de los vertebrados termina principalmente antes del nacimiento, mientras que los cefalópodos continúan agregando células cerebrales hasta bien entrada la madurez. Los biólogos aún no entienden cómo estas células entrantes se integran en los circuitos neuronales existentes sin perturbar el comportamiento, o si el órgano continúa generando células en la edad adulta. También sigue sin saberse si otros cefalópodos, como los pulpos o las sepias, comparten fuentes externas similares para construir sus complejos cerebros."
     }
   ],
   "references": [
@@ -69,7 +77,13 @@
     "authorUrl": "https://unsplash.com/@saadounique?utm_source=pagemoor&utm_medium=referral",
     "license": "Unsplash License",
     "sourceUrl": "https://unsplash.com/photos/O0xWA5BdO-U",
-    "unsplashDownloadLocation": "https://api.unsplash.com/photos/O0xWA5BdO-U/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8SG93JTIwQmFieSUyMFNxdWlkJTIwUmFwaWRseSUyMEV4cGFuZCUyMFRoZWlyJTIwQnJhaW5zJTIwT3V0c2lkZSUyMHRoZSUyMFNrdWxsJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3MTU2MzI3fDA"
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/O0xWA5BdO-U/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8SG93JTIwQmFieSUyMFNxdWlkJTIwUmFwaWRseSUyMEV4cGFuZCUyMFRoZWlyJTIwQnJhaW5zJTIwT3V0c2lkZSUyMHRoZSUyMFNrdWxsJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3MTU2MzI3fDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797858967/pagemoor/covers/how-baby-squid-rapidly-expand-their-brains-outside-the-skull-94745.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797858969/pagemoor/covers/how-baby-squid-rapidly-expand-their-brains-outside-the-skull-94745-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-94745/"
+    }
   },
   "origin": {
     "group": 5,
@@ -88,7 +102,8 @@
     "en": "Like assembling a computer using parts manufactured in an [p:external factory and delivered by conveyor belt], baby squid build their growing minds from outside the skull. Compare this strategy against human brain development by looking up how human embryos generate their own neurons before birth.",
     "vi": "Tương tự việc lắp ráp máy tính bằng linh kiện chuyển từ [p:nhà xưởng bên ngoài qua băng chuyền], mực con hoàn thiện não từ ngoài hộp sọ. Bạn hãy thử tìm hiểu cơ chế phôi thai người tự tạo nơ-ron trước khi sinh để thấy sự khác biệt giữa hai nhánh tiến hóa.",
     "fr": "À l'image d'un ordinateur assemblé avec des pièces fabriquées dans une [p:usine externe puis livrées par tapis roulant], les jeunes sépioles développent leur encéphale en pleine croissance depuis l'extérieur du crâne. Comparez cette stratégie avec le développement cérébral humain en cherchant comment les embryons humains produisent leurs propres neurones avant la naissance.",
-    "de": "Ähnlich wie der Zusammenbau eines Computers aus Teilen, die in einer [p:externen Fabrik gefertigt und per Förderband geliefert] werden, bilden junge Tintenfische ihr wachsendes Denkorgan von außerhalb des Schädels. Vergleiche diese Strategie mit der menschlichen Gehirnentwicklung, indem du nachschlägst, wie menschliche Embryonen vor der Geburt ihre eigenen Neuronen erzeugen."
+    "de": "Ähnlich wie der Zusammenbau eines Computers aus Teilen, die in einer [p:externen Fabrik gefertigt und per Förderband geliefert] werden, bilden junge Tintenfische ihr wachsendes Denkorgan von außerhalb des Schädels. Vergleiche diese Strategie mit der menschlichen Gehirnentwicklung, indem du nachschlägst, wie menschliche Embryonen vor der Geburt ihre eigenen Neuronen erzeugen.",
+    "es": "Como ensamblar una computadora usando piezas fabricadas en una [p:fábrica externa y entregadas por una cinta transportadora], los calamares bebés construyen sus mentes en crecimiento desde fuera del cráneo. Compara esta estrategia con el desarrollo del cerebro humano buscando cómo los embriones humanos generan sus propias neuronas antes de nacer."
   },
   "applySteps": {
     "en": [
@@ -110,6 +125,11 @@
       "Betrachte wissenschaftliche Diagramme der Cephalopoden-Anatomie, um das Vorderkammerorgan direkt hinter den Augen zu lokalisieren.",
       "Lies den Forschungsbericht vom 3. Dezember in Science von Loyal Goff und Caroline Albertin über die Neurogenese bei Cephalopoden.",
       "Sieh dir Mikroskopaufnahmen fluoreszierender Thymidin-Analoga an, um zu beobachten, wie markierte sich teilende Zellen entlang der Gewebebahnen aufleuchten."
+    ],
+    "es": [
+      "Examina diagramas científicos de la anatomía de los cefalópodos para ubicar el órgano de la cámara anterior directamente detrás de los ojos.",
+      "Lee el informe de investigación del 3 de diciembre en Science de Loyal Goff y Caroline Albertin sobre la neurogénesis en cefalópodos.",
+      "Revisa imágenes de microscopio de análogos de timidina fluorescente para observar cómo las células en división etiquetadas se iluminan a lo largo de las vías tisulares."
     ]
   },
   "coverCandidates": [
@@ -208,6 +228,16 @@
       "cephalopoden": "Wissenschaftliche Bezeichnung für Kopffüßer, eine Gruppe hochentwickelter Weichtiere zu denen Kraken und Tintenfische gehören.",
       "neuronale schaltkreise": "Miteinander verknüpfte Verbünde von Nervenzellen, die Informationen im Nervensystem verarbeiten und Verhaltensweisen steuern.",
       "sepien": "Zehnarmige Tintenfische aus der Klasse der Kopffüßer mit einem flachen inneren Schulp."
+    },
+    "es": {
+      "cefalópodos": "Grupo de moluscos marinos que incluye a los calamares, pulpos y sepias.",
+      "órgano de la cámara anterior": "Estructura ubicada detrás de los ojos del calamar donde se originan nuevas células.",
+      "timidina fluorescente": "Sustancia química utilizada para rastrear y marcar células en proceso de división.",
+      "región supraesofágica": "Área del sistema nervioso central del calamar situada por encima del esófago.",
+      "lóbulo óptico": "Centro de procesamiento visual principal en el cerebro de los cefalópodos.",
+      "fontes neurales": "Sitios de producción externa que suministran flujos continuos de células progenitoras.",
+      "células progenitoras": "Células con capacidad de dividirse y diferenciarse en tipos celulares específicos.",
+      "neurogénesis": "Proceso de formación de nuevas neuronas en el sistema nervioso."
     }
   },
   "ai": {
@@ -218,7 +248,8 @@
       "de",
       "summary",
       "keyPoint",
-      "applySteps"
+      "applySteps",
+      "es"
     ],
     "reviewed": true,
     "model": "gemini-3.5-flash-lite"
