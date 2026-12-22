@@ -1,0 +1,253 @@
+{
+  "slug": "simple-food-swaps-can-make-meals-healthier-and-cheaper",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=simple-food-swaps-can-make-meals-healthier-and-cheaper",
+  "category": "health",
+  "tags": [
+    "nutrition",
+    "artificial intelligence",
+    "diet",
+    "food cost"
+  ],
+  "title": {
+    "en": "Simple Food Swaps Can Make Meals Healthier and Cheaper",
+    "vi": "Thay Đổi Thực Phẩm Đơn Giản Giúp Bữa Ăn Lẻ Hơn và Rẻ Hơn",
+    "fr": "Des substitutions simples d'aliments améliorent la santé et réduisent les coûts",
+    "de": "Einfache Tauschaktionen machen Mahlzeiten gesünder und günstiger",
+    "es": "Intercambios simples de alimentos mejoran las comidas"
+  },
+  "hook": {
+    "en": "Eating better may not require a complete diet overhaul or spending extra money. **A new study shows that an artificial intelligence system can find one to three ingredient swaps that improve nutrition and lower food costs {source}.**",
+    "vi": "Ăn uống lành mạnh hơn có thể không đòi hỏi thay đổi toàn bộ chế độ ăn hoặc tốn thêm tiền. **Một nghiên cứu mới cho thấy hệ thống trí tuệ nhân tạo (*artificial intelligence*) có thể tìm ra một đến ba thành phần thay thế giúp cải thiện dinh dưỡng và giảm chi phí thực phẩm {source}.**",
+    "fr": "Mieux manger ne nécessite pas une refonte complète du régime ni des dépenses supplémentaires. **Une nouvelle étude montre qu'un système d'intelligence artificielle peut trouver un à trois échanges d'ingrédients pour améliorer la nutrition et réduire les coûts alimentaires {source}.**",
+    "de": "Besser zu essen erfordert vielleicht keine komplette Ernährungsumstellung oder zusätzliches Geld. **Eine neue Studie zeigt, dass ein System der künstlichen Intelligenz ein bis drei Zutaten-Tausche finden kann, die die Ernährung verbessern und die Lebensmittelkosten senken {source}.**",
+    "es": "Comer mejor no requiere una reforma dietética completa ni gastar dinero extra. **Un nuevo estudio muestra que un sistema de inteligencia artificial puede encontrar de uno a tres intercambios de ingredientes que mejoran la nutrición y reducen los costos de los alimentos {source}.**"
+  },
+  "sections": [
+    {
+      "heading_en": "Analyzing Meals",
+      "heading_vi": "Phân Tích Bữa Ăn",
+      "body_en": "Trevor Chan and Ilias Tagkopoulos of the University of California, Davis analyzed 135,491 meals from 55,228 adults. They trained a generative AI model on patterns across breakfast, lunch, and dinner. The system adjusted portion sizes and tested replacing one, two, or three ingredients to check nutritional value and cost. {source}",
+      "body_vi": "Trevor Chan và Ilias Tagkopoulos từ Đại học California, Davis phân tích 135.491 bữa ăn từ 55.228 người trưởng thành. Họ huấn luyện mô hình trí tuệ nhân tạo tạo sinh (*generative AI*) dựa trên các thói quen ăn uống trong bữa sáng, trưa và tối. Hệ thống điều chỉnh khẩu phần và thử thay thế một, hai hoặc ba nguyên liệu để kiểm tra giá trị dinh dưỡng cùng chi phí.",
+      "heading_fr": "Analyse des repas",
+      "body_fr": "Trevor Chan et Ilias Tagkopoulos de l'Université de Californie à Davis ont analysé 135 491 repas provenant de 55 228 adultes. Ils ont entraîné un modèle d'IA générative sur les tendances des petits déjeuners, déjeuners et dîners. Le système a ajusté la taille des portions et testé le remplacement d'un, deux ou trois ingrédients pour vérifier la valeur nutritionnelle et le coût. {source}",
+      "heading_de": "Mahlzeiten analysieren",
+      "body_de": "Trevor Chan und Ilias Tagkopoulos von der University of California, Davis analysierten 135.491 Mahlzeiten von 55.228 Erwachsenen. Sie trainierten ein generatives KI-Modell anhand von Mustern über Frühstück, Mittagessen und Abendessen hinweg. Das System passte Portionsgrößen an und testete das Ersetzen von einer, zwei oder drei Zutaten, um Nährwert und Kosten zu überprüfen. {source}",
+      "heading_es": "Análisis de comidas",
+      "body_es": "Trevor Chan e Ilias Tagkopoulos de la Universidad de California en Davis analizaron 135.491 comidas de 55.228 adultos. Entrenaron un modelo de inteligencia artificial generativa sobre patrones en desayuno, almuerzo y cena. El sistema ajustó los tamaños de porción y probó reemplazar uno, dos o tres ingredientes para verificar el valor nutricional y el costo. {source}"
+    },
+    {
+      "heading_en": "Nutritional Gains",
+      "heading_vi": "Lợi Ích Dinh Dưỡng",
+      "body_en": "Meals created by the AI were 47% closer to USDA nutritional targets than actual meals in the same study. Replacing just one to three ingredients improved nutritional quality by about 10% and reduced estimated meal costs by 22% to 34%. Recommended changes included adding vegetables and legumes while cutting sodium and processed foods.",
+      "body_vi": "Các bữa ăn do trí tuệ nhân tạo tạo ra gần hơn 47% so với các mục tiêu dinh dưỡng của USDA (*USDA*) so với bữa ăn thực tế trong cùng nghiên cứu. Việc thay thế từ một đến ba nguyên liệu cải thiện chất lượng dinh dưỡng khoảng 10% và giảm chi phí ước tính từ 22% đến 34%. Các thay đổi được đề xuất bao gồm thêm rau củ và các loại đậu (*legumes*) trong khi cắt giảm natri (*sodium*) cùng thực phẩm chế biến sẵn.",
+      "heading_fr": "Gains nutritionnels",
+      "body_fr": "Les repas créés par l'IA étaient plus proches de 47 % des objectifs nutritionnels de l'USDA que les repas réels de la même étude. Le remplacement de seulement un à trois ingrédients a amélioré la qualité nutritionnelle d'environ 10 % et réduit les coûts estimés des repas de 22 % à 34 %. Les changements recommandés incluaient l'ajout de légumes et de légumineuses tout en réduisant le sodium et les aliments transformés.",
+      "heading_de": "Ernährungsvorteile",
+      "body_de": "Von der KI erstellte Mahlzeiten waren 47 % näher an den USDA-Ernährungszielen als tatsächliche Mahlzeiten in derselben Studie. Das Ersetzen von nur ein bis drei Zutaten verbesserte die Ernährungsqualität um etwa 10 % und senkte die geschätzten Mahlzeitenkosten um 22 % bis 34 %. Zu den empfohlenen Änderungen gehörte das Hinzufügen von Gemüse und Hülsenfrüchten bei gleichzeitiger Reduzierung von Natrium und verarbeiteten Lebensmitteln.",
+      "heading_es": "Beneficios nutricionales",
+      "body_es": "Las comidas creadas por la inteligencia artificial estuvieron un 47% más cerca de los objetivos nutricionales del Departamento de Agricultura de EE. UU. que las comidas reales en el mismo estudio. Reemplazar solo de uno a tres ingredientes mejoró la calidad nutricional en aproximadamente un 10% y redujo los costos estimados de las comidas entre un 22% y un 34%. Los cambios recomendados incluyeron agregar verduras y legumbres mientras se reducían el sodio y los alimentos procesados."
+    },
+    {
+      "heading_en": "Study Limits",
+      "heading_vi": "Hạn Chế Nghiên Cứu",
+      "body_en": "The authors caution that their findings come entirely from computational evaluations. The system has not yet been tested with real users. Funding came from the USDA-NIFA AI Institute for Next Generation Food Systems and the NSF HDR TRIPODS program, though these organizations had no role in designing the study or analyzing data.",
+      "body_vi": "Các tác giả lưu ý rằng phát hiện của họ hoàn toàn đến từ các đánh giá tính toán. Hệ thống chưa được thử nghiệm với người dùng thực tế. Kinh phí đến từ Viện Trí tuệ Nhân tạo USDA-NIFA cho Hệ thống Thực phẩm Thế hệ Mới (*USDA-NIFA AI Institute for Next Generation Food Systems*) và chương trình NSF HDR TRIPODS, dù các tổ chức này không tham gia thiết kế nghiên cứu hay phân tích dữ liệu.",
+      "heading_fr": "Limites de l'étude",
+      "body_fr": "Les auteurs avertissent que leurs conclusions proviennent entièrement d'évaluations informatiques. Le système n'a pas encore été testé auprès d'utilisateurs réels. Le financement provenait de l'USDA-NIFA AI Institute for Next Generation Food Systems et du programme NSF HDR TRIPODS, bien que ces organisations n'aient eu aucun rôle dans la conception de l'étude ou l'analyse des données.",
+      "heading_de": "Studiegrenzen",
+      "body_de": "Die Autoren warnen, dass ihre Ergebnisse vollständig aus computergestützten Auswertungen stammen. Das System wurde noch nicht mit realen Nutzern getestet. Die Finanzierung stammte vom USDA-NIFA AI Institute for Next Generation Food Systems und dem NSF HDR TRIPODS-Programm, obwohl diese Organisationen keine Rolle bei der Studiengestaltung oder Datenanalyse spielten.",
+      "heading_es": "Límites del estudio",
+      "body_es": "Los autores advierten que sus hallazgos provienen enteramente de evaluaciones computacionales. El sistema aún no ha sido probado con usuarios reales. La financiación provino del Instituto de Inteligencia Artificial para Sistemas Alimentarios de Próxima Generación del Departamento de Agricultura y del programa NSF HDR TRIPODS, aunque estas organizaciones no tuvieron ningún papel en el diseño del estudio o el análisis de datos."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1540420773420-3366772f4999?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1540420773420-3366772f4999?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Nadine Primeau",
+    "authorUrl": "https://unsplash.com/@nadineprimeau?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/-ftWfohtjNw",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/-ftWfohtjNw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797912808/pagemoor/covers/simple-food-swaps-can-make-meals-healthier-and-cheaper-3510.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797912809/pagemoor/covers/simple-food-swaps-can-make-meals-healthier-and-cheaper-3510-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-3510/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Think of a meal like a classic recipe that only needs a few minor updates rather than a total rewrite. Can you swap one ingredient in your next dinner for a cheaper, vegetable-based alternative to [p:improve your nutrition without spending more]?",
+    "vi": "Hãy xem bữa ăn như một công thức cổ điển chỉ cần vài điều chỉnh nhỏ thay vì viết lại từ đầu. Bạn có thể thay thế một nguyên liệu trong bữa tối tiếp theo bằng lựa chọn rẻ hơn từ rau củ để [p:cải thiện dinh dưỡng mà không tốn thêm tiền]?",
+    "fr": "Considérez un repas comme une recette classique qui ne nécessite que quelques modifications mineures plutôt qu'une réécriture totale. Pouvez-vous échanger un ingrédient de votre prochain dîner contre une alternative moins chère à base de légumes pour [p:améliorer votre nutrition sans dépenser plus] ?",
+    "de": "Betrachte eine Mahlzeit wie ein klassisches Rezept, das nur ein paar kleinere Aktualisierungen anstelle einer völligen Neufassung benötigt. Kannst du eine Zutat in deinem nächsten Abendessen gegen eine günstigere, gemüsebasierte Alternative austauschen, um [p:deine Ernährung zu verbessern, ohne mehr auszugeben]?",
+    "es": "Piense en una comida como una receta clásica que solo necesita unas pocas actualizaciones menores en lugar de una reescritura total. ¿Puede cambiar un ingrediente en su próxima cena por una alternativa a base de verduras más económica para [p:mejorar su nutrición sin gastar más]?"
+  },
+  "applySteps": {
+    "en": [
+      "Identify one processed ingredient or high-sodium item in a regular meal.",
+      "Select a vegetable or legume replacement that fits the same dish.",
+      "Calculate the estimated cost difference and check the nutritional improvement."
+    ],
+    "vi": [
+      "Xác định một thành phần chế biến sẵn hoặc nhiều natri trong món ăn thường ngày.",
+      "Chọn một loại rau củ hoặc đậu thay thế phù hợp với món ăn đó.",
+      "Tính toán sự khác biệt về chi phí ước tính và kiểm tra mức cải thiện dinh dưỡng."
+    ],
+    "fr": [
+      "Identifiez un ingrédient transformé ou riche en sodium dans un repas régulier.",
+      "Sélectionnez un remplacement de légume ou de légumineuse qui convient au même plat.",
+      "Calculez la différence de coût estimée et vérifiez l'amélioration nutritionnelle."
+    ],
+    "de": [
+      "Identifiziere eine verarbeitete Zutat oder einen natriumreichen Artikel in einer regelmäßigen Mahlzeit.",
+      "Wähle einen Gemüse- oder Hülsenfrucht-Ersatz, der zu demselben Gericht passt.",
+      "Berechne den geschätzten Kostenunterschied und überprüfe die Nährstoffverbesserung."
+    ],
+    "es": [
+      "Identifique un ingrediente procesado o un artículo con alto contenido de sodio en una comida regular.",
+      "Seleccione un reemplazo de verdura o legumbre que se adapte al mismo plato.",
+      "Calcule la diferencia de costo estimada y verifique la mejora nutricional."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1540420773420-3366772f4999?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1540420773420-3366772f4999?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Nadine Primeau",
+      "authorUrl": "https://unsplash.com/@nadineprimeau?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/-ftWfohtjNw",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/-ftWfohtjNw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Odiseo Castrejon",
+      "authorUrl": "https://unsplash.com/@edgarraw?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/1SPu0KT-Ejg",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/1SPu0KT-Ejg/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Mariana Medvedeva",
+      "authorUrl": "https://unsplash.com/@nobiteuntilphoto?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/iNwCO9ycBlc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/iNwCO9ycBlc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1556386734-4227a180d19e?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1556386734-4227a180d19e?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Nadine Primeau",
+      "authorUrl": "https://unsplash.com/@nadineprimeau?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Juvw-a-RvvI",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Juvw-a-RvvI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U2ltcGxlJTIwRm9vZCUyMFN3YXBzJTIwQ2FuJTIwTWFrZSUyME1lYWxzJTIwSGVhbHRoaWVyJTIwYW5kJTIwQ2hlYXBlciUyMGhlYWx0aHxlbnwxfDF8fHwxNzk3OTExOTUzfDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAACQBQCdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdMoR3GQA56obwLfhXcGHCTTEs/vgia+6YwAD+vfAKmvQzpsOMsfSrSLaf3Lnw6Pax4WiHP68KwPwN58UpUA3zwsFatjUFshjFV+hWqtLxlPPPswZUxU13QlLIpptji7gGshT0PPtMex1E8Dz9A3nrmtiSbQRL4CDQ3FL1CesHXKz/4KvPz8Hq7dxyQsAgar/wh3MUz/D4cku7y593RWbA+AyQLP7cvG8590LY5+He8rBWQiGrsjFgpYa5OvHsdIzVRyOHGb7A6qgZgV8AAAA=",
+  "dominant": "#635640",
+  "glossary": {
+    "en": {
+      "artificial intelligence": "Computer systems designed to perform tasks that typically require human intelligence.",
+      "generative ai": "A type of artificial intelligence trained to recognize patterns and create new content.",
+      "usda": "The United States Department of Agriculture, which sets national nutrition targets.",
+      "nutritional value": "The measure of healthy components and overall health benefits found in food.",
+      "sodium": "A chemical element commonly found in salt and heavily processed foods.",
+      "processed foods": "Items altered from their natural state, often containing added fats, sugars, or sodium.",
+      "computational evaluations": "Assessments conducted entirely through computer simulations and calculations.",
+      "usda-nifa": "The National Institute of Food and Agriculture under the United States Department of Agriculture."
+    },
+    "vi": {
+      "artificial intelligence": "Trí tuệ nhân tạo, công nghệ mô phỏng suy nghĩ con người trên máy tính.",
+      "generative ai": "Trí tuệ nhân tạo tạo sinh, hệ thống có khả năng tự tạo ra nội dung mới.",
+      "usda": "Bộ Nông nghiệp Hoa Kỳ, cơ quan thiết lập các hướng dẫn về dinh dưỡng.",
+      "legumes": "Các loại đậu, nhóm thực phẩm giàu chất xơ và protein thực vật.",
+      "sodium": "Natri, thành phần chính có trong muối ăn và thực phẩm chế biến sẵn.",
+      "usda-nifa ai institute for next generation food systems": "Viện Trí tuệ Nhân tạo tài trợ cho các nghiên cứu về hệ thống thực phẩm.",
+      "nsf hdr tripods": "Chương trình tài trợ nghiên cứu khoa học và dữ liệu.",
+      "trevor chan": "Tác giả chính tham gia thực hiện nghiên cứu phân tích bữa ăn.",
+      "ilias tagkopoulos": "Đồng tác giả nghiên cứu đến từ Đại học California, Davis.",
+      "đại học california, davis": "Nơi các nhà khoa học thực hiện công trình nghiên cứu dinh dưỡng."
+    },
+    "fr": {
+      "intelligence artificielle": "Technologies permettant aux ordinateurs de simuler l'intelligence humaine.",
+      "usda": "Département de l'Agriculture des États-Unis établissant des directives nutritionnelles.",
+      "légumineuses": "Plantes produisant des gousses, comme les haricots, les pois et les lentilles.",
+      "sodium": "Élément chimique présent en grande quantité dans le sel de table.",
+      "aliments transformés": "Produits ayant subi des modifications industrielles par rapport à leur état d'origine.",
+      "évaluations informatiques": "Analyses et tests réalisés par des programmes et des algorithmes sur ordinateur.",
+      "usda-nifa": "Institut national de l'alimentation et de l'agriculture rattaché à l'USDA.",
+      "nsf": "Fondation nationale pour la science finançant la recherche aux États-Unis."
+    },
+    "de": {
+      "künstlichen intelligenz": "Computergestützte Systeme, die menschenähnliche Problemlösungen und Analysen durchführen.",
+      "university of california": "Eine US-amerikanische Universität, an der die Forscher der Studie tätig waren.",
+      "generatives ki-modell": "Ein Algorithmus, der eigenständig neue Inhalte wie Texte oder Datenmuster erzeugen kann.",
+      "usda-ernährungszielen": "Offizielle Ernährungsrichtlinien des US-Landwirtschaftsministeriums.",
+      "hülsenfrüchten": "Pflanzen wie Bohnen oder Linsen, die reich an Nährstoffen sind.",
+      "natrium": "Ein chemischer Bestandteil von Salz, der in verarbeiteten Lebensmitteln oft reichlich vorkommt.",
+      "usda-nifa": "Eine US-Behörde zur Förderung der landwirtschaftlichen Forschung.",
+      "nsf hdr tripods": "Ein spezielles Förderprogramm für datenwissenschaftliche Forschung."
+    },
+    "es": {
+      "inteligencia artificial": "Sistema computacional que simula procesos de inteligencia humana para analizar datos y hacer recomendaciones.",
+      "ingredientes": "Sustancias que componen una receta o comida.",
+      "nutrición": "Proceso mediante el cual el cuerpo absorbe los nutrientes de los alimentos.",
+      "costos": "Valor monetario necesario para adquirir los alimentos.",
+      "porción": "Cantidad específica de comida servida o consumida.",
+      "legumbres": "Semillas comestibles que crecen en vainas, como los frijoles y lentejas.",
+      "sodio": "Mineral presente en la sal que en exceso puede afectar la salud.",
+      "alimentos procesados": "Productos alimenticios modificados industrialmente para su conservación o sabor.",
+      "evaluaciones computacionales": "Análisis realizados mediante programas y modelos de computadora."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-22T03:52:54.773Z"
+}
