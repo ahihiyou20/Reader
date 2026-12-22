@@ -1,0 +1,254 @@
+{
+  "slug": "computer-scientists-reel-after-major-hypothesis-is-refuted",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=computer-scientists-reel-after-major-hypothesis-is-refuted",
+  "category": "science",
+  "tags": [
+    "algorithms",
+    "complexity",
+    "hypotheses",
+    "cryptography"
+  ],
+  "title": {
+    "en": "Computer Scientists Reel After Major Hypothesis Is Refuted",
+    "vi": "Các nhà khoa học máy tính chấn động sau khi giả thuyết lớn bị bác bỏ",
+    "fr": "Les informaticiens sous le choc après la réfutation d'une grande hypothèse",
+    "de": "Informatiker geschockt nach Widerlegung wichtiger Hypothese",
+    "es": "Científicos Informáticos Desconcertados Tras Refutarse una Hipótesis Clave"
+  },
+  "hook": {
+    "en": "Artificial intelligence systems built subexponential algorithms that disproved a bedrock assumption in computer science {source}. Researchers at OpenAI and Anthropic independently dismantled the exponential time hypothesis, which dictated how quickly algorithms can solve complex problems.",
+    "vi": "Hệ thống trí tuệ nhân tạo xây dựng các thuật toán dưới lũy thừa để bác bỏ một giả định nền tảng trong khoa học máy tính {source}. Các nhà nghiên cứu tại OpenAI và Anthropic đã độc lập phá vỡ giả thuyết thời gian lũy thừa, vốn quy định tốc độ thuật toán giải quyết các bài toán phức tạp.",
+    "fr": "Des systèmes d'intelligence artificielle ont conçu des algorithmes sous-exponentiels qui ont réfuté une supposition fondamentale en informatique {source}. Des chercheurs d'OpenAI et d'Anthropic ont démonté indépendamment l'hypothèse du temps exponentiel, qui dictait la rapidité avec laquelle les algorithmes peuvent résoudre des problèmes complexes.",
+    "de": "Künstliche Intelligenzen haben subexponentielle Algorithmen entwickelt, die eine fundamentale Annahme der Informatik widerlegten {source}. Forscher von OpenAI und Anthropic haben unabhängig voneinander die Hypothese der exponentiellen Zeit demontiert, die bisher diktierte, wie schnell Algorithmen komplexe Probleme lösen können.",
+    "es": "Sistemas de inteligencia artificial construyeron algoritmos subexponenciales que refutaron una suposición fundamental en la informática {source}. Investigadores de OpenAI y Anthropic desmantelaron de forma independiente la hipótesis del tiempo exponencial, la cual dictaba qué tan rápido los algoritmos pueden resolver problemas complejos."
+  },
+  "sections": [
+    {
+      "heading_en": "Dismantling a Core Assumption",
+      "heading_vi": "Phá vỡ giả định cốt lõi",
+      "body_en": "On October 26, OpenAI and Anthropic announced that they independently refuted the exponential time hypothesis. This hypothesis stated that solving a central logical puzzle known as 3SAT requires testing every possible solution. Proving otherwise shocked theoreticians who relied on this assumption for decades. Daniel Lokshtanov noted that the field was turned upside down {source}.",
+      "body_vi": "Vào ngày 26 tháng 10, OpenAI và Anthropic thông báo rằng họ đã độc lập bác bỏ giả thuyết thời gian lũy thừa (*exponential time hypothesis*). Giả thuyết này khẳng định rằng việc giải quyết một bài toán logic trung tâm là 3SAT đòi hỏi phải kiểm tra mọi lời giải khả dĩ. Việc chứng minh điều ngược lại đã gây sốc cho các nhà lý thuyết dựa vào giả định này trong nhiều thập kỷ. Daniel Lokshtanov lưu ý rằng lĩnh vực này đã bị đảo lộn {source}.",
+      "heading_fr": "Le démantèlement d'une hypothèse centrale",
+      "body_fr": "Le 26 octobre, OpenAI et Anthropic ont annoncé qu'ils avaient réfuté indépendamment l'hypothèse du temps exponentiel. Cette hypothèse affirmait que la résolution d'une énigme logique centrale connue sous le nom de 3SAT exigeait de tester chaque solution possible. Prouver le contraire a choqué les théoriciens qui s'appuyaient sur cette supposition depuis des décennies. Daniel Lokshtanov a noté que le domaine a été bouleversé {source}.",
+      "heading_de": "Eine Kernannahme bricht ein",
+      "body_de": "Am 26. Oktober gaben OpenAI und Anthropic bekannt, dass sie die Hypothese der exponentiellen Zeit unabhängig voneinander widerlegt haben. Diese Hypothese besagte, dass die Lösung eines zentralen logischen Rätsels namens 3SAT das Testen jeder einzelnen möglichen Lösung erfordert. Das Gegenteil zu beweisen schockierte Theoretiker, die sich jahrzehntelang auf diese Annahme verlassen hatten. Daniel Lokshtanov stellte fest, dass das Fachgebiet auf den Kopf gestellt wurde {source}.",
+      "heading_es": "Desmantelando una Suposición Central",
+      "body_es": "El 26 de octubre, OpenAI y Anthropic anunciaron que refutaron de forma independiente la hipótesis del tiempo exponencial. Esta hipótesis afirmaba que resolver un rompecabezas lógico central conocido como 3SAT requiere probar cada solución posible. Probar lo contrario conmocionó a los teóricos que confiaron en esta suposición durante décadas. Daniel Lokshtanov señaló que el campo se vio patas arriba {source}."
+    },
+    {
+      "heading_en": "The Universal Language of Computation",
+      "heading_vi": "Ngôn ngữ phổ quát của tính toán",
+      "body_en": "The 3SAT puzzle sits at the center of computational complexity across mathematics and economics. Emanuele Viola described it as the fundamental problem of computation {source}. Because thousands of other problems rely on its assumed hardness, disproving the hypothesis casts doubt on the security of modern encryption and foundational computer science principles.",
+      "body_vi": "Bài toán 3SAT nằm ở trung tâm của độ phức tạp tính toán trong toán học và kinh tế học. Emanuele Viola mô tả đây là bài toán cơ bản của tính toán {source}. Do hàng nghìn bài toán khác phụ thuộc vào độ khó giả định của nó, việc bác bỏ giả thuyết này làm dấy lên nghi ngờ về tính bảo mật của mã hóa hiện đại và các nguyên tắc khoa học máy tính nền tảng.",
+      "heading_fr": "Le langage universel du calcul",
+      "body_fr": "L'énigme 3SAT se trouve au centre de la complexité de calcul en mathématiques et en économie. Emanuele Viola l'a décrite comme le problème fondamental du calcul {source}. Parce que des milliers d'autres problèmes reposent sur sa difficulté supposée, la réfutation de l'hypothèse jette le doute sur la sécurité du chiffrement moderne et des principes informatiques fondamentaux.",
+      "heading_de": "Die Universalsprache der Berechnung",
+      "body_de": "Das 3SAT-Rätsel steht im Zentrum der Komplexitätstheorie in Mathematik und Wirtschaftswissenschaften. Emanuele Viola beschrieb es als das fundamentale Problem der Berechnung {source}. Da Tausende anderer Probleme auf dessen angenommene Härte vertrauen, sät die Widerlegung Zweifel an der Sicherheit moderner Verschlüsselung und grundlegenden Prinzipien der Informatik.",
+      "heading_es": "El Lenguaje Universal de la Computación",
+      "body_es": "El rompecabezas 3SAT se sitúa en el centro de la complejidad computacional en las matemáticas y la economía. Emanuele Viola lo describió como el problema fundamental de la computación {source}. Debido a que miles de otros problemas dependen de su supuesta dureza, refutar la hipótesis proyecta dudas sobre la seguridad de la criptografía moderna y los principios informáticos fundamentales."
+    },
+    {
+      "heading_en": "Inside the New Algorithms",
+      "heading_vi": "Bên trong các thuật toán mới",
+      "body_en": "The new approach translates 3SAT problems into the task of calculating the permanent of a matrix. The algorithm employs polynomial interpolation by identifying easy computation spots to reconstruct a complete polynomial. Ryan O'Donnell admitted that the combination of known ingredients used by the model feels profoundly inhuman {source}.",
+      "body_vi": "Phương pháp tiếp cận mới chuyển đổi các bài toán 3SAT thành nhiệm vụ tính toán định thức vĩnh cửu của một ma trận (*matrix permanent*). Thuật toán sử dụng phép nội suy đa thức (*polynomial interpolation*) bằng cách xác định các điểm tính toán dễ dàng để tái tạo lại một đa thức hoàn chỉnh. Ryan O'Donnell thừa nhận rằng sự kết hợp các thành phần quen thuộc do mô hình sử dụng mang lại cảm giác phi nhân tính sâu sắc {source}.",
+      "heading_fr": "À l'intérieur des nouveaux algorithmes",
+      "body_fr": "La nouvelle approche traduit les problèmes 3SAT en la tâche de calculer le permanent d'une matrice. L'algorithme emploie l'interpolation polynomiale en identifiant des points de calcul faciles pour reconstituer un polynôme complet. Ryan O'Donnell a admis que la combinaison d'ingrédients connus utilisés par le modèle semble profondément inhumaine {source}.",
+      "heading_de": "Ein Blick in die neuen Algorithmen",
+      "body_de": "Der neue Ansatz übersetzt 3SAT-Probleme in die Aufgabe, die Permanente einer Matrix zu berechnen. Der Algorithmus nutzt polynomiale Interpolation, indem er einfache Rechenpunkte identifiziert, um ein vollständiges Polynom zu rekonstruieren. Ryan O'Donnell räumte ein, dass die Kombination bekannter Zutaten durch das Modell zutiefst unmenschlich wirkt {source}.",
+      "heading_es": "Dentro de los Nuevos Algoritmos",
+      "body_es": "El nuevo enfoque traduce los problemas 3SAT a la tarea de calcular el permanente de una matriz. El algoritmo emplea la interpolación polinómica identificando puntos de computación fáciles para reconstruir un polinomio completo. Ryan O'Donnell admitió que la combinación de ingredientes conocidos utilizada por el modelo se siente profundamente inhumana {source}."
+    },
+    {
+      "heading_en": "Assessing the Aftermath",
+      "heading_vi": "Đánh giá hậu quả",
+      "body_en": "Researchers are already developing faster algorithms for cryptographic problems involving integer factorization and discrete logarithms. While immediate security risks remain absent, experts expect many cryptographic conjectures to fall. MIT scientist Ryan Williams stated that the community needs at least a year or two to establish new foundations {source}.",
+      "body_vi": "Các nhà nghiên cứu đang phát triển các thuật toán nhanh hơn cho các bài toán mật mã liên quan đến phân tích thừa số nguyên tố (*integer factorization*) và logarit rời rạc (*discrete logarithm*). Mặc dù các rủi ro bảo mật ngay lập tức chưa xuất hiện, các chuyên gia kỳ vọng nhiều phỏng đoán mật mã sẽ sụp đổ. Nhà khoa học thuộc MIT Ryan Williams cho biết cộng đồng cần ít nhất một hoặc hai năm để thiết lập các nền tảng mới {source}.",
+      "heading_fr": "Évaluation des retombées",
+      "body_fr": "Les chercheurs développent déjà des algorithmes plus rapides pour les problèmes cryptographiques impliquant la factorisation d'entiers et les logarithmes discrets. Bien que les risques immédiats pour la sécurité restent absents, les experts s'attendent à ce que de nombreuses conjectures cryptographiques tombent. Le scientifique du MIT Ryan Williams a déclaré que la communauté a besoin d'au moins un ou deux ans pour établir de nouvelles bases {source}.",
+      "heading_de": "Die Folgen bewerten",
+      "body_de": "Forscher entwickeln bereits schnellere Algorithmen für kryptografische Probleme im Zusammenhang mit der Primfaktorzerlegung und diskreten Logarithmen. Obwohl unmittelbare Sicherheitsrisiken ausbleiben, erwarten Experten, dass viele kryptografische Vermutungen fallen werden. Der MIT-Wissenschaftler Ryan Williams erklärte, dass die Gemeinschaft mindestens ein oder zwei Jahre brauche, um neue Grundlagen zu errichten {source}.",
+      "heading_es": "Evaluando las Secuelas",
+      "body_es": "Los investigadores ya están desarrollando algoritmos más rápidos para problemas criptográficos que involucran la factorización de enteros y logaritmos discretos. Si bien los riesgos de seguridad inmediatos están ausentes, los expertos esperan que caigan muchas conjeturas criptográficas. El científico del MIT Ryan Williams afirmó que la comunidad necesita al menos uno o dos años para establecer nuevos cimientos {source}."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "Quanta Magazine (2026)",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1636793298494-a79e1998d6a9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Q29tcHV0ZXIlMjBTY2llbnRpc3RzJTIwUmVlbCUyMEFmdGVyJTIwTWFqb3IlMjBIeXBvdGhlc2lzJTIwSXMlMjBSZWZ1dGVkJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3OTExNzk2fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1636793298494-a79e1998d6a9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Q29tcHV0ZXIlMjBTY2llbnRpc3RzJTIwUmVlbCUyMEFmdGVyJTIwTWFqb3IlMjBIeXBvdGhlc2lzJTIwSXMlMjBSZWZ1dGVkJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3OTExNzk2fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Evgeny Ozerov",
+    "authorUrl": "https://unsplash.com/@eozrv?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/pQY0BfrC-MI",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/pQY0BfrC-MI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Q29tcHV0ZXIlMjBTY2llbnRpc3RzJTIwUmVlbCUyMEFmdGVyJTIwTWFqb3IlMjBIeXBvdGhlc2lzJTIwSXMlMjBSZWZ1dGVkJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3OTExNzk2fDA"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Erica Klarreich December 21",
+      "2026"
+    ],
+    "originalTitle": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "originalUrl": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221",
+    "publisher": "Quanta Magazine",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Identify one core assumption in your technical workflow.",
+      "Review recent automated discoveries related to that assumption.",
+      "Test your processes against potential updates."
+    ],
+    "vi": [
+      "Xác định một giả định cốt lõi trong quy trình kỹ thuật của bạn.",
+      "Xem xét các khám phá tự động gần đây liên quan đến giả định đó.",
+      "Kiểm tra các quy trình của bạn trước các bản cập nhật tiềm năng."
+    ],
+    "fr": [
+      "Identifiez une hypothèse centrale dans votre flux de travail technique.",
+      "Examinez les récentes découvertes automatisées liées à cette hypothèse.",
+      "Testez vos processus par rapport aux mises à jour potentielles."
+    ],
+    "de": [
+      "Identifiziere eine Kernannahme in deinem technischen Arbeitsablauf.",
+      "Überprüfe kürzlich gemachte automatisierte Entdeckungen im Zusammenhang mit dieser Annahme.",
+      "Teste deine Prozesse gegen mögliche Aktualisierungen."
+    ],
+    "es": [
+      "Identifica una suposición central en tu flujo de trabajo técnico.",
+      "Revisa descubrimientos automatizados recientes relacionados con esa suposición.",
+      "Prueba tus procesos frente a posibles actualizaciones."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1636793298494-a79e1998d6a9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Q29tcHV0ZXIlMjBTY2llbnRpc3RzJTIwUmVlbCUyMEFmdGVyJTIwTWFqb3IlMjBIeXBvdGhlc2lzJTIwSXMlMjBSZWZ1dGVkJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3OTExNzk2fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1636793298494-a79e1998d6a9?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Q29tcHV0ZXIlMjBTY2llbnRpc3RzJTIwUmVlbCUyMEFmdGVyJTIwTWFqb3IlMjBIeXBvdGhlc2lzJTIwSXMlMjBSZWZ1dGVkJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3OTExNzk2fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Evgeny Ozerov",
+      "authorUrl": "https://unsplash.com/@eozrv?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/pQY0BfrC-MI",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/pQY0BfrC-MI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Q29tcHV0ZXIlMjBTY2llbnRpc3RzJTIwUmVlbCUyMEFmdGVyJTIwTWFqb3IlMjBIeXBvdGhlc2lzJTIwSXMlMjBSZWZ1dGVkJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3OTExNzk2fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1726410833903-f53456570328?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fENvbXB1dGVyJTIwU2NpZW50aXN0cyUyMFJlZWwlMjBBZnRlciUyME1ham9yJTIwSHlwb3RoZXNpcyUyMElzJTIwUmVmdXRlZCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzkxMTc5Nnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1726410833903-f53456570328?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fENvbXB1dGVyJTIwU2NpZW50aXN0cyUyMFJlZWwlMjBBZnRlciUyME1ham9yJTIwSHlwb3RoZXNpcyUyMElzJTIwUmVmdXRlZCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzkxMTc5Nnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "The New York Public Library",
+      "authorUrl": "https://unsplash.com/@nypl?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/e2XpNJhEml4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/e2XpNJhEml4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fENvbXB1dGVyJTIwU2NpZW50aXN0cyUyMFJlZWwlMjBBZnRlciUyME1ham9yJTIwSHlwb3RoZXNpcyUyMElzJTIwUmVmdXRlZCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzkxMTc5Nnww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1631816290943-3d07fbb117a6?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8Q29tcHV0ZXIlMjBTY2llbnRpc3RzJTIwUmVlbCUyMEFmdGVyJTIwTWFqb3IlMjBIeXBvdGhlc2lzJTIwSXMlMjBSZWZ1dGVkJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3OTExNzk2fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1631816290943-3d07fbb117a6?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8Q29tcHV0ZXIlMjBTY2llbnRpc3RzJTIwUmVlbCUyMEFmdGVyJTIwTWFqb3IlMjBIeXBvdGhlc2lzJTIwSXMlMjBSZWZ1dGVkJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3OTExNzk2fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "CDC",
+      "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/embsBhLrjPU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/embsBhLrjPU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8Q29tcHV0ZXIlMjBTY2llbnRpc3RzJTIwUmVlbCUyMEFmdGVyJTIwTWFqb3IlMjBIeXBvdGhlc2lzJTIwSXMlMjBSZWZ1dGVkJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk3OTExNzk2fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1631558554770-74e921444006?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fENvbXB1dGVyJTIwU2NpZW50aXN0cyUyMFJlZWwlMjBBZnRlciUyME1ham9yJTIwSHlwb3RoZXNpcyUyMElzJTIwUmVmdXRlZCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzkxMTc5Nnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1631558554770-74e921444006?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fENvbXB1dGVyJTIwU2NpZW50aXN0cyUyMFJlZWwlMjBBZnRlciUyME1ham9yJTIwSHlwb3RoZXNpcyUyMElzJTIwUmVmdXRlZCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzkxMTc5Nnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "National Cancer Institute",
+      "authorUrl": "https://unsplash.com/@nci?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/u0gcXVZxG_s",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/u0gcXVZxG_s/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fENvbXB1dGVyJTIwU2NpZW50aXN0cyUyMFJlZWwlMjBBZnRlciUyME1ham9yJTIwSHlwb3RoZXNpcyUyMElzJTIwUmVmdXRlZCUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5NzkxMTc5Nnww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAADwBACdASoQABwAPu1iqk2ppaQiMAgBMB2JbACdMoBnArQPdEZ9A0upRMwr7KNu9ZgA/uVhZmTJCyvbYOPFIQY8NKmCTAiY5hfQZEQ1g+qMTdSQ6hqAcAUxBVT7gSQ12oC0eU0evG+ZAdQj27W6i7Obq1DC/DKN8AekbMSQD5MKGtXwOgTVFoO1BRqBXHCz0/R/PuiNIPpHxfnTTnHcDB2HG4L2Pg0tn3KCRSv0+WQt8JzVf3vDEmVAANcXlEiL5F01dxs6CryDBLIAAAA=",
+  "dominant": "#043a3b",
+  "glossary": {
+    "en": {
+      "exponential time hypothesis": "A bedrock computer science assumption stating that solving 3SAT requires testing every possible solution.",
+      "3sat": "A central logical puzzle sitting at the center of computational complexity.",
+      "daniel lokshtanov": "A researcher who noted that the field was turned upside down.",
+      "emanuele viola": "An expert who described the puzzle as the fundamental problem of computation.",
+      "permanent": "A mathematical value calculated from a matrix during the new algorithmic approach.",
+      "polynomial interpolation": "A technique employed by the algorithm to reconstruct a complete polynomial.",
+      "ryan o'donnell": "A researcher who admitted the model's combination of ingredients feels profoundly inhuman.",
+      "integer factorization": "A cryptographic problem involving numbers that researchers are developing faster algorithms for.",
+      "discrete logarithms": "A type of cryptographic problem that may face new faster algorithms.",
+      "ryan williams": "An MIT scientist who stated the community needs a year or two to establish new foundations."
+    },
+    "vi": {
+      "openai": "Công ty nghiên cứu trí tuệ nhân tạo hàng đầu thế giới.",
+      "anthropic": "Công ty phát triển trí tuệ nhân tạo và an toàn AI.",
+      "3sat": "Bài toán logic trung tâm trong khoa học máy tính.",
+      "daniel lokshtanov": "Nhà nghiên cứu khoa học máy tính.",
+      "emanuele viola": "Chuyên gia về độ phức tạp tính toán.",
+      "ryan o'donnell": "Nhà nghiên cứu khoa học máy tính.",
+      "ryan williams": "Nhà khoa học thuộc Viện Công nghệ Massachusetts.",
+      "mit": "Viện Công nghệ Massachusetts, trường đại học hàng đầu."
+    },
+    "fr": {
+      "algorithmes sous-exponentiels": "Processus de calcul dont le temps d'exécution croît moins vite qu'une fonction exponentielle.",
+      "openai": "Entreprise américaine de recherche en intelligence artificielle.",
+      "anthropic": "Société spécialisée dans le développement sécurisé de l'intelligence artificielle.",
+      "hypothèse du temps exponentiel": "Supposition affirmant que certains problèmes nécessitent un temps de résolution exponentiel.",
+      "3sat": "Problème logique fondamental en informatique théorique et en théorie de la complexité.",
+      "interpolation polynomiale": "Méthode mathématique pour construire un nouveau polynôme à partir d'un ensemble de points connus.",
+      "factorisation d'entiers": "Décomposition d'un nombre entier en un produit de facteurs premiers.",
+      "logarithmes discrets": "Opération mathématique inverse de l'exponentiation modulaire, utilisée en cryptographie."
+    },
+    "de": {
+      "algorithmen": "Rechenvorschriften zur Lösung von Problemen in der Informatik.",
+      "subexponentielle algorithmen": "Rechenwege, die schneller als exponentielle Verfahren arbeiten.",
+      "hypothese der exponentiellen zeit": "Annahme, dass bestimmte Probleme nur extrem langsam lösbar sind.",
+      "3sat": "Ein zentrales logisches Rätsel in der theoretischen Informatik.",
+      "komplexitätstheorie": "Teilgebiet der Informatik zur Untersuchung des Rechenaufwands.",
+      "kryptografische probleme": "Mathematische Aufgaben zur sicheren Verschlüsselung von Daten.",
+      "permanente": "Eine mathematische Funktion ähnlich der Determinante von Matrizen.",
+      "polynomiale interpolation": "Mathematisches Verfahren zur Annäherung von Funktionen durch Polynome.",
+      "primfaktorzerlegung": "Zerlegung einer Zahl in ihre primen Faktoren.",
+      "diskreten logarithmen": "Mathematische Operation in der Zahlentheorie und Kryptografie."
+    },
+    "es": {
+      "algoritmos": "Conjunto ordenado de operaciones sistemáticas que permite hacer un cálculo y hallar la solución a un tipo de problemas.",
+      "hipótesis": "Suposición de algo posible o imposible para sacar de ello una consecuencia en la investigación científica.",
+      "3sat": "Problema lógico central en la teoría de la complejidad computacional utilizado para evaluar la satisfacibilidad booleana.",
+      "criptografía": "Arte y técnica de escribir con claves secretas o de modo enigmático para proteger la información digital.",
+      "interpolación": "Método matemático para estimar valores desconocidos a partir de un conjunto de datos conocidos.",
+      "factorización": "Descomposición de un número u objeto matemático en el producto de otros elementos más pequeños.",
+      "logaritmos": "Exponente a que es necesario elevar una base dada para obtener un número determinado.",
+      "conjeturas": "Juicio que se forma de algo por indicios o observaciones sin una demostración matemática definitiva."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-22T03:55:54.773Z"
+}

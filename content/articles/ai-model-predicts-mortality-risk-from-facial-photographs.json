@@ -1,0 +1,222 @@
+{
+  "slug": "ai-model-predicts-mortality-risk-from-facial-photographs",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=ai-model-predicts-mortality-risk-from-facial-photographs",
+  "category": "health",
+  "tags": [
+    "artificial intelligence",
+    "healthcare",
+    "mortality risk",
+    "facial analysis"
+  ],
+  "title": {
+    "en": "AI Model Predicts Mortality Risk From Facial Photographs",
+    "vi": "Mô hình trí tuệ nhân tạo dự đoán nguy cơ tử vong từ ảnh chụp khuôn mặt",
+    "fr": "Un modèle d'IA prédit le risque de mortalité à partir de photographies faciales",
+    "de": "KI-Modell sagt Sterblichkeitsrisiko anhand von Gesichtsforos voraus",
+    "es": "Un modelo de IA predice el riesgo de mortalidad a partir de fotografías faciales"
+  },
+  "hook": {
+    "en": "Researchers have developed an artificial intelligence system that estimates a patient's risk of early death using a single photograph taken at the hospital {source}. The technology outperforms traditional clinical scoring methods and detects vulnerable individuals whom staff might otherwise overlook.",
+    "vi": "Các nhà nghiên cứu đã phát triển một hệ thống trí tuệ nhân tạo (*artificial intelligence*) ước tính nguy cơ tử vong sớm của bệnh nhân chỉ bằng một bức ảnh chụp tại bệnh viện {source}. Công nghệ này vượt trội hơn các phương pháp chấm điểm lâm sàng truyền thống và phát hiện những người dễ bị tổn thương mà nhân viên y tế có thể bỏ sót.",
+    "fr": "Des chercheurs ont mis au point un système d'intelligence artificielle qui estime le risque de décès précoce d'un patient à l'aide d'une simple photographie prise à l'hôpital {source}. Cette technologie surpasse les méthodes de score clinique traditionnelles et détecte des personnes vulnérables que le personnel pourrait autrement négliger.",
+    "de": "Forscher haben ein System der künstlichen Intelligenz entwickelt, das das Risiko eines frühen Todes bei Patienten anhand eines einzigen im Krankenhaus aufgenommenen Fotos schätzt {source}. Die Technologie übertrifft herkömmliche klinische Bewertungsmethoden und erkennt gefährdete Personen, die das Personal sonst möglicherweise übersehen würde.",
+    "es": "Unos investigadores han desarrollado un sistema de inteligencia artificial que calcula el riesgo de muerte prematura de un paciente utilizando una sola fotografía tomada en el hospital {source}. La tecnología supera a los métodos de puntuación clínica tradicionales y detecta a personas vulnerables que el personal podría pasar por alto."
+  },
+  "sections": [
+    {
+      "heading_en": "Surpassing Standard Assessments",
+      "heading_vi": "Vượt qua đánh giá tiêu chuẩn",
+      "body_en": "Scientists at the University of Copenhagen trained the algorithm on nearly 28,000 images gathered from emergency patients {source}. The model determines mortality likelihood within short windows such as one day or one month. It proved **34 percent more effective** at predicting early death than standard scoring systems that combine vital signs.",
+      "body_vi": "Các nhà khoa học tại Đại học Copenhagen đã huấn luyện thuật toán trên gần 28.000 hình ảnh thu thập từ bệnh nhân cấp cứu {source}. Mô hình này xác định khả năng tử vong trong các khoảng thời gian ngắn như một ngày hoặc một tháng. Nó chứng minh hiệu quả **cao hơn 34 phần trăm** trong việc dự đoán tử vong sớm so với các hệ thống chấm điểm tiêu chuẩn kết hợp các dấu hiệu sinh tồn.",
+      "heading_fr": "Dépasser les évaluations standard",
+      "body_fr": "Des scientifiques de l'Université de Copenhague ont entraîné l'algorithme sur près de 28 000 images recueillies auprès de patients aux urgences {source}. Le modèle détermine la probabilité de mortalité dans de courts délais, tels qu'un jour ou un mois. Il s'est avéré **34 pour cent plus efficace** pour prédire le décès précoce que les systèmes de notation standard qui combinent les signes vitaux.",
+      "heading_de": "Standardbewertungen übertreffen",
+      "body_de": "Wissenschaftler der Universität Kopenhagen trainierten den Algorithmus mit fast 28.000 Bildern von Notfallpatienten {source}. Das Modell ermittelt die Sterblichkeitswahrscheinlichkeit innerhalb kurzer Zeitfenster wie einem Tag oder einem Monat. Es erwies sich bei der Vorhersage eines frühen Todes als **34 Prozent effektiver** als standardmäßige Bewertungssysteme, die Vitalzeichen kombinieren.",
+      "heading_es": "Superando las evaluaciones estándar",
+      "body_es": "Científicos de la Universidad de Copenhague entrenaron el algoritmo con casi 28.000 imágenes recopiladas de pacientes de urgencias {source}. El modelo determina la probabilidad de mortalidad en plazos cortos, como un día o un mes. Demostró ser **un 34 por ciento más eficaz** en la predicción de la muerte prematura que los sistemas de puntuación estándar que combinan constantes vitales."
+    },
+    {
+      "heading_en": "Uncovering Hidden Vulnerabilities",
+      "heading_vi": "Phát hiện những tổn thương ẩn giấu",
+      "body_en": "The technology successfully flagged specific patients initially deemed low-risk whose actual danger was significantly higher {source}. The software examines the central zone of the face including eyes, nose, and mouth regions. It captures subtle signs linked to chronic conditions, diabetes, and overall physical frailty without relying on a single visible feature.",
+      "body_vi": "Công nghệ này đã đánh dấu thành công những bệnh nhân cụ thể ban đầu được coi là có nguy cơ thấp nhưng mức độ nguy hiểm thực tế lại cao hơn đáng kể {source}. Phần mềm kiểm tra vùng trung tâm của khuôn mặt bao gồm các khu vực mắt, mũi và miệng. Nó nắm bắt các dấu hiệu tinh tế liên quan đến bệnh mạn tính, tiểu đường và tình trạng suy yếu thể chất tổng thể mà không dựa vào một đặc điểm hiển thị duy nhất.",
+      "heading_fr": "Dévoiler des vulnérabilités cachées",
+      "body_fr": "La technologie a signalé avec succès des patients spécifiques initialement jugés à faible risque dont le danger réel était nettement plus élevé {source}. Le logiciel examine la zone centrale du visage, y compris les régions des yeux, du nez et de la bouche. Il saisit des signes subtils liés aux affections chroniques, au diabète et à la fragilité physique globale sans s'appuyer sur une seule caractéristique visible.",
+      "heading_de": "Versteckte Schwachstellen aufdecken",
+      "body_de": "Die Technologie kennzeichnete erfolgreich bestimmte Patienten, die zunächst als gering gefährdet eingestuft wurden, deren tatsächliche Gefahr jedoch deutlich höher war {source}. Die Software untersucht die Mittelzone des Gesichts einschließlich Augen-, Nasen- und Mundpartie. Sie erfasst subtile Anzeichen für chronische Erkrankungen, Diabetes und allgemeine körperliche Gebrechlichkeit, ohne auf ein einziges sichtbares Merkmal angewiesen zu sein.",
+      "heading_es": "Revelando vulnerabilidades ocultas",
+      "body_es": "La tecnología identificó con éxito a pacientes específicos que inicialmente se consideraban de bajo riesgo pero cuyo peligro real era significativamente mayor {source}. El software examina la zona central de la cara, incluidas las regiones de los ojos, la nariz y la boca. Captura signos sutiles vinculados a enfermedades crónicas, diabetes y fragilidad física general sin depender de un único rasgo visible."
+    },
+    {
+      "heading_en": "Future Clinical Potential",
+      "heading_vi": "Tiềm năng lâm sàng trong tương lai",
+      "body_en": "Researchers emphasize that the tool complements medical judgment rather than replacing doctors and nurses {source}. The system requires no specialized equipment and could eventually operate on standard smartphones during telemedicine visits. Further testing must establish its reliability in everyday healthcare environments before formal clinical adoption.",
+      "body_vi": "Các nhà nghiên cứu nhấn mạnh rằng công cụ này bổ sung cho phán đoán y tế chứ không thay thế bác sĩ và y tá {source}. Hệ thống không yêu cầu thiết bị chuyên dụng và cuối cùng có thể hoạt động trên điện thoại thông minh tiêu chuẩn trong các chuyến khám bệnh từ xa. Quá trình kiểm tra thêm phải xác lập độ tin cậy của nó trong môi trường chăm sóc sức khỏe hàng ngày trước khi ứng dụng lâm sàng chính thức.",
+      "heading_fr": "Potentiel clinique futur",
+      "body_fr": "Les chercheurs soulignent que l'outil complète le jugement médical plutôt de remplacer les médecins et les infirmières {source}. Le système ne nécessite aucun équipement spécialisé et pourrait éventuellement fonctionner sur des smartphones standard lors de consultations de télémédecine. Des tests supplémentaires doivent établir sa fiabilité dans les environnements de soins de santé quotidiens avant une adoption clinique formelle.",
+      "heading_de": "Zukünftiges klinisches Potenzial",
+      "body_de": "Forscher betonen, dass das Werkzeug das medizinische Urteil ergänzt, anstatt Ärzte und Pflegekräfte zu ersetzen {source}. Das System erfordert keine spezielle Ausrüstung und könnte eines Tages auf Standard-Smartphones bei Telemedizinbesuchen eingesetzt werden. Weitere Tests müssen seine Zuverlässigkeit im alltäglichen Gesundheitswesen nachweisen, bevor es formell klinisch eingeführt wird.",
+      "heading_es": "Potencial clínico futuro",
+      "body_es": "Los investigadores enfatizan que la herramienta complementa el criterio médico en lugar de reemplazar a los médicos y enfermeros {source}. El sistema no requiere equipos especializados y podría llegar a funcionar en teléfonos inteligentes estándar durante las consultas de telemedicina. Es necesario realizar más pruebas para establecer su fiabilidad en los entornos sanitarios cotidianos antes de su adopción clínica formal."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://picsum.photos/id/841/1080/1920",
+    "provider": "unsplash",
+    "author": "Todd Quackenbush",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/E9PJO_vL3E8"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "AI can predict your risk of death from just one photo of your face",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Think of the facial photograph as a weather map where subtle pressure changes reveal an approaching storm long before it arrives. How might your daily routine change if a simple picture could warn you about hidden health risks years in advance? [p:Consider sharing routine health data with your physician during your next checkup.]",
+    "vi": "Hãy coi bức ảnh khuôn mặt giống như một bản đồ thời tiết nơi những thay đổi áp suất nhỏ báo hiệu cơn bão sắp tới từ lâu trước khi nó xuất hiện. Thói quen hàng ngày của bạn có thể thay đổi như thế nào nếu một bức ảnh đơn giản có thể cảnh báo bạn về các rủi ro sức khỏe ẩn giấu từ trước nhiều năm? [p:Hãy cân nhắc chia sẻ dữ liệu sức khỏe thường xuyên với bác sĩ trong lần khám sức khỏe tiếp theo.]",
+    "fr": "Considérez la photographie faciale comme une carte météorologique où de subtils changements de pression révèlent une tempête imminente bien avant qu'elle n'arrive. Comment votre routine quotidienne changerait-elle si une simple image pouvait vous avertir de risques cachés pour la santé des années à l'avance ? [p:Envisagez de partager des données de santé de routine avec votre médecin lors de votre prochain examen de contrôle.]",
+    "de": "Stelle dir das Gesichtsfoto wie eine Wetterkarte vor, auf der subtile Druckveränderungen einen herannahenden Sturm lange vor dessen Eintreffen ankündigen. Wie könnte sich dein Alltag verändern, wenn ein einfaches Bild dich Jahre im Voraus vor versteckten Gesundheitsrisiken warnen könnte? [p:Erwäge, bei deiner nächsten Untersuchung routinemäßige Gesundheitsdaten mit deinem Arzt zu teilen.]",
+    "es": "Piense en la fotografía facial como un mapa meteorológico donde sutiles cambios de presión revelan una tormenta que se aproxima mucho antes de que llegue. ¿Cómo podría cambiar su rutina diaria si una simple imagen pudiera advertirle sobre riesgos de salud ocultos con años de antelación? [p:Considere compartir datos rutinarios de salud con su médico en su próxima revisión.]"
+  },
+  "applySteps": {
+    "en": [
+      "Review your recent medical imaging records with your primary doctor.",
+      "Schedule a comprehensive physical examination to check your vital signs.",
+      "Discuss potential digital health tools with a qualified medical professional."
+    ],
+    "vi": [
+      "Xem xét các hồ sơ hình ảnh y tế gần đây của bạn với bác sĩ chính.",
+      "Lên lịch khám sức khỏe tổng quát để kiểm tra các dấu hiệu sinh tồn của bạn.",
+      "Thảo luận về các công cụ y tế kỹ thuật số tiềm năng với một chuyên gia y tế có trình độ."
+    ],
+    "fr": [
+      "Examinez vos dossiers d'imagerie médicale récents avec votre médecin traitant.",
+      "Programmez un examen physique complet pour vérifier vos signes vitaux.",
+      "Discutez d'outils de santé numérique potentiels avec un professionnel de la santé qualifié."
+    ],
+    "de": [
+      "Überprüfe deine jüngsten medizinischen Bilddaten mit deinem Hausarzt.",
+      "Vereinbare eine umfassende körperliche Untersuchung zur Überprüfung deiner Vitalzeichen.",
+      "Bespreche mögliche digitale Gesundheitstools mit einer qualifizierten medizinischen Fachkraft."
+    ],
+    "es": [
+      "Revise sus registros de imágenes médicas recientes con su médico de cabecera.",
+      "Programe un examen físico completo para revisar sus constantes vitales.",
+      "Discuta posibles herramientas de salud digital con un profesional médico cualificado."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/841/1080/1920",
+      "provider": "unsplash",
+      "author": "Todd Quackenbush",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/E9PJO_vL3E8"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/839/1080/1920",
+      "provider": "unsplash",
+      "author": "Abigail  Keenan",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/8jqna7aA-vs"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/1077/1080/1920",
+      "provider": "unsplash",
+      "author": "Maico Amorim",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/SJWPKMb9u-k"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JYwC2yCHf5mqoz2HGD6iMlgAA/U5mHI057qQqWAdbuR+Ce18miyvpuEcB5Ux+fJVOX30H3BTACyP8P+FCpBOsUuo/9nqM9A1mT8YVcjtS9V5Vyd9ORx2gAAA=",
+  "dominant": "#3a383c",
+  "glossary": {
+    "en": {
+      "mortality risk": "The statistical probability of dying within a specific timeframe.",
+      "artificial intelligence": "Computer systems designed to perform tasks that typically require human cognition.",
+      "algorithm": "A set of rules followed by a computer to solve problems or analyze data.",
+      "vital signs": "Essential medical measurements including temperature, pulse, and blood pressure.",
+      "chronic conditions": "Long-lasting medical illnesses or health problems.",
+      "physical frailty": "A state of increased vulnerability to poor health outcomes due to aging or disease.",
+      "telemedicine": "The remote diagnosis and treatment of patients using telecommunications technology.",
+      "clinical adoption": "The official integration of a technology into regular medical practice."
+    },
+    "vi": {
+      "artificial intelligence": "Trí tuệ nhân tạo, hệ thống máy tính mô phỏng trí thông minh của con người.",
+      "thuật toán": "Tập hợp các quy tắc hoặc bước logic để máy tính giải quyết vấn đề.",
+      "dấu hiệu sinh tồn": "Các chỉ số cơ bản về sức khỏe như nhịp tim, huyết áp và thân nhiệt.",
+      "bệnh mạn tính": "Bệnh kéo dài, tiến triển chậm và thường khó điều trị dứt điểm.",
+      "tiểu đường": "Bệnh rối loạn chuyển hóa khiến lượng đường trong máu luôn ở mức cao.",
+      "lâm sàng": "Liên quan trực tiếp đến việc quan sát và điều trị người bệnh.",
+      "điện thoại thông minh": "Thiết bị di động tích hợp nhiều tính năng máy tính và internet.",
+      "khám bệnh từ xa": "Hình thức tư vấn y tế qua công nghệ mà không cần gặp trực tiếp."
+    },
+    "fr": {
+      "intelligence artificielle": "Technologie permettant aux ordinateurs de simuler l'intelligence humaine.",
+      "photographie faciale": "Image du visage utilisée par le système pour analyser la santé.",
+      "mortalité": "Risque de décès précoce évalué par le logiciel.",
+      "score clinique": "Méthode traditionnelle d'évaluation de l'état de santé d'un patient.",
+      "algorithme": "Suite d'instructions informatiques utilisées pour analyser les données faciales.",
+      "signes vitaux": "Mesures physiologiques de base comme la température ou le pouls.",
+      "diabète": "Affection chronique détectée subtilement par le logiciel.",
+      "fragilité physique": "Vulnérabilité globale du corps identifiée par l'analyse faciale.",
+      "télémédecine": "Pratique médicale réalisée à distance via des outils numériques."
+    },
+    "de": {
+      "ki-modell": "Ein auf künstlicher Intelligenz basierendes System zur Datenanalyse.",
+      "sterblichkeitsrisiko": "Die Wahrscheinlichkeit eines frühen Todes.",
+      "algorithmus": "Ein computergestützter Rechenweg zur Problemlösung.",
+      "vitalzeichen": "Lebenswichtige Körperfunktionen wie Puls und Blutdruck.",
+      "chronische erkrankungen": "Langanhaltende und oft unheilbare Krankheiten.",
+      "diabetes": "Eine Stoffwechselkrankheit mit erhöhtem Blutzuckerspiegel.",
+      "telemedizinbesuchen": "Ärztliche Behandlungen über digitale Kommunikationsmittel.",
+      "gesundheitswesen": "Das System zur medizinischen Versorgung der Bevölkerung."
+    },
+    "es": {
+      "inteligencia artificial": "Sistema informático que simula procesos de inteligencia humana mediante algoritmos avanzados.",
+      "mortalidad": "Tasa o probabilidad de muertes en una población o grupo determinado.",
+      "algoritmo": "Conjunto de instrucciones matemáticas para resolver problemas o procesar datos.",
+      "constantes vitales": "Mediciones de las funciones corporales más básicas, como el pulso y la respiración.",
+      "enfermedades crónicas": "Afecciones de larga duración que por lo general progresan lentamente.",
+      "fragilidad física": "Estado de vulnerabilidad biológica y disminución de la reserva fisiológica.",
+      "telemedicina": "Prestación de servicios de salud a distancia mediante tecnologías de telecomunicación.",
+      "imágenes médicas": "Técnicas y procesos utilizados para crear imágenes del cuerpo humano con fines clínicos."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-22T03:44:54.773Z"
+}
