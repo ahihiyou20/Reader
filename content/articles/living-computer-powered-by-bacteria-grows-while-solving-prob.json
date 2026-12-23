@@ -1,0 +1,247 @@
+{
+  "slug": "living-computer-powered-by-bacteria-grows-while-solving-prob",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=living-computer-powered-by-bacteria-grows-while-solving-prob",
+  "category": "technology",
+  "tags": [
+    "biocomputing",
+    "microfluidics",
+    "bacteria",
+    "technology"
+  ],
+  "title": {
+    "en": "Living Computer Powered by Bacteria Grows While Solving Problems",
+    "vi": "Máy tính sống chạy bằng vi khuẩn tự phát triển khi giải quyết vấn đề",
+    "fr": "Un ordinateur vivant alimenté par des bactéries grandit tout en résolvant des problèmes",
+    "de": "Von Bakterien angetriebener Computer wächst beim Lösen von Problemen",
+    "es": "Computadora viva impulsada por bacterias crece mientras resuelve problemas"
+  },
+  "hook": {
+    "en": "Researchers at McGill University have created a living computer that uses multiplying bacteria to process complex mathematical problems with minimal energy {source}. This biological system evaluates multiple solutions simultaneously, offering a low-resource alternative to conventional solid-state computers for specific tasks.",
+    "vi": "Các nhà nghiên cứu tại Đại học McGill đã tạo ra một máy tính sống sử dụng vi khuẩn đang sinh sôi để xử lý các bài toán phức tạp với năng lượng tối thiểu {source}. Hệ thống sinh học này đánh giá nhiều giải pháp cùng lúc, mang lại lựa chọn thay thế ít tốn tài nguyên hơn cho máy tính điện tử truyền thống.",
+    "fr": "Des chercheurs de l'Université McGill ont créé un ordinateur vivant qui utilise des bactéries en multiplication pour traiter des problèmes mathématiques complexes avec un minimum d'énergie {source}. Ce système biologique évalue plusieurs solutions simultanément, offrant une alternative à faibles ressources aux ordinateurs à semi-conducteurs conventionnels pour des tâches spécifiques.",
+    "de": "Forscher der McGill University haben einen lebenden Computer entwickelt, der sich vermehrende Bakterien nutzt, um komplexe mathematische Probleme mit minimalem Energieaufwand zu verarbeiten {source}. Dieses biologische System bewertet mehrere Lösungen gleichzeitig und bietet eine ressourcenarme Alternative zu herkömmlichen Festkörpercomputern für bestimmte Aufgaben.",
+    "es": "Investigadores de la Universidad McGill han creado una computadora viva que utiliza bacterias en multiplicación para procesar problemas matemáticos complejos con energía mínima {source}. Este sistema biológico evalúa múltiples soluciones simultáneamente, ofreciendo una alternativa de bajos recursos a las computadoras de estado sólido convencionales para tareas específicas."
+  },
+  "sections": [
+    {
+      "heading_en": "How the System Works",
+      "heading_vi": "Cách hệ thống hoạt động",
+      "body_en": "The team mapped mathematical problems into physical networks of microscopic channels. As microorganisms reproduce inside these pathways, they act as biological processors that investigate numerous choices at once. Regulating device temperature controls this reproduction rate to prevent overcrowding.",
+      "body_vi": "Nhóm nghiên cứu đã sơ đồ hóa các bài toán thành mạng lưới vật lý gồm các kênh vi lỏng. Khi vi sinh vật sinh sản bên trong các lối đi này, chúng đóng vai trò như bộ xử lý sinh học khảo sát nhiều lựa chọn cùng lúc. Việc điều chỉnh nhiệt độ thiết bị giúp kiểm soát tốc độ sinh sản này để tránh tình trạng quá tải.",
+      "heading_fr": "Fonctionnement du système",
+      "body_fr": "L'équipe a cartographié des problèmes mathématiques dans des réseaux physiques de canaux microscopiques. Au fur et à mesure que les micro-organismes se reproduisent dans ces voies, ils agissent comme des processeurs biologiques qui examinent de nombreux choix en même temps. La régulation de la température de l'appareil contrôle ce taux de reproduction pour éviter la surpopulation.",
+      "heading_de": "Wie das System funktioniert",
+      "body_de": "Das Team bildete mathematische Probleme in physischen Netzwerken aus mikroskopisch kleinen Kanälen ab. Während sich Mikroorganismen in diesen Bahnen vermehren, fungieren sie als biologische Prozessoren, die zahlreiche Auswahlmöglichkeiten gleichzeitig untersuchen. Die Regulierung der Gerätetemperatur steuert diese Reproduktionsrate, um eine Übervölkerung zu verhindern.",
+      "heading_es": "Cómo funciona el sistema",
+      "body_es": "El equipo mapeó problemas matemáticos en redes físicas de canales microscópicos. A medida que los microorganismos se reproducen dentro de estas vías, actúan como procesadores biológicos que investigan numerosas opciones a la vez. Regular la temperatura del dispositivo controla esta tasa de reproducción para evitar la sobrepoblación."
+    },
+    {
+      "heading_en": "Scaling with Growth",
+      "heading_vi": "Mở rộng quy mô theo sự phát triển",
+      "body_en": "Traditional electronics perform millions of operations sequentially on single chips, while bacterial division creates millions of working units concurrently. [y:The system expands its capacity naturally] as the population multiplies, matching the scale of the problem.",
+      "body_vi": "Các thiết bị điện tử truyền thống thực hiện hàng triệu thao tác nối tiếp trên một con chip duy nhất, trong khi sự phân chia của vi khuẩn tạo ra hàng triệu đơn vị hoạt động đồng thời. [y:Hệ thống tự động mở rộng dung lượng] khi quần thể nhân lên, phù hợp với quy mô của bài toán.",
+      "heading_fr": "Mise à l'échelle par la croissance",
+      "body_fr": "L'électronique traditionnelle effectue des millions d'opérations de manière séquentielle sur des puces uniques, tandis que la division bactérienne crée simultanément des millions d'unités de travail. [y:Le système développe naturellement sa capacité] à mesure que la population se multiplie, s'adaptant à l'échelle du problème.",
+      "heading_de": "Skalierung durch Wachstum",
+      "body_de": "Herkömmliche Elektronik führt Millionen von Operationen nacheinander auf einzelnen Chips aus, während die Bakterienteilung Millionen von Arbeitseinheiten gleichzeitig erzeugt. [y:Das System erweitert seine Kapazität auf natürliche Weise], während sich die Population vervielfacht, und passt sich so dem Ausmaß des Problems an.",
+      "heading_es": "Escalado con el crecimiento",
+      "body_es": "La electrónica tradicional realiza millones de operaciones secuencialmente en un solo chip, mientras que la división bacteriana crea millones de unidades de trabajo concurrentes. [y:El sistema expande su capacidad de forma natural] a medida que la población se multiplica, igualando la escala del problema."
+    },
+    {
+      "heading_en": "Complementary Roles",
+      "heading_vi": "Vai trò bổ trợ",
+      "body_en": "This technology complements electronic and quantum systems instead of replacing them. It targets tasks where standard computers struggle, such as protein structure mapping, by directly calculating outcomes rather than estimating from past data.",
+      "body_vi": "Công nghệ này bổ sung cho các hệ thống điện tử và lượng tử thay vì thay thế chúng. Nó nhắm đến các tác vụ mà máy tính tiêu chuẩn gặp khó khăn, chẳng hạn như lập bản đồ cấu trúc protein, bằng cách tính toán trực tiếp kết quả thay vì ước tính từ dữ liệu quá khứ.",
+      "heading_fr": "Rôles complémentaires",
+      "body_fr": "Cette technologie complète les systèmes électroniques et quantiques au lieu de les remplacer. Elle cible les tâches où les ordinateurs standard peinent, telles que la cartographie de la structure des protéines, en calculant directement les résultats plutôt qu'en les estimant à partir de données passées.",
+      "heading_de": "Komplementäre Rollen",
+      "body_de": "Diese Technologie ergänzt elektronische und Quantensysteme, anstatt sie zu ersetzen. Sie zielt auf Aufgaben ab, bei denen Standardcomputer Schwierigkeiten haben, wie etwa die Zuordnung von Proteinstrukturen, indem sie Ergebnisse direkt berechnet, anstatt sie aus vergangenen Daten zu schätzen.",
+      "heading_es": "Roles complementarios",
+      "body_es": "Esta tecnología complementa a los sistemas electrónicos y cuánticos en lugar de reemplazarlos. Apunta a tareas donde las computadoras estándar batallan, como el mapeo de estructuras de proteínas, calculando directamente los resultados en lugar de estimar a partir de datos pasados."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1707079346045-58fed6cde83a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1707079346045-58fed6cde83a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "National Institute of Allergy and Infectious Diseases",
+    "authorUrl": "https://unsplash.com/@niaid?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/zna7XRjnc6k",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/zna7XRjnc6k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797996586/pagemoor/covers/living-computer-powered-by-bacteria-grows-while-solving-prob-33131.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1797996587/pagemoor/covers/living-computer-powered-by-bacteria-grows-while-solving-prob-33131-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-33131/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "This bacteria-powered computer gets more powerful as it grows",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Identify a complex calculation task that requires evaluating many options.",
+      "Map the variables into a structured network of potential choices.",
+      "Test parallel processing methods to evaluate multiple pathways at once."
+    ],
+    "vi": [
+      "Xác định một tác vụ tính toán phức tạp đòi hỏi phải đánh giá nhiều lựa chọn.",
+      "Sơ đồ hóa các biến thành một mạng lưới có cấu trúc gồm các lựa chọn tiềm năng.",
+      "Thử nghiệm các phương pháp xử lý song song để đánh giá nhiều đường đi cùng lúc."
+    ],
+    "fr": [
+      "Identifier une tâche de calcul complexe qui nécessite d'évaluer de nombreuses options.",
+      "Cartographier les variables dans un réseau structuré de choix potentiels.",
+      "Tester des méthodes de traitement parallèle pour évaluer plusieurs voies à la fois."
+    ],
+    "de": [
+      "Identifiziere eine komplexe Rechenaufgabe, die die Auswertung vieler Optionen erfordert.",
+      "Bilde die Variablen in einem strukturierten Netzwerk aus potenziellen Auswahlmöglichkeiten ab.",
+      "Teste Methoden der Parallelverarbeitung, um mehrere Wege gleichzeitig zu bewerten."
+    ],
+    "es": [
+      "Identifique una tarea de cálculo compleja que requiera evaluar muchas opciones.",
+      "Mapee las variables en una red estructurada de opciones potenciales.",
+      "Pruebe métodos de procesamiento en paralelo para evaluar múltiples vías a la vez."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1707079346045-58fed6cde83a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1707079346045-58fed6cde83a?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "National Institute of Allergy and Infectious Diseases",
+      "authorUrl": "https://unsplash.com/@niaid?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/zna7XRjnc6k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/zna7XRjnc6k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1711559653091-d1a52562105f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1711559653091-d1a52562105f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "NASA Hubble Space Telescope",
+      "authorUrl": "https://unsplash.com/@hubblespacetelescope?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/sqxK6pfuFbI",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/sqxK6pfuFbI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NXx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1711559653299-eeb9bb60cfc5?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1711559653299-eeb9bb60cfc5?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "NASA Hubble Space Telescope",
+      "authorUrl": "https://unsplash.com/@hubblespacetelescope?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/km5-DbfwIpk",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/km5-DbfwIpk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TGl2aW5nJTIwQ29tcHV0ZXIlMjBQb3dlcmVkJTIwYnklMjBCYWN0ZXJpYSUyMEdyb3dzJTIwV2hpbGUlMjBTb2x2aW5nJTIwUHJvYmxlbXMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTc5OTYxMjB8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1616531896486-a739575eaaef?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fExpdmluZyUyMENvbXB1dGVyJTIwUG93ZXJlZCUyMGJ5JTIwQmFjdGVyaWElMjBHcm93cyUyMFdoaWxlJTIwU29sdmluZyUyMFByb2JsZW1zJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3OTk2MTIwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1616531896486-a739575eaaef?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fExpdmluZyUyMENvbXB1dGVyJTIwUG93ZXJlZCUyMGJ5JTIwQmFjdGVyaWElMjBHcm93cyUyMFdoaWxlJTIwU29sdmluZyUyMFByb2JsZW1zJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3OTk2MTIwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Samuel Regan-Asante",
+      "authorUrl": "https://unsplash.com/@reganography?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/URmPpAMACfA",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/URmPpAMACfA/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fExpdmluZyUyMENvbXB1dGVyJTIwUG93ZXJlZCUyMGJ5JTIwQmFjdGVyaWElMjBHcm93cyUyMFdoaWxlJTIwU29sdmluZyUyMFByb2JsZW1zJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk3OTk2MTIwfDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAAAQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JaACdL1yVdUfa/hJuKdX/cAD+v49Rq5q468yfI9cx4o67TEKbbMu72p+zCnvzhKv5Pw7AbdHq76C/NbrG+bBw2DWdG3a8Z4KS9eakWLh9JjfeDxVbfWwKdzu2WKpB2Xx+b3Vq55NiVw2+jWai7FrBQc2LB5AbpBrYf9zEFBkbA6tZ5DLYQD+U18ZNx8OxSISs2mPjXZQWirVTj3+CFUZXjda95fHAipOtd1bNQP4I+4Pq4a2BCAAA",
+  "dominant": "#425264",
+  "glossary": {
+    "en": {
+      "mcgill university": "A research university where the biological computer was created.",
+      "biological system": "A computing system built using living organisms instead of silicon chips.",
+      "solid-state computers": "Traditional electronic computers built with semiconductor materials.",
+      "microscopic channels": "Tiny pathways used to map and direct mathematical problems.",
+      "biological processors": "Living microorganisms acting together to process information.",
+      "sequentially": "Performing operations one after another rather than all at once.",
+      "concurrently": "Performing multiple operations at the exact same time.",
+      "quantum systems": "Advanced computing systems utilizing the principles of quantum mechanics.",
+      "protein structure mapping": "The complex process of determining the three-dimensional shape of proteins.",
+      "parallel processing": "The simultaneous execution of multiple calculation tasks."
+    },
+    "vi": {
+      "đại học mcgill": "Một trường đại học nghiên cứu công lập tại Canada.",
+      "kênh vi lỏng": "Các đường dẫn có kích thước rất nhỏ dùng để chứa và di chuyển chất lỏng.",
+      "vi sinh vật": "Các sinh vật có kích thước rất nhỏ, chỉ nhìn thấy qua kính hiển vi.",
+      "bộ xử lý sinh học": "Thiết bị tính toán sử dụng vật liệu sinh học thay vì chất bán dẫn.",
+      "máy tính điện tử": "Các thiết bị máy tính truyền thống hoạt động dựa trên linh kiện điện tử.",
+      "lượng tử": "Công nghệ tính toán tiên tiến dựa trên cơ học lượng tử.",
+      "cấu trúc protein": "Cấu trúc không gian phức tạp của các phân tử protein.",
+      "xử lý song song": "Khả năng thực hiện nhiều phép tính hoặc tác vụ cùng một lúc."
+    },
+    "fr": {
+      "université mcgill": "Établissement universitaire canadien où la recherche a été menée.",
+      "bactéries": "Micro-organismes utilisés comme processeurs biologiques dans le système.",
+      "ordinateurs à semi-conducteurs": "Appareils électroniques traditionnels fonctionnant avec des puces en silicium.",
+      "canaux microscopiques": "Voies physiques de très petite taille formant le réseau de calcul.",
+      "micro-organismes": "Organismes vivants microscopiques qui se reproduisent pour traiter les données.",
+      "processeurs biologiques": "Unités de calcul constituées de matière vivante.",
+      "électronique traditionnelle": "Technologie informatique classique basée sur des puces en silicium.",
+      "division bactérienne": "Processus de multiplication cellulaire créant des unités de travail.",
+      "systèmes électroniques": "Ensembles de circuits et de composants électroniques classiques.",
+      "structure des protéines": "Agencement tridimensionnel des molécules de protéines."
+    },
+    "de": {
+      "festkörpercomputern": "Traditionelle elektronische Computer auf Basis von Halbleitern.",
+      "mikroorganismen": "Winzige, mit bloßem Auge unsichtbare Lebewesen wie Bakterien.",
+      "prozessoren": "Recheneinheiten zur Verarbeitung von Daten und Befehlen.",
+      "elektronik": "Technologie, die sich mit elektrischen Strömen und Geräten befasst.",
+      "quantensysteme": "Hochleistungsrechner auf Basis der Quantenmechanik.",
+      "proteinstrukturen": "Dreidimensionale Anordnungen von Eiweißmolekülen.",
+      "parallelverarbeitung": "Gleichzeitige Ausführung mehrerer Rechenvorgänge.",
+      "reproduktionsrate": "Geschwindigkeit der Fortpflanzung und Vermehrung."
+    },
+    "es": {
+      "microorganismos": "Organismos diminutos visibles solo a través de un microscopio.",
+      "estado sólido": "Tecnología informática basada en semiconductores sin partes móviles.",
+      "procesadores": "Componentes que ejecutan instrucciones y procesan datos en un sistema.",
+      "secuencialmente": "De forma ordenada uno tras otro de manera sucesiva.",
+      "concurrentes": "Procesos que ocurren al mismo tiempo simultáneamente.",
+      "cuánticos": "Sistemas basados en principios de la física cuántica.",
+      "proteínas": "Macromoléculas esenciales formadas por cadenas de aminoácidos.",
+      "paralelo": "Ejecución simultánea de múltiples operaciones para mayor velocidad."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-23T03:16:49.864Z"
+}
