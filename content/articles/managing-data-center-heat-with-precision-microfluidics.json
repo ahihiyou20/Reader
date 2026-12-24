@@ -1,0 +1,246 @@
+{
+  "slug": "managing-data-center-heat-with-precision-microfluidics",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=managing-data-center-heat-with-precision-microfluidics",
+  "category": "technology",
+  "tags": [
+    "data center",
+    "liquid cooling",
+    "microfluidics",
+    "thermal management"
+  ],
+  "title": {
+    "en": "Managing Data Center Heat With Precision Microfluidics",
+    "vi": "Quản Lý Nhiệt Trung Tâm Dữ Liệu Bằng Vi Lưu Chính Xác",
+    "fr": "Gérer la chaleur des centres de données avec la microfluidique de précision",
+    "de": "Rechenzentrumskühlung mit Präzisions-Mikrofluidik",
+    "es": "La gestión del calor en centros de datos con microfluidos de precisión"
+  },
+  "hook": {
+    "en": "Data center cooling consumes up to 40 percent of total energy, a share that climbs as processors generate extreme heat. Traditional air systems struggle with modern workloads, while direct-to-chip liquid cooling removes heat far more efficiently. Precision microfluidic components help thermal design engineers manage this thermal load by controlling fluid delivery at the chip level {The Lee Company}.",
+    "vi": "Việc làm mát trung tâm dữ liệu tiêu tốn tới 40 phần trăm tổng năng lượng, tỷ trọng này tăng lên khi các bộ xử lý sinh ra nhiệt lượng cực lớn. Hệ thống làm mát bằng không khí truyền thống gặp khó khăn với khối lượng công việc hiện đại, trong khi làm mát bằng chất lỏng trực tiếp lên chip loại bỏ nhiệt hiệu quả hơn nhiều. Các linh kiện vi lưu chính xác giúp kỹ sư thiết kế nhiệt quản lý tải nhiệt này bằng cách điều khiển việc cung cấp chất lỏng ở mức độ chip {The Lee Company}.",
+    "fr": "Le refroidissement des centres de données consomme jusqu'à 40 pour cent de l'énergie totale, une part qui augmente à mesure que les processeurs génèrent une chaleur extrême. Les systèmes à air traditionnels peinent face aux charges de travail modernes, tandis que le refroidissement liquide direct sur puce évacue la chaleur bien plus efficacement. Les composants microfluidiques de précision aident les ingénieurs en conception thermique à gérer cette charge thermique en contrôlant l'acheminement du fluide au niveau de la puce {The Lee Company}.",
+    "de": "Die Kühlung von Rechenzentren verschlingt bis zu 40 Prozent der Gesamtenergie, ein Anteil, der steigt, während Prozessoren extreme Hitze erzeugen. Herkömmliche Luftsysteme kämpfen mit modernen Workloads, während die direkte Flüssigkeitskühlung auf Chips Wärme weit effizienter abführt. Präzise mikrofluidische Komponenten helfen Wärme-Konstrukteuren, diese thermische Last zu steuern, indem sie die Flüssigkeitszufuhr auf Chipebene regeln {The Lee Company}.",
+    "es": "La refrigeración de los centros de datos consume hasta el 40 por ciento de la energía total, una proporción que aumenta a medida que los procesadores generan un calor extremo. Los sistemas de aire tradicionales luchan contra las cargas de trabajo modernas, mientras que la refrigeración líquida directa al chip elimina el calor de forma mucho más eficiente. Los componentes microfluídicos de precisión ayudan a los ingenieros de diseño térmico a gestionar esta carga térmica mediante el control del suministro de líquido a nivel de chip {The Lee Company}."
+  },
+  "sections": [
+    {
+      "heading_en": "Why Thermal Management is Harder",
+      "heading_vi": "Lý Do Quản Lý Nhiệt Trở Nên Khó Hơn",
+      "body_en": "Modern processors dissipate between 300 and 1000 watts per chip. This rising power density widens the gap between consumed energy and processing power. Cooling represents a substantial share of data center energy consumption. Small inefficiencies multiply, making every cooling decision a direct tradeoff against performance. Traditional liquid cooling architectures rely on fixed orifices or channel geometry, offering little precision over how coolant is applied. {source}",
+      "body_vi": "Các bộ xử lý hiện đại tiêu tán từ 300 đến 1000 watt cho mỗi chip. Mật độ công suất tăng này làm nới rộng khoảng cách giữa năng lượng tiêu thụ và công suất xử lý. Làm mát chiếm một phần lớn trong mức tiêu thụ năng lượng của trung tâm dữ liệu. Những kém hiệu quả nhỏ nhân lên, biến mỗi quyết định làm mát thành sự đánh đổi trực tiếp với hiệu năng. Các kiến trúc làm mát chất lỏng truyền thống dựa vào các lỗ tiết lưu cố định hoặc hình học kênh, mang lại ít độ chính xác về cách chất làm mát được áp dụng.",
+      "heading_fr": "Pourquoi la gestion thermique est plus difficile",
+      "body_fr": "Les processeurs modernes dissipent entre 300 et 1000 watts par puce. Cette densité de puissance croissante creuse l'écart entre l'énergie consommée et la puissance de calcul. Le refroidissement représente une part substantielle de la consommation énergétique des centres de données. Les petites inefficacités se multiplient, faisant de chaque décision de refroidissement un compromis direct avec les performances. Les architectures de refroidissement liquide traditionnelles reposent sur des orifices fixes ou une géométrie de canaux, offrant peu de précision sur la manière dont le liquide de refroidissement est appliqué. {source}",
+      "heading_de": "Warum Wärmemanagement schwieriger wird",
+      "body_de": "Moderne Prozessoren geben zwischen 300 und 1000 Watt pro Chip ab. Diese steigende Leistungsdichte vergrößert die Lücke zwischen verbrauchter Energie und Rechenleistung. Die Kühlung macht einen beachtlichen Teil des Energieverbrauchs von Rechenzentren aus. Kleine Ineffizienzen multiplizieren sich, sodass jede Kühlentscheidung einen direkten Kompromiss zur Leistung darstellt. Herkömmliche Architekturen der Flüssigkeitskühlung setzen auf feste Blenden oder Kanalgeometrien und bieten kaum Präzision darüber, wie das Kühlmittel aufgebracht wird. {source}",
+      "heading_es": "Por qué la gestión térmica es más difícil",
+      "body_es": "Los procesadores modernos disipan entre 300 y 1000 vatios por chip. Esta creciente densidad de potencia amplía la brecha entre la energía consumida y la potencia de procesamiento. La refrigeración representa una parte sustancial del consumo energético de los centros de datos. Las pequeñas ineficiencias se multiplican, convirtiendo cada decisión de refrigeración en un compromiso directo con el rendimiento. Las arquitecturas tradicionales de refrigeración líquida dependen de orificios fijos o geometría de canales, ofreciendo poca precisión sobre cómo se aplica el refrigerante. {source}"
+    },
+    {
+      "heading_en": "How Liquid Cooling Addresses Gaps",
+      "heading_vi": "Cách Làm Mát Bằng Chất Lỏng Giải Quyết Khoảng Trống",
+      "body_en": "Direct-to-chip liquid cooling mounts cold plates onto the processor package. This approach achieves significantly higher heat transfer efficiency than air cooling. Single-phase systems keep the working fluid in a liquid state, offering practical gains in efficiency. Two-phase systems use low-boiling-point fluids that absorb heat primarily through latent heat transfer, partially or fully vaporizing inside the cold plate to deliver higher thermal performance.",
+      "body_vi": "Làm mát bằng chất lỏng trực tiếp lên chip gắn các tấm lạnh lên gói bộ xử lý. Phương pháp này đạt hiệu suất truyền nhiệt cao hơn đáng kể so với làm mát bằng không khí. Các hệ thống một pha giữ chất lỏng làm việc ở trạng thái lỏng, mang lại những cải thiện thực tế về hiệu suất. Các hệ thống hai pha sử dụng chất lỏng có điểm sôi thấp hấp thụ nhiệt chủ yếu thông qua truyền nhiệt ẩn, bay hơi một phần hoặc hoàn toàn bên trong tấm lạnh để mang lại hiệu năng nhiệt cao hơn.",
+      "heading_fr": "Comment le refroidissement liquide comble les lacunes",
+      "body_fr": "Le refroidissement liquide direct sur puce monte des plaques froides sur le boîtier du processeur. Cette approche atteint une efficacité de transfert thermique nettement supérieure à celle du refroidissement par air. Les systèmes monophasés maintiennent le fluide de travail à l'état liquide, offrant des gains pratiques en efficacité. Les systèmes diphasiques utilisent des fluides à bas point d'ébullition qui absorbent la chaleur principalement par transfert de chaleur latente, se vaporisant partiellement ou totalement à l'intérieur de la plaque froide pour offrir de meilleures performances thermiques.",
+      "heading_de": "Wie Flüssigkeitskühlung Lücken schließt",
+      "body_de": "Die direkte Flüssigkeitskühlung bringt Kühlplatten auf dem Prozessor-Package an. Dieser Ansatz erreicht eine deutlich höhere Wärmeübertragungseffizienz als Luftkühlung. Einphasensysteme halten das Arbeitsfluid im flüssigen Zustand und bringen praktische Effizienzgewinne. Zweiphasensysteme nutzen Fluide mit niedrigem Siedepunkt, die Wärme primär über latente Wärmeübertragung aufnehmen und innerhalb der Kühlplatte teilweise oder vollständig verdampfen, um eine höhere thermische Leistung zu liefern.",
+      "heading_es": "Cómo aborda la refrigeración líquida las deficiencias",
+      "body_es": "La refrigeración líquida directa al chip monta placas frías en el paquete del procesador. Este enfoque logra una eficiencia de transferencia de calor significativamente mayor que la refrigeración por aire. Los sistemas monofásicos mantienen el fluido de trabajo en estado líquido, ofreciendo ganancias prácticas en eficiencia. Los sistemas bifásicos utilizan fluidos de bajo punto de ebullición que absorben el calor principalmente a través de la transferencia de calor latente, vaporizándose parcial o totalmente dentro de la placa fría para ofrecer un mayor rendimiento térmico."
+    },
+    {
+      "heading_en": "Microfluidic Components for Control",
+      "heading_vi": "Linh Kiện Vi Lưu Để Kiểm Soát",
+      "body_en": "Distributing coolant to a server tray is difficult as workloads fluctuate. Training workloads generate substantially more heat than inference workloads. Flow Regulating Valves maintain consistent flow across pump pressures from 1.5 to 35 psid, eliminating variability from pressure fluctuations. Flow Control Solenoid Valves modulate coolant delivery between high and low states, restricting flow during low utilization by a factor of up to 20 to reduce pumping energy needs.",
+      "body_vi": "Việc phân phối chất làm mát đến khay máy chủ rất khó khăn khi khối lượng công việc biến động. Khối lượng công việc huấn luyện sinh ra nhiệt lượng lớn hơn đáng kể so với khối lượng công việc suy luận. Van điều tiết lưu lượng duy trì dòng chảy ổn định qua các áp suất bơm từ 1.5 đến 35 psid, loại bỏ độ biến động do dao động áp suất. Van điện từ điều khiển lưu lượng điều tiết việc cung cấp chất làm mát giữa trạng thái cao và thấp, hạn chế dòng chảy trong thời gian sử dụng thấp với hệ số lên tới 20 để giảm nhu cầu năng lượng bơm.",
+      "heading_fr": "Composants microfluidiques pour le contrôle",
+      "body_fr": "Distribuer du liquide de refroidissement vers un tiroir de serveur est difficile lorsque les charges de travail fluctuent. Les charges de travail d'entraînement génèrent nettement plus de chaleur que les charges d'inférence. Les vannes de régulation de débit maintiennent un débit constant pour des pressions de pompe de 1,5 à 35 psid, éliminant la variabilité due aux fluctuations de pression. Les vannes à solénoïde de contrôle de débit modulent l'acheminement du liquide de refroidissement entre des états haut et bas, restreignant le débit en cas de faible utilisation d'un facteur allant jusqu'à 20 pour réduire les besoins en énergie de pompage.",
+      "heading_de": "Mikrofluidische Komponenten zur Steuerung",
+      "body_de": "Die Verteilung von Kühlmittel auf ein Server-Tray ist bei schwankenden Workloads schwierig. Trainings-Workloads erzeugen wesentlich mehr Hitze als Inferenz-Workloads. Durchflussregelventile halten einen konstanten Fluss über Pumpendrücke von 1,5 bis 35 psid aufrecht und eliminieren Variabilität durch Druckschwankungen. Durchfluss-Magnetventile modulieren die Kühlmittelzufuhr zwischen hohen und niedrigen Zuständen und drosseln den Fluss bei geringer Auslastung um das bis zu 20-Fache, um den Pumpenergiebedarf zu senken.",
+      "heading_es": "Componentes microfluídicos para el control",
+      "body_es": "Distribuir refrigerante a una bandeja de servidores es difícil a medida que fluctúan las cargas de trabajo. Las cargas de trabajo de entrenamiento generan sustancialmente más calor que las de inferencia. Las Válvulas Reguladoras de Flujo mantienen un flujo constante a presiones de bomba de 1,5 a 35 psid, eliminando la variabilidad de las fluctuaciones de presión. Las Válvulas Solenoides de Control de Flujo modulan el suministro de refrigerante entre estados altos y bajos, restringiendo el flujo durante la baja utilización en un factor de hasta 20 para reducir las necesidades de energía de bombeo."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "IEEE Spectrum (2026)",
+      "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/flagged/photo-1579274216947-86eaa4b00475?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/flagged/photo-1579274216947-86eaa4b00475?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Massimo Botturi",
+    "authorUrl": "https://unsplash.com/@wildmax?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/zFYUsLk_50Y",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/zFYUsLk_50Y/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798082715/pagemoor/covers/managing-data-center-heat-with-precision-microfluidics-380334.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798082717/pagemoor/covers/managing-data-center-heat-with-precision-microfluidics-380334-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-380334/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "The Lee Company"
+    ],
+    "originalTitle": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+    "originalUrl": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+    "publisher": "IEEE Spectrum",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Assess current data center PUE and cooling energy consumption metrics.",
+      "Evaluate direct-to-chip liquid cooling integration options for server racks.",
+      "Review fluid control valve specifications to stabilize flow rates."
+    ],
+    "vi": [
+      "Đánh giá các chỉ số PUE và tiêu thụ năng lượng làm mát của trung tâm dữ liệu hiện tại.",
+      "Đánh giá các tùy chọn tích hợp làm mát bằng chất lỏng trực tiếp lên chip cho các giá đỡ máy chủ.",
+      "Xem xét thông số kỹ thuật của van điều khiển chất lỏng để ổn định lưu lượng."
+    ],
+    "fr": [
+      "Évaluer le PUE actuel du centre de données et les mesures de consommation d'énergie de refroidissement.",
+      "Examiner les options d'intégration du refroidissement liquide direct sur puce pour les baies de serveurs.",
+      "Vérifier les spécifications des vannes de contrôle de fluide pour stabiliser les débits."
+    ],
+    "de": [
+      "Aktuelle PUE-Metriken und den Kühlenergieverbrauch des Rechenzentrums bewerten.",
+      "Integrationsoptionen für die direkte Flüssigkeitskühlung für Server-Racks prüfen.",
+      "Spezifikationen von Fluidregelventilen zur Stabilisierung der Durchflussraten überprüfen."
+    ],
+    "es": [
+      "Evaluar las métricas actuales de PUE y consumo de energía de refrigeración del centro de datos.",
+      "Evaluar las opciones de integración de refrigeración líquida directa al chip para los racks de servidores.",
+      "Revisar las especificaciones de las válvulas de control de fluido para estabilizar los caudales."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/flagged/photo-1579274216947-86eaa4b00475?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/flagged/photo-1579274216947-86eaa4b00475?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Massimo Botturi",
+      "authorUrl": "https://unsplash.com/@wildmax?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/zFYUsLk_50Y",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/zFYUsLk_50Y/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1775519520461-6b6e068d9250?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1775519520461-6b6e068d9250?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Eric Stoynov",
+      "authorUrl": "https://unsplash.com/@ericstoynov?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/k27hkqXuveo",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/k27hkqXuveo/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1775519520494-d12d91797a01?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1775519520494-d12d91797a01?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Eric Stoynov",
+      "authorUrl": "https://unsplash.com/@ericstoynov?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/UfR_yqIcd4g",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/UfR_yqIcd4g/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1796624273678-337d32347a7f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1796624273678-337d32347a7f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Brecht Corbeel",
+      "authorUrl": "https://unsplash.com/@brechtcorbeel?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/GWJtxnOtY1E",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/GWJtxnOtY1E/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TWFuYWdpbmclMjBEYXRhJTIwQ2VudGVyJTIwSGVhdCUyMFdpdGglMjBQcmVjaXNpb24lMjBNaWNyb2ZsdWlkaWNzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MDgyMjk4fDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JagCdAYxisSKp9PWNr7Nra+4AAP51psRnyNZSlDt3Qt5tOuRRmyfXOisr43yF2GV8DNGwQwotE3qd6P2n4hQ0LQafZnerCdPJpuC6yn43zRLAV1dIWDO/4VCdRjazCFo85hgv4Se3T7kDLG5Wq3gz/AFPzXpC5U/tpWRAKN85Ror4V7jaWeJy/0K9xwAAAAA=",
+  "dominant": "#2d2c3e",
+  "glossary": {
+    "en": {
+      "microfluidics": "The science and technology of controlling and manipulating fluids at microscopic scales.",
+      "thermal design engineers": "Professionals who manage heat dissipation and cooling systems in electronic hardware.",
+      "power density": "The amount of electrical power consumed or dissipated per unit of volume or area.",
+      "cold plates": "Thermal management devices attached to processors to transfer heat away into liquid coolant.",
+      "latent heat transfer": "Heat absorption via phase change of a fluid without increasing its temperature.",
+      "flow regulating valves": "Components that maintain consistent fluid flow regardless of changing system pressures.",
+      "psid": "Pounds per square inch differential, a unit measuring pressure differences across components.",
+      "flow control solenoid valves": "Electromechanically operated valves used to modulate and adjust coolant delivery states."
+    },
+    "vi": {
+      "vi lưu": "Công nghệ xử lý và điều khiển dòng chất lỏng ở quy mô rất nhỏ.",
+      "bộ xử lý": "Vi mạch chính thực hiện các phép tính và xử lý dữ liệu trong máy chủ.",
+      "tấm lạnh": "Thiết bị truyền nhiệt gắn trực tiếp lên chip để hấp thụ nhiệt lượng.",
+      "hệ thống một pha": "Hệ thống làm mát duy trì chất lỏng ở trạng thái lỏng suốt quá trình.",
+      "hệ thống hai pha": "Hệ thống làm mát sử dụng sự chuyển đổi giữa trạng thái lỏng và hơi.",
+      "truyền nhiệt ẩn": "Năng lượng nhiệt hấp thụ trong quá trình thay đổi trạng thái chất.",
+      "van điều tiết lưu lượng": "Thiết bị giữ dòng chảy ổn định bất chấp sự thay đổi áp suất bơm.",
+      "van điện từ": "Van được điều khiển bằng dòng điện để đóng mở dòng chất lỏng.",
+      "pue": "Chỉ số đo lường hiệu quả sử dụng năng lượng của trung tâm dữ liệu."
+    },
+    "fr": {
+      "microfluidique": "Science de la manipulation des fluides à une échelle minuscule.",
+      "charges de travail": "Quantité de traitement informatique exécutée par un système à un moment donné.",
+      "plaques froides": "Dispositifs thermiques fixés sur les composants pour absorber et évacuer la chaleur.",
+      "monophasés": "Systèmes où le fluide de refroidissement reste entièrement à l'état liquide.",
+      "diphasiques": "Systèmes utilisant des fluides qui changent partiellement ou totalement d'état lors du refroidissement.",
+      "chaleur latente": "Énergie absorbée ou libérée lors du changement d'état physique d'une substance.",
+      "inférence": "Phase d'utilisation d'un modèle d'intelligence artificielle déjà entraîné pour faire des prédictions.",
+      "vannes à solénoïde": "Vannes électromagnétiques servant à réguler automatiquement le flux de liquide."
+    },
+    "de": {
+      "mikrofluidik": "Wissenschaft und Technologie zur Handhabung winziger Flüssigkeitsmengen in strukturierten Kanälen.",
+      "leistungsdichte": "Die pro Flächen- oder Volumeneinheit erzeugte oder verbrauchte Leistung.",
+      "einphasensysteme": "Kühlsysteme, bei denen das Arbeitsfluid während des gesamten Prozesses flüssig bleibt.",
+      "zweiphasensysteme": "Kühlsysteme, bei denen das Fluid durch Verdampfung Wärme aufnimmt und den Aggregatzustand wechselt.",
+      "durchflussregelventile": "Ventile zur Konstanthaltung des Flüssigkeitsstroms unabhängig von Druckschwankungen.",
+      "magnetventile": "Elektromechanisch gesteuerte Ventile zur Regulierung des Durchflusses.",
+      "workloads": "Die von einem Computersystem zu verarbeitenden Rechenaufgaben.",
+      "pue": "Kennzahl zur Messung der Energieeffizienz eines Rechenzentrums."
+    },
+    "es": {
+      "microfluidos": "Ciencia y tecnología que estudia y controla el comportamiento de fluidos a microescala.",
+      "densidad de potencia": "Cantidad de potencia eléctrica disipada por unidad de área en un procesador.",
+      "placas frías": "Dispositivos metálicos que se adhieren a los chips para absorber y transferir calor.",
+      "sistemas monofásicos": "Sistemas de refrigeración donde el fluido permanece en estado líquido durante todo el ciclo.",
+      "sistemas bifásicos": "Sistemas que utilizan fluidos que cambian de líquido a vapor para absorber calor.",
+      "calor latente": "Energía absorbida por una sustancia durante un cambio de estado sin modificar su temperatura.",
+      "cargas de trabajo": "Cantidad de procesamiento y tareas que ejecuta un servidor en un momento dado.",
+      "inferencia": "Fase de operación de un modelo de inteligencia artificial donde se aplican conocimientos aprendidos.",
+      "psid": "Unidad de medida de presión diferencial en libras por pulgada cuadrada.",
+      "válvulas solenoides": "Válvulas electromecánicas utilizadas para controlar el paso de líquidos o gases."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-24T03:07:58.078Z"
+}

@@ -1,0 +1,227 @@
+{
+  "slug": "old-maser-technology-powers-new-quantum-amplifiers",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=old-maser-technology-powers-new-quantum-amplifiers",
+  "category": "technology",
+  "tags": [
+    "quantum computing",
+    "maser",
+    "diamond",
+    "physics"
+  ],
+  "title": {
+    "en": "Old Maser Technology Powers New Quantum Amplifiers",
+    "vi": "Công nghệ maser cũ cung cấp năng lượng cho bộ khuếch đại lượng tử mới",
+    "fr": "Une ancienne technologie de maser alimente de nouveaux amplificateurs quantiques",
+    "de": "Alte Maser-Technologie treibt neue Quantenverstärker an",
+    "es": "Antigua tecnología maser potencia nuevos amplificadores cuánticos"
+  },
+  "hook": {
+    "en": "Researchers built a microwave amplifier using a seventy-two-year-old technology that boosts signals more than one thousand times. Operating near absolute zero, the device uses electron spins in diamond to process stronger inputs with minimal noise, overcoming major obstacles in quantum computing and sensing technologies {source}.",
+    "vi": "Các nhà nghiên cứu đã chế tạo một bộ khuếch đại vi sóng sử dụng công nghệ 72 năm tuổi có khả năng tăng cường tín hiệu hơn một nghìn lần. Hoạt động gần độ không tuyệt đối, thiết bị này sử dụng spin electron trong kim cương để xử lý các đầu vào mạnh hơn với mức nhiễu tối thiểu, vượt qua các trở ngại lớn trong máy tính lượng tử và công nghệ cảm biến {source}.",
+    "fr": "Des chercheurs ont construit un amplificateur micro-ondes utilisant une technologie vieille de soixante-douze ans qui amplifie les signaux plus d'un millier de fois. Fonctionnant près du zéro absolu, l'appareil utilise les spins électroniques dans le diamant pour traiter des entrées plus puissantes avec un bruit minimal, surmontant des obstacles majeurs dans l'informatique quantique et les technologies de détection {source}.",
+    "de": "Forscher haben einen Mikrowellenverstärker mit einer zweiundsiebzig Jahre alten Technologie gebaut, die Signale um das mehr als Tausendfache verstärkt. Das Gerät arbeitet nahe dem absoluten Nullpunkt und nutzt Elektronenspins in Diamanten, um stärkere Eingangssignale mit minimalem Rauschen zu verarbeiten, wodurch große Hindernisse in der Quantencomputing- und -messtechnik überwunden werden {source}.",
+    "es": "Investigadores construyeron un amplificador de microondas utilizando una tecnología de setenta y dos años de antigüedad que amplifica señales más de mil veces. Al operar cerca del cero absoluto, el dispositivo utiliza espines de electrones en diamante para procesar entradas más fuertes con ruido mínimo, superando grandes obstáculos en la computación cuántica y tecnologías de detección {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "Reading Quantum Signals",
+      "heading_vi": "Đọc tín hiệu lượng tử",
+      "body_en": "Extracting data from quantum computers resembles [y:recording conversations] in a crowded room. Background noise from equipment can distort measurements and obscure the state of a qubit. Existing amplifiers often struggle with strong signals or require complex wiring configurations.",
+      "body_vi": "Việc trích xuất dữ liệu từ máy tính lượng tử tương tự như ghi âm các cuộc trò chuyện trong một căn phòng đông đúc. Tiếng {y:nhiễu nền} từ thiết bị có thể làm biến dạng các phép đo và che mờ trạng thái của một qubit.",
+      "heading_fr": "Lecture des signaux quantiques",
+      "body_fr": "L'extraction de données d'ordinateurs quantiques ressemble à [y:l'enregistrement de conversations] dans une pièce bondée. Le bruit de fond de l'équipement peut fausser les mesures et masquer l'état d'un qubit. Les amplificateurs existants luttent souvent avec des signaux forts ou nécessitent des configurations de câblage complexes.",
+      "heading_de": "Quantensignale auslesen",
+      "body_de": "Das Extrahieren von Daten aus Quantencomputern gleicht dem [y:Mitschneiden von Gesprächen] in einem überfüllten Raum. Hintergrundrauschen von Geräten kann Messungen verzerren und den Zustand eines Qubits verschleiern. Bestehende Verstärker haben oft Probleme mit starken Signalen oder erfordern komplexe Verkabelungskonfigurationen.",
+      "heading_es": "Lectura de señales cuánticas",
+      "body_es": "Extraer datos de computadoras cuánticas se asemeja a [y:registrar conversaciones] en una sala llena de gente. El ruido de fondo de los equipos puede distorsionar las mediciones y oscurecer el estado de un cúbit. Los amplificadores existentes a menudo luchan con señales fuertes o requieren configuraciones de cableado complejas."
+    },
+    {
+      "heading_en": "Reviving the Maser",
+      "heading_vi": "Hồi sinh máy maser",
+      "body_en": "OIST scientists revisited the maser, an invention demonstrated in 1954 that predates the laser. Both systems use stimulated emission. The new solid-state device operates in magnetic fields and matches the needs of spin-based quantum processors.",
+      "body_vi": "Các nhà khoa học tại OIST đã xem xét lại maser, một phát minh ra đời năm 1954 trước cả laser. Cả hai hệ thống đều sử dụng bức xạ kích thích (*stimulated emission*). Thiết bị trạng thái rắn mới hoạt động trong {y:từ trường} và phù hợp với nhu cầu của các bộ xử lý lượng tử dựa trên spin.",
+      "heading_fr": "La renaissance du maser",
+      "body_fr": "Des scientifiques de l'OIST ont revisité le maser, une invention démontrée en 1954 qui précède le laser. Les deux systèmes utilisent l'émission stimulée. Le nouvel appareil à l'état solide fonctionne dans des champs magnétiques et répond aux besoins des processeurs quantiques basés sur le spin.",
+      "heading_de": "Wiederbelebung des Masers",
+      "body_de": "Wissenschaftler des OIST griffen den Maser wieder auf, eine 1954 demonstrierte Erfindung, die dem Laser vorausgeht. Beide Systeme nutzen stimulierte Emission. Das neue Festkörpergerät arbeitet in Magnetfeldern und entspricht den Anforderungen spinbasierter Quantenprozessoren.",
+      "heading_es": "Resurgimiento del maser",
+      "body_es": "Científicos del OIST revisaron el maser, un invento demostrado en 1954 que es anterior al láser. Ambos sistemas utilizan emisión estimulada. El nuevo dispositivo de estado sólido opera en campos magnéticos y se adapta a las necesidades de los procesadores cuánticos basados en espines."
+    },
+    {
+      "heading_en": "Diamond Core Operation",
+      "heading_vi": "Hoạt động lõi kim cương",
+      "body_en": "The amplifier relies on a diamond containing nitrogen impurities. A weak microwave field excites electron spins inside the material. When a signal arrives, these excited spins release stored energy, strengthening the original wave more than one thousand times while adding only 2.55 quanta of noise.",
+      "body_vi": "Bộ khuếch đại dựa vào một viên kim cương chứa các tạp chất nitơ (*nitrogen impurities*). Trường vi sóng yếu kích thích các spin electron bên trong vật liệu. Khi có tín hiệu đến, các spin kích thích này giải phóng năng lượng đã lưu trữ, làm mạnh sóng ban đầu hơn một nghìn lần.",
+      "heading_fr": "Fonctionnement du cœur en diamant",
+      "body_fr": "L'amplificateur repose sur un diamant contenant des impuretés d'azote. Un champ micro-ondes faible excite les spins électroniques à l'intérieur du matériau. Lorsqu'un signal arrive, ces spins excités libèrent l'énergie stockée, renforçant l'onde d'origine plus d'un millier de fois tout en n'ajoutant que 2,55 quanta de bruit.",
+      "heading_de": "Betrieb des Diamantkerns",
+      "body_de": "Der Verstärker stützt sich auf einen Diamanten mit Stickstoffunreinheiten. Ein schwaches Mikrowellenfeld regt Elektronenspinne im Inneren des Materials an. Wenn ein Signal eintrifft, setzen diese angeregten Spins gespeicherte Energie frei, wodurch die ursprüngliche Welle um das mehr als Tausendfache verstärkt wird, während nur 2,55 Quanta an Rauschen hinzugefügt werden.",
+      "heading_es": "Operación con núcleo de diamante",
+      "body_es": "El amplificador se basa en un diamante que contiene impurezas de nitrógeno. Un campo de microondas débil excita los espines de electrones dentro del material. Cuando llega una señal, estos espines excitados liberan energía almacenada, fortaleciendo la onda original más de mil veces mientras agregan solo 2,55 cuantos de ruido."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://picsum.photos/id/373/1080/1920",
+    "provider": "unsplash",
+    "author": "Jay Wennington",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/i8CYGnoerR0",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798082737/pagemoor/covers/old-maser-technology-powers-new-quantum-amplifiers-3121.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798082738/pagemoor/covers/old-maser-technology-powers-new-quantum-amplifiers-3121-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-3121/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "A 72-year-old invention could unlock more powerful quantum computers",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Identify current noise sources in your signal processing setup",
+      "Review operating temperatures of your quantum hardware components",
+      "Evaluate magnetic field compatibility for your measurement devices"
+    ],
+    "vi": [
+      "Xác định các nguồn nhiễu hiện tại trong thiết lập xử lý tín hiệu của bạn",
+      "Xem xét nhiệt độ hoạt động của các linh kiện phần cứng lượng tử",
+      "Đánh giá tính tương thích của từ trường đối với các thiết bị đo lường"
+    ],
+    "fr": [
+      "Identifiez les sources de bruit actuelles dans votre configuration de traitement du signal",
+      "Examinez les températures de fonctionnement de vos composants matériels quantiques",
+      "Évaluez la compatibilité du champ magnétique pour vos appareils de mesure"
+    ],
+    "de": [
+      "Identifiziere aktuelle Rauschquellen in deinem Signalverarbeitungs-Setup",
+      "Überprüfe die Betriebstemperaturen deiner Quanten-Hardware-Komponenten",
+      "Evaluiere die Magnetfeldkompatibilität für deine Messgeräte"
+    ],
+    "es": [
+      "Identifique las fuentes de ruido actuales en su configuración de procesamiento de señales",
+      "Revise las temperaturas de operación de los componentes de su hardware cuántico",
+      "Evalúe la compatibilidad del campo magnético para sus dispositivos de medición"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/373/1080/1920",
+      "provider": "unsplash",
+      "author": "Jay Wennington",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/i8CYGnoerR0"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/182/1080/1920",
+      "provider": "unsplash",
+      "author": "Andrea Boldizsar",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/BwgKUh9tN84"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/403/1080/1920",
+      "provider": "unsplash",
+      "author": "Sergey Zolkin",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/E0Spm6XXn2Y"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdIIkDgBShqf9RhgxaxYcjAACgumxRlF1DMtSAxaeQ9SN0nA8Cb6BtbPZgDHLn+AkPBMbQ7Ix5LR24C3wvphvxJIu+Ao1nbwM65KvozDjpk3XXOKowZ1hjVqEMHepBqPksCE2s4/853Z8wmH3qzgx5J0I5tu5iB1Q8R1Lb13d+pzYNpfQb0skq56PjOge5UXcAAAA=",
+  "dominant": "#32454a",
+  "glossary": {
+    "en": {
+      "maser": "An acronym for microwave amplification by stimulated emission of radiation, invented in 1954.",
+      "quantum amplifiers": "Devices that boost weak quantum signals while minimizing added noise.",
+      "absolute zero": "The lowest possible theoretical temperature, zero Kelvin.",
+      "electron spins": "A quantum mechanical property of electrons resembling intrinsic angular momentum.",
+      "quantum computing": "Computation using quantum mechanics phenomena such as superposition and entanglement.",
+      "qubit": "The basic unit of quantum information, analogous to a classical bit.",
+      "oist": "An abbreviation for the Okinawa Institute of Science and Technology.",
+      "laser": "Amplification of light by stimulated emission of radiation.",
+      "stimulated emission": "The process where an incoming photon induces an excited atom to release another photon.",
+      "solid-state device": "Electronic equipment using semiconductor or solid materials instead of vacuum tubes.",
+      "nitrogen impurities": "Foreign nitrogen atoms embedded within a diamond crystal lattice.",
+      "microwave field": "An electromagnetic field oscillating at microwave frequencies.",
+      "quanta": "Plural of quantum, representing discrete packets of energy."
+    },
+    "vi": {
+      "maser": "Thiết bị khuếch đại sóng vi sóng bằng bức xạ kích thích, phát minh trước laser.",
+      "laser": "Thiết bị khuếch đại ánh sáng bằng bức xạ kích thích.",
+      "spin electron": "Mômen động lượng nội tại của hạt electron.",
+      "qubit": "Đơn vị thông tin lượng tử cơ bản.",
+      "bức xạ kích thích": "Quá trình phát xạ photon do kích thích năng lượng.",
+      "oist": "Viện Khoa học và Công nghệ Okinawa.",
+      "trạng thái rắn": "Vật liệu có cấu trúc ở thể rắn.",
+      "tạp chất nitơ": "Nguyên tử nitơ lẫn bên trong mạng tinh thể kim cương.",
+      "trường vi sóng": "Vùng không gian chịu ảnh hưởng của sóng vi sóng.",
+      "bộ xử lý lượng tử": "Bộ phận tính toán chính của máy tính lượng tử."
+    },
+    "fr": {
+      "maser": "Dispositif amplifiant les micro-ondes par émission stimulée de rayonnement, prédécesseur du laser.",
+      "zéro absolu": "Température théorique la plus basse possible, égale à -273,15 °C.",
+      "spins": "Moment cinétique intrinsèque des particules fondamentales comme les électrons.",
+      "qubit": "Unité de base d'information quantique, équivalent du bit classique.",
+      "émission stimulée": "Processus par lequel un photon incident provoque l'émission d'un autre photon identique.",
+      "état solide": "Se dit d'un dispositif électronique utilisant des semi-conducteurs ou des cristaux solides.",
+      "quanta": "Quantités élémentaires d'énergie en physique quantique.",
+      "bruit": "Perturbations aléatoires indésirables qui altèrent la qualité d'un signal."
+    },
+    "de": {
+      "maser": "Ein Gerät zur Erzeugung oder Verstärkung von Mikrowellen durch stimulierte Emission von Strahlung.",
+      "absoluten nullpunkt": "Die tiefstmögliche Temperatur von minus 273,15 Grad Celsius, bei der molekulare Bewegungen praktisch zum Erliegen kommen.",
+      "elektronenspins": "Der Eigendrehimpuls von Elektronen, der in der Quantenphysik eine fundamentale Rolle spielt.",
+      "quantencomputing": "Eine Rechentechnologie, die die Gesetze der Quantenmechanik nutzt, um komplexe Probleme zu lösen.",
+      "qubits": "Die Grundeinheit der Information in Quantencomputern, vergleichbar mit Bits im klassischen Computing.",
+      "stimulierte emission": "Der Prozess, bei dem ein einfallendes Photon die Freisetzung eines weiteren identischen Photons auslöst.",
+      "festkörpergerät": "Ein elektronisches Gerät, dessen Funktion auf Prozessen in festen Materialien beruht.",
+      "quanta": "Die kleinsten diskreten Einheiten einer physikalischen Grösse in der Quantentheorie."
+    },
+    "es": {
+      "cúbit": "Unidad básica de información cuántica, equivalente al bit clásico.",
+      "maser": "Dispositivo que produce amplificación de microondas por emisión estimulada.",
+      "láser": "Dispositivo que amplifica la luz mediante emisión estimulada de radiación.",
+      "cero absoluto": "Temperatura teórica más baja posible, equivalente a cero kelvins.",
+      "espines": "Momento angular intrínseco de las partículas subatómicas.",
+      "cuantos": "Cantidades discretas de energía proporcional a la frecuencia de la radiación.",
+      "nitrógeno": "Elemento químico gaseoso utilizado como impureza en el diamante.",
+      "estado sólido": "Dispositivo electrónico fabricado con materiales semiconductores u otros sólidos."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-24T03:11:58.078Z"
+}
