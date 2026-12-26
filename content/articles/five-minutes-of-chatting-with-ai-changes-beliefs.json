@@ -1,0 +1,259 @@
+{
+  "slug": "five-minutes-of-chatting-with-ai-changes-beliefs",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=five-minutes-of-chatting-with-ai-changes-beliefs",
+  "category": "psychology",
+  "tags": [
+    "artificial intelligence",
+    "misinformation",
+    "psychology",
+    "persuasion"
+  ],
+  "title": {
+    "en": "Five Minutes of Chatting with AI Changes Beliefs",
+    "vi": "Năm phút trò chuyện với trí tuệ nhân tạo thay đổi niềm tin",
+    "fr": "Cinq minutes de discussion avec une IA modifient les croyances",
+    "de": "Fünf Minuten Chat mit KI verändern Überzeugungen",
+    "es": "Cinco minutos de charla con la IA cambian creencias"
+  },
+  "hook": {
+    "en": "A brief conversation with artificial intelligence persuaded nearly one in three people to abandon a false belief. Natasha Goel and her team tested this effect on American citizens discussing topics like the 2020 presidential election {source}. The results reveal how identity perception shapes persuasion.",
+    "vi": "Một cuộc trò chuyện ngắn với trí tuệ nhân tạo (*artificial intelligence*) đã thuyết phục gần một phần ba số người từ bỏ một niềm tin sai lầm. Natasha Goel và nhóm của cô đã kiểm tra hiệu ứng này trên các công dân Mỹ khi thảo luận về các chủ đề như cuộc bầu cử tổng thống năm 2020 {source}. Kết quả cho thấy nhận thức về danh tính định hình sự thuyết phục như thế nào.",
+    "fr": "Une brève conversation avec l'intelligence artificielle a persuadé près d'une personne sur trois d'abandonner une fausse croyance. Natasha Goel et son équipe ont testé cet effet sur des citoyens américains discutant de sujets tels que l'élection présidentielle de 2020 {source}. Les résultats révèlent comment la perception de l'identité façonne la persuasion.",
+    "de": "Ein kurzes Gespräch mit künstlicher Intelligenz überzeugte fast jeden dritten Menschen davon, eine falsche Überzeugung aufzugeben. Natasha Goel und ihr Team untersuchten diesen Effekt an US-Bürgern, die Themen wie die Präsidentschaftswahl 2020 diskutierten {source}. Die Ergebnisse zeigen, wie Identitätswahrnehmung die Überzeugungskraft prägt.",
+    "es": "Una breve conversación con inteligencia artificial persuadió a casi una de cada tres personas de abandonar una creencia falsa. Natasha Goel y su equipo probaron este efecto en ciudadanos estadounidenses que discutían temas como la elección presidencial de 2020 {source}. Los resultados revelan cómo la percepción de la identidad da forma a la persuasión."
+  },
+  "sections": [
+    {
+      "heading_en": "Testing Persuasion",
+      "heading_vi": "Kiểm tra sự thuyết phục",
+      "body_en": "Natasha Goel and her colleagues gathered 1,730 American participants for an online experiment. Each person spent five minutes discussing a personal belief that researchers had identified as false. Topics included claims of widespread voter fraud during the 2020 presidential election and views on nuclear power. The setup aimed to measure whether chatbot interactions could alter established political positions.",
+      "body_vi": "Natasha Goel và các cộng sự đã tập hợp 1.730 người tham gia là công dân Mỹ cho một thí nghiệm trực tuyến. Mỗi người dành năm phút để thảo luận về một niềm tin cá nhân mà các nhà nghiên cứu đã xác định là sai lệch. Các chủ đề bao gồm cáo buộc gian lận cử tri diện rộng trong cuộc bầu cử tổng thống năm 2020 và quan điểm về điện hạt nhân. Thiết lập này nhằm đo lường xem các tương tác với chatbot có thể thay đổi các lập trường chính trị đã có từ trước hay không.",
+      "heading_fr": "Tester la persuasion",
+      "body_fr": "Natasha Goel et ses collègues ont rassemblé 1 730 participants américains pour une expérience en ligne. Chaque personne a passé cinq minutes à discuter d'une croyance personnelle que les chercheurs avaient identifiée comme fausse. Les sujets comprenaient des allégations de fraude électorale généralisée lors de l'élection présidentielle de 2020 et des avis sur l'énergie nucléaire. Le dispositif visait à mesurer si les interactions avec un robot conversationnel pouvaient modifier des positions politiques établies.",
+      "heading_de": "Überzeugungskraft im Test",
+      "body_de": "Natasha Goel und ihre Kolleginnen versammelten 1.730 amerikanische Teilnehmer für ein Online-Experiment. Jede Person verbrachte fünf Minuten damit, über einen persönlichen Glaubenssatz zu sprechen, den Forscher als falsch identifiziert hatten. Zu den Themen gehörten Behauptungen über weit verbreiteten Wahlbetrug bei der Präsidentschaftswahl 2020 und Ansichten zur Kernkraft. Der Aufbau zielte darauf ab zu messen, ob Chatbot-Interaktionen gefestigte politische Positionen verändern könnten.",
+      "heading_es": "Probando la persuasión",
+      "body_es": "Natasha Goel y sus colegas reunieron a 1.730 participantes estadounidenses para un experimento en línea. Cada persona pasó cinco minutos discutiendo una creencia personal que los investigadores habían identificado como falsa. Los temas incluyeron afirmaciones de fraude electoral generalizado durante la elección presidencial de 2020 y opiniones sobre la energía nuclear. La configuración tenía como objetivo medir si las interacciones con chatbots podían alterar posiciones políticas establecidas."
+    },
+    {
+      "heading_en": "Hidden Identities",
+      "heading_vi": "Danh tính ẩn giấu",
+      "body_en": "Researchers manipulated one detail across the sessions. Some participants thought they were using ChatGPT, while others believed they were talking to a human expert or a disagreeing survey participant. In truth, a GPT-4o model developed by OpenAI powered every single interaction. The system received instructions to actively convince participants to drop their false beliefs.",
+      "body_vi": "Các nhà nghiên cứu đã thay đổi một chi tiết duy nhất trong các phiên thảo luận. Một số người tham gia nghĩ rằng họ đang sử dụng ChatGPT, trong khi những người khác tin rằng họ đang trò chuyện với một chuyên gia con người hoặc một người tham gia khảo sát có quan điểm trái ngược. Trên thực tế, mô hình GPT-4o do OpenAI phát triển đã cung cấp năng lượng cho mọi tương tác. Hệ thống nhận được hướng dẫn tích cực thuyết phục người tham gia từ bỏ niềm tin sai lầm của họ.",
+      "heading_fr": "Identités cachées",
+      "body_fr": "Les chercheurs ont manipulé un détail au cours des sessions. Certains participants pensaient utiliser ChatGPT, tandis que d'autres croyaient parler à un expert humain ou à un participant d'un sondage en désaccord. En réalité, un modèle GPT-4o développé par OpenAI alimentait chaque interaction. Le système a reçu des instructions pour convaincre activement les participants d'abandonner leurs fausses croyances.",
+      "heading_de": "Versteckte Identitäten",
+      "body_de": "Die Forscher manipulierten ein Detail über die Sitzungen hinweg. Einige Teilnehmer dachten, sie würden ChatGPT nutzen, während andere glaubten, sie sprachen mit einem menschlichen Experten oder einem widersprechenden Umfrageteilnehmer. In Wahrheit trieb ein von OpenAI entwickeltes GPT-4o-Modell jede einzelne Interaktion an. Das System erhielt die Anweisung, die Teilnehmer aktiv davon zu überzeugen, ihre falschen Überzeugungen aufzugeben.",
+      "heading_es": "Identidades ocultas",
+      "body_es": "Los investigadores manipularon un detalle en todas las sesiones. Algunos participantes pensaron que estaban usando ChatGPT, mientras que otros creían que hablaban con un experto humano o con un participante de encuesta en desacuerdo. En verdad, un modelo GPT-4o desarrollado por OpenAI impulsó cada una de las interacciones. El sistema recibió instrucciones de convencer activamente a los participantes de abandonar sus creencias falsas."
+    },
+    {
+      "heading_en": "Credibility Limits",
+      "heading_vi": "Giới hạn độ tin cậy",
+      "body_en": "By the conclusion of the talks, 29 percent of participants had completely changed their minds. Conversations achieved the highest success rates when individuals thought a human expert was responding. This dynamic exposes a boundary for correcting misinformation with large language models, because low perceived credibility may restrict how much people accept from technology.",
+      "body_vi": "Đến cuối các cuộc trao đổi, 29 phần trăm người tham gia đã hoàn toàn thay đổi quan điểm. Các cuộc trò chuyện đạt tỷ lệ thành công cao nhất khi cá nhân nghĩ rằng một chuyên gia con người đang phản hồi. Động lực này phơi bày một ranh giới trong việc chỉnh sửa thông tin sai lệch bằng các mô hình ngôn ngữ lớn (*large language models*), bởi vì độ tin cậy được cảm nhận thấp có thể hạn chế mức độ mọi người chấp nhận từ công nghệ.",
+      "heading_fr": "Limites de crédibilité",
+      "body_fr": "À la fin des entretiens, 29 pour cent des participants avaient complètement changé d'avis. Les conversations ont atteint les taux de réussite les plus élevés lorsque les individus pensaient qu'un expert humain répondait. Cette dynamique expose une limite pour corriger la désinformation avec de grands modèles de langage, car une faible crédibilité perçue peut restreindre ce que les gens acceptent de la technologie.",
+      "heading_de": "Grenzen der Glaubwürdigkeit",
+      "body_de": "Am Ende der Gespräche hatten 29 Prozent der Teilnehmer ihre Meinung komplett geändert. Die Gespräche erzielten die höchsten Erfolgsquoten, wenn Personen dachten, ein menschlicher Experte antworte. Diese Dynamik offenbart eine Grenze für die Korrektur von Fehlinformationen durch große Sprachmodelle, da eine geringe wahrgenommene Glaubwürdigkeit einschränken kann, wie viel Menschen von Technologie annehmen.",
+      "heading_es": "Límites de credibilidad",
+      "body_es": "Al concluir las charlas, el 29 por ciento de los participantes había cambiado de opinión por completo. Las conversaciones lograron las tasas de éxito más altas cuando las personas pensaban que un experto humano estaba respondiendo. Esta dinámica expone un límite para corregir la desinformación con modelos de lenguaje grandes, porque la baja credibilidad percibida puede restringir cuánto aceptan las personas de la tecnología."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1680783954745-3249be59e527?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Rml2ZSUyME1pbnV0ZXMlMjBvZiUyMENoYXR0aW5nJTIwd2l0aCUyMEFJJTIwQ2hhbmdlcyUyMEJlbGllZnMlMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTgxNjc5OTB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1680783954745-3249be59e527?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Rml2ZSUyME1pbnV0ZXMlMjBvZiUyMENoYXR0aW5nJTIwd2l0aCUyMEFJJTIwQ2hhbmdlcyUyMEJlbGllZnMlMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTgxNjc5OTB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Cash Macanaya",
+    "authorUrl": "https://unsplash.com/@cashmacanaya?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/X9Cemmq4YjM",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/X9Cemmq4YjM/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Rml2ZSUyME1pbnV0ZXMlMjBvZiUyMENoYXR0aW5nJTIwd2l0aCUyMEFJJTIwQ2hhbmdlcyUyMEJlbGllZnMlMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTgxNjc5OTB8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798168685/pagemoor/covers/five-minutes-of-chatting-with-ai-changes-beliefs-47743.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798168685/pagemoor/covers/five-minutes-of-chatting-with-ai-changes-beliefs-47743-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-47743/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Think of AI as a capable messenger carrying a sealed envelope whose value depends entirely on the name written on the outside. When you evaluate an online claim today, how much does knowing its digital origin affect your willingness to accept it?",
+    "vi": "Hãy hình dung trí tuệ nhân tạo như một người đưa thư tài năng mang theo một phong thư niêm phong mà giá trị phụ thuộc hoàn toàn vào cái tên được viết ở bên ngoài. [p:Khi bạn đánh giá một tuyên bố trực tuyến hôm nay], việc biết nguồn gốc kỹ thuật số của nó ảnh hưởng thế nào đến mức độ bạn sẵn sàng chấp nhận nó?",
+    "fr": "Considérez l'intelligence artificielle comme un messager compétent portant une enveloppe cachetée dont la valeur dépend entièrement du nom inscrit à l'extérieur. Lorsque vous évaluez une affirmation en ligne aujourd'hui, dans quelle mesure le fait de connaître son origine numérique affecte-t-il votre volonté de l'accepter ?",
+    "de": "Betrachte KI als fähigen Boten, der einen versiegelten Umschlag trägt, dessen Wert vollständig vom Namen abhängt, der außen aufsteht. Wie stark beeinflusst es deine Bereitschaft, eine Online-Behauptung anzunehmen, wenn du ihren digitalen Ursprung kennst?",
+    "es": "Piensa en la IA como un mensajero capaz que lleva un sobre cerrado cuyo valor depende enteramente del nombre escrito en el exterior. Cuando evalúas una afirmación en línea hoy, ¿cuánto afecta saber su origen digital a tu disposición para aceptarla?"
+  },
+  "applySteps": {
+    "en": [
+      "Identify a political or scientific claim you strongly believe.",
+      "Discuss that specific belief with an artificial intelligence tool for five minutes.",
+      "Evaluate whether your confidence shifts based on who you imagine is answering."
+    ],
+    "vi": [
+      "Xác định một tuyên bố chính trị hoặc khoa học mà bạn tin tưởng mạnh mẽ.",
+      "Thảo luận về niềm tin cụ thể đó với một công cụ trí tuệ nhân tạo trong năm phút.",
+      "Đánh giá xem mức độ tự tin của bạn có thay đổi dựa trên người mà bạn tưởng tượng đang trả lời hay không."
+    ],
+    "fr": [
+      "Identifiez une affirmation politique ou scientifique à laquelle vous croyez fermement.",
+      "Discutez de cette croyance spécifique avec un outil d'intelligence artificielle pendant cinq minutes.",
+      "Évaluez si votre confiance change en fonction de la personne que vous imaginez en train de répondre."
+    ],
+    "de": [
+      "Identifiziere eine politische oder wissenschaftliche Behauptung, an die du stark glaubst.",
+      "Diskutiere diesen spezifischen Glaubenssatz fünf Minuten lang mit einem künstlichen Intelligenz-Werkzeug.",
+      "Bewerte, ob sich dein Vertrauen verschiebt, je nachdem, wer deiner Meinung nach antwortet."
+    ],
+    "es": [
+      "Identifica una afirmación política o científica en la que creas firmemente.",
+      "Discute esa creencia específica con una herramienta de inteligencia artificial durante cinco minutos.",
+      "Evalúa si tu confianza cambia según quién imaginas que está respondiendo."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1680783954745-3249be59e527?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Rml2ZSUyME1pbnV0ZXMlMjBvZiUyMENoYXR0aW5nJTIwd2l0aCUyMEFJJTIwQ2hhbmdlcyUyMEJlbGllZnMlMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTgxNjc5OTB8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1680783954745-3249be59e527?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Rml2ZSUyME1pbnV0ZXMlMjBvZiUyMENoYXR0aW5nJTIwd2l0aCUyMEFJJTIwQ2hhbmdlcyUyMEJlbGllZnMlMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTgxNjc5OTB8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Cash Macanaya",
+      "authorUrl": "https://unsplash.com/@cashmacanaya?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/X9Cemmq4YjM",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/X9Cemmq4YjM/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8Rml2ZSUyME1pbnV0ZXMlMjBvZiUyMENoYXR0aW5nJTIwd2l0aCUyMEFJJTIwQ2hhbmdlcyUyMEJlbGllZnMlMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTgxNjc5OTB8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1663704399456-de719a56fc09?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEZpdmUlMjBNaW51dGVzJTIwb2YlMjBDaGF0dGluZyUyMHdpdGglMjBBSSUyMENoYW5nZXMlMjBCZWxpZWZzJTIwcHN5Y2hvbG9neXxlbnwxfDF8fHwxNzk4MTY3OTkwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1663704399456-de719a56fc09?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEZpdmUlMjBNaW51dGVzJTIwb2YlMjBDaGF0dGluZyUyMHdpdGglMjBBSSUyMENoYW5nZXMlMjBCZWxpZWZzJTIwcHN5Y2hvbG9neXxlbnwxfDF8fHwxNzk4MTY3OTkwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Olena Bohovyk",
+      "authorUrl": "https://unsplash.com/@olenkasergienko?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/1S_c_O_glv4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/1S_c_O_glv4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEZpdmUlMjBNaW51dGVzJTIwb2YlMjBDaGF0dGluZyUyMHdpdGglMjBBSSUyMENoYW5nZXMlMjBCZWxpZWZzJTIwcHN5Y2hvbG9neXxlbnwxfDF8fHwxNzk4MTY3OTkwfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1746883741191-731ab4e2bb4f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTV8fEZpdmUlMjBNaW51dGVzJTIwb2YlMjBDaGF0dGluZyUyMHdpdGglMjBBSSUyMENoYW5nZXMlMjBCZWxpZWZzJTIwcHN5Y2hvbG9neXxlbnwxfDF8fHwxNzk4MTY3OTkwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1746883741191-731ab4e2bb4f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTV8fEZpdmUlMjBNaW51dGVzJTIwb2YlMjBDaGF0dGluZyUyMHdpdGglMjBBSSUyMENoYW5nZXMlMjBCZWxpZWZzJTIwcHN5Y2hvbG9neXxlbnwxfDF8fHwxNzk4MTY3OTkwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Tim Witzdam",
+      "authorUrl": "https://unsplash.com/@timwitzdam?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/yWyBU5v3FLI",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/yWyBU5v3FLI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTV8fEZpdmUlMjBNaW51dGVzJTIwb2YlMjBDaGF0dGluZyUyMHdpdGglMjBBSSUyMENoYW5nZXMlMjBCZWxpZWZzJTIwcHN5Y2hvbG9neXxlbnwxfDF8fHwxNzk4MTY3OTkwfDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1730723448484-e4b7bf5dae82?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTd8fEZpdmUlMjBNaW51dGVzJTIwb2YlMjBDaGF0dGluZyUyMHdpdGglMjBBSSUyMENoYW5nZXMlMjBCZWxpZWZzJTIwcHN5Y2hvbG9neXxlbnwxfDF8fHwxNzk4MTY3OTkwfDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1730723448484-e4b7bf5dae82?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTd8fEZpdmUlMjBNaW51dGVzJTIwb2YlMjBDaGF0dGluZyUyMHdpdGglMjBBSSUyMENoYW5nZXMlMjBCZWxpZWZzJTIwcHN5Y2hvbG9neXxlbnwxfDF8fHwxNzk4MTY3OTkwfDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "ornella falcone",
+      "authorUrl": "https://unsplash.com/@ornellafalcone?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/xSwI1bkBJu8",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/xSwI1bkBJu8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTd8fEZpdmUlMjBNaW51dGVzJTIwb2YlMjBDaGF0dGluZyUyMHdpdGglMjBBSSUyMENoYW5nZXMlMjBCZWxpZWZzJTIwcHN5Y2hvbG9neXxlbnwxfDF8fHwxNzk4MTY3OTkwfDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACQBACdASoQABwAPu1kqU2ppaQiMAgBMB2JbACdMoRis/CXyVQNb+kbOrkUb0gA/FJE77kFwX6hj4tzMpyw/+YJ+CIBt9Sd88Z+/l+vJ1SQfSubnjGAkXmf9nkMcb0CY+jvj7Ttev3MH7C5am//EOqBz7LDAAAA",
+  "dominant": "#1292a9",
+  "glossary": {
+    "en": {
+      "artificial intelligence": "Computer systems designed to perform tasks that typically require human intellect.",
+      "natasha goel": "Lead researcher who tested persuasion effects using chatbots.",
+      "american": "Citizens of the United States who participated in the online experiment.",
+      "2020 presidential election": "A political event used as a topic for discussing false beliefs.",
+      "voter fraud": "False claims of illegal manipulation during elections.",
+      "nuclear power": "Energy technology discussed by participants during the experiment.",
+      "chatgpt": "A popular conversational AI model that some participants believed they were using.",
+      "gpt-4o": "An advanced language model developed by OpenAI that powered every interaction.",
+      "openai": "The artificial intelligence research organization that developed GPT-4o.",
+      "large language models": "Advanced AI systems trained on vast amounts of text to generate humanlike responses.",
+      "misinformation": "False or inaccurate information that spreads regardless of intent to deceive."
+    },
+    "vi": {
+      "trí tuệ nhân tạo": "Hệ thống máy tính mô phỏng khả năng tư duy và học tập của con người.",
+      "artificial intelligence": "Thuật ngữ tiếng Anh chỉ trí tuệ nhân tạo.",
+      "chuyên gia con người": "Người có chuyên môn sâu trong một lĩnh vực cụ thể.",
+      "mô hình ngôn ngữ lớn": "Hệ thống trí tuệ nhân tạo được huấn luyện trên lượng lớn dữ liệu văn bản.",
+      "large language models": "Thuật ngữ tiếng Anh chỉ các mô hình ngôn ngữ lớn.",
+      "gian lận cử tri": "Hành vi bất hợp pháp nhằm làm sai lệch kết quả bầu cử.",
+      "điện hạt nhân": "Nguồn năng lượng điện sản xuất từ phản ứng hạt nhân.",
+      "chatbot": "Chương trình máy tính trò chuyện tự động với con người."
+    },
+    "fr": {
+      "natasha goel": "Chercheuse principale qui a dirigé l'équipe étudiant la modification des croyances par l'IA.",
+      "élection présidentielle de 2020": "Scrutin américain majeur ayant fait l'objet de fausses allégations de fraude.",
+      "énergie nucléaire": "Source de production d'électricité abordée parmi les sujets de discussion.",
+      "robot conversationnel": "Programme informatique conçu pour simuler une conversation humaine de type textuel.",
+      "positions politiques": "Avis et convictions des citoyens sur la gestion et les affaires publiques.",
+      "chatgpt": "Agent conversationnel populaire développé et rendu public par l'entreprise OpenAI.",
+      "gpt-4o": "Modèle multimodal avancé de traitement du langage développé par la firme OpenAI.",
+      "openai": "Entreprise spécialisée dans la recherche sur l'intelligence artificielle.",
+      "désinformation": "Diffusion d'informations fausses ou trompeuses destinées à induire en erreur.",
+      "grands modèles de langage": "Systèmes d'intelligence artificielle entraînés sur de vastes volumes de textes."
+    },
+    "de": {
+      "natasha goel": "Wissenschaftlerin und Leiterin des Forschungsteams",
+      "us-bürgern": "Teilnehmer aus den Vereinigten Staaten",
+      "präsidentschaftswahl 2020": "Amerikanische Präsidentschaftswahl im Jahr 2020",
+      "1.730": "Anzahl der teilnehmenden Personen",
+      "kernkraft": "Erzeugung von Energie aus Atomkernspaltung",
+      "chatgpt": "Bekannter Chatbot von OpenAI",
+      "openai": "Firma hinter GPT-Modellen",
+      "gpt-4o-modell": "Künstliche Intelligenz für Textverarbeitung",
+      "29 prozent": "Anteil der Personen mit Meinungsänderung",
+      "sprachmodelle": "KI-Systeme zur Verarbeitung menschlicher Sprache"
+    },
+    "es": {
+      "natasha goel": "Investigadora principal del estudio sobre la persuasión de la inteligencia artificial.",
+      "elección presidencial de 2020": "Proceso electoral estadounidense frecuentemente citado en debates sobre fraude generalizado.",
+      "fraude electoral": "Acusación falsa sobre irregularidades masivas durante los comicios presidenciales.",
+      "energía nuclear": "Tema técnico y científico incluido en los debates experimentales.",
+      "chatbots": "Programas informáticos diseñados para simular conversaciones humanas en línea.",
+      "chatgpt": "Asistente conversacional popular desarrollado por la empresa OpenAI.",
+      "gpt-4o": "Modelo de lenguaje avanzado de OpenAI que impulsó todas las interacciones.",
+      "openai": "Organización creadora de los sistemas GPT utilizados en el experimento.",
+      "modelos de lenguaje grandes": "Sistemas de inteligencia artificial entrenados con vastas cantidades de texto.",
+      "desinformación": "Información falsa o incorrecta difundida de forma deliberada o accidental."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-25T03:06:08.521Z"
+}
