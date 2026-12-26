@@ -1,0 +1,243 @@
+{
+  "slug": "physics-trick-may-capture-sunlight-missed-by-solar-panels",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=physics-trick-may-capture-sunlight-missed-by-solar-panels",
+  "category": "technology",
+  "tags": [
+    "graphene",
+    "solar cells",
+    "physics",
+    "infrared"
+  ],
+  "title": {
+    "en": "Physics Trick May Capture Sunlight Missed by Solar Panels",
+    "vi": "Mẹo vật lý có thể thu năng lượng mặt trời mà pin thông thường bỏ lỡ",
+    "fr": "Une astuce physique pourrait capturer la lumière du soleil manquée par les panneaux solaires",
+    "de": "Physikalischer Trick könnte Sonnenlicht einfangen, das Solarzellen verpassen",
+    "es": "Un truco de física podría capturar la luz solar que los paneles solares pierden"
+  },
+  "hook": {
+    "en": "Physicists propose a theoretical method using magnetic fields and electrical voltages to harvest energy from light absorbed by graphene. This approach could lead to new solar cells and optical sensors by overcoming the material's lack of a traditional bandgap {source}.",
+    "vi": "Các nhà vật lý đề xuất phương pháp lý thuyết sử dụng từ trường và điện áp để thu năng lượng từ ánh sáng hấp thụ bởi graphene. Cách tiếp cận này có thể tạo ra pin mặt trời mới bằng cách khắc phục việc vật liệu thiếu vùng cấm truyền thống {source}.",
+    "fr": "Des physiciens proposent une méthode théorique utilisant des champs magnétiques et des tensions électriques pour récolter l'énergie de la lumière absorbée par le graphène. Cette approche pourrait mener à de nouvelles cellules solaires et à de nouveaux capteurs optiques en surmontant l'absence de bande interdite traditionnelle du matériau {source}.",
+    "de": "Physiker schlagen eine theoretische Methode vor, bei der Magnetfelder und elektrische Spannungen genutzt werden, um Energie aus Licht zu gewinnen, das von Graphen absorbiert wird. Dieser Ansatz könnte zu neuen Solarzellen und optischen Sensoren führen, indem er das Fehlen einer traditionellen Bandlücke im Material überwindet {source}.",
+    "es": "Físicos proponen un método teórico que utiliza campos magnéticos y voltajes eléctricos para recolectar energía de la luz absorbida por el grafeno. Este enfoque podría conducir a nuevas células solares y sensores ópticos al superar la falta de una banda prohibida tradicional en el material {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "The Graphene Challenge",
+      "heading_vi": "Thử thách từ graphene",
+      "body_en": "Graphene consists of a single layer of carbon atoms that allows electrons to travel freely. When it absorbs light, electrons gain energy and leave behind positively charged carriers called holes. Traditional solar cells rely on silicon and a property known as a [p:bandgap] to separate charges. Graphene lacks this feature, which makes converting its absorbed light into electricity difficult.",
+      "body_vi": "Graphene gồm một lớp nguyên tử carbon duy nhất cho phép electron di chuyển tự do. Khi hấp thụ ánh sáng, electron nhận năng lượng và để lại các hạt mang điện tích dương gọi là lỗ trống. Pin mặt trời truyền thống dựa vào silicon và đặc tính gọi là [p:vùng cấm] để tách điện tích. Graphene thiếu đặc điểm này.",
+      "heading_fr": "Le défi du graphène",
+      "body_fr": "Le graphène consiste en une seule couche d'atomes de carbone qui permet aux électrons de voyager librement. Lorsqu'il absorbe la lumière, les électrons gagnent de l'énergie et laissent derrière eux des porteurs chargés positivement appelés trous. Les cellules solaires traditionnelles reposent sur le silicium et sur une propriété connue sous le nom de [p:bande interdite] pour séparer les charges. Le graphène manque de cette caractéristique, ce qui rend difficile la conversion de sa lumière absorbée en électricité.",
+      "heading_de": "Die Graphen-Herausforderung",
+      "body_de": "Graphen besteht aus einer einzelnen Schicht aus Kohlenstoffatomen, die es Elektronen ermöglicht, sich frei zu bewegen. Wenn es Licht absorbiert, gewinnen Elektronen Energie und hinterlassen positiv geladene Träger, sogenannte Löcher. Herkömmliche Solarzellen basieren auf Silizium und einer Eigenschaft, die als [p:Bandlücke] bekannt und für die Ladungstrennung wichtig ist. Graphen weist dieses Merkmal nicht auf, was die Umwandlung des absorbierten Lichts in Elektrizität erschwert.",
+      "heading_es": "El desafío del grafeno",
+      "body_es": "El grafeno consiste en una sola capa de átomos de carbono que permite a los electrones viajar libremente. Cuando absorbe luz, los electrones ganan energía y dejan atrás portadores cargados positivamente llamados huecos. Las células solares tradicionales dependen del silicio y de una propiedad conocida como [p:banda prohibida] para separar las cargas. El grafeno carece de esta característica, lo que dificulta convertir su luz absorbida en electricidad."
+    },
+    {
+      "heading_en": "Electrical Guardrails",
+      "heading_vi": "Hàng rào điện",
+      "body_en": "Researchers at the Helmholtz-Zentrum Dresden-Rossendorf suggest replacing physical edges with adjustable electrical barriers. Narrow metal electrodes placed above or below the graphene create potential barriers through applied voltages. A perpendicular magnetic field forces electrons and holes into circular paths. The barriers act as guardrails that direct opposite charges toward separate contacts.",
+      "body_vi": "Các nhà nghiên cứu tại Helmholtz-Zentrum Dresden-Rossendorf đề xuất thay thế mép vật lý bằng rào cản điện có thể điều chỉnh. Các điện cực kim loại hẹp đặt trên hoặc dưới graphene tạo ra rào cản tiềm năng thông qua điện áp. Từ trường vuông góc buộc electron và lỗ trống di chuyển theo đường tròn.",
+      "heading_fr": "Glissières de sécurité électriques",
+      "body_fr": "Des chercheurs du Helmholtz-Zentrum Dresden-Rossendorf suggèrent de remplacer les bords physiques par des barrières électriques réglables. Des électrodes métalliques étroites placées au-dessus ou au-dessous du graphène créent des barrières de potentiel grâce à des tensions appliquées. Un champ magnétique perpendiculaire force les électrons et les trous à suivre des trajectoires circulaires. Les barrières agissent comme des glissières de sécurité qui dirigent les charges opposées vers des contacts séparés.",
+      "heading_de": "Elektrische Leitplanken",
+      "body_de": "Forscher des Helmholtz-Zentrums Dresden-Rossendorf schlagen vor, physische Kanten durch einstellbare elektrische Barrieren zu ersetzen. Schmale Metallelektroden, die über oder unter dem Graphen platziert werden, erzeugen durch angelegte Spannungen Potenzialbarrieren. Ein senkrechtes Magnetfeld zwingt Elektronen und Löcher auf kreisförmige Bahnen. Die Barrieren wirken wie Leitplanken, die entgegengesetzte Ladungen zu separaten Kontakten leiten.",
+      "heading_es": "Barreras eléctricas de protección",
+      "body_es": "Investigadores del Helmholtz-Zentrum Dresden-Rossendorf sugieren reemplazar los bordes físicos con barreras eléctricas ajustables. Electrodos metálicos estrechos colocados arriba o abajo del grafeno crean barreras de potencial mediante voltajes aplicados. Un campo magnético perpendicular fuerza a los electrones y huecos a seguir trayectorias circulares. Las barreras actúan como barandillas que dirigen cargas opuestas hacia contactos separados."
+    },
+    {
+      "heading_en": "Infrared Harvesting",
+      "heading_vi": "Thu năng lượng hồng ngoại",
+      "body_en": "The technique requires electrical barriers wide enough to block electrons and electrode spacing matching the size of the circular paths. A major advantage involves adjusting voltages without altering the graphene. This system could capture lower-energy infrared radiation that standard silicon solar cells cannot absorb. The team plans to assemble and evaluate the system in experiments.",
+      "body_vi": "Kỹ thuật này đòi hỏi rào cản điện đủ rộng để chặn electron và khoảng cách điện cực khớp với kích thước quỹ đạo tròn. Một ưu điểm lớn là điều chỉnh điện áp mà không làm biến đổi graphene. Hệ thống này có thể thu bức xạ hồng ngoại năng lượng thấp mà pin silicon chuẩn không thể hấp thụ.",
+      "heading_fr": "Récolte infrarouge",
+      "body_fr": "La technique nécessite des barrières électriques suffisamment larges pour bloquer les électrons et un espacement des électrodes correspondant à la taille des trajectoires circulaires. Un avantage majeur implique le réglage des tensions sans altérer le graphène. Ce système pourrait capturer le rayonnement infrarouge à plus basse énergie que les cellules solaires en silicium standard ne peuvent absorber. L'équipe prévoit d'assembler et d'évaluer le système lors d'expériences.",
+      "heading_de": "Infrarot-Ernte",
+      "body_de": "Die Technik erfordert elektrische Barrieren, die breit genug sind, um Elektronen zu blockieren, und einen Elektrodenabstand, der der Größe der Kreisbahnen entspricht. Ein großer Vorteil besteht darin, die Spannungen anzupassen, ohne das Graphen zu verändern. Dieses System könnte energieärmere Infrarotstrahlung einfangen, die Standard-Siliziumsolarzellen nicht absorbieren können. Das Team plant, das System in Experimenten zusammenzubauen und zu bewerten.",
+      "heading_es": "Recolección de infrarrojos",
+      "body_es": "La técnica requiere barreras eléctricas lo suficientemente anchas para bloquear electrones y un espaciado de electrodos que coincida con el tamaño de las trayectorias circulares. Una gran ventaja implica ajustar los voltajes sin alterar el grafeno. Este sistema podría capturar radiación infrarroja de menor energía que las células solares de silicio estándar no pueden absorber. El equipo planea ensamblar y evaluar el sistema en experimentos."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1508001300512-4763bb1c5583?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1508001300512-4763bb1c5583?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Ryan Searle",
+    "authorUrl": "https://unsplash.com/@ryansearle?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/oeSxn9z_15I",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/oeSxn9z_15I/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798254623/pagemoor/covers/physics-trick-may-capture-sunlight-missed-by-solar-panels-136149.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798254624/pagemoor/covers/physics-trick-may-capture-sunlight-missed-by-solar-panels-136149-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-136149/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "A clever physics trick could capture the sunlight that solar panels miss",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Calculate the required magnetic field strength and electrode spacing.",
+      "Arrange metal electrodes on an insulating layer above graphene.",
+      "Adjust the electrical voltages to guide charge carriers."
+    ],
+    "vi": [
+      "Tính toán cường độ từ trường và khoảng cách điện cực cần thiết.",
+      "Bố trí các điện cực kim loại trên lớp cách điện phía trên graphene.",
+      "Điều chỉnh điện áp để dẫn dắt các hạt mang điện."
+    ],
+    "fr": [
+      "Calculer l'intensité requise du champ magnétique et l'espacement des électrodes.",
+      "Disposer des électrodes métalliques sur une couche isolante au-dessus du graphène.",
+      "Ajuster les tensions électriques pour guider les porteurs de charge."
+    ],
+    "de": [
+      "Berechne die erforderliche Magnetfeldstärke und den Elektrodenabstand.",
+      "Ordne Metallelektroden auf einer isolierenden Schicht über Graphen an.",
+      "Passe die elektrischen Spannungen an, um Ladungsträger zu lenken."
+    ],
+    "es": [
+      "Calcular la intensidad del campo magnético requerido y el espaciado de los electrodos.",
+      "Disponer electrodos metálicos sobre una capa aislante encima del grafeno.",
+      "Ajustar los voltajes eléctricos para guiar a los portadores de carga."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1508001300512-4763bb1c5583?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1508001300512-4763bb1c5583?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Ryan Searle",
+      "authorUrl": "https://unsplash.com/@ryansearle?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/oeSxn9z_15I",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/oeSxn9z_15I/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1615630859219-0459703c34e6?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1615630859219-0459703c34e6?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Caspar Rae",
+      "authorUrl": "https://unsplash.com/@raecaspar?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/7H_WbyDLpvk",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/7H_WbyDLpvk/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1679046410011-b6bf7ce71f22?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1679046410011-b6bf7ce71f22?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Soren H",
+      "authorUrl": "https://unsplash.com/@hosoren?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/1PKAYeA_nZ4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/1PKAYeA_nZ4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8UGh5c2ljcyUyMFRyaWNrJTIwTWF5JTIwQ2FwdHVyZSUyMFN1bmxpZ2h0JTIwTWlzc2VkJTIwYnklMjBTb2xhciUyMFBhbmVscyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODI1NDA3MXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1724041875467-3576f20170dc?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFBoeXNpY3MlMjBUcmljayUyME1heSUyMENhcHR1cmUlMjBTdW5saWdodCUyME1pc3NlZCUyMGJ5JTIwU29sYXIlMjBQYW5lbHMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgyNTQwNzF8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1724041875467-3576f20170dc?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFBoeXNpY3MlMjBUcmljayUyME1heSUyMENhcHR1cmUlMjBTdW5saWdodCUyME1pc3NlZCUyMGJ5JTIwU29sYXIlMjBQYW5lbHMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgyNTQwNzF8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Benjamin Jopen",
+      "authorUrl": "https://unsplash.com/@benjopen?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/To-B9ICXPnc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/To-B9ICXPnc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFBoeXNpY3MlMjBUcmljayUyME1heSUyMENhcHR1cmUlMjBTdW5saWdodCUyME1pc3NlZCUyMGJ5JTIwU29sYXIlMjBQYW5lbHMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgyNTQwNzF8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAwCdASoQABwAPu1kqU2ppaQiMAgBMB2JZzxsS3gAQXAAAP7lXdSS/6FG3RvhuqdYGs7+QG8WAXyqLJ+Yedaf5WTDb5CDld7pmH+9wQAAAA==",
+  "dominant": "#3a3d3a",
+  "glossary": {
+    "en": {
+      "graphene": "A single layer of carbon atoms that allows electrons to travel freely.",
+      "bandgap": "A property in traditional solar cells used to separate charges.",
+      "helmholtz-zentrum dresden-rossendorf": "The research organization where the study's authors work.",
+      "potential barriers": "Adjustable electrical barriers created by narrow metal electrodes.",
+      "perpendicular magnetic field": "A magnetic force that directs electrons and holes into circular paths.",
+      "contacts": "Separate points where opposite charges are directed.",
+      "infrared radiation": "Lower-energy radiation that standard silicon solar cells cannot absorb.",
+      "silicon solar cells": "Standard solar technology that relies on silicon and a bandgap."
+    },
+    "vi": {
+      "graphene": "Lớp nguyên tử carbon duy nhất cho phép electron di chuyển tự do.",
+      "lỗ trống": "Hạt mang điện tích dương để lại khi electron nhận năng lượng.",
+      "vùng cấm": "Đặc tính của silicon giúp tách điện tích trong pin mặt trời.",
+      "điện cực kim loại": "Bộ phận đặt trên hoặc dưới graphene để tạo rào cản tiềm năng.",
+      "điện áp": "Yếu tố được điều chỉnh để tạo ra rào cản điện mà không làm biến đổi graphene.",
+      "từ trường": "Yếu tố vuông góc buộc electron và lỗ trống di chuyển theo đường tròn.",
+      "bức xạ hồng ngoại": "Bức xạ năng lượng thấp mà hệ thống mới có thể thu nhận.",
+      "pin silicon chuẩn": "Loại pin không thể hấp thụ bức xạ hồng ngoại năng lượng thấp."
+    },
+    "fr": {
+      "graphène": "Matériau constitué d'une seule couche d'atomes de carbone disposés en réseau hexagonal.",
+      "trous": "Porteurs de charge positive créés lorsqu'un électron quitte sa position.",
+      "bande interdite": "Intervalle d'énergie séparant la bande de valence de la bande de conduction dans un matériau.",
+      "électrodes": "Conducteurs électriques utilisés pour faire contact avec une partie non métallique d'un circuit.",
+      "champ magnétique": "Zone de l'espace où s'exerce une force magnétique sur des charges en mouvement.",
+      "infrarouge": "Rayonnement électromagnétique dont la longueur d'onde est supérieure à celle de la lumière visible.",
+      "silicium": "Élément chimique semi-conducteur largement utilisé dans la fabrication des cellules solaires.",
+      "porteurs de charge": "Particules libres de se déplacer qui transportent une charge électrique dans un matériau."
+    },
+    "de": {
+      "graphen": "Eine zweidimensionale Modifikation des Kohlenstoffs mit herausragenden elektrischen Eigenschaften.",
+      "bandlücke": "Ein Energiebereich in Festkörpern, in dem keine Elektronenzustände existieren.",
+      "potenzialbarrieren": "Elektrische Hürden, die den Fluss von Ladungsträgern einschränken oder lenken.",
+      "infrarotstrahlung": "Elektromagnetische Strahlung mit längeren Wellen als sichtbares Licht.",
+      "ladungsträger": "Teilchen, die eine elektrische Ladung tragen und bewegen.",
+      "elektroden": "Elektrische Leiter zum Herstellen eines Kontakts.",
+      "magnetfeld": "Ein Raum, in dem magnetische Kräfte wirken.",
+      "siliziumsolarzellen": "Solarzellen auf Basis des Halbleiters Silizium."
+    },
+    "es": {
+      "grafeno": "Material formado por una sola capa de átomos de carbono dispuesto en red hexagonal.",
+      "huecos": "Espacios vacíos dejados por electrones que han adquirido energía y se han movido.",
+      "banda prohibida": "Intervalo de energía en un material donde no pueden existir estados electrónicos.",
+      "electrodos": "Conductores eléctricos utilizados para hacer contacto con una parte no metálica de un circuito.",
+      "potencial": "Magnitud que indica la energía potencial eléctrica por unidad de carga en un punto.",
+      "perpendicular": "Que forma un ángulo de noventa grados con otra línea o plano.",
+      "infrarroja": "Radiación electromagnética de longitud de onda mayor que la luz visible.",
+      "portadores": "Partículas cargadas, como electrones o huecos, que transportan corriente eléctrica."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-26T02:53:29.406Z"
+}
