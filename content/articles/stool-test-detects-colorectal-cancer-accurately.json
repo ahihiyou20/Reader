@@ -1,0 +1,249 @@
+{
+  "slug": "stool-test-detects-colorectal-cancer-accurately",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=stool-test-detects-colorectal-cancer-accurately",
+  "category": "health",
+  "tags": [
+    "cancer",
+    "microbiome",
+    "health",
+    "science"
+  ],
+  "title": {
+    "en": "Stool Test Detects Colorectal Cancer Accurately",
+    "vi": "Xét nghiệm phân phát hiện ung thư đại trực tràng chính xác",
+    "fr": "Un test des selles détecte le cancer colorectal avec précision",
+    "de": "Stuhltest erkennt Darmkrebs präzise",
+    "es": "Prueba de heces detecta cáncer colorrectal con precisión"
+  },
+  "hook": {
+    "en": "Researchers have built a detailed catalog of human gut bacteria using machine learning, achieving a ninety percent detection rate for colorectal cancer from a simple stool sample. This method offers a non-invasive alternative to traditional screening procedures like colonoscopy, potentially making early diagnosis simpler and more accessible for patients worldwide.",
+    "vi": "Các nhà nghiên cứu đã xây dựng một danh mục chi tiết về vi khuẩn đường ruột bằng công nghệ học máy, đạt tỷ lệ phát hiện ung thư đại trực tràng chín mươi phần trăm từ một mẫu phân đơn giản. Phương pháp này mang lại một lựa chọn thay thế ít xâm lấn cho các quy trình sàng lọc truyền thống như nội soi (*colonoscopy*), giúp việc chẩn đoán sớm trở nên đơn giản và dễ tiếp cận hơn cho bệnh nhân trên toàn thế giới.",
+    "fr": "Des chercheurs ont établi un catalogue détaillé des bactéries intestinales humaines grâce à l'apprentissage automatique, atteignant un taux de détection de quatre-vingt-dix pour cent pour le cancer colorectal à partir d'un simple échantillon de selles. Cette méthode offre une alternative non invasive aux procédures de dépistage traditionnelles comme la coloscopie, rendant potentiellement le diagnostic précoce plus simple et plus accessible pour les patients du monde entier.",
+    "de": "Forschende haben mithilfe von maschinellem Lernen einen detaillierten Katalog menschlicher Darmbakterien erstellt und eine Erkennungsrate von neunzig Prozent für Kolorektalkarzinome aus einer einfachen Stuhlprobe erzielt. Diese Methode bietet eine nicht-invasive Alternative zu herkömmlichen Vorsorgeuntersuchungen wie der Koloskopie und könnte die Früherkennung für Patienten weltweit einfacher und zugänglicher machen.",
+    "es": "Investigadores han construido un catálogo detallado de bacterias intestinales humanas utilizando aprendizaje automático, logrando una tasa de detección del noventa por ciento para el cáncer colorrectal a partir de una simple muestra de heces. Este método ofrece una alternativa no invasiva a los procedimientos de detección tradicionales como la colonoscopia, lo que podría hacer que el diagnóstico temprano sea más simple y accesible para los pacientes de todo el mundo."
+  },
+  "sections": [
+    {
+      "heading_en": "Focusing on Bacterial Subspecies",
+      "heading_vi": "Tập trung vào phân loài vi khuẩn",
+      "body_en": "Colorectal cancer is the second leading cause of cancer death globally {source}. Scientists at the University of Geneva focused on bacterial subspecies rather than entire species to understand how microorganisms influence disease. Individual bacteria within the same species often behave differently, making broader species classifications unreliable for diagnostics.",
+      "body_vi": "Ung thư đại trực tràng là nguyên nhân gây tử vong do ung thư đứng thứ hai trên toàn cầu {source}. Các nhà khoa học tại Đại học Geneva đã tập trung vào các phân loài vi khuẩn thay vì toàn bộ loài để hiểu cách vi sinh vật ảnh hưởng đến bệnh lý. Các vi khuẩn riêng lẻ trong cùng một loài thường có hành vi khác nhau, khiến việc phân loại loài rộng hơn trở nên kém đáng tin cậy cho chẩn đoán.",
+      "heading_fr": "Mise au point sur les sous-espèces bactériennes",
+      "body_fr": "Le cancer colorectal est la deuxième cause de décès par cancer dans le monde {source}. Des scientifiques de l'Université de Genève se sont concentrés sur les sous-espèces bactériennes plutôt que sur des espèces entières pour comprendre comment les micro-organismes influencent la maladie. Des bactéries individuelles d'une même espèce se comportent souvent différemment, ce qui rend les classifications d'espèces plus larges peu fiables pour les diagnostics.",
+      "heading_de": "Fokus auf bakterielle Unterarten",
+      "body_de": "Darmkrebs ist weltweit die zweithäufigste Todesursache durch Krebs {source}. Wissenschaftler der Universität Genf konzentrierten sich auf bakterielle Unterarten statt auf ganze Arten, um zu verstehen, wie Mikroorganismen Krankheiten beeinflussen. Einzelne Bakterien derselben Art verhalten sich oft unterschiedlich, weshalb breitere Artklassifikationen für die Diagnostik unzuverlässig sind.",
+      "heading_es": "Enfoque en subespecies bacterianas",
+      "body_es": "El cáncer colorrectal es la segunda causa principal de muerte por cáncer a nivel mundial {source}. Científicos de la Universidad de Ginebra se centraron en las subespecies bacterianas en lugar de en especies enteras para comprender cómo los microorganismos influyen en la enfermedad. Las bacterias individuales dentro de la misma especie a menudo se comportan de manera diferente, lo que hace que las clasificaciones de especies más amplias no sean confiables para el diagnóstico."
+    },
+    {
+      "heading_en": "Training the Detection Model",
+      "heading_vi": "Đào tạo mô hình phát hiện",
+      "body_en": "Matija Trickovic developed an innovative approach for mass data analysis to map human gut microbiota subspecies. The researchers combined this new catalog with clinical data to train a computer model that identifies cancer signatures from stool samples alone. The model successfully identified ninety percent of cancer cases during testing.",
+      "body_vi": "Matija Trickovic đã phát triển một phương pháp phân tích dữ liệu hàng loạt để lập bản đồ các phân loài hệ vi sinh vật đường ruột (*microbiota*) người. Các nhà nghiên cứu đã kết hợp danh mục mới này với dữ liệu lâm sàng để đào tạo một mô hình máy tính nhận diện các dấu hiệu ung thư chỉ từ mẫu phân. Mô hình này đã xác định thành công chín mươi phần trăm các trường hợp ung thư trong quá trình thử nghiệm.",
+      "heading_fr": "Entraînement du modèle de détection",
+      "body_fr": "Matija Trickovic a développé une approche innovante pour l'analyse de données de masse afin de cartographier les sous-espèces du microbiote intestinal humain. Les chercheurs ont combiné ce nouveau catalogue avec des données cliniques pour entraîner un modèle informatique qui identifie les signatures du cancer à partir de simples échantillons de selles. Le modèle a identifié avec succès quatre-vingt-dix pour cent des cas de cancer lors des tests.",
+      "heading_de": "Training des Erkennungsmodells",
+      "body_de": "Matija Trickovic entwickelte einen innovativen Ansatz zur Massendatenanalyse, um Unterarten des menschlichen Darmmikrobioms zu kartieren. Die Forschende kombinierten diesen neuen Katalog mit klinischen Daten, um ein Computermodell zu trainieren, das Krebssignaturen allein anhand von Stuhlproben identifiziert. Das Modell identifizierte während Tests erfolgreich neunzig Prozent der Krebsfälle.",
+      "heading_es": "Entrenamiento del modelo de detección",
+      "body_es": "Matija Trickovic desarrolló un enfoque innovador para el análisis masivo de datos con el fin de mapear las subespecies de la microbiota intestinal humana. Los investigadores combinaron este nuevo catálogo con datos clínicos para entrenar un modelo informático que identifica firmas de cáncer únicamente a partir de muestras de heces. El modelo identificó con éxito el noventa por ciento de los casos de cáncer durante las pruebas."
+    },
+    {
+      "heading_en": "Future Clinical Trials",
+      "heading_vi": "Các thử nghiệm lâm sàng tương lai",
+      "body_en": "The research team is organizing a clinical trial with the Geneva University Hospitals. This trial will establish which cancer stages and lesion types the method identifies reliably. The approach could eventually serve as a routine screening tool before patients undergo more invasive procedures.",
+      "body_vi": "Nhóm nghiên cứu đang tổ chức một thử nghiệm lâm sàng cùng với Bệnh viện Đại học Geneva. Thử nghiệm này sẽ xác định giai đoạn ung thư và các loại tổn thương (*lesion*) mà phương pháp này nhận diện chính xác. Cách tiếp cận này có thể trở thành một công cụ sàng lọc thường quy trước khi bệnh nhân phải trải qua các thủ tục xâm lấn hơn.",
+      "heading_fr": "Futurs essais cliniques",
+      "body_fr": "L'équipe de recherche organise un essai clinique avec les Hôpitaux Universitaires de Genève. Cet essai permettra d'établir quels stades de cancer et types de lésions la méthode identifie de manière fiable. Cette approche pourrait finalement servir d'outil de dépistage de routine avant que les patients ne subissent des procédures plus invasives.",
+      "heading_de": "Zukünftige klinische Studien",
+      "body_de": "Das Forschungsteam organisiert eine klinische Studie mit den Universitätskliniken Genf. Diese Studie wird ermitteln, welche Krebsstadien und Läsionstypen die Methode zuverlässig erkennt. Der Ansatz könnte künftig als routinemäßiges Screening-Instrument dienen, bevor sich Patienten invasiveren Eingriffen unterziehen.",
+      "heading_es": "Futuros ensayos clínicos",
+      "body_es": "El equipo de investigación está organizando un ensayo clínico con los Hospitales Universitarios de Ginebra. Este ensayo establecerá qué etapas del cáncer y qué tipos de lesiones identifica el método de forma fiable. El enfoque podría servir eventualmente como una herramienta de cribado rutinaria antes de que los pacientes se sometan a procedimientos más invasivos."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1582560475135-72433678395b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U3Rvb2wlMjBUZXN0JTIwRGV0ZWN0cyUyMENvbG9yZWN0YWwlMjBDYW5jZXIlMjBBY2N1cmF0ZWx5JTIwaGVhbHRofGVufDF8MXx8fDE3OTgzMzkwODR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1582560475135-72433678395b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U3Rvb2wlMjBUZXN0JTIwRGV0ZWN0cyUyMENvbG9yZWN0YWwlMjBDYW5jZXIlMjBBY2N1cmF0ZWx5JTIwaGVhbHRofGVufDF8MXx8fDE3OTgzMzkwODR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "CDC",
+    "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/VdkZz0v7EM8",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/VdkZz0v7EM8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U3Rvb2wlMjBUZXN0JTIwRGV0ZWN0cyUyMENvbG9yZWN0YWwlMjBDYW5jZXIlMjBBY2N1cmF0ZWx5JTIwaGVhbHRofGVufDF8MXx8fDE3OTgzMzkwODR8MA"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review your personal risk factors for colorectal cancer.",
+      "Discuss screening options with a healthcare provider.",
+      "Monitor ongoing clinical trial updates from research institutions."
+    ],
+    "vi": [
+      "Xem xét các yếu tố nguy cơ cá nhân đối với bệnh ung thư đại trực tràng.",
+      "Thảo luận các lựa chọn sàng lọc với nhà cung cấp dịch vụ y tế.",
+      "Theo dõi các cập nhật thử nghiệm lâm sàng từ các cơ quan nghiên cứu."
+    ],
+    "fr": [
+      "Examinez vos facteurs de risque personnels pour le cancer colorectal.",
+      "Discutez des options de dépistage avec un professionnel de la santé.",
+      "Suivez les mises à jour des essais cliniques des institutions de recherche."
+    ],
+    "de": [
+      "Überprüfe deine persönlichen Risikofaktoren für Darmkrebs.",
+      "Besprich Screening-Optionen mit medizinischem Fachpersonal.",
+      "Verfolge laufende Updates zu klinischen Studien von Forschungseinrichtungen."
+    ],
+    "es": [
+      "Revise sus factores de riesgo personales para el cáncer colorrectal.",
+      "Consulte las opciones de detección con un proveedor de atención médica.",
+      "Monitoree las actualizaciones de ensayos clínicos en curso de instituciones de investigación."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1582560475135-72433678395b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U3Rvb2wlMjBUZXN0JTIwRGV0ZWN0cyUyMENvbG9yZWN0YWwlMjBDYW5jZXIlMjBBY2N1cmF0ZWx5JTIwaGVhbHRofGVufDF8MXx8fDE3OTgzMzkwODR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1582560475135-72433678395b?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U3Rvb2wlMjBUZXN0JTIwRGV0ZWN0cyUyMENvbG9yZWN0YWwlMjBDYW5jZXIlMjBBY2N1cmF0ZWx5JTIwaGVhbHRofGVufDF8MXx8fDE3OTgzMzkwODR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "CDC",
+      "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/VdkZz0v7EM8",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/VdkZz0v7EM8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U3Rvb2wlMjBUZXN0JTIwRGV0ZWN0cyUyMENvbG9yZWN0YWwlMjBDYW5jZXIlMjBBY2N1cmF0ZWx5JTIwaGVhbHRofGVufDF8MXx8fDE3OTgzMzkwODR8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1639772823849-6efbd173043c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8U3Rvb2wlMjBUZXN0JTIwRGV0ZWN0cyUyMENvbG9yZWN0YWwlMjBDYW5jZXIlMjBBY2N1cmF0ZWx5JTIwaGVhbHRofGVufDF8MXx8fDE3OTgzMzkwODR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1639772823849-6efbd173043c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8U3Rvb2wlMjBUZXN0JTIwRGV0ZWN0cyUyMENvbG9yZWN0YWwlMjBDYW5jZXIlMjBBY2N1cmF0ZWx5JTIwaGVhbHRofGVufDF8MXx8fDE3OTgzMzkwODR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Akram Huseyn",
+      "authorUrl": "https://unsplash.com/@akramhuseyn?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/fKC9eWRnlGY",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/fKC9eWRnlGY/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8U3Rvb2wlMjBUZXN0JTIwRGV0ZWN0cyUyMENvbG9yZWN0YWwlMjBDYW5jZXIlMjBBY2N1cmF0ZWx5JTIwaGVhbHRofGVufDF8MXx8fDE3OTgzMzkwODR8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1631557675464-77cf8f0d9426?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFN0b29sJTIwVGVzdCUyMERldGVjdHMlMjBDb2xvcmVjdGFsJTIwQ2FuY2VyJTIwQWNjdXJhdGVseSUyMGhlYWx0aHxlbnwxfDF8fHwxNzk4MzM5MDg0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1631557675464-77cf8f0d9426?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFN0b29sJTIwVGVzdCUyMERldGVjdHMlMjBDb2xvcmVjdGFsJTIwQ2FuY2VyJTIwQWNjdXJhdGVseSUyMGhlYWx0aHxlbnwxfDF8fHwxNzk4MzM5MDg0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "National Cancer Institute",
+      "authorUrl": "https://unsplash.com/@nci?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/fFGaNob1Cx4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/fFGaNob1Cx4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFN0b29sJTIwVGVzdCUyMERldGVjdHMlMjBDb2xvcmVjdGFsJTIwQ2FuY2VyJTIwQWNjdXJhdGVseSUyMGhlYWx0aHxlbnwxfDF8fHwxNzk4MzM5MDg0fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1674897507088-0ac2f9b5e720?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFN0b29sJTIwVGVzdCUyMERldGVjdHMlMjBDb2xvcmVjdGFsJTIwQ2FuY2VyJTIwQWNjdXJhdGVseSUyMGhlYWx0aHxlbnwxfDF8fHwxNzk4MzM5MDg0fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1674897507088-0ac2f9b5e720?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFN0b29sJTIwVGVzdCUyMERldGVjdHMlMjBDb2xvcmVjdGFsJTIwQ2FuY2VyJTIwQWNjdXJhdGVseSUyMGhlYWx0aHxlbnwxfDF8fHwxNzk4MzM5MDg0fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Brew Cat",
+      "authorUrl": "https://unsplash.com/@brewcat?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/hfDmqPdM6yc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/hfDmqPdM6yc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFN0b29sJTIwVGVzdCUyMERldGVjdHMlMjBDb2xvcmVjdGFsJTIwQ2FuY2VyJTIwQWNjdXJhdGVseSUyMGhlYWx0aHxlbnwxfDF8fHwxNzk4MzM5MDg0fDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbAC07agSAwt9maff1BqWbZ+Gwy15AADiDmu0k0hOh5H3A/iKUah5A9FKKaWCqCqhtEhF49myF3l5layr+axQDrqtP+SZm7kUjMwp+wx0/PR0XSFQa0EBAXWLrZzT31h429nEPRHOLb32G8Q8vkFk81dWye+GbryahcbGaxVYvXGT4lpZnOVkwpTUJULCq/lpAKu7S43PmjcAAAA=",
+  "dominant": "#466958",
+  "glossary": {
+    "en": {
+      "colorectal cancer": "A type of cancer that affects the colon or the rectum.",
+      "machine learning": "A branch of artificial intelligence focused on building computer models that learn from data.",
+      "stool sample": "A specimen of fecal matter collected for medical testing and analysis.",
+      "non-invasive": "Medical procedures that do not involve entering the body with instruments.",
+      "colonoscopy": "An internal examination of the large intestine using a flexible camera tube.",
+      "bacterial subspecies": "A taxonomic category ranking below species used to classify specific bacterial variations.",
+      "microorganisms": "Microscopic living organisms including bacteria, viruses, and fungi.",
+      "diagnostics": "The identification of a disease or condition through medical evaluation.",
+      "gut microbiota": "The complex community of microorganisms living in the digestive tract.",
+      "clinical data": "Information gathered from patient examinations, treatments, and medical histories.",
+      "clinical trial": "A research study conducted with human volunteers to test medical interventions.",
+      "lesion types": "Different kinds of damaged or abnormal tissue found in the body."
+    },
+    "vi": {
+      "ung thư đại trực tràng": "Bệnh ác tính xảy ra ở đại tràng hoặc trực tràng, nguyên nhân tử vong thứ hai trên toàn cầu.",
+      "học máy": "Công nghệ cho phép máy tính học hỏi từ dữ liệu mà không cần lập trình thủ công.",
+      "nội soi": "Quy trình y tế dùng ống thông mềm để quan sát bên trong cơ quan tiêu hóa.",
+      "colonoscopy": "Phương pháp nội soi đại tràng truyền thống.",
+      "phân loài vi khuẩn": "Các nhóm nhỏ hơn nằm bên trong cùng một loài vi khuẩn.",
+      "vi sinh vật": "Sinh vật có kích thước rất nhỏ chỉ nhìn thấy qua kính hiển vi.",
+      "microbiota": "Toàn bộ hệ thống vi sinh vật sinh sống trong cơ thể người.",
+      "dữ liệu lâm sàng": "Thông tin y tế thu thập được từ quá trình khám chữa bệnh cho người.",
+      "thử nghiệm lâm sàng": "Nghiên cứu y học thực hiện trên người nhằm đánh giá hiệu quả phương pháp mới.",
+      "lesion": "Tổn thương hoặc vùng mô bất thường trên cơ thể."
+    },
+    "fr": {
+      "cancer colorectal": "Tumeur maligne touchant le côlon ou le rectum.",
+      "échantillon de selles": "Prélèvement fécal utilisé pour des analyses médicales.",
+      "non invasive": "Procédure médicale qui ne nécessite pas d'incision cutanée.",
+      "coloscopie": "Examen visuel de l'intérieur du côlon.",
+      "sous-espèces bactériennes": "Subdivisions taxonomiques au sein d'une même espèce de bactéries.",
+      "microbiote intestinal": "Ensemble des micro-organismes présents dans les intestins.",
+      "essais cliniques": "Études scientifiques menées sur des patients.",
+      "dépistage": "Recherche d'une maladie chez des personnes sans symptôme."
+    },
+    "de": {
+      "darmkrebs": "Bösartiger Tumor im Dick- oder Mastdarm.",
+      "kolorektalkarzinome": "Bösartige Krebserkrankungen des Dickdarms und des Mastdarms.",
+      "nicht-invasive": "Medizinische Verfahren ohne Eingriff in den Körper.",
+      "koloskopie": "Eine Darmspiegelung zur Untersuchung des Darms.",
+      "mikroorganismen": "Winzige Lebewesen wie Bakterien und Viren.",
+      "diagnostik": "Das Erkennen und Bestimmen von Krankheiten.",
+      "massendatenanalyse": "Die Auswertung sehr großer digitaler Datenmengen.",
+      "darmmikrobioms": "Die Gesamtheit aller Mikroorganismen im menschlichen Darm.",
+      "computermodell": "Ein auf Software basierendes Analysesystem.",
+      "krebssignaturen": "Spezifische biologische Merkmale von Krebszellen.",
+      "klinische studie": "Wissenschaftliche Untersuchung an menschlichen Probanden.",
+      "läsionstypen": "Arten von Gewebeverletzungen oder veränderungen.",
+      "screening-instrument": "Ein Werkzeug für Reihenuntersuchungen zur Früherkennung.",
+      "invasiveren": "Mit stärkerem Eindringen in den Körper verbunden."
+    },
+    "es": {
+      "aprendizaje automático": "Rama de la inteligencia artificial que permite a las computadoras aprender de los datos.",
+      "cáncer colorrectal": "Cáncer que comienza en el intestino grueso o en el recto.",
+      "no invasiva": "Prueba médica que no requiere introducir instrumentos en el cuerpo.",
+      "colonoscopia": "Examen visual del interior del colon mediante un tubo flexible con cámara.",
+      "subespecies": "Categoría taxonómica ubicada por debajo de la especie.",
+      "microbiota intestinal": "Conjunto de microorganismos que viven en el intestino.",
+      "ensayo clínico": "Estudio de investigación con participantes humanos para evaluar tratamientos.",
+      "cribado": "Prueba sistemática para detectar una enfermedad en personas sin síntomas."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-27T02:25:15.588Z"
+}
