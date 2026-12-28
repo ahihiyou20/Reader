@@ -1,0 +1,273 @@
+{
+  "slug": "analog-ai-chips-aim-to-cut-data-center-energy-use",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=analog-ai-chips-aim-to-cut-data-center-energy-use",
+  "category": "technology",
+  "tags": [
+    "artificial intelligence",
+    "hardware",
+    "semiconductors",
+    "energy efficiency"
+  ],
+  "title": {
+    "en": "Analog AI Chips Aim to Cut Data Center Energy Use",
+    "vi": "Chip AI analog nhằm mục đích cắt giảm năng lượng trung tâm dữ liệu",
+    "fr": "Les puces IA analogiques visent à réduire la consommation énergétique des centres de données",
+    "de": "Analoge KI-Chips sollen Energieverbrauch in Rechenzentren senken",
+    "es": "Los chips de IA analógica buscan reducir el consumo de energía en los centros de datos"
+  },
+  "hook": {
+    "en": "Chipmaker Mythic AI plans to launch a device in 2027 designed to handle large language workloads using analog computation {source}. Traditional hardware struggles with massive energy demands because data constantly moves between memory and processors, but storing and processing data directly in memory could solve this issue.",
+    "vi": "Nhà sản xuất chip Mythic AI dự định ra mắt một thiết bị vào năm 2027 được thiết kế để xử lý khối lượng công việc ngôn ngữ lớn bằng cách sử dụng tính toán tương tự {source}. Phần cứng truyền thống gặp khó khăn với nhu cầu năng lượng khổng lồ vì dữ liệu liên tục di chuyển giữa bộ nhớ và bộ xử lý, nhưng việc lưu trữ và xử lý dữ liệu trực tiếp trong bộ nhớ có thể giải quyết vấn đề này.",
+    "fr": "Le fabricant de puces Mythic AI prévoit de lancer en 2027 un appareil conçu pour gérer des charges de travail de grands modèles de langage grâce au calcul analogique {source}. Le matériel traditionnel peine face à des demandes énergétiques massives car les données font constamment des va-et-vient entre la mémoire et les processeurs, mais stocker et traiter les données directement dans la mémoire pourrait résoudre ce problème.",
+    "de": "Der Chiphersteller Mythic AI plant die Einführung eines Geräts im Jahr 2027, das große Sprachmodell-Arbeitslasten mithilfe analoger Berechnungen bewältigen soll {source}. Herkömmliche Hardware kämpft mit enormem Energiebedarf, da Daten ständig zwischen Speicher und Prozessoren hin und her wandern. Das Speichern und Verarbeiten von Daten direkt im Speicher könnte dieses Problem jedoch lösen.",
+    "es": "El fabricante de chips Mythic AI planea lanzar un dispositivo en 2027 diseñado para gestionar cargas de trabajo de grandes modelos de lenguaje mediante computación analógica {source}. El hardware tradicional sufre con las masivas demandas de energía porque los datos se mueven constantemente entre la memoria y los procesadores, pero almacenar y procesar los datos directamente en la memoria podría resolver este problema."
+  },
+  "sections": [
+    {
+      "heading_en": "The Transport Bottleneck",
+      "heading_vi": "Điểm nghẽn vận chuyển",
+      "body_en": "Data centers consume immense power because computers separate logic from memory, forcing data buses to shuttle information back and forth. Interconnect bandwidth has failed to keep pace with processing power since the 1990s. When researchers tested open-source large language models on an Nvidia H100 GPU, processors idled more than half the time waiting for data. Naveen Verma, CEO of EnCharge AI, notes that power efficiency is now the binding constraint.",
+      "body_vi": "Các trung tâm dữ liệu tiêu thụ lượng điện năng khổng lồ vì máy tính tách biệt logic khỏi bộ nhớ, buộc các tuyến dữ liệu (*data buses*) phải vận chuyển thông tin qua lại. Băng thông kết nối không bắt kịp tốc độ xử lý kể từ những năm 1990. Khi các nhà nghiên cứu thử nghiệm các mô hình ngôn ngữ lớn nguồn mở trên GPU Nvidia H100, các bộ xử lý phải nhàn rỗi hơn một nửa thời gian để chờ dữ liệu. Naveen Verma, Giám đốc điều hành của EnCharge AI, lưu ý rằng hiệu quả năng lượng hiện là ràng buộc cốt lõi.",
+      "heading_fr": "Le goulot d'étranglement du transport",
+      "body_fr": "Les centres de données consomment une électricité immense parce que les ordinateurs séparent la logique de la mémoire, obligeant les bus de données à acheminer les informations dans les deux sens. La bande passante d'interconnexion n'a pas su suivre le rythme de la puissance de calcul depuis les années 1990. Lorsque des chercheurs ont testé des grands modèles de langage open-source sur un GPU Nvidia H100, les processeurs sont restés inactifs plus de la moitié du temps à attendre des données. Naveen Verma, PDG d'EnCharge AI, note que l'efficacité énergétique est désormais la contrainte incontournable.",
+      "heading_de": "Das Transport-Nadelöhr",
+      "body_de": "Rechenzentren verbrauchen enorm viel Strom, weil Computer Logik und Speicher trennen, weshalb Datenbusse Informationen ständig hin und her transportieren müssen. Die Bandbreite von Verbindungen hält seit den 1990er Jahren nicht mehr mit der Rechenleistung Schritt. Als Forscher Open-Source-Sprachmodelle auf einer Nvidia H100 GPU testeten, warteten Prozessoren mehr als die Hälfte der Zeit auf Daten. Naveen Verma, CEO von EnCharge AI, stellt fest, dass die Energieeffizienz mittlerweile die bindende Einschränkung ist.",
+      "heading_es": "El cuello de botella del transporte",
+      "body_es": "Los centros de datos consumen una energía inmensa porque las computadoras separan la lógica de la memoria, obligando a los buses de datos a transportar información de un lado a otro. El ancho de banda de interconexión no ha logrado seguir el ritmo de la potencia de procesamiento desde la década de 1990. Cuando los investigadores probaron modelos de lenguaje grandes de código abierto en una GPU Nvidia H100, los procesadores pasaron más de la mitad del tiempo inactivos esperando datos. Naveen Verma, director ejecutivo de EnCharge AI, señala que la eficiencia energética es ahora el límite determinante."
+    },
+    {
+      "heading_en": "The Analog Alternative",
+      "heading_vi": "Giải pháp thay thế tương tự",
+      "body_en": "Analog computing bypasses this transport delay by performing operations directly inside memory hardware like resistive RAM and flash memory. Storing values as electrical conductance allows voltage to interact with passing current, multiplying activation values and weights simultaneously. However, analog hardware is inherently fuzzy and vulnerable to manufacturing variations and temperature fluctuations. Syntiant abandoned flash memory for a digital design in 2019 due to these accuracy issues.",
+      "body_vi": "Tính toán tương tự bỏ qua độ trễ vận chuyển này bằng cách thực hiện các thao tác trực tiếp bên trong phần cứng bộ nhớ như RAM điện trở và bộ nhớ flash. Việc lưu trữ các giá trị dưới dạng điện dẫn cho phép điện áp tương tác với dòng điện chạy qua, nhân các giá trị kích hoạt và trọng số cùng một lúc. Tuy nhiên, phần cứng tương tự vốn dĩ kém chính xác (*fuzzy*) và dễ bị ảnh hưởng bởi các biến thể sản xuất và dao động nhiệt độ. Syntiant đã từ bỏ bộ nhớ flash để chuyển sang thiết kế kỹ thuật số vào năm 2019 do các vấn đề độ chính xác này.",
+      "heading_fr": "L'alternative analogique",
+      "body_fr": "Le calcul analogique contourne ce délai de transport en effectuant des opérations directement au sein du matériel de mémoire, tel que la RAM résistive et la mémoire flash. Stocker les valeurs sous forme de conductance électrique permet à la tension d'interagir avec le courant qui passe, multipliant simultanément les valeurs d'activation et les poids. Cependant, le matériel analogique est intrinsèquement imprécis et vulnérable aux variations de fabrication ainsi qu'aux fluctuations de température. Syntiant a abandonné la mémoire flash pour une conception numérique en 2019 en raison de ces problèmes de précision.",
+      "heading_de": "Die analoge Alternative",
+      "body_de": "Analoge Berechnungen umgehen diese Transportverzögerung, indem sie Operationen direkt im Speicher, wie resistivem RAM und Flash-Speicher, ausführen. Das Speichern von Werten als elektrische Leitfähigkeit ermöglicht es der Spannung, mit fließendem Strom zu interagieren, wodurch Aktivierungswerte und Gewichtungen gleichzeitig multipliziert werden. Analoge Hardware ist jedoch von Natur aus ungenau und anfällig für Herstellungsschwankungen und Temperaturschwankungen. Syntiant gab den Flash-Speicher 2019 aufgrund dieser Genauigkeitsprobleme zugunsten eines digitalen Designs auf.",
+      "heading_es": "La alternativa analógica",
+      "body_es": "La computación analógica evita este retraso de transporte al realizar operaciones directamente dentro del hardware de memoria, como la memoria RAM resistiva y la memoria flash. Almacenar valores como conductancia eléctrica permite que el voltaje interactúe con la corriente que pasa, multiplicando los valores de activación y los pesos de forma simultánea. Sin embargo, el hardware analógico es intrínsecamente impreciso y vulnerable a variaciones de fabricación y fluctuaciones de temperatura. Syntiant abandonó la memoria flash por un diseño digital en 2019 debido a estos problemas de precisión."
+    },
+    {
+      "heading_en": "Hybrid Designs",
+      "heading_vi": "Thiết kế kết hợp",
+      "body_en": "Companies are now combining analog and digital components to handle complex workloads. EnCharge uses switched capacitors to add charges passively, allowing its EN100 chip to reach forty tera operations per second per watt. Mythic combines analog flash memory with digital logic and on-chip software to correct for noise. Malav Parikh of Mythic explains that the digital component provides necessary flexibility and programmability, helping the upcoming Vanguard chip achieve one hundred twenty tera operations per second per watt.",
+      "body_vi": "Các công ty hiện đang kết hợp các thành phần tương tự và kỹ thuật số để xử lý khối lượng công việc phức tạp. EnCharge sử dụng các tụ điện chuyển mạch để cộng điện tích một cách thụ động, cho phép chip EN100 đạt bốn mươi tera phép tính mỗi giây trên mỗi watt. Mythic kết hợp bộ nhớ flash tương tự với logic kỹ thuật số và phần mềm trên chip để hiệu chỉnh nhiễu. Malav Parikh của Mythic giải thích rằng thành phần kỹ thuật số cung cấp tính linh hoạt và khả năng lập trình cần thiết, giúp chip Vanguard sắp ra mắt đạt một trăm hai mươi tera phép tính mỗi giây trên mỗi watt.",
+      "heading_fr": "Conceptions hybrides",
+      "body_fr": "Les entreprises associent désormais des composants analogiques et numériques pour gérer des charges de travail complexes. EnCharge utilise des condensateurs commutés pour ajouter des charges de manière passive, permettant à sa puce EN100 d'atteindre quarante téra-opérations par seconde et par watt. Mythic combine une mémoire flash analogique avec une logique numérique et un logiciel sur puce pour corriger le bruit. Malav Parikh de Mythic explique que le composant numérique apporte la flexibilité et la programmabilité nécessaires, aidant la future puce Vanguard à atteindre cent vingt téra-opérations par seconde et par watt.",
+      "heading_de": "Hybride Designs",
+      "body_de": "Unternehmen kombinieren nun analoge und digitale Komponenten, um komplexe Arbeitslasten zu bewältigen. EnCharge nutzt geschaltete Kondensatoren, um Ladungen passiv hinzuzufügen, wodurch sein EN100-Chip vierzig Tera-Operationen pro Sekunde und Watt erreicht. Mythic kombiniert analogen Flash-Speicher mit digitaler Logik und On-Chip-Software, um Rauschen zu korrigieren. Malav Parikh von Mythic erklärt, dass die digitale Komponente die nötige Flexibilität und Programmierbarkeit bietet, wodurch der kommende Vanguard-Chip einhundertzwanzig Tera-Operationen pro Sekunde und Watt erreichen soll.",
+      "heading_es": "Diseños híbridos",
+      "body_es": "Las empresas ahora combinan componentes analógicos y digitales para gestionar cargas de trabajo complejas. EnCharge utiliza condensadores conmutados para añadir cargas de manera pasiva, lo que permite que su chip EN100 alcance cuarenta teraoperaciones por segundo por vatio. Mythic combina memoria flash analógica con lógica digital y software integrado para corregir el ruido. Malav Parikh de Mythic explica que el componente digital aporta la flexibilidad y programabilidad necesarias, ayudando al próximo chip Vanguard a alcanzar ciento veinte teraoperaciones por segundo por vatio."
+    },
+    {
+      "heading_en": "Remaining Hurdles",
+      "heading_vi": "Những trở ngại còn lại",
+      "body_en": "Despite these advances, analog chips cannot yet train large language models or manage models requiring hundreds of gigabytes of memory. Shiming Yu of Georgia Tech warns that frequent external data reloading can reduce performance benefits. Designers are now exploring three-dimensional stacking, such as multilayered three-dimensional NAND flash, to bring power demands down further, though success is not guaranteed.",
+      "body_vi": "Bất chấp những tiến bộ này, các chip tương tự vẫn chưa thể huấn luyện các mô hình ngôn ngữ lớn hoặc quản lý các mô hình đòi hỏi hàng trăm gigabyte bộ nhớ. Shiming Yu từ Georgia Tech cảnh báo rằng việc tải lại dữ liệu bên ngoài thường xuyên có thể làm giảm lợi ích hiệu suất. Các nhà thiết kế hiện đang khám phá việc xếp chồng ba chiều, chẳng hạn như bộ nhớ flash NAND ba chiều nhiều lớp, để giảm bớt nhu cầu năng lượng hơn nữa, mặc dù thành công chưa được đảm bảo.",
+      "heading_fr": "Obstacles restants",
+      "body_fr": "Malgré ces progrès, les puces analogiques ne peuvent pas encore entraîner de grands modèles de langage ni gérer des modèles nécessitant des centaines de gigaoctets de mémoire. Shiming Yu du Georgia Tech prévient que de fréquents rechargements de données externes peuvent réduire les avantages en termes de performance. Les concepteurs explorent actuellement l'empilement tridimensionnel, tel que la flash NAND 3D multicouche, pour réduire encore davantage les demandes énergétiques, bien que le succès ne soit pas garanti.",
+      "heading_de": "Verbleibende Hürden",
+      "body_de": "Trotz dieser Fortschritte können analoge Chips große Sprachmodelle noch nicht trainieren oder Modelle verwalten, die Hunderte von Gigabyte Speicher erfordern. Shiming Yu von Georgia Tech warnt, dass häufiges externes Nachladen von Daten die Leistungsvorteile verringern kann. Designer erforschen nun dreidimensionales Stapeln, wie mehrschichtiges dreidimensionales NAND-Flash, um den Strombedarf weiter zu senken, obwohl der Erfolg nicht garantiert ist.",
+      "heading_es": "Obstáculos restantes",
+      "body_es": "A pesar de estos avances, los chips analógicos aún no pueden entrenar grandes modelos de lenguaje ni gestionar modelos que requieran cientos de gigabytes de memoria. Shiming Yu, del Instituto Tecnológico de Georgia, advierte que la recarga frecuente de datos externos puede reducir los beneficios de rendimiento. Los diseñadores ahora exploran el apilamiento tridimensional, como la memoria flash NAND tridimensional de múltiples capas, para reducir aún más las demandas de energía, aunque el éxito no está garantizado."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "IEEE Spectrum (2026)",
+      "url": "https://spectrum.ieee.org/analog-ai-chips"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1592919347498-69564e361791?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1592919347498-69564e361791?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Mika Baumeister",
+    "authorUrl": "https://unsplash.com/@kommumikation?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/1Rvpq7rkyvo",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/1Rvpq7rkyvo/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798426783/pagemoor/covers/analog-ai-chips-aim-to-cut-data-center-energy-use-60574.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798426784/pagemoor/covers/analog-ai-chips-aim-to-cut-data-center-energy-use-60574-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-60574/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Rahul Rao"
+    ],
+    "originalTitle": "Why Analog AI Chips Could Tame Data Center Energy",
+    "originalUrl": "https://spectrum.ieee.org/analog-ai-chips",
+    "publisher": "IEEE Spectrum",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Think of traditional computer memory as a busy highway where trucks constantly ferry cargo between warehouses, while in-memory computing builds the factory inside the warehouse itself. Can future hardware designs successfully escape the energy limits of the von Neumann bottleneck?",
+    "vi": "Hãy coi bộ nhớ máy tính truyền thống giống như một đường cao tốc bận rộn nơi các xe tải liên tục chở hàng giữa các kho, trong khi tính toán trong bộ nhớ xây dựng nhà máy ngay bên trong kho hàng. Liệu các thiết kế phần cứng tương lai có thể thoát khỏi giới hạn năng lượng của điểm nghẽn von Neumann không?",
+    "fr": "Considérez la mémoire informatique traditionnelle comme une autoroute encombrée où des camions transportent sans cesse des marchandises entre des entpôts, tandis que le calcul en mémoire construit l'usine directement à l'intérieur de l'entrepôt. Les conceptions matérielles futures pourront-elles échapper avec succès aux limites énergétiques du goulot d'étranglement de von Neumann ?",
+    "de": "Stell dir herkömmlichen Computerspeicher wie eine geschäftige Autobahn vor, auf der Lastwagen ständig Fracht zwischen Lagern hin und her fahren, während das In-Memory-Computing die Fabrik direkt im Lager selbst baut. Können zukünftige Hardwaredesigns den Energiegrenzen des Von-Neumann-Flaschenhalses erfolgreich entkommen?",
+    "es": "Piense en la memoria informática tradicional como una autopista transitada donde los camiones transportan carga constantemente entre almacenes, mientras que la informática en memoria construye la fábrica dentro del propio almacén. ¿Podrán los futuros diseños de hardware escapar con éxito de los límites energéticos del cuello de botella de von Neumann?"
+  },
+  "applySteps": {
+    "en": [
+      "Review current hardware power constraints in your data processing workflows",
+      "Identify tasks suitable for edge AI applications with lower power needs",
+      "Monitor upcoming hybrid analog-digital chip releases scheduled for 2027"
+    ],
+    "vi": [
+      "Xem xét các ràng buộc về nguồn điện phần cứng hiện tại trong quy trình xử lý dữ liệu của bạn",
+      "Xác định các tác vụ phù hợp cho các ứng dụng AI biên với nhu cầu điện năng thấp hơn",
+      "Theo dõi các bản phát hành chip lai tương tự-số sắp ra mắt dự kiến vào năm 2027"
+    ],
+    "fr": [
+      "Analysez les contraintes énergétiques actuelles du matériel dans vos flux de traitement de données",
+      "Identifiez les tâches adaptées aux applications d'IA en périphérie aux besoins énergétiques réduits",
+      "Surveillez les lancements à venir de puces hybrides analogiques-numériques prévus pour 2027"
+    ],
+    "de": [
+      "Überprüfe aktuelle Hardware-Leistungsbeschränkungen in deinen Datenverarbeitungs-Workflows",
+      "Identifiziere Aufgaben, die sich für Edge-KI-Anwendungen mit geringerem Strombedarf eignen",
+      "Beobachte kommende Veröffentlichungen hybrider analog-digitaler Chips, die für 2027 geplant sind"
+    ],
+    "es": [
+      "Revisar las restricciones actuales de energía del hardware en sus flujos de trabajo de procesamiento de datos",
+      "Identificar tareas aptas para aplicaciones de IA en el borde con menores necesidades energéticas",
+      "Monitorear los próximos lanzamientos de chips híbridos analógicos-digitales programados para 2027"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1592919347498-69564e361791?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1592919347498-69564e361791?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Mika Baumeister",
+      "authorUrl": "https://unsplash.com/@kommumikation?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/1Rvpq7rkyvo",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/1Rvpq7rkyvo/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1750365920056-d4b4ca73fbaa?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1750365920056-d4b4ca73fbaa?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Omar:. Lopez-Rincon",
+      "authorUrl": "https://unsplash.com/@procopiopi?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/8i9dzwZ_O4I",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/8i9dzwZ_O4I/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1745590591981-bb6d5274de9f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1745590591981-bb6d5274de9f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "momentry",
+      "authorUrl": "https://unsplash.com/@momentry?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Epaox6ktDE0",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Epaox6ktDE0/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1749006590639-e749e6b7d84c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1749006590639-e749e6b7d84c?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Omar:. Lopez-Rincon",
+      "authorUrl": "https://unsplash.com/@procopiopi?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/sNt81Whsncg",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/sNt81Whsncg/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8QW5hbG9nJTIwQUklMjBDaGlwcyUyMEFpbSUyMHRvJTIwQ3V0JTIwRGF0YSUyMENlbnRlciUyMEVuZXJneSUyMFVzZSUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjM5OXww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAAAwBACdASoQABwAPu1iqU2ppaQiMAgBMB2JYwAD4qEGgadvxTYbl43SZYAA/vDOr8ZT0OKQ9JMki4Hhz1SJupg4cDxeMX8/Rwg5+Hayy06evUz3wmF3ScM7Tvey/AIhLsJsLmE/B9Opb86tLWDMnXLJYPoHxpC2+jLvzTejJVVJWf2Qxua+TmRVCpOiVWxxam2HhEkbz542b9IYKuwtIVXkX6+WxjphmSooGr/VBMYgsR7xd6AAAA==",
+  "dominant": "#424941",
+  "glossary": {
+    "en": {
+      "mythic ai": "A chipmaker planning to launch a device for large language workloads using analog computation.",
+      "large language workloads": "Heavy computational tasks involving large language models.",
+      "analog computation": "Computing method using continuous physical properties like electrical voltage to perform operations.",
+      "nvidia h100 gpu": "A powerful graphics processing unit used in testing open-source large language models.",
+      "resistive ram": "A type of non-volatile computer memory that changes resistance to store data.",
+      "flash memory": "An electronic non-volatile computer memory storage medium that can be electrically erased and reprogrammed.",
+      "electrical conductance": "A measure of how easily electricity flows through a material.",
+      "syntiant": "A company that abandoned flash memory for a digital design in 2019.",
+      "switched capacitors": "Electronic circuits used for discrete time signal processing and power conversion.",
+      "en100 chip": "A specialized processor by EnCharge AI reaching high operational efficiency per watt.",
+      "vanguard chip": "An upcoming hybrid chip from Mythic designed to achieve high efficiency.",
+      "shiming yu": "A researcher from Georgia Tech warning about external data reloading limitations.",
+      "nand flash": "A type of non-volatile flash memory technology used for data storage."
+    },
+    "vi": {
+      "mythic ai": "Nhà sản xuất chip dự định ra mắt thiết bị xử lý ngôn ngữ lớn vào năm 2027.",
+      "tính toán tương tự": "Phương pháp xử lý dữ liệu trực tiếp bên trong phần cứng bộ nhớ.",
+      "data buses": "Tuyến dữ liệu vận chuyển thông tin qua lại giữa logic và bộ nhớ.",
+      "gpu nvidia h100": "Bộ xử lý được các nhà nghiên cứu dùng thử nghiệm mô hình ngôn ngữ lớn.",
+      "encharge ai": "Công ty có giám đốc điều hành lưu ý hiệu quả năng lượng là ràng buộc cốt lõi.",
+      "ram điện trở": "Phần cứng bộ nhớ thực hiện các thao tác tính toán tương tự trực tiếp bên trong.",
+      "bộ nhớ flash": "Phần cứng bộ nhớ từng bị Syntiant từ bỏ vào năm 2019 do vấn đề độ chính xác.",
+      "syntiant": "Công ty đã từ bỏ bộ nhớ flash để chuyển sang thiết kế kỹ thuật số vào năm 2019.",
+      "en100": "Chip của EnCharge sử dụng tụ điện chuyển mạch để cộng điện tích thụ động.",
+      "vanguard": "Chip sắp ra mắt của Mythic đạt một trăm hai mươi tera phép tính mỗi giây trên mỗi watt.",
+      "georgia tech": "Viện nghiên cứu có chuyên gia Shiming Yu đưa ra cảnh báo về tải lại dữ liệu."
+    },
+    "fr": {
+      "calcul analogique": "Méthode de calcul effectuant des opérations directement au sein du matériel de mémoire.",
+      "bus de données": "Système acheminant les informations entre la mémoire et les processeurs.",
+      "gpu": "Processeur graphique utilisé pour accélérer le calcul intensif.",
+      "ram résistive": "Type de mémoire vive basée sur la variation de résistance électrique.",
+      "mémoire flash": "Mémoire informatique non volatile conservant les données sans alimentation.",
+      "conductance électrique": "Capacité d'un matériau à laisser passer le courant électrique.",
+      "condensateurs commutés": "Composants électroniques utilisés pour ajouter des charges de manière passive.",
+      "téra-opérations par seconde": "Unité mesurant la performance et l'efficacité énergétique du calcul.",
+      "flash nand 3d": "Technologie d'empilement tridimensionnel de cellules mémoire.",
+      "goulot d'étranglement de von neumann": "Limitation de vitesse due au transport des données entre processeur et mémoire."
+    },
+    "de": {
+      "gpu": "Grafikprozessor für parallele Rechenaufgaben.",
+      "ram": "Flüchtiger Arbeitsspeicher eines Computers.",
+      "nand-flash": "Nichtflüchtiger Datenspeicher für Daten.",
+      "datenbus": "Verbindung zur Übertragung von Daten.",
+      "flash-speicher": "Elektronisch löschbarer Festspeicher.",
+      "in-memory-computing": "Datenverarbeitung direkt im Hauptspeicher.",
+      "von-neumann-flaschenhals": "Leistungsbegrenzung durch Datentransfer zwischen Speicher und Prozessor.",
+      "open-source-sprachmodelle": "Offen zugängliche KI-Sprachmodelle.",
+      "edge-ki-anwendungen": "Künstliche Intelligenz direkt auf lokalen Endgeräten."
+    },
+    "es": {
+      "computación analógica": "Método de cálculo que utiliza propiedades físicas continuas en lugar de dígitos binarios.",
+      "ram resistiva": "Tipo de memoria informática no volátil basada en la resistencia eléctrica variable.",
+      "conductancia eléctrica": "Medida de la capacidad de un material para dejar pasar la corriente eléctrica.",
+      "condensadores conmutados": "Componentes electrónicos que utilizan interruptores y condensadores para simular resistencias y transferir carga.",
+      "teraoperaciones": "Un billón de operaciones por segundo, métrica estándar para medir la velocidad de procesamiento.",
+      "apilamiento tridimensional": "Técnica de fabricación que coloca múltiples capas de circuitos integrados verticalmente en un solo chip.",
+      "cuello de botella": "Punto de un sistema donde el flujo de datos se restringe y ralentiza el rendimiento general.",
+      "memoria flash nand": "Tecnología de almacenamiento de memoria no volátil que no requiere energía para conservar los datos."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-28T02:47:28.744Z"
+}

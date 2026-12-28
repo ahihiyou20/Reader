@@ -325,11 +325,6 @@
       "feed": "ars-science",
       "error": "triage: score 5: Vineyards are finding that ecological conservation and healthy soils improve business resilience."
     },
-    "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets": {
-      "at": "2026-12-27T02:35:15.012Z",
-      "feed": "ars-science",
-      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
-    },
     "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help": {
       "at": "2026-12-19T02:08:37.142Z",
       "feed": "ars-science",
@@ -604,11 +599,6 @@
       "at": "2026-11-11T02:51:06.420Z",
       "feed": "big-think",
       "error": "503 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-    },
-    "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same": {
-      "at": "2026-12-27T02:34:39.397Z",
-      "feed": "big-think",
-      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en, video)"
     },
     "https://bigthink.com/history-society/how-propagandists-weaponize-archaeology": {
       "at": "2026-11-30T04:13:10.284Z",
@@ -1474,6 +1464,11 @@
       "at": "2026-12-13T10:04:25.515Z",
       "feed": "wikipedia-featured",
       "error": "triage: score 3: Retrospective encyclopedia entry on a 2004 hurricane season storm."
+    },
+    "https://en.wikipedia.org/wiki/Ice_core": {
+      "at": "2026-12-28T02:56:46.216Z",
+      "feed": "wikipedia-featured",
+      "slug": "ice-core"
     },
     "https://en.wikipedia.org/wiki/Ice_Warrior": {
       "at": "2026-11-23T03:43:11.175Z",
@@ -2510,6 +2505,11 @@
       "feed": "nautilus",
       "error": "triage: score 7: Researchers explore using video game engines like GTA V to model urban climate change."
     },
+    "https://nautil.us/can-monitoring-sweating-help-fine-tune-anesthesia-1287880": {
+      "at": "2026-12-28T02:59:23.837Z",
+      "feed": "nautilus",
+      "slug": "can-monitoring-sweating-help-fine-tune-anesthesia"
+    },
     "https://nautil.us/can-science-save-the-ice-skaters-1286773": {
       "at": "2026-11-19T04:32:38.733Z",
       "feed": "nautilus",
@@ -3435,6 +3435,11 @@
       "feed": "mit-news",
       "error": "triage: score 2: Academic lecture announcements honoring colleagues are institutional events."
     },
+    "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "mit-news",
+      "error": "triage: score 3: Gene therapy advances for Phelan-McDermid syndrome moving toward clinical trials."
+    },
     "https://news.mit.edu/2026/graduate-class-introduces-little-known-dutch-artworks-to-the-world-1207": {
       "at": "2026-12-08T08:12:16.854Z",
       "feed": "mit-news",
@@ -4070,6 +4075,11 @@
       "feed": "phys-org",
       "error": "triage: score 2: Political and industry policy disputes over tax software."
     },
+    "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html": {
+      "at": "2026-12-28T02:57:39.478Z",
+      "feed": "phys-org",
+      "slug": "kea-parrots-and-dolphins-express-joy-beyond-play"
+    },
     "https://phys.org/news/2026-12-los-angeles-life-threatening-potent.html": {
       "at": "2026-12-01T11:47:53.366Z",
       "feed": "phys-org",
@@ -4514,6 +4524,11 @@
       "at": "2026-12-09T07:41:24.133Z",
       "feed": "public-domain-review",
       "error": "triage: score 5: Creative Commons reflects on twenty-five years of open licensing and challenges in the AI era."
+    },
+    "https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "public-domain-review",
+      "error": "triage: score 2: Website reading list roundup promotion."
     },
     "https://publicdomainreview.org/collection/a-corner-in-wheat": {
       "at": "2026-11-19T04:11:42.757Z",
@@ -5275,6 +5290,11 @@
       "feed": "nasa-news",
       "error": "triage: score 2: An astronomy picture of the day caption is a short daily visual blurb rather than an in-depth article topic."
     },
+    "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "nasa-news",
+      "error": "triage: score 2: Astronomy picture of the day caption."
+    },
     "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg": {
       "at": "2026-12-04T11:33:56.369Z",
       "feed": "nasa-news",
@@ -5639,6 +5659,11 @@
       "at": "2026-11-20T03:59:08.899Z",
       "feed": "ieee-spectrum",
       "error": "triage: score 3: This is a localized profile of an extension specialist helping farmers with AI tools."
+    },
+    "https://spectrum.ieee.org/analog-ai-chips": {
+      "at": "2026-12-28T02:55:24.587Z",
+      "feed": "ieee-spectrum",
+      "slug": "analog-ai-chips-aim-to-cut-data-center-energy-use"
     },
     "https://spectrum.ieee.org/anthropic-ipo-security": {
       "at": "2026-12-05T04:21:46.307Z",
@@ -6855,6 +6880,11 @@
       "feed": "atlas-obscura",
       "error": "triage: score 5: A bronze sculpture at Madrid's airport commemorates travelers suspended between destinations."
     },
+    "https://www.atlasobscura.com/places/enoura-observatory": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "atlas-obscura",
+      "error": "triage: score 2: Art observatory landscape architecture description."
+    },
     "https://www.atlasobscura.com/places/forgotten-railway-bridge-abutments-of-st-catharines": {
       "at": "2026-12-01T11:47:53.366Z",
       "feed": "atlas-obscura",
@@ -7064,6 +7094,11 @@
       "at": "2026-12-18T02:18:37.448Z",
       "feed": "atlas-obscura",
       "error": "triage: film, album or show as a subject"
+    },
+    "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "atlas-obscura",
+      "error": "triage: score 2: Local landmark tourism description."
     },
     "https://www.atlasobscura.com/places/visulahti-wax-museum": {
       "at": "2026-11-22T03:09:27.144Z",
@@ -7344,6 +7379,21 @@
       "at": "2026-12-27T02:34:15.587Z",
       "feed": "nasa-science",
       "error": "triage: score 3: Routine space station maintenance is breaking news rather than an enduring explainer."
+    },
+    "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "nasa-science",
+      "error": "triage: score 2: Live streaming schedule announcement for space station repairs."
+    },
+    "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "nasa-science",
+      "error": "triage: score 2: Daily space station maintenance update."
+    },
+    "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "nasa-science",
+      "error": "triage: score 2: Routine spacewalk maintenance news lacks deep explanatory value for a general reader."
     },
     "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch": {
       "at": "2026-12-14T10:44:36.349Z",
@@ -9155,6 +9205,11 @@
       "feed": "npr-economy",
       "error": "triage: score 3: This is an interview recap discussing current consumer spending trends and economic outlook."
     },
+    "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult": {
+      "at": "2026-12-28T02:54:31.746Z",
+      "feed": "npr-science",
+      "slug": "how-spotted-lanternflies-catapult-their-waste"
+    },
     "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging": {
       "at": "2026-12-27T02:34:15.588Z",
       "feed": "npr-science",
@@ -9169,6 +9224,31 @@
       "at": "2026-12-27T02:34:15.588Z",
       "feed": "npr-health",
       "error": "triage: score 3: A year-in-review photo gallery lacks the substantive analytical depth required for an in-depth article."
+    },
+    "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "npr-health",
+      "error": "triage: score 2: Interactive online trivia quiz promotion."
+    },
+    "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "npr-health",
+      "error": "triage: score 2: Newsletter workout guide subscription prompt."
+    },
+    "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "npr-health",
+      "error": "triage: score 2: Breaking news report on active epidemic case counts."
+    },
+    "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana": {
+      "at": "2026-12-28T02:57:09.383Z",
+      "feed": "npr-health",
+      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
+    },
+    "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026": {
+      "at": "2026-12-28T02:51:28.744Z",
+      "feed": "npr-economy",
+      "error": "triage: score 2: Annual macroeconomic news recap of oil market price fluctuations."
     },
     "https://www.npr.org/sections/planet-money/2026/11/10/g-s1-152755/why-did-californias-billionaire-tax-fail-to-surf-the-blue-wave": {
       "at": "2026-11-17T05:08:37.193Z",
@@ -10590,10 +10670,10 @@
       "feed": "sd-fossils",
       "error": "triage: score 4: An update on vaccination and outbreak containment efforts for the Bundibugyo Ebola virus."
     },
-    "https://www.sciencedaily.com/releases/2026/12/261210215159.htm": {
-      "at": "2026-12-27T02:42:50.019Z",
-      "feed": "sd-mind-brain",
-      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
+    "https://www.sciencedaily.com/releases/2026/12/261211205618.htm": {
+      "at": "2026-12-28T02:53:27.430Z",
+      "feed": "sd-computers",
+      "slug": "soft-robots-gain-glowing-skin-that-lights-up-during-movement"
     },
     "https://www.sciencedaily.com/releases/2026/12/261211205619.htm": {
       "at": "2026-12-25T03:11:23.790Z",
@@ -10775,6 +10855,11 @@
       "feed": "sd-health",
       "error": "triage: score 5: Interactions with pets may not relieve stress in the ways people commonly believe."
     },
+    "https://www.sciencedaily.com/releases/2026/12/261215225744.htm": {
+      "at": "2026-12-28T02:53:01.685Z",
+      "feed": "sd-health",
+      "slug": "hidden-dna-changes-found-to-cause-rare-infant-diabetes"
+    },
     "https://www.sciencedaily.com/releases/2026/12/261215225746.htm": {
       "at": "2026-12-20T02:04:34.145Z",
       "feed": "sd-mind-brain",
@@ -10796,9 +10881,9 @@
       "slug": "antibodies-may-block-the-spread-of-parkinson-s-disease"
     },
     "https://www.sciencedaily.com/releases/2026/12/261216074037.htm": {
-      "at": "2026-12-27T02:35:28.163Z",
+      "at": "2026-12-28T02:53:56.089Z",
       "feed": "sd-health",
-      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
+      "error": "Gemini reply unusable after a retry (hook_en)"
     },
     "https://www.sciencedaily.com/releases/2026/12/261216074042.htm": {
       "at": "2026-12-26T03:05:15.583Z",
@@ -10910,6 +10995,11 @@
       "feed": "sd-health",
       "slug": "how-dietary-fiber-lowers-blood-pressure-through-gut-immunity"
     },
+    "https://www.sciencedaily.com/releases/2026/12/261220024143.htm": {
+      "at": "2026-12-28T02:58:37.521Z",
+      "feed": "sd-mind-brain",
+      "slug": "autistic-brain-changes-share-common-biological-roots"
+    },
     "https://www.sciencedaily.com/releases/2026/12/261220024145.htm": {
       "at": "2026-12-23T03:27:48.600Z",
       "feed": "sd-mind-brain",
@@ -10925,11 +11015,6 @@
       "feed": "sd-health",
       "slug": "stool-test-detects-colorectal-cancer-accurately"
     },
-    "https://www.sciencedaily.com/releases/2026/12/261220235615.htm": {
-      "at": "2026-12-27T02:34:34.381Z",
-      "feed": "sd-computers",
-      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
-    },
     "https://www.sciencedaily.com/releases/2026/12/261221061308.htm": {
       "at": "2026-12-23T03:25:08.058Z",
       "feed": "sd-mind-brain",
@@ -10944,6 +11029,16 @@
       "at": "2026-12-25T03:06:08.520Z",
       "feed": "sciencedaily",
       "error": "triage: score 6: UNESCO warns that a Mediterranean tsunami is inevitable within projected timeframes."
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261221080327.htm": {
+      "at": "2026-12-28T02:51:52.956Z",
+      "feed": "sciencedaily",
+      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261222011858.htm": {
+      "at": "2026-12-28T02:59:19.203Z",
+      "feed": "sd-health",
+      "slug": "blocking-one-protein-supercharges-immune-cells-against-cance"
     },
     "https://www.sciencedaily.com/releases/2026/12/261222034052.htm": {
       "at": "2026-12-24T03:19:04.903Z",
@@ -11086,7 +11181,7 @@
       "error": "triage: score 3: General commentary on U.S. science policy realignment."
     },
     "https://www.sciencenews.org/article/follow-health-tips-take-22-hours-daily": {
-      "at": "2026-12-27T02:35:37.306Z",
+      "at": "2026-12-28T02:56:40.577Z",
       "feed": "sciencenews",
       "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
     },
@@ -11169,6 +11264,11 @@
       "at": "2026-11-15T23:33:36.400Z",
       "feed": "sciencenews",
       "error": "triage: score 3: This is a promotional announcement for a television documentary about ocean exploration."
+    },
+    "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light": {
+      "at": "2026-12-28T02:55:45.398Z",
+      "feed": "sciencenews",
+      "slug": "neon-tetra-fish-cells-turned-into-tiny-working-lasers"
     },
     "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database": {
       "at": "2026-12-09T07:41:24.133Z",

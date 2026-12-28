@@ -1,0 +1,241 @@
+{
+  "slug": "soft-robots-gain-glowing-skin-that-lights-up-during-movement",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=soft-robots-gain-glowing-skin-that-lights-up-during-movement",
+  "category": "technology",
+  "tags": [
+    "robotics",
+    "sensors",
+    "materials",
+    "technology"
+  ],
+  "title": {
+    "en": "Soft robots gain glowing skin that lights up during movement",
+    "vi": "Robot mềm có lớp da phát sáng khi chuyển động",
+    "fr": "Des robots mous dotés d'une peau lumineuse",
+    "de": "Weiche Roboter erhalten leuchtende Haut für Bewegungen",
+    "es": "Robots blandos obtienen piel brillante que se ilumina al moverse"
+  },
+  "hook": {
+    "en": "Scientists at DGIST have created a visual sensing method for soft robots {source}. By coating flexible materials with special particles, the robots produce light whenever they bend or stretch. This design removes the need for heavy batteries or rigid electronic wires during movement tracking.",
+    "vi": "Các nhà khoa học tại DGIST đã tạo ra một phương pháp cảm biến thị giác cho robot mềm {source}. Bằng cách phủ lên các vật liệu dẻo những hạt đặc biệt, robot phát ra ánh sáng mỗi khi uốn cong hoặc duỗi ra. Thiết kế này loại bỏ nhu cầu sử dụng pin nặng hoặc dây điện cứng trong quá trình theo dõi chuyển động.",
+    "fr": "Des chercheurs du DGIST ont mis au point une méthode de détection visuelle pour les robots mous {source}. En recouvrant des matériaux flexibles de particules spéciales, les robots produisent de la lumière dès qu'ils se plient ou s'étirent. Cette conception élimine le besoin de batteries lourdes ou de fils électroniques rigides lors du suivi des mouvements.",
+    "de": "Wissenschaftler des DGIST haben eine visuelle Erfassungsmethode für weiche Roboter entwickelt {source}. Durch die Beschichtung flexibler Materialien mit speziellen Partikeln erzeugen die Roboter Licht, sobald sie sich biegen oder dehnen. Dieses Design macht schwere Batterien oder starre elektronische Kabel bei der Bewegungsverfolgung überflüssig.",
+    "es": "Científicos del DGIST han creado un método de detección visual para robots blandos {source}. Al recubrir materiales flexibles con partículas especiales, los robots producen luz siempre que se doblan o estiran. Este diseño elimina la necesidad de baterías pesadas o cables electrónicos rígidos durante el seguimiento del movimiento."
+  },
+  "sections": [
+    {
+      "heading_en": "Overcoming Rigid Limits",
+      "heading_vi": "Vượt qua giới hạn cứng",
+      "body_en": "Soft robots bend like muscles or octopus arms. This flexibility makes them useful for medical tools and rescue missions. Standard tracking methods rely on many rigid sensors and wires that restrict movement. Professor Soon Moon Jeong and a research team {source} sought a way to monitor motion without losing flexibility.",
+      "body_vi": "Robot mềm uốn cong như cơ bắp hoặc xúc tu bạch tuộc. Sự linh hoạt này giúp chúng hữu ích cho các công cụ y tế và nhiệm vụ cứu hộ. Các phương pháp theo dõi tiêu chuẩn dựa vào nhiều cảm biến cứng và dây dẫn làm hạn chế chuyển động. Giáo sư Soon Moon Jeong cùng nhóm nghiên cứu {source} tìm kiếm cách theo dõi chuyển động mà không làm mất tính linh hoạt.",
+      "heading_fr": "Surmonter les limites rigides",
+      "body_fr": "Les robots mous se plient comme des muscles ou des bras de pieuvre. Cette flexibilité les rend utiles pour les outils médicaux et les missions de sauvetage. Les méthodes de suivi standard reposent sur de nombreux capteurs rigides et fils qui restreignent les mouvements. Le professeur Soon Moon Jeong et une équipe de recherche {source} ont cherché un moyen de surveiller le mouvement sans perdre en flexibilité.",
+      "heading_de": "Starre Grenzen überwinden",
+      "body_de": "Weiche Roboter biegen sich wie Muskeln oder Oktopusarme. Diese Flexibilität macht sie nützlich für medizinische Werkzeuge und Rettungseinsätze. Standard-Verfolgungsmethoden stützen sich auf viele starre Sensoren und Kabel, die die Bewegung einschränken. Professor Soon Moon Jeong und ein Forschungsteam {source} suchten nach einer Möglichkeit, Bewegungen ohne Verlust der Flexibilität zu überwachen.",
+      "heading_es": "Superando límites rígidos",
+      "body_es": "Los robots blandos se doblan como músculos o brazos de pulpo. Esta flexibilidad los hace útiles para herramientas médicas y misiones de rescate. Los métodos de seguimiento estándar dependen de muchos sensores rígidos y cables que restringen el movimiento. El profesor Soon Moon Jeong y un equipo de investigación {source} buscaron una forma de monitorear el movimiento sin perder flexibilidad."
+    },
+    {
+      "heading_en": "Mechanoluminescence in Action",
+      "heading_vi": "Phát quang cơ học trong thực tế",
+      "body_en": "The team used [y:mechanoluminescence], a physical process where materials emit light under mechanical pressure. They combined zinc sulfide particles with a polymer inside a silicone tube. Testing showed the fibers stretched to over two hundred percent of their length and survived one thousand movement cycles {source}.",
+      "body_vi": "Nhóm nghiên cứu sử dụng [y:phát quang cơ học] (*mechanoluminescence*), một quá trình vật lý trong đó vật liệu phát ra ánh sáng dưới áp lực cơ học. Họ kết hợp các hạt kẽm sulfide với một loại polymer bên trong ống silicone. Thử nghiệm cho thấy các sợi kéo giãn hơn hai trăm phần trăm chiều dài và chịu được một nghìn chu kỳ chuyển động {source}.",
+      "heading_fr": "La mécanoluminescence en action",
+      "body_fr": "L'équipe a utilisé la [y:mécanoluminescence], un processus physique où des matériaux émettent de la lumière sous une pression mécanique. Ils ont combiné des particules de sulfure de zinc avec un polymère à l'intérieur d'un tube en silicone. Les tests ont montré que les fibres s'étiraient à plus de deux cents pour cent de leur longueur et survivaient à mille cycles de mouvement {source}.",
+      "heading_de": "Mechanolumineszenz in der Praxis",
+      "body_de": "Das Team nutzte [y:Mechanolumineszenz], einen physikalischen Prozess, bei dem Materialien unter mechanischem Druck Licht abgeben. Sie kombinierten Zinksulfidpartikel mit einem Polymer in einem Silikonschlauch. Tests zeigten, dass sich die Fasern auf über zweihundert Prozent ihrer Länge dehnten und eintausend Bewegungszyklen überstanden {source}.",
+      "heading_es": "Mecanoluminiscencia en acción",
+      "body_es": "El equipo utilizó [y:mecanoluminiscencia], un proceso físico donde los materiales emiten luz bajo presión mecánica. Combinaron partículas de sulfuro de zinc con un polímero dentro de un tubo de silicona. Las pruebas mostraron que las fibras se estiraron a más del doscientos por ciento de su longitud y sobrevivieron mil ciclos de movimiento {source}."
+    },
+    {
+      "heading_en": "Battery-Free Visuals",
+      "heading_vi": "Hình ảnh không cần pin",
+      "body_en": "Arranging these fibers in a mesh across a robot creates an active display. Bending forces convert directly into green illumination. This [p:battery-free optical sensor] lets operators view deformation patterns instantly. The setup works without external power supplies or conventional wiring attached to the body {source}.",
+      "body_vi": "Sắp xếp các sợi này thành dạng lưới trên cơ thể robot tạo ra một màn hình hoạt động. Các lực uốn cong chuyển đổi trực tiếp thành ánh sáng màu xanh lá cây. [p:Cảm biến quang học không cần pin] (*battery-free optical sensor*) này cho phép người vận hành xem các mẫu biến dạng ngay lập tức. Thiết lập này hoạt động không cần nguồn điện ngoài hoặc dây dẫn thông thường gắn vào cơ thể {source}.",
+      "heading_fr": "Des visuels sans batterie",
+      "body_fr": "Disposer ces fibres en réseau sur un robot crée un affichage actif. Les forces de flexion se convertissent directement en éclairage vert. Ce [p:capteur optique sans batterie] permet aux opérateurs de visualiser instantanément les motifs de déformation. Le montage fonctionne sans alimentation externe ni câblage conventionnel attaché au corps {source}.",
+      "heading_de": "Batterielose Visualisierung",
+      "body_de": "Das Anordnen dieser Fasern in einem Netz auf einem Roboter erzeugt ein aktives Display. Biegekräfte wandeln sich direkt in grüne Beleuchtung um. Dieser [p:batterielose optische Sensor] ermöglicht Betrachtern die sofortige Ansicht von Verformungsmustern. Der Aufbau funktioniert ohne externe Stromversorgungen oder herkömmliche Verkabelung am Körper {source}.",
+      "heading_es": "Imágenes sin batería",
+      "body_es": "Organizar estas fibras en una malla a través de un robot crea una pantalla activa. Las fuerzas de flexión se convierten directamente en iluminación verde. Este [p:sensor óptico sin batería] permite a los operadores ver los patrones de deformación al instante. La configuración funciona sin fuentes de alimentación externas o cableado convencional conectado al cuerpo {source}."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1742197143486-d6c7d146fbc3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1742197143486-d6c7d146fbc3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Marek Pavlík",
+    "authorUrl": "https://unsplash.com/@marpicek?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/TvwHvoFA6n8",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/TvwHvoFA6n8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "Scientists give robots glowing skin that lights up with every move",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Observe how soft materials bend during daily tasks",
+      "Identify areas where flexible sensors could replace rigid wires",
+      "Explore how light-emitting materials convert physical stress into visual data"
+    ],
+    "vi": [
+      "Quan sát cách vật liệu mềm uốn cong trong các công việc hàng ngày",
+      "Xác định các khu vực mà cảm biến dẻo có thể thay thế dây cứng",
+      "Khám phá cách vật liệu phát sáng chuyển đổi áp lực vật lý thành dữ liệu trực quan"
+    ],
+    "fr": [
+      "Observer comment les matériaux mous se plient lors des tâches quotidiennes",
+      "Identifier les zones où des capteurs flexibles pourraient remplacer des fils rigides",
+      "Explorer comment les matériaux émetteurs de lumière convertissent le stress physique en données visuelles"
+    ],
+    "de": [
+      "Beobachte, wie sich weiche Materialien bei täglichen Aufgaben biegen",
+      "Identifiziere Bereiche, in denen flexible Sensoren starre Kabel ersetzen könnten",
+      "Erforsche, wie lichtemittierende Materialien physischen Stress in visuelle Daten umwandeln"
+    ],
+    "es": [
+      "Observe cómo los materiales blandos se doblan durante las tareas diarias",
+      "Identifique áreas donde los sensores flexibles podrían reemplazar los cables rígidos",
+      "Explore cómo los materiales luminiscentes convierten el estrés físico en datos visuales"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1742197143486-d6c7d146fbc3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1742197143486-d6c7d146fbc3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Marek Pavlík",
+      "authorUrl": "https://unsplash.com/@marpicek?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/TvwHvoFA6n8",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/TvwHvoFA6n8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1615632539968-670d00f3c9a0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1615632539968-670d00f3c9a0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "FlyD",
+      "authorUrl": "https://unsplash.com/@flyd2069?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/15A-vtQ-IYE",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/15A-vtQ-IYE/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1692606526107-75acfa2a5d7d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1692606526107-75acfa2a5d7d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Google DeepMind",
+      "authorUrl": "https://unsplash.com/@googledeepmind?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/AroIddFMObU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/AroIddFMObU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8U29mdCUyMHJvYm90cyUyMGdhaW4lMjBnbG93aW5nJTIwc2tpbiUyMHRoYXQlMjBsaWdodHMlMjB1cCUyMGR1cmluZyUyMG1vdmVtZW50JTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4NDI2MzE3fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1676836957181-93d98b223bbf?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFNvZnQlMjByb2JvdHMlMjBnYWluJTIwZ2xvd2luZyUyMHNraW4lMjB0aGF0JTIwbGlnaHRzJTIwdXAlMjBkdXJpbmclMjBtb3ZlbWVudCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjMxN3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1676836957181-93d98b223bbf?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFNvZnQlMjByb2JvdHMlMjBnYWluJTIwZ2xvd2luZyUyMHNraW4lMjB0aGF0JTIwbGlnaHRzJTIwdXAlMjBkdXJpbmclMjBtb3ZlbWVudCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjMxN3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Shubham Dhage",
+      "authorUrl": "https://unsplash.com/@theshubhamdhage?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/4IWyDRWr6_w",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/4IWyDRWr6_w/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFNvZnQlMjByb2JvdHMlMjBnYWluJTIwZ2xvd2luZyUyMHNraW4lMjB0aGF0JTIwbGlnaHRzJTIwdXAlMjBkdXJpbmclMjBtb3ZlbWVudCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODQyNjMxN3ww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBACdASoQABwAPu1kqk4ppaQiMAgBMB2JYgCdAYyo3mDbDLJGj3TcYJssgAD+8YGMi9+gVzFYPn/oulNNK3gdZXdSjTWL7SNzY4lLA+9or/V+OEXDL5VCzhi82IZkcPsp7EP/oRqFIvqm/Xbf4hE8etLy0I+b+qN57IuWO7PRmCTcpuzUucwCdvuXwJHcc9WLZ/vCZqV3J1VbbfhvIYj9vRbJndFh7yrUDV5AcAA=",
+  "dominant": "#433130",
+  "glossary": {
+    "en": {
+      "dgist": "A research institute where scientists created this visual sensing method.",
+      "mechanoluminescence": "A physical process where materials emit light under mechanical pressure.",
+      "zinc sulfide": "Special particles combined with a polymer inside a silicone tube.",
+      "polymer": "A material mixed with zinc sulfide inside a silicone tube.",
+      "silicone tube": "A flexible tube containing zinc sulfide particles and a polymer.",
+      "battery-free optical sensor": "A visual system that works without external power supplies.",
+      "soon moon jeong": "A professor who led the research team.",
+      "deformation patterns": "Visual changes shown when bending forces convert into illumination."
+    },
+    "vi": {
+      "dgist": "Viện Khoa học và Công nghệ Gyeongbuk thuộc Hàn Quốc.",
+      "robot mềm": "Robot làm từ vật liệu dẻo, uốn cong linh hoạt.",
+      "cảm biến thị giác": "Thiết bị giúp quan sát và ghi nhận hình ảnh.",
+      "soon moon jeong": "Giáo sư đứng đầu nhóm nghiên cứu tại DGIST.",
+      "phát quang cơ học": "Hiện tượng vật liệu phát sáng dưới tác dụng áp lực.",
+      "mechanoluminescence": "Thuật ngữ tiếng Anh chỉ hiện tượng phát quang cơ học.",
+      "kẽm sulfide": "Hợp chất hóa học dùng để tạo ra hạt phát sáng.",
+      "polymer": "Vật liệu dẻo có cấu trúc phân tử chuỗi dài.",
+      "ống silicone": "Ống làm từ chất liệu dẻo và bền.",
+      "cảm biến quang học không cần pin": "Cảm biến dùng ánh sáng hoạt động không cần nguồn điện.",
+      "battery-free optical sensor": "Thuật ngữ tiếng Anh của cảm biến quang học không pin."
+    },
+    "fr": {
+      "robots mous": "Robots fabriqués à partir de matériaux souples imitant les tissus vivants.",
+      "dgist": "Institut sud-coréen de science et technologie.",
+      "mécanoluminescence": "Émission de lumière par un matériau soumis à une contrainte mécanique.",
+      "sulfure de zinc": "Composé chimique utilisé pour ses propriétés luminescentes.",
+      "polymère": "Grande molécule constituée de sous-unités répétées.",
+      "capteur optique": "Dispositif convertissant la lumière en signal mesurable.",
+      "déformation": "Modification de la forme d'un objet sous l'effet d'une force.",
+      "câblage": "Ensemble de fils électriques connectés entre eux."
+    },
+    "de": {
+      "dgist": "Eine namhafte südkoreanische Forschungseinrichtung und Universität für Naturwissenschaften und Technologie.",
+      "mechanolumineszenz": "Die Eigenschaft von Materialien, bei mechanischer Belastung oder Druck Licht auszusenden.",
+      "zinksulfidpartikel": "Mikroskopische Bestandteile aus Zink und Schwefel, die in diesem Kontext Licht erzeugen.",
+      "polymer": "Ein chemischer Stoff aus großen Molekülen, der flexible und dehnbare Eigenschaften besitzt.",
+      "silikonschlauch": "Eine flexible Röhre aus Silikon, die als schützende Hülle für die Fasern dient.",
+      "aktives display": "Eine selbst leuchtende Anzeige, die visuelle Informationen direkt auf der Oberfläche darstellt.",
+      "biegekräfte": "Physikalische Kräfte, die auf ein Material wirken und es verformen oder biegen.",
+      "verformungsmuster": "Sichtbare Anzeichen und Formen, die durch das Verbiegen des Materials entstehen.",
+      "stromversorgungen": "Externe Geräte oder Batterien, die elektrische Energie für elektronische Bauteile liefern."
+    },
+    "es": {
+      "robots blandos": "Sistemas robóticos construidos con materiales flexibles que imitan a los organismos vivos.",
+      "mecanoluminiscencia": "Emisión de luz por parte de un material sometido a tensión mecánica.",
+      "sulfuro de zinc": "Compuesto químico semiconductor utilizado en la fabricación de materiales luminiscentes.",
+      "polímero": "Sustancia compuesta por grandes moléculas formadas por la unión de moléculas más pequeñas.",
+      "sensor óptico": "Dispositivo que convierte la luz en una señal eléctrica medible.",
+      "deformación": "Cambio en la forma o tamaño de un cuerpo debido a fuerzas externas.",
+      "cableado": "Conjunto de cables que conectan componentes eléctricos.",
+      "iluminación": "Acción de arrojar luz sobre un objeto o espacio."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-28T02:50:28.744Z"
+}
