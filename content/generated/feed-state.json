@@ -335,6 +335,11 @@
       "feed": "ars-science",
       "error": "triage: score 2: Arctic ocean basin experiences record greening and acidification."
     },
+    "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "ars-science",
+      "error": "triage: score 2: A major scientific publisher experiences a five-day cybersecurity outage."
+    },
     "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner": {
       "at": "2026-12-07T04:24:36.358Z",
       "feed": "ars-science",
@@ -434,6 +439,11 @@
       "at": "2026-12-09T07:41:24.133Z",
       "feed": "ars-science",
       "error": "triage: score 7: Mapping the Toba supervolcano plumbing system reveals active magma remains from past eruptions."
+    },
+    "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "ars-science",
+      "error": "triage: score 3: Short-term political and economic coal industry updates are too fleeting."
     },
     "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle": {
       "at": "2026-12-04T11:33:56.369Z",
@@ -595,6 +605,11 @@
       "feed": "big-think",
       "error": "403 Forbidden — https://bigthink.com/collections/made-in-our-image"
     },
+    "https://bigthink.com/high-culture/the-video-essay": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "big-think",
+      "error": "triage: score 3: An opinion piece examines how the video essay became popular on YouTube."
+    },
     "https://bigthink.com/history-society/admiral-yamamoto": {
       "at": "2026-11-11T02:51:06.420Z",
       "feed": "big-think",
@@ -625,6 +640,11 @@
       "feed": "big-think",
       "error": "triage: score 2: An essay on local editors celebrating the survival of print journalism."
     },
+    "https://bigthink.com/mind-behavior/the-surprising-benefits-of-being-inconsistent": {
+      "at": "2026-12-29T04:47:57.839Z",
+      "feed": "big-think",
+      "error": "Gemini: every model is overloaded; try again later"
+    },
     "https://bigthink.com/mind-behavior/why-smart-people-stay-stuck-in-research-mode": {
       "at": "2026-10-31T02:27:07.194Z",
       "feed": "big-think",
@@ -634,6 +654,11 @@
       "at": "2026-10-29T02:31:47.161Z",
       "feed": "big-think",
       "error": "403 Forbidden — https://bigthink.com/mini-philosophy/3-ways-to-find-and-nurture-better-friendships"
+    },
+    "https://bigthink.com/mini-philosophy/a-2027-epicurean-resolution-3-questions-to-ask-yourself-every-morning": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "big-think",
+      "error": "triage: score 2: An opinion piece offers a morning philosophical resolution based on virtue."
     },
     "https://bigthink.com/mini-philosophy/a-priest-a-guitarist-and-a-graduate-walk-onto-a-balcony": {
       "at": "2026-12-14T10:44:36.349Z",
@@ -874,6 +899,11 @@
       "at": "2026-11-25T05:33:21.416Z",
       "feed": "big-think",
       "error": "403 Forbidden — https://bigthink.com/starts-with-a-bang/3-keys-next-level-how-universe-began"
+    },
+    "https://bigthink.com/starts-with-a-bang/40-quintillion-black-holes-in-universe": {
+      "at": "2026-12-29T04:57:31.262Z",
+      "feed": "big-think",
+      "slug": "astronomers-calculate-the-total-number-of-black-holes-in-the"
     },
     "https://bigthink.com/starts-with-a-bang/5-are-there-more-questions": {
       "at": "2026-12-01T11:47:53.366Z",
@@ -1149,6 +1179,11 @@
       "at": "2026-11-28T04:44:28.680Z",
       "feed": "jstor-daily",
       "error": "triage: score 3: This is a short cultural commentary connecting historical Indian protests to modern student movements."
+    },
+    "https://daily.jstor.org/how-childrens-books-celebrated-destruction": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "jstor-daily",
+      "error": "triage: score 6: Children's books of the postwar era normalized urban renewal and environmental destruction."
     },
     "https://daily.jstor.org/how-indian-textiles-changed-the-world": {
       "at": "2026-12-20T02:03:31.557Z",
@@ -1639,6 +1674,11 @@
       "at": "2026-10-25T01:13:23.421Z",
       "feed": "wikipedia-featured",
       "slug": "the-demi-virgin"
+    },
+    "https://en.wikipedia.org/wiki/The_Hand_That_Signed_the_Paper": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "wikipedia-featured",
+      "error": "triage: score 4: Literary hoaxes and book plot summaries are generally ineligible for Reader features."
     },
     "https://en.wikipedia.org/wiki/The_Hunger_(collection)": {
       "at": "2026-10-24T01:40:16.821Z",
@@ -2250,6 +2290,16 @@
       "feed": "global-voices",
       "error": "triage: score 7: Digital activism promoting indigenous languages like Igbo addresses crucial online representation gaps."
     },
+    "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story": {
+      "at": "2026-12-29T04:47:57.485Z",
+      "feed": "global-voices",
+      "error": "Gemini: every model is overloaded; try again later"
+    },
+    "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "global-voices",
+      "error": "triage: score 3: Legal activism and policy reform campaigns are tied to specific legal jurisdictions."
+    },
     "https://knowablemagazine.org/content/article/food-environment/2026/secrets-superfruit-acai-genome-gets-decoded": {
       "at": "2026-11-20T03:59:08.899Z",
       "feed": "knowable",
@@ -2705,6 +2755,11 @@
       "feed": "nautilus",
       "slug": "plant-based-protein-may-boost-male-testosterone-levels"
     },
+    "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962": {
+      "at": "2026-12-29T04:47:51.691Z",
+      "feed": "nautilus",
+      "error": "Gemini: every model is overloaded; try again later"
+    },
     "https://nautil.us/mother-bats-hearts-quicken-when-they-hear-babys-cries-1286069": {
       "at": "2026-10-24T01:40:42.837Z",
       "feed": "nautilus",
@@ -2944,6 +2999,11 @@
       "at": "2026-11-12T03:51:23.504Z",
       "feed": "nautilus",
       "error": "503 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+    },
+    "https://nautil.us/why-did-we-put-canaries-in-coal-mines-1287959": {
+      "at": "2026-12-29T04:41:35.761Z",
+      "feed": "nautilus",
+      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
     },
     "https://nautil.us/why-your-shrink-should-prescribe-exercise-1286325": {
       "at": "2026-11-04T03:08:18.702Z",
@@ -3540,6 +3600,11 @@
       "feed": "mit-news",
       "slug": "mit-engineers-turn-plastic-waste-into-food-ingredients"
     },
+    "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222": {
+      "at": "2026-12-29T04:47:44.524Z",
+      "feed": "mit-news",
+      "error": "Gemini: every model is overloaded; try again later"
+    },
     "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208": {
       "at": "2026-12-09T07:41:24.134Z",
       "feed": "mit-news",
@@ -3680,6 +3745,16 @@
       "feed": "mit-news",
       "error": "triage: score 2: An award winner announcement list for university faculty members."
     },
+    "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221": {
+      "at": "2026-12-29T04:47:47.212Z",
+      "feed": "mit-news",
+      "error": "Gemini: every model is overloaded; try again later"
+    },
+    "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223": {
+      "at": "2026-12-29T04:47:45.266Z",
+      "feed": "mit-news",
+      "error": "Gemini: every model is overloaded; try again later"
+    },
     "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119": {
       "at": "2026-11-20T04:18:08.894Z",
       "feed": "mit-news",
@@ -3709,6 +3784,11 @@
       "at": "2026-11-27T05:07:25.667Z",
       "feed": "mit-news",
       "slug": "superconducting-sandwich-offers-energy-efficient-computer-me"
+    },
+    "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217": {
+      "at": "2026-12-29T04:47:58.223Z",
+      "feed": "mit-news",
+      "error": "Gemini: every model is overloaded; try again later"
     },
     "https://news.mit.edu/2026/ultrasound-imaging-without-gel-1119": {
       "at": "2026-11-22T03:19:47.208Z",
@@ -3919,6 +3999,11 @@
       "at": "2026-12-24T03:16:42.159Z",
       "feed": "phys-org",
       "slug": "crushed-rocks-on-farms-can-absorb-carbon-dioxide-safely"
+    },
+    "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html": {
+      "at": "2026-12-29T04:47:44.882Z",
+      "feed": "phys-org",
+      "error": "Gemini: every model is overloaded; try again later"
     },
     "https://phys.org/news/2026-12-ai-detector-pangram-scandals-roil.html": {
       "at": "2026-12-14T10:44:36.349Z",
@@ -4925,6 +5010,11 @@
       "feed": "nasa-earth-observatory",
       "error": "triage: score 6: Autumn mornings produce valley fog across the Appalachian Plateau."
     },
+    "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "nasa-earth-observatory",
+      "error": "triage: score 3: Geographical river formation photo highlights are superficial visual features."
+    },
     "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler": {
       "at": "2026-12-09T07:41:24.134Z",
       "feed": "nasa-news",
@@ -5295,6 +5385,11 @@
       "feed": "nasa-news",
       "error": "triage: score 2: Astronomy picture of the day caption."
     },
+    "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "nasa-news",
+      "error": "triage: score 3: NASA shares an astronomy picture of the day featuring a moon corona."
+    },
     "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg": {
       "at": "2026-12-04T11:33:56.369Z",
       "feed": "nasa-news",
@@ -5565,6 +5660,26 @@
       "feed": "nasa-science",
       "error": "triage: score 0: This is an institutional contact page with no article substance."
     },
+    "https://science.nasa.gov/researchers/soma/pi-masters-forums/pi-masters-forum-12": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "nasa-science",
+      "error": "triage: score 1: NASA records an archived principal investigator masters forum session."
+    },
+    "https://science.nasa.gov/researchers/soma/pi-masters-forums/pi-masters-forum-13": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "nasa-science",
+      "error": "triage: score 1: NASA hosts a scheduled principal investigator team meeting."
+    },
+    "https://science.nasa.gov/researchers/soma/pi-masters-forums/pi-masters-forum-14": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "nasa-science",
+      "error": "triage: score 1: NASA holds a past principal investigator team masters forum."
+    },
+    "https://science.nasa.gov/researchers/soma/pi-masters-forums/pi-masters-forum-15": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "nasa-science",
+      "error": "triage: score 1: NASA announces an internal principal investigator team forum event."
+    },
     "https://science.nasa.gov/researchers/soma/standard-ao": {
       "at": "2026-12-26T02:58:29.406Z",
       "feed": "nasa-science",
@@ -5609,6 +5724,11 @@
       "at": "2026-11-29T03:45:14.811Z",
       "feed": "nasa-news",
       "error": "triage: score 2: A news announcement about upcoming space station cargo experiments."
+    },
+    "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "nasa-news",
+      "error": "triage: score 3: NASA administrative program evaluation processes are institutional updates."
     },
     "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa": {
       "at": "2026-12-02T18:16:23.159Z",
@@ -5765,6 +5885,11 @@
       "feed": "ieee-spectrum",
       "slug": "remote-stroke-care-robots"
     },
+    "https://spectrum.ieee.org/jetzero-blended-wing-body": {
+      "at": "2026-12-29T04:45:36.868Z",
+      "feed": "ieee-spectrum",
+      "error": "Gemini reply unusable after a retry (hook_en)"
+    },
     "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl": {
       "at": "2026-12-03T22:09:19.767Z",
       "feed": "ieee-spectrum",
@@ -5779,6 +5904,11 @@
       "at": "2026-11-25T05:27:56.157Z",
       "feed": "ieee-spectrum",
       "error": "triage: score 2: Corporate executive career trajectories are professional profiles lacking broad reader curiosity."
+    },
+    "https://spectrum.ieee.org/neuromorphic-gadgets": {
+      "at": "2026-12-29T04:44:55.730Z",
+      "feed": "ieee-spectrum",
+      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
     },
     "https://spectrum.ieee.org/optical-computing-ai": {
       "at": "2026-11-18T04:26:48.999Z",
@@ -6300,6 +6430,11 @@
       "feed": "conversation",
       "error": "triage: score 4: Political analysis of Iraq's Kurdistan region and its institutional paralysis."
     },
+    "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "conversation",
+      "error": "triage: score 3: Current geopolitical commentary on foreign relations is too politically tied."
+    },
     "https://theconversation.com/is-myanmars-military-regime-gaining-legitimacy-from-the-international-community-296055": {
       "at": "2026-12-03T22:09:19.767Z",
       "feed": "conversation",
@@ -6710,6 +6845,11 @@
       "feed": "conversation",
       "error": "triage: score 3: Fossil fuel-producing nations are delaying crucial independent climate science reports."
     },
+    "https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "conversation",
+      "error": "triage: score 3: Foreign policy commentary and military strike reports are current affairs news."
+    },
     "https://theconversation.com/why-is-nvidia-so-powerful-in-the-ai-world-and-what-could-jensen-huangs-scandal-really-cost-296257": {
       "at": "2026-11-12T03:49:45.854Z",
       "feed": "conversation",
@@ -6895,6 +7035,11 @@
       "feed": "atlas-obscura",
       "error": "triage: score 3: Local historical site details are too narrow for a general global reader."
     },
+    "https://www.atlasobscura.com/places/four-tree-island": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "atlas-obscura",
+      "error": "triage: score 3: Trivia about a tiny local New Hampshire spit of land is too minor."
+    },
     "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor": {
       "at": "2026-12-09T07:41:24.134Z",
       "feed": "atlas-obscura",
@@ -7014,6 +7159,11 @@
       "at": "2026-11-21T03:58:40.341Z",
       "feed": "atlas-obscura",
       "error": "triage: score 3: Architectural overview of the Shrine of the Most Blessed Sacrament in Hanceville, Alabama."
+    },
+    "https://www.atlasobscura.com/places/silurian-mineral-springhouse": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "atlas-obscura",
+      "error": "triage: score 4: Local spa history is too narrow to build a comprehensive global feature."
     },
     "https://www.atlasobscura.com/places/son-long-pagoda": {
       "at": "2026-12-05T04:21:46.307Z",
@@ -7229,6 +7379,11 @@
       "at": "2026-12-24T03:14:58.078Z",
       "feed": "nasa-science",
       "error": "triage: score 3.5: This is a routine NASA press release on rocket test preparations."
+    },
+    "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "nasa-science",
+      "error": "triage: score 3: Routine space program launch test updates lack broad general interest."
     },
     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2": {
       "at": "2026-12-19T02:08:37.142Z",
@@ -7509,6 +7664,11 @@
       "at": "2026-10-31T02:31:30.424Z",
       "feed": "nasa-science",
       "error": "Only 201 words of text found"
+    },
+    "https://www.nasa.gov/gallery/max-power-aviation-highlights": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "nasa-science",
+      "error": "triage: score 3: Aviation photo galleries from agency events lack substantive text."
     },
     "https://www.nasa.gov/gallery/moon-base-envisioned-futures": {
       "at": "2026-12-08T08:12:16.854Z",
@@ -7919,6 +8079,11 @@
       "at": "2026-11-21T03:58:40.341Z",
       "feed": "nasa-science",
       "error": "triage: score 1: This is an institutional program page describing orbital debris radar measurement capabilities."
+    },
+    "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "nasa-news",
+      "error": "triage: score 3: International space treaty signing milestones are institutional announcements."
     },
     "https://www.nasa.gov/organizations/oiir/nasa-welcomes-vietnam-as-newest-artemis-accords-signatory": {
       "at": "2026-10-29T02:28:35.197Z",
@@ -9125,6 +9290,11 @@
       "feed": "npr-health",
       "error": "triage: score 5: Dermatologists advise caution regarding social media trends around off-label estrogen creams."
     },
+    "https://www.npr.org/2026/12/21/nx-s1-6081348/social-ranking-may-shape-these-monkeys-immune-response-new-study-suggests": {
+      "at": "2026-12-29T04:44:31.389Z",
+      "feed": "npr-science",
+      "slug": "social-rank-changes-monkey-immune-response-to-vaccines"
+    },
     "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan": {
       "at": "2026-12-23T03:19:49.863Z",
       "feed": "npr-health",
@@ -9240,15 +9410,30 @@
       "feed": "npr-health",
       "error": "triage: score 2: Breaking news report on active epidemic case counts."
     },
-    "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana": {
-      "at": "2026-12-28T02:57:09.383Z",
-      "feed": "npr-health",
-      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
-    },
     "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026": {
       "at": "2026-12-28T02:51:28.744Z",
       "feed": "npr-economy",
       "error": "triage: score 2: Annual macroeconomic news recap of oil market price fluctuations."
+    },
+    "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "npr-health",
+      "error": "triage: score 3: Inspirational year-end human interest profiles are not evergreen explainers."
+    },
+    "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "npr-health",
+      "error": "triage: score 3: Healthcare workers' distress amid immigration enforcement is current political and social news."
+    },
+    "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "npr-economy",
+      "error": "triage: score 3: Annual macroeconomic performance roundups are news summaries."
+    },
+    "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "npr-economy",
+      "error": "triage: score 3: Macroeconomic predictions for the upcoming year are speculative news."
     },
     "https://www.npr.org/sections/planet-money/2026/11/10/g-s1-152755/why-did-californias-billionaire-tax-fail-to-surf-the-blue-wave": {
       "at": "2026-11-17T05:08:37.193Z",
@@ -10690,6 +10875,11 @@
       "feed": "sd-health",
       "error": "triage: score 2: Novelist Q&As on mortality are literary commentary."
     },
+    "https://www.sciencedaily.com/releases/2026/12/261211205705.htm": {
+      "at": "2026-12-29T04:47:46.964Z",
+      "feed": "sd-computers",
+      "error": "Gemini: every model is overloaded; try again later"
+    },
     "https://www.sciencedaily.com/releases/2026/12/261212012807.htm": {
       "at": "2026-12-13T10:04:25.515Z",
       "feed": "sciencedaily",
@@ -10825,6 +11015,11 @@
       "feed": "sd-computers",
       "slug": "old-maser-technology-powers-new-quantum-amplifiers"
     },
+    "https://www.sciencedaily.com/releases/2026/12/261215010446.htm": {
+      "at": "2026-12-29T04:47:58.001Z",
+      "feed": "sd-society",
+      "error": "Gemini: every model is overloaded; try again later"
+    },
     "https://www.sciencedaily.com/releases/2026/12/261215010450.htm": {
       "at": "2026-12-19T02:16:21.874Z",
       "feed": "sciencedaily",
@@ -10881,9 +11076,9 @@
       "slug": "antibodies-may-block-the-spread-of-parkinson-s-disease"
     },
     "https://www.sciencedaily.com/releases/2026/12/261216074037.htm": {
-      "at": "2026-12-28T02:53:56.089Z",
+      "at": "2026-12-29T04:47:48.415Z",
       "feed": "sd-health",
-      "error": "Gemini reply unusable after a retry (hook_en)"
+      "error": "Gemini: every model is overloaded; try again later"
     },
     "https://www.sciencedaily.com/releases/2026/12/261216074042.htm": {
       "at": "2026-12-26T03:05:15.583Z",
@@ -11015,6 +11210,16 @@
       "feed": "sd-health",
       "slug": "stool-test-detects-colorectal-cancer-accurately"
     },
+    "https://www.sciencedaily.com/releases/2026/12/261220235615.htm": {
+      "at": "2026-12-29T04:47:44.258Z",
+      "feed": "sd-computers",
+      "slug": "mathematician-claims-ai-assisted-proof-of-riemann-hypothesis"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261220235624.htm": {
+      "at": "2026-12-29T04:47:45.673Z",
+      "feed": "sd-fossils",
+      "error": "Gemini: every model is overloaded; try again later"
+    },
     "https://www.sciencedaily.com/releases/2026/12/261221061308.htm": {
       "at": "2026-12-23T03:25:08.058Z",
       "feed": "sd-mind-brain",
@@ -11031,9 +11236,19 @@
       "error": "triage: score 6: UNESCO warns that a Mediterranean tsunami is inevitable within projected timeframes."
     },
     "https://www.sciencedaily.com/releases/2026/12/261221080327.htm": {
-      "at": "2026-12-28T02:51:52.956Z",
+      "at": "2026-12-29T04:44:16.534Z",
       "feed": "sciencedaily",
-      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
+      "error": "Gemini reply unusable after a retry (hook_en)"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261221080453.htm": {
+      "at": "2026-12-29T04:47:45.860Z",
+      "feed": "sciencedaily",
+      "error": "Gemini: every model is overloaded; try again later"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261221234333.htm": {
+      "at": "2026-12-29T04:44:25.926Z",
+      "feed": "sd-mind-brain",
+      "slug": "how-twenty-minutes-of-meditation-can-alter-brain-activity"
     },
     "https://www.sciencedaily.com/releases/2026/12/261222011858.htm": {
       "at": "2026-12-28T02:59:19.203Z",
@@ -11050,6 +11265,16 @@
       "feed": "sciencedaily",
       "slug": "baboons-show-signs-of-finding-joy-in-learning"
     },
+    "https://www.sciencedaily.com/releases/2026/12/261222065119.htm": {
+      "at": "2026-12-29T04:43:31.094Z",
+      "feed": "sd-health",
+      "slug": "dietary-mineral-selenium-helps-shut-down-gut-inflammation"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261222065127.htm": {
+      "at": "2026-12-29T04:48:03.500Z",
+      "feed": "sciencedaily",
+      "error": "Gemini gemini-flash-latest 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
     "https://www.sciencedaily.com/releases/2026/12/261222065129.htm": {
       "at": "2026-12-26T03:00:47.278Z",
       "feed": "sciencedaily",
@@ -11059,6 +11284,11 @@
       "at": "2026-12-23T03:22:08.955Z",
       "feed": "sciencedaily",
       "slug": "sealed-moon-rocks-reveal-a-strange-chemical-signature"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261223070414.htm": {
+      "at": "2026-12-29T04:47:45.484Z",
+      "feed": "sd-computers",
+      "error": "Gemini: every model is overloaded; try again later"
     },
     "https://www.sciencedaily.com/releases/2026/12/261223070714.htm": {
       "at": "2026-12-26T03:06:44.083Z",
@@ -11074,6 +11304,11 @@
       "at": "2026-12-22T03:55:54.773Z",
       "feed": "sciencenews",
       "error": "triage: score 5: U.S. adolescent drug overdose deaths fell sharply."
+    },
+    "https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "sciencenews",
+      "error": "triage: score 4: Broad year-in-review tech commentary is too general for an in-depth article."
     },
     "https://www.sciencenews.org/article/ai-conference-report-neurips-anxious": {
       "at": "2026-12-18T02:18:37.448Z",
@@ -11181,9 +11416,9 @@
       "error": "triage: score 3: General commentary on U.S. science policy realignment."
     },
     "https://www.sciencenews.org/article/follow-health-tips-take-22-hours-daily": {
-      "at": "2026-12-28T02:56:40.577Z",
+      "at": "2026-12-29T04:47:52.055Z",
       "feed": "sciencenews",
-      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
+      "error": "Gemini: every model is overloaded; try again later"
     },
     "https://www.sciencenews.org/article/fossil-owl-nocturnal-diurnal-47-million": {
       "at": "2026-12-14T10:44:36.349Z",
@@ -11425,6 +11660,11 @@
       "feed": "smithsonian",
       "error": "triage: score 4: This is a movie preview article tying into werewolf folklore history."
     },
+    "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "smithsonian",
+      "error": "triage: score 4: Museum year-end reading lists are compilation articles."
+    },
     "https://www.smithsonianmag.com/history/what-happened-after-george-washington-led-his-men-across-the-delaware-river-on-christmas-night-in-1776-180989974": {
       "at": "2026-12-26T02:58:29.406Z",
       "feed": "smithsonian",
@@ -11505,10 +11745,20 @@
       "feed": "smithsonian",
       "slug": "neanderthal-dna-variant-linked-to-smaller-brain-region-and-s"
     },
+    "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "smithsonian",
+      "error": "triage: court case"
+    },
     "https://www.smithsonianmag.com/smart-news/a-modern-forensic-investigation-reveals-the-cause-of-death-of-a-2000-year-old-body-found-in-an-bog-in-northern-ireland-180989898": {
       "at": "2026-11-19T04:19:21.476Z",
       "feed": "smithsonian",
       "slug": "forensic-investigation-reveals-cause-of-death-for-ancient-bo"
+    },
+    "https://www.smithsonianmag.com/smart-news/a-new-exhibition-explores-how-two-colorado-kids-created-a-global-pop-culture-phenomenon-with-south-park-180990115": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "smithsonian",
+      "error": "triage: score 2: A museum exhibition explores the history and creation of South Park."
     },
     "https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984": {
       "at": "2026-12-05T04:21:46.307Z",
@@ -12320,6 +12570,16 @@
       "feed": "tech-review",
       "slug": "tiny-trackers-reveal-secret-insect-migration-paths"
     },
+    "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer": {
+      "at": "2026-12-29T04:45:57.906Z",
+      "feed": "tech-review",
+      "error": "Gemini reply unusable after a retry (hook_en, keyPoint_en)"
+    },
+    "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "tech-review",
+      "error": "triage: score 4: Anniversary roundups of the space age are standard commemorative journalism."
+    },
     "https://www.usgs.gov/__%3C%21--%20THEME%20DEBUG%20--%3E_%3C%21--%20THEME%20HOOK%3A%20%27views_view_field%27%20--%3E_%3C%21--%20BEGIN%20OUTPUT%20from%20%27core/modules/views/templates/views-view-field.html.twig%27%20--%3E_/centers/cm-water/news/new-usgs-tools-highlight-water-quality-trends-across-illinois": {
       "at": "2026-12-03T22:09:19.767Z",
       "feed": "usgs",
@@ -12899,6 +13159,11 @@
       "at": "2026-11-10T04:40:16.944Z",
       "feed": "usgs",
       "slug": "where-do-those-mesmerizing-beautiful-blue-colors-in-yellowst"
+    },
+    "https://www.usgs.gov/observatories/yvo/news/yvo-and-idaho": {
+      "at": "2026-12-29T04:41:13.242Z",
+      "feed": "usgs",
+      "error": "triage: score 3: Administrative shifts in volcano monitoring agencies are too local."
     },
     "https://www.usgs.gov/programs/climate-adaptation-science-centers/news/podcast-explores-links-between-storms-and-invasive": {
       "at": "2026-11-01T02:15:55.197Z",
