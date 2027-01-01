@@ -1,0 +1,257 @@
+{
+  "slug": "ai-approach-boosts-superconducting-magnets-for-fusion-energy",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=ai-approach-boosts-superconducting-magnets-for-fusion-energy",
+  "category": "technology",
+  "tags": [
+    "fusion energy",
+    "superconducting magnets",
+    "artificial intelligence",
+    "materials science"
+  ],
+  "title": {
+    "en": "AI Approach Boosts Superconducting Magnets for Fusion Energy",
+    "vi": "Phương pháp trí tuệ nhân tạo nâng cao hiệu suất nam châm siêu dẫn cho năng lượng nhiệt hạch",
+    "fr": "Une approche par IA améliore les aimants supraconducteurs pour l'énergie de fusion",
+    "de": "KI-Ansatz verbessert supraleitende Magnete für die Fusionsenergie",
+    "es": "Un enfoque de IA mejora los imanes superconductores para la energía de fusión"
+  },
+  "hook": {
+    "en": "Building smaller fusion power plants depends on improving superconducting magnets that confine plasma fuel. Researchers at the Massachusetts Institute of Technology {source} have developed an artificial intelligence technique that simulates thousands of experiments to optimize magnet current density, potentially shrinking the cost and size of future clean energy reactors.",
+    "vi": "Việc chế tạo các nhà máy điện nhiệt hạch nhỏ hơn phụ thuộc vào việc cải tiến nam châm siêu dẫn giữ nhiên liệu plasma. Các nhà nghiên cứu tại Viện Công nghệ Massachusetts {source} đã phát triển một kỹ thuật trí tuệ nhân tạo mô phỏng hàng ngàn thí nghiệm để tối ưu hóa mật độ dòng điện của nam châm, qua đó có thể thu nhỏ chi phí và kích thước của các lò phản ứng năng lượng sạch trong tương lai.",
+    "fr": "La construction de centrales de fusion plus petites dépend de l'amélioration des aimants supraconducteurs qui confinent le plasma. Des chercheurs du Massachusetts Institute of Technology {source} ont développé une technique d'intelligence artificielle qui simule des milliers d'expériences pour optimiser la densité de courant des aimants, réduisant potentiellement le coût et la taille des futurs réacteurs à énergie propre.",
+    "de": "Der Bau kleinerer Fusionskraftwerke hängt von der Verbesserung supraleitender Magnete ab, die den Plasmabrennstoff einschließen. Forscher des Massachusetts Institute of Technology {source} haben eine Technik der künstlichen Intelligenz entwickelt, die Tausende von Experimenten simuliert, um die Stromdichte von Magneten zu optimieren, wodurch sich die Kosten und die Größe zukünftiger Reaktoren für saubere Energie potenziell verringern.",
+    "es": "Construir centrales de fusión más pequeñas depende de mejorar los imanes superconductores que confinan el combustible de plasma. Investigadores del Instituto Tecnológico de Massachusetts {source} han desarrollado una técnica de inteligencia artificial que simula miles de experimentos para optimizar la densidad de corriente del imán, lo que podría reducir el coste y el tamaño de los futuros reactores de energía limpia."
+  },
+  "sections": [
+    {
+      "heading_en": "Simulating Defects with AI",
+      "heading_vi": "Mô phỏng khuyết tật bằng trí tuệ nhân tạo",
+      "body_en": "Manufacturing and use naturally create tiny defects in materials. In superconducting magnets, specific defects can pin magnetic vortices and prevent energy loss. Mingda Li and his team combined physical models with reinforcement learning to test thousands of defect arrangements. The algorithm repositions defects until it identifies configurations that maximize current density.",
+      "body_vi": "Quá trình sản xuất và sử dụng tạo ra các khuyết tật nhỏ trong vật liệu. Trong nam châm siêu dẫn, các khuyết tật cụ thể có thể giữ các xoáy từ trường và ngăn ngừa thất thoát năng lượng. Mingda Li cùng nhóm nghiên cứu kết hợp các mô hình vật lý với học tăng cường (*reinforcement learning*) để kiểm tra hàng ngàn cách sắp xếp khuyết tật. Thuật toán định vị lại các khuyết tật cho đến khi tìm ra cấu hình tối đa hóa mật độ dòng điện.",
+      "heading_fr": "Simuler des défauts avec l'IA",
+      "body_fr": "La fabrication et l'utilisation créent naturellement de minuscules défauts dans les matériaux. Dans les aimants supraconducteurs, des défauts spécifiques peuvent ancrer des vortex magnétiques et empêcher la perte d'énergie. Mingda Li et son équipe ont combiné des modèles physiques avec l'apprentissage par renforcement pour tester des milliers d'arrangements de défauts. L'algorithme repositionne les défauts jusqu'à identifier les configurations qui maximisent la densité de courant.",
+      "heading_de": "Simulation von Defekten mit KI",
+      "body_de": "Herstellung und Verwendung erzeugen von Natur aus winzige Defekte in Materialien. In supraleitenden Magneten können bestimmte Defekte magnetische Wirbel festhalten und Energieverluste verhindern. Mingda Li und sein Team kombinierten physikalische Modelle mit bestärkendem Lernen, um Tausende von Defektanordnungen zu testen. Der Algorithmus positioniert Defekte so lange neu, bis er Konfigurationen ermittelt, die die Stromdichte maximieren.",
+      "heading_es": "Simulación de defectos con IA",
+      "body_es": "La fabricación y el uso generan de manera natural pequeños defectos en los materiales. En los imanes superconductores, defectos específicos pueden fijar vórtices magnéticos y evitar la pérdida de energía. Mingda Li y su equipo combinaron modelos físicos con aprendizaje por refuerzo para probar miles de disposiciones de defectos. El algoritmo reposiciona los defectos hasta identificar configuraciones que maximizan la densidad de corriente."
+    },
+    {
+      "heading_en": "Fifteen-Fold Current Increase",
+      "heading_vi": "Tăng dòng điện gấp mười lăm lần",
+      "body_en": "Using established modeling techniques, the researchers demonstrated that their method increases the maximum current density of superconducting thin films by 15-fold compared to random defect configurations. The model also discovered spatial correlations that maintained superconductivity at 60 percent of the theoretical maximum limit, far surpassing typical experimental results.",
+      "body_vi": "Sử dụng các kỹ thuật mô hình hóa đã thiết lập, nhóm nghiên cứu chứng minh phương pháp của họ làm tăng mật độ dòng điện tối đa của màng mỏng siêu dẫn gấp 15 lần so với các cấu hình khuyết tật ngẫu nhiên. Mô hình này cũng phát hiện ra các mối tương quan không gian duy trì tính siêu dẫn ở mức 60 phần trăm giới hạn tối đa lý thuyết, vượt xa kết quả thực nghiệm thông thường.",
+      "heading_fr": "Augmentation du courant par un facteur quinze",
+      "body_fr": "En utilisant des techniques de modélisation établies, les chercheurs ont démontré que leur méthode augmente la densité de courant maximale des films minces supraconducteurs d'un facteur 15 par rapport à des configurations de défauts aléatoires. Le modèle a également découvert des corrélations spatiales qui ont maintenu la supraconductivité à 60 pour cent de la limite maximale théorique, surpassant largement les résultats expérimentaux typiques.",
+      "heading_de": "Fünfzehnfache Stromsteigerung",
+      "body_de": "Unter Verwendung etablierter Modellierungstechniken wiesen die Forscher nach, dass ihre Methode die maximale Stromdichte supraleitender Dünnschichten im Vergleich zu zufälligen Defektkonfigurationen das Fünfzehnfache erhöht. Das Modell entdeckte zudem räumliche Korrelationen, die die Supraleitung bei 60 Prozent der theoretischen Obergrenze aufrechterhielten, was typische experimentelle Ergebnisse bei weitem übertrifft.",
+      "heading_es": "Aumento de corriente quince veces mayor",
+      "body_es": "Utilizando técnicas de modelado establecidas, los investigadores demostraron que su método incrementa la densidad de corriente máxima de las películas delgadas superconductoras quince veces en comparación con configuraciones de defectos aleatorias. El modelo también descubrió correlaciones espaciales que mantuvieron la superconductividad al 60 por ciento del límite máximo teórico, superando con creces los resultados experimentales típicos."
+    },
+    {
+      "heading_en": "Accelerating Future Clean Energy",
+      "heading_vi": "Thúc đẩy năng lượng sạch tương lai",
+      "body_en": "Fusion reactors expose materials to radiation levels ten times higher than fission reactors. Co-lead author Mouyang Cheng and colleagues believe this computational approach reduces technical risks by accelerating material design. The team plans to test the newly designed materials physically to support the development of commercial fusion power plants.",
+      "body_vi": "Các lò phản ứng nhiệt hạch cho vật liệu tiếp xúc với mức bức xạ cao gấp mười lần so với lò phản ứng phân hạch. Đồng tác giả chính Mouyang Cheng cùng các cộng sự tin rằng phương pháp tính toán này giúp giảm thiểu rủi ro kỹ thuật bằng cách đẩy nhanh quá trình thiết kế vật liệu. Nhóm dự định thử nghiệm vật lý các vật liệu mới thiết kế nhằm hỗ trợ sự phát triển của các nhà máy điện nhiệt hạch thương mại.",
+      "heading_fr": "Accélérer l'énergie propre du futur",
+      "body_fr": "Les réacteurs à fusion exposent les matériaux à des niveaux de radiation dix fois plus élevés que les réacteurs à fission. Le co-auteur principal Mouyang Cheng et ses collègues pensent que cette approche computationnelle réduit les risques techniques en accélérant la conception des matériaux. L'équipe prévoit de tester physiquement les matériaux nouvellement conçus pour soutenir le développement de centrales de fusion commerciales.",
+      "heading_de": "Beschleunigung zukünftiger sauberer Energie",
+      "body_de": "Fusionsreaktoren setzen Materialien Strahlendosen aus, die zehnmal höher sind als bei Spaltungsreaktoren. Der Co-Erstautor Mouyang Cheng und Kollegen sind der Ansicht, dass dieser computergestützte Ansatz technische Risiken durch die Beschleunigung des Materialdesigns verringert. Das Team plant, die neu entworfenen Materialien physisch zu testen, um die Entwicklung kommerzieller Fusionskraftwerke zu unterstützen.",
+      "heading_es": "Aceleración de la energía limpia futura",
+      "body_es": "Los reactores de fusión exponen los materiales a niveles de radiación diez veces superiores a los de los reactores de fisión. El coautor principal Mouyang Cheng y sus colegas creen que este enfoque computacional reduce los riesgos técnicos al acelerar el diseño de materiales. El equipo planea probar físicamente los materiales recién diseñados para respaldar el desarrollo de centrales de fusión comerciales."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT News | Massachusetts Institute of Technology (2027)",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1718619578357-f3825be21d50?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1718619578357-f3825be21d50?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "BoliviaInteligente",
+    "authorUrl": "https://unsplash.com/@boliviainteligente?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/DbucO7M8fXA",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/DbucO7M8fXA/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798775844/pagemoor/covers/ai-approach-boosts-superconducting-magnets-for-fusion-energy-14001.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798775845/pagemoor/covers/ai-approach-boosts-superconducting-magnets-for-fusion-energy-14001-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-14001/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Zach Winn | MIT News"
+    ],
+    "originalTitle": "AI-powered approach could unlock more powerful magnets for fusion energy",
+    "originalUrl": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "publisher": "MIT News | Massachusetts Institute of Technology",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Like a master sculptor chipping away stone to reveal a hidden statue, this algorithm tests thousands of microscopic defect patterns to find the exact arrangement that unlocks maximum magnetic strength. How could your organization apply simulation tools to solve complex design challenges?",
+    "vi": "Giống như một nghệ nhân điêu khắc đẽo đá để tìm ra bức tượng ẩn giấu, thuật toán này kiểm tra hàng ngàn mẫu khuyết tật vi mô để tìm ra bố cục chính xác mở khóa sức mạnh từ tính tối đa. Tổ chức của bạn có thể áp dụng các công cụ mô phỏng như thế nào để giải quyết các thử thách thiết kế phức tạp?",
+    "fr": "Tel un maître sculpteur taillant la pierre pour révéler une statue cachée, cet algorithme teste des milliers de motifs de défauts microscopiques pour trouver l'arrangement exact qui libère une force magnétique maximale. Comment votre organisation pourrait-elle appliquer des outils de simulation pour résoudre des défis de conception complexes ?",
+    "de": "Wie ein meisterhafter Bildhauer, der Stein weghaut, um eine verborgene Statue zu enthüllen, testet dieser Algorithmus Tausende mikroskopischer Defektmuster, um die genaue Anordnung zu finden, die maximale magnetische Stärke freisetzt. Wie könnte deine Organisation Simulationstools nutzen, um komplexe Designherausforderungen zu lösen?",
+    "es": "Al igual que un escultor experto cincela la piedra para revelar una estatua oculta, este algoritmo prueba miles de patrones de defectos microscópicos para encontrar la disposición exacta que libera la máxima fuerza magnética. ¿Cómo podría su organización aplicar herramientas de simulación para resolver desafíos de diseño complejos?"
+  },
+  "applySteps": {
+    "en": [
+      "Identify a complex material design variable.",
+      "Run simulations to test defect arrangements.",
+      "Evaluate current density optimization results."
+    ],
+    "vi": [
+      "Xác định một biến số thiết kế vật liệu phức tạp.",
+      "Chạy mô phỏng để kiểm tra các cách sắp xếp khuyết tật.",
+      "Đánh giá kết quả tối ưu hóa mật độ dòng điện."
+    ],
+    "fr": [
+      "Identifier une variable complexe de conception de matériaux.",
+      "Exécuter des simulations pour tester les arrangements de défauts.",
+      "Évaluer les résultats d'optimisation de la densité de courant."
+    ],
+    "de": [
+      "Identifiziere eine komplexe Materialdesignvariable.",
+      "Führe Simulationen aus, um Defektanordnungen zu testen.",
+      "Evaluiere die Ergebnisse der Stromdichteoptimierung."
+    ],
+    "es": [
+      "Identificar una variable compleja de diseño de materiales.",
+      "Ejecutar simulaciones para probar disposiciones de defectos.",
+      "Evaluar los resultados de optimización de la densidad de corriente."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1718619578357-f3825be21d50?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1718619578357-f3825be21d50?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "BoliviaInteligente",
+      "authorUrl": "https://unsplash.com/@boliviainteligente?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/DbucO7M8fXA",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/DbucO7M8fXA/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1681908571122-97f349e1ace0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1681908571122-97f349e1ace0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Planet Volumes",
+      "authorUrl": "https://unsplash.com/@planetvolumes?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/7dRmpT3vxV8",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/7dRmpT3vxV8/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1718619578410-b4eb7d6a378f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1718619578410-b4eb7d6a378f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "BoliviaInteligente",
+      "authorUrl": "https://unsplash.com/@boliviainteligente?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/OxvNaigTBEo",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/OxvNaigTBEo/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1676724141936-cac320eaaa78?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1676724141936-cac320eaaa78?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Antonio Vivace",
+      "authorUrl": "https://unsplash.com/@avivace?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/vWK1kAVrMO4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/vWK1kAVrMO4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8QUklMjBBcHByb2FjaCUyMEJvb3N0cyUyMFN1cGVyY29uZHVjdGluZyUyME1hZ25ldHMlMjBmb3IlMjBGdXNpb24lMjBFbmVyZ3klMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg3NzU1OTR8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAwBACdASoQABwAPu1kqU4ppaOiMAgBMB2JbACdMoAC/JWatBxxQQZPxeAA/vK7e07zWvfKmrLE+hPbWSZuT+pwuqFA/d4uLCe+YRoBVJ5mFIuHh8KmncH0QWJvMx/ikP3YcCHKBTUpb6ZcyfyU0TktgrtkVrKJ1uwasxWUQT021TJPDNtzOI5QM11J8qlZkKDRlOJsTpLD9mFluoGp+YrtWfgUNLOYqi2ErAw1Vq6nlmAA",
+  "dominant": "#341508",
+  "glossary": {
+    "en": {
+      "superconducting magnets": "Magnets made from materials that conduct electricity without resistance.",
+      "plasma": "A high-energy state of matter composed of charged particles.",
+      "massachusetts institute of technology": "A renowned research university in the United States.",
+      "artificial intelligence": "Computer systems designed to perform tasks typically requiring human intelligence.",
+      "current density": "The amount of electric current flowing per unit area.",
+      "magnetic vortices": "Whirlpool-like patterns of magnetic flux within a superconductor.",
+      "reinforcement learning": "A type of machine learning focused on making sequences of decisions.",
+      "algorithm": "A set of rules or instructions followed by a computer.",
+      "superconducting thin films": "Very thin layers of superconducting materials.",
+      "spatial correlations": "Relationships between features based on their physical locations.",
+      "superconductivity": "The property of zero electrical resistance in certain materials.",
+      "fission reactors": "Nuclear reactors that generate power by splitting heavy atoms."
+    },
+    "vi": {
+      "nam châm siêu dẫn": "Nam châm tạo ra từ trường rất mạnh khi được làm lạnh đến nhiệt độ cực thấp.",
+      "nhiệt hạch": "Phản ứng hạt nhân kết hợp các nguyên tử nhẹ để giải phóng năng lượng lớn.",
+      "plasma": "Trạng thái thứ tư của vật chất gồm các hạt tích điện ở nhiệt độ rất cao.",
+      "trí tuệ nhân tạo": "Công nghệ mô phỏng trí thông minh của con người trên các hệ thống máy tính.",
+      "học tăng cường": "Phương pháp học máy giúp thuật toán tự ra quyết định qua quá trình thử và sai.",
+      "mật độ dòng điện": "Lượng dòng điện chạy qua một diện tích bề mặt vật liệu nhất định.",
+      "màng mỏng siêu dẫn": "Lớp vật liệu siêu dẫn có độ dày cực kỳ nhỏ được chế tạo nhân tạo.",
+      "phân hạch": "Quá trình chia tách hạt nhân nguyên tử nặng để tạo ra năng lượng."
+    },
+    "fr": {
+      "supraconducteurs": "Matériaux capables de conduire l'électricité sans aucune résistance ni perte d'énergie.",
+      "plasma": "Gaz chaud et ionisé composé d'ions et d'électrons libres.",
+      "apprentissage par renforcement": "Méthode d'intelligence artificielle où un agent apprend en interagissant avec son environnement pour maximiser une récompense.",
+      "vortex magnétiques": "Tourbillons de flux magnétique pénétrant dans certains types de supraconducteurs.",
+      "densité de courant": "Quantité de courant électrique traversant une surface donnée.",
+      "films minces": "Couches de matériaux dont l'épaisseur varie de quelques nanomètres à plusieurs micromètres.",
+      "fission": "Réaction nucléaire où un noyau atomique lourd se divise en noyaux plus légers.",
+      "approche computationnelle": "Méthode reposant sur des calculs informatiques et des simulations numériques avancées."
+    },
+    "de": {
+      "supraleitende magnete": "Magnete aus Materialien ohne elektrischen Widerstand zur Einschließung von Plasmabrennstoff.",
+      "plasmabrennstoff": "Extrem heißes ionisiertes Gas, das in Fusionsreaktoren als Brennstoff dient.",
+      "künstlichen intelligenz": "Nachbildung menschlicher Intelligenz durch Computersysteme zur Problemlösung.",
+      "stromdichte": "Elektrischer Strom pro Flächeneinheit in einem Leiter.",
+      "bestärkendem lernen": "Eine Methode des maschinellen Lernens durch Belohnung und Bestrafung.",
+      "algorithmus": "Eindeutige Handlungsanweisung zur Lösung von Problemen durch Computer.",
+      "dünnschichten": "Sehr dünne Materialschichten auf Trägermaterialien.",
+      "supraleitung": "Widerstandsfreier Stromfluss in bestimmten Materialien bei tiefen Temperaturen.",
+      "fusionsreaktoren": "Anlagen zur Erzeugung von Energie durch Kernfusion.",
+      "spaltungsreaktoren": "Kernkraftwerke, die Energie durch Kernspaltung erzeugen.",
+      "materialdesigns": "Gezielte Entwicklung und Gestaltung neuer Materialien mit bestimmten Eigenschaften."
+    },
+    "es": {
+      "imanes superconductores": "Electroimanes hechos de materiales que conducen electricidad sin resistencia cuando se enfrían mucho.",
+      "plasma": "Estado de la materia similar al gas donde los átomos están despojados de sus electrones.",
+      "vórtices magnéticos": "Remolinos diminutos de campo magnético que penetran en los superconductores de tipo dos.",
+      "aprendizaje por refuerzo": "Técnica de inteligencia artificial donde un algoritmo aprende mediante prueba y error.",
+      "superconductividad": "Propiedad de algunos materiales de conducir corriente eléctrica sin ninguna resistencia ni pérdida.",
+      "reactores de fisión": "Instalaciones que generan energía dividiendo núcleos atómicos pesados en otros más ligeros.",
+      "correlaciones espaciales": "Relaciones estadísticas entre la posición de los elementos dentro de un espacio determinado.",
+      "películas delgadas": "Capas de material cuyo grosor varía desde nanómetros hasta varios micrómetros."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2027-01-01T03:35:59.611Z"
+}

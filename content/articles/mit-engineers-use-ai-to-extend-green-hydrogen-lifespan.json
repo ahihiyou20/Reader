@@ -1,0 +1,217 @@
+{
+  "slug": "mit-engineers-use-ai-to-extend-green-hydrogen-lifespan",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=mit-engineers-use-ai-to-extend-green-hydrogen-lifespan",
+  "category": "technology",
+  "tags": [
+    "artificial intelligence",
+    "green hydrogen",
+    "renewable energy",
+    "mit"
+  ],
+  "title": {
+    "en": "MIT Engineers Use AI to Extend Green Hydrogen Lifespan",
+    "vi": "Các kỹ sư MIT dùng trí tuệ nhân tạo để kéo dài tuổi thọ hydro xanh",
+    "fr": "Des ingénieurs du MIT utilisent l'IA pour prolonger la durée de vie de l'hydrogène vert",
+    "de": "MIT-Ingenieure nutzen KI zur Verlängerung der Lebensdauer von grünem Wasserstoff",
+    "es": "Ingenieros del MIT usan IA para prolongar la vida útil del hidrógeno verde"
+  },
+  "hook": {
+    "en": "Green hydrogen holds promise for cutting emissions in heavy industries, but pairing production with renewable energy causes rapid hardware wear. Researchers at the Massachusetts Institute of Technology have built a reinforcement learning system to manage this equipment.",
+    "vi": "Hydro xanh hứa hẹn cắt giảm khí thải trong các ngành công nghiệp nặng, nhưng việc kết hợp sản xuất với năng lượng tái tạo gây mài mòn thiết bị nhanh chóng. Các nhà nghiên cứu tại Viện Công nghệ Massachusetts đã xây dựng một hệ thống học tăng cường để quản lý thiết bị này.",
+    "fr": "L'hydrogène vert promet de réduire les émissions dans l'industrie lourde, mais associer sa production à des énergies renouvelables provoque une usure rapide du matériel. Des chercheurs du Massachusetts Institute of Technology ont conçu un système d'apprentissage par renforcement pour gérer cet équipement.",
+    "de": "Grüner Wasserstoff verspricht Einsparungen bei den Emissionen in der Schwerindustrie, doch die Kopplung der Produktion mit erneuerbaren Energien führt zu schnellem Verschleiß der Hardware. Forscher des Massachusetts Institute of Technology haben ein System zum bestärkenden Lernen entwickelt, um diese Ausrüstung zu steuern.",
+    "es": "El hidrógeno verde promete reducir las emisiones en industrias pesadas, pero combinar su producción con energía renovable causa un desgaste rápido del equipo. Investigadores del Instituto Tecnológico de Massachusetts han creado un sistema de aprendizaje por refuerzo para gestionar este equipo."
+  },
+  "sections": [
+    {
+      "heading_en": "Smart Operation",
+      "heading_vi": "Vận hành thông minh",
+      "body_en": "Engineers designed an artificial intelligence approach that optimizes electrochemical systems {source} to minimize material breakdown. Frequent shutdowns and rapid adjustments degrade internal components quickly. The software balances electricity costs against device preservation.",
+      "body_vi": "Các kỹ sư đã thiết kế một phương pháp trí tuệ nhân tạo giúp tối ưu hóa hệ thống điện hóa {source} nhằm giảm thiểu tình trạng hư hỏng vật liệu. Việc tắt máy thường xuyên và điều chỉnh nhanh chóng làm xuống cấp các linh kiện bên trong. Phần mềm này cân bằng chi phí điện năng với việc bảo quản thiết bị.",
+      "heading_fr": "Un fonctionnement intelligent",
+      "body_fr": "Des ingénieurs ont conçu une approche d'intelligence artificielle qui optimise les systèmes électrochimiques {source} afin de minimiser la dégradation des matériaux. Des arrêts fréquents et des ajustements rapides détériorent rapidement les composants internes. Le logiciel équilibre les coûts de l'électricité et la préservation des appareils.",
+      "heading_de": "Intelligenter Betrieb",
+      "body_de": "Ingenieure entwarfen einen KI-Ansatz, der elektrochemische Systeme {source} optimiert, um den Materialabbau zu minimieren. Häufige Abschaltungen und schnelle Anpassungen zersetzen interne Komponenten rasch. Die Software wägt Stromkosten gegen die Schonung von Geräten ab.",
+      "heading_es": "Operación inteligente",
+      "body_es": "Los ingenieros diseñaron un enfoque de inteligencia artificial que optimiza los sistemas electroquímicos {source} para minimizar el deterioro del material. Las paradas frecuentes y los ajustes rápidos degradan rápidamente los componentes internos. El software equilibra los costos de electricidad frente a la preservación del dispositivo."
+    },
+    {
+      "heading_en": "Lab Findings",
+      "heading_vi": "Kết quả phòng thí nghiệm",
+      "body_en": "Publishing in Nature Chemical Engineering, the team demonstrated a sixty percent reduction in degradation compared to cost-focused models. The system evaluates operating conditions every fifteen minutes to match wholesale market price shifts.",
+      "body_vi": "Được công bố trên tạp chí Nature Chemical Engineering, nhóm nghiên cứu đã chứng minh mức giảm sút độ xuống cấp là sáu mươi phần trăm so với các mô hình tập trung vào chi phí. Hệ thống đánh giá các điều kiện vận hành cứ sau mười lăm phút để khớp với biến động giá thị trường bán buôn.",
+      "heading_fr": "Résultats en laboratoire",
+      "body_fr": "Publiant leurs travaux dans Nature Chemical Engineering, l'équipe a démontré une réduction de soixante pour cent de la dégradation par rapport aux modèles axés uniquement sur les coûts. Le système évalue les conditions de fonctionnement toutes les quinze minutes pour s'adapter aux fluctuations des prix du marché de gros.",
+      "heading_de": "Ergebnisse aus dem Labor",
+      "body_de": "Das Team veröffentlichte in Nature Chemical Engineering eine Verringerung der Abnutzung um sechzig Prozent im Vergleich zu kostenorientierten Modellen. Das System bewertet Betriebsbedingungen alle fünfzehn Minuten, um sich an Schwankungen der Großhandelspreise anzupassen.",
+      "heading_es": "Hallazgos de laboratorio",
+      "body_es": "Publicando en Nature Chemical Engineering, el equipo demostró una reducción del sesenta por ciento en la degradación en comparación con los modelos centrados en los costos. El sistema evalúa las condiciones operativas cada quince minutos para adaptarse a los cambios de precios del mercado mayorista."
+    },
+    {
+      "heading_en": "Broader Use",
+      "heading_vi": "Ứng dụng rộng hơn",
+      "body_en": "The reinforcement learning model acts as a custom controller for physical hardware. Researchers note the underlying approach applies to other energy storage devices such as batteries.",
+      "body_vi": "Mô hình học tăng cường đóng vai trò như một bộ điều khiển tùy chỉnh cho phần cứng vật lý. Các nhà nghiên cứu lưu ý rằng phương pháp cốt lõi này áp dụng cho các thiết bị lưu trữ năng lượng khác như pin.",
+      "heading_fr": "Utilisation élargie",
+      "body_fr": "Le modèle d'apprentissage par renforcement agit comme un contrôleur personnalisé pour le matériel physique. Les chercheurs soulignent que cette approche sous-jacente s'applique à d'autres dispositifs de stockage d'énergie tels que les batteries.",
+      "heading_de": "Breitere Anwendung",
+      "body_de": "Das Modell des bestärkenden Lernens fungiert als maßgeschneiderte Steuerung für physische Hardware. Forscher merken an, dass der zugrundeliegende Ansatz auf andere Energiespeicher wie Batterien anwendbar ist.",
+      "heading_es": "Uso más amplio",
+      "body_es": "El modelo de aprendizaje por refuerzo actúa como un controlador personalizado para el hardware físico. Los investigadores señalan que el enfoque subyacente se aplica a otros dispositivos de almacenamiento de energía, como las baterías."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT News | Massachusetts Institute of Technology (2027)",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://picsum.photos/id/816/1080/1920",
+    "provider": "unsplash",
+    "author": "Jordan McQueen",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/1eWaod96d3k"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Zach Winn | MIT News"
+    ],
+    "originalTitle": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+    "originalUrl": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+    "publisher": "MIT News | Massachusetts Institute of Technology",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review current energy usage schedules during peak pricing hours.",
+      "Identify equipment components that suffer from rapid cycling.",
+      "Test software solutions that automate operational pauses."
+    ],
+    "vi": [
+      "Xem xét lịch sử dụng năng lượng hiện tại trong giờ cao điểm.",
+      "Xác định các bộ phận thiết bị chịu ảnh hưởng từ chu kỳ vận hành nhanh.",
+      "Kiểm thử các giải pháp phần mềm tự động hóa việc tạm dừng vận hành."
+    ],
+    "fr": [
+      "Examiner les programmes actuels de consommation d'énergie pendant les heures de pointe.",
+      "Identifier les composants d'équipement qui souffrent de cycles rapides.",
+      "Tester des solutions logicielles qui automatisent les pauses opérationnelles."
+    ],
+    "de": [
+      "Überprüfe aktuelle Pläne zum Energieverbrauch während der Hauptpreiszeiten.",
+      "Identifiziere Gerätekomponenten, die unter schnellen Taktwechseln leiden.",
+      "Teste Softwarelösungen, die Betriebspausen automatisieren."
+    ],
+    "es": [
+      "Revisa los programas actuales de uso de energía durante las horas de precios máximos.",
+      "Identifica los componentes del equipo que sufren de ciclos rápidos.",
+      "Prueba soluciones de software que automaticen las pausas operativas."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/816/1080/1920",
+      "provider": "unsplash",
+      "author": "Jordan McQueen",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/1eWaod96d3k"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/373/1080/1920",
+      "provider": "unsplash",
+      "author": "Jay Wennington",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/i8CYGnoerR0"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/182/1080/1920",
+      "provider": "unsplash",
+      "author": "Andrea Boldizsar",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/BwgKUh9tN84"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBACdASoQABwAPu1iqk2ppaQiMAgBMB2JZQABFjxIKQOW3x5zWheOJTgAAP79v54P0MfEFPvwLPGW2KrpKsC5cTEidES18IWJfj6m7/suc6Lvl9FgZNnu0j4bpu0IfJ05VoaGQ77Z4Nnfy+35rDAOefCqRVlYQvlviaw/v0Hy4DXn8GW3OR2e20sSU91jh+ive5oeV1+F02Jcj2+MgelNOME+3TPIAAA=",
+  "dominant": "#7a6d65",
+  "glossary": {
+    "en": {
+      "green hydrogen": "Hydrogen produced using renewable energy sources without fossil fuel emissions.",
+      "massachusetts institute of technology": "A prominent research university located in Cambridge, Massachusetts.",
+      "reinforcement learning": "An artificial intelligence method where software learns to make decisions through trial and error.",
+      "electrochemical systems": "Devices that convert chemical energy into electrical energy or vice versa.",
+      "nature chemical engineering": "A scientific journal publishing research related to chemical engineering.",
+      "degradation": "The wearing down or breakdown of materials over time.",
+      "wholesale market price": "The price of electricity when bought in large quantities by distributors.",
+      "custom controller": "A specialized device or program designed to manage specific hardware."
+    },
+    "vi": {
+      "hydro xanh": "Nguồn nhiên liệu sạch sản xuất từ năng lượng tái tạo.",
+      "viện công nghệ massachusetts": "Tổ chức nghiên cứu khoa học và công nghệ hàng đầu tại Mỹ.",
+      "học tăng cường": "Phương pháp trí tuệ nhân tạo học hỏi qua thử và sai để tối ưu hóa quyết định.",
+      "hệ thống điện hóa": "Hệ thống chuyển đổi giữa năng lượng điện và năng lượng hóa học.",
+      "linh kiện": "Các bộ phận cấu thành nên thiết bị hoặc máy móc.",
+      "nature chemical engineering": "Tạp chí khoa học uy tín chuyên ngành kỹ thuật hóa học.",
+      "mô hình": "Hệ thống giả lập hoặc cấu trúc tính toán mô phỏng thực tế.",
+      "thị trường bán buôn": "Thị trường giao dịch năng lượng với quy mô lớn.",
+      "bộ điều khiển": "Thiết bị hoặc phần mềm quản lý và điều tiết hoạt động phần cứng.",
+      "phần cứng": "Các thiết bị và linh kiện vật lý hữu hình của hệ thống.",
+      "lưu trữ năng lượng": "Khả năng giữ lại năng lượng để sử dụng vào thời điểm khác."
+    },
+    "fr": {
+      "hydrogène vert": "Hydrogène produit à partir d'énergies renouvelables sans émissions de carbone.",
+      "apprentissage par renforcement": "Méthode d'intelligence artificielle où un agent apprend par essais et erreurs.",
+      "systèmes électrochimiques": "Dispositifs convertissant l'énergie chimique en électricité ou inversement.",
+      "composants internes": "Pièces constitutives situées à l'intérieur d'un appareil ou d'une machine.",
+      "nature chemical engineering": "Revue scientifique internationale spécialisée dans le génie chimique.",
+      "marché de gros": "Marché où l'énergie est achetée et vendue en grandes quantités.",
+      "matériel physique": "Ensemble des éléments matériels et tangibles d'un système.",
+      "stockage d'énergie": "Procédé permettant de conserver de l'énergie pour une utilisation ultérieure."
+    },
+    "de": {
+      "grüner wasserstoff": "Wasserstoff, der mit Strom aus erneuerbaren Energien klimaschonend hergestellt wird.",
+      "bestärkenden lernens": "Eine Methode der künstlichen Intelligenz, bei der Agenten durch Belohnung und Bestrafung optimale Handlungsweisen lernen.",
+      "elektrochemische systeme": "Anlagen, in denen chemische Reaktionen durch elektrischen Strom ausgelöst oder zur Stromerzeugung genutzt werden.",
+      "hardware": "Die physischen, greifbaren Bestandteile technischer Anlagen und Geräte.",
+      "software": "Programme und digitale Anweisungen, die Computer oder Steuerungssysteme ausführen.",
+      "komponenten": "Einzelne Bauteile oder Module, aus denen ein größeres technisches System zusammengesetzt ist.",
+      "großhandelspreise": "Preise für Waren oder Energie, die in großen Mengen an gewerbliche Abnehmer gehandelt werden.",
+      "energiespeicher": "Vorrichtungen zur Aufbewahrung von Energie für eine spätere Nutzung."
+    },
+    "es": {
+      "hidrógeno verde": "Combustible limpio producido mediante la división del agua utilizando electricidad de fuentes renovables.",
+      "aprendizaje por refuerzo": "Tipo de inteligencia artificial que aprende a tomar decisiones óptimas mediante prueba y error.",
+      "sistemas electroquímicos": "Dispositivos que convierten la energía química en eléctrica o viceversa mediante reacciones.",
+      "hardware": "Conjunto de elementos físicos o materiales que componen un sistema informático o equipo.",
+      "degradación": "Pérdida paulatina de las propiedades y el rendimiento de los materiales o componentes.",
+      "mercado mayorista": "Ámbito comercial donde se compra y vende energía a gran escala entre empresas.",
+      "controlador": "Dispositivo o programa encargado de gestionar y regular el funcionamiento de otro sistema.",
+      "baterías": "Dispositivos que almacenan energía química para liberarla posteriormente en forma de electricidad."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2027-01-01T03:30:59.611Z"
+}
