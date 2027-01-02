@@ -1,0 +1,249 @@
+{
+  "slug": "recurrent-models-return-to-challenge-transformers",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=recurrent-models-return-to-challenge-transformers",
+  "category": "technology",
+  "tags": [
+    "artificial intelligence",
+    "neural networks",
+    "machine learning",
+    "technology"
+  ],
+  "title": {
+    "en": "Recurrent Models Return to Challenge Transformers",
+    "vi": "Mô hình hồi quy trở lại thách thức mô hình máy biến áp",
+    "fr": "Les modèles récurrents reviennent défier les Transformers",
+    "de": "Rekurrente Modelle kehren zurück, um Transformer herauszufordern",
+    "es": "Modelos recurrentes regresan para desafiar a los transformadores"
+  },
+  "hook": {
+    "en": "Traditional artificial intelligence models process information through intensive attention maps that consume vast resources. A forgotten approach called recurrence is now staging a comeback, promising faster speeds and reduced costs for processing long sequences of data. Researchers are combining these methods to build more efficient systems.",
+    "vi": "Các mô hình trí tuệ nhân tạo truyền thống xử lý thông tin thông qua các bản đồ chú ý tốn nhiều tài nguyên. Một phương pháp bị lãng quên gọi là hồi quy hiện đang quay trở lại, hứa hẹn tốc độ nhanh hơn và chi phí thấp hơn cho việc xử lý các chuỗi dữ liệu dài. Các nhà nghiên cứu đang kết hợp các phương pháp này để xây dựng các hệ thống hiệu quả hơn.",
+    "fr": "Les modèles d'intelligence artificielle traditionnels traitent l'information via des cartes d'attention intensives qui consomment de vastes ressources. Une approche oubliée appelée récurrence fait son retour, promettant des vitesses plus rapides et des coûts réduits pour traiter de longues séquences de données. Les chercheurs combinent ces méthodes pour bâtir des systèmes plus efficients.",
+    "de": "Traditionelle Modelle der künstlichen Intelligenz verarbeiten Informationen durch intensive Aufmerksamkeits-Karten, die enorme Ressourcen verschlingen. Ein vergessener Ansatz namens Rekurrenz erlebt nun ein Comeback und verspricht höhere Geschwindigkeiten sowie geringere Kosten bei der Verarbeitung langer Datenströme. Forscher kombinieren diese Methoden, um effizientere Systeme zu bauen.",
+    "es": "Los modelos de inteligencia artificial tradicionales procesan la información mediante mapas de atención intensivos que consumen vastos recursos. Un enfoque olvidado llamado recurrencia está protagonizando un regreso, prometiendo mayor velocidad y menores costos para procesar largas secuencias de datos. Los investigadores están combinando estos métodos para construir sistemas más eficientes."
+  },
+  "sections": [
+    {
+      "heading_en": "How Recurrent Systems Operate",
+      "heading_vi": "Cách thức hoạt động của hệ thống hồi quy",
+      "body_en": "Recurrent neural networks digest data one step at a time, updating an internal state {source}. Carnegie Mellon University computer scientist Albert Gu compares this to human reading, where a person compiles an impression of events rather than memorizing every word. Computation scales linearly rather than quadratically.",
+      "body_vi": "Các mạng thần kinh hồi quy tiêu hóa dữ liệu từng bước một, cập nhật trạng thái bên trong {source}. Nhà khoa học máy tính Albert Gu tại Đại học Carnegie Mellon so sánh điều này với việc đọc sách của con người, nơi một người tổng hợp ấn tượng về các sự kiện thay vì ghi nhớ từng từ. Khối lượng tính toán tăng tuyến tính thay vì theo hàm mũ bình phương.",
+      "heading_fr": "Le fonctionnement des systèmes récurrents",
+      "body_fr": "Les réseaux de neurones récurrents digèrent les données une étape à la fois, mettant à jour un état interne {source}. L'informaticien Albert Gu de l'Université Carnegie Mellon compare cela à la lecture humaine, où une personne compile une impression des événements plutôt que de mémoriser chaque mot. Le calcul évolue de manière linéaire plutôt que quadratique.",
+      "heading_de": "Wie rekurrente Systeme arbeiten",
+      "body_de": "Rekurrente neuronale Netze verarbeiten Daten Schritt für Schritt und aktualisieren dabei einen internen Zustand {source}. Der Informatiker Albert Gu von der Carnegie Mellon University vergleicht dies mit dem menschlichen Lesen, bei dem sich eine Person einen Eindruck von Ereignissen bildet, statt jedes Wort auswendig zu lernen. Die Rechenleistung skaliert linear statt quadratisch.",
+      "heading_es": "Cómo operan los sistemas recurrentes",
+      "body_es": "Las redes neuronales recurrentes digieren los datos un paso a la vez, actualizando un estado interno {source}. El científico informático de la Universidad Carnegie Mellon, Albert Gu, compara esto con la lectura humana, donde una persona recopila una impresión de los acontecimientos en lugar de memorizar cada palabra. El cálculo escala de forma lineal en lugar de cuadrática."
+    },
+    {
+      "heading_en": "Overcoming Early Limitations",
+      "heading_vi": "Vượt qua các hạn chế ban đầu",
+      "body_en": "Early structured state-space models gave equal weight to each token, which hindered accuracy. In 2023, Albert Gu and Tri Dao introduced adjustments allowing models to select which data to retain. Their resulting model, named Mamba, matched transformer quality while operating significantly faster over long contexts.",
+      "body_vi": "Các mô hình không gian trạng thái cấu trúc ban đầu gán trọng số bằng nhau cho mỗi từ mã (*token*), làm giảm độ chính xác. Vào năm 2023, Albert Gu và Tri Dao đã giới thiệu các điều chỉnh cho phép các mô hình chọn dữ liệu nào cần giữ lại. Mô hình kết quả của họ, có tên là Mamba, phù hợp với chất lượng của mô hình máy biến áp trong khi hoạt động nhanh hơn đáng kể trên các ngữ cảnh dài.",
+      "heading_fr": "Surmonter les limites initiales",
+      "body_fr": "Les premiers modèles d'espace d'états structurés accordaient un poids égal à chaque jeton, ce qui entravait la précision. En 2023, Albert Gu et Tri Dao ont introduit des ajustements permettant aux modèles de sélectionner les données à conserver. Leur modèle résultant, nommé Mamba, a égalé la qualité des transformers tout en fonctionnant nettement plus vite sur de longs contextes.",
+      "heading_de": "Frühe Einschränkungen überwinden",
+      "body_de": "Frühe strukturierte Zustandsraummodelle gaben jedem Token das gleiche Gewicht, was die Genauigkeit beeinträchtigte. Im Jahr 2023 führten Albert Gu und Tri Dao Anpassungen ein, die es den Modellen erlaubten auszuwählen, welche Daten beibehalten werden sollen. Ihr daraus resultierendes Modell namens Mamba erreichte die Qualität von Transformern und arbeitete dabei bei langen Kontexten deutlich schneller.",
+      "heading_es": "Superando limitaciones tempranas",
+      "body_es": "Los modelos de espacio de estados estructurados tempranos otorgaban igual peso a cada token, lo que obstaculizaba la precisión. En 2023, Albert Gu y Tri Dao introdujeron ajustes que permitían a los modelos seleccionar qué datos retener. Su modelo resultante, llamado Mamba, igualó la calidad de los transformadores mientras operaba significativamente más rápido en contextos largos."
+    },
+    {
+      "heading_en": "Hybrid Architectures Emerge",
+      "heading_vi": "Các kiến trúc kết hợp xuất hiện",
+      "body_en": "Because attention excels at information recall while state-space models handle continuous streams efficiently, developers are combining them. Companies released hybrid architectures throughout 2025, including AI21 with Jamba and Nvidia with Nemotron-H. Industry experts predict that frontier models will increasingly adopt these hybrid designs.",
+      "body_vi": "Vì cơ chế chú ý xuất sắc trong việc truy xuất thông tin trong khi các mô hình không gian trạng thái xử lý các luồng liên tục hiệu quả, các nhà phát triển đang kết hợp chúng. Các công ty đã phát hành các kiến trúc kết hợp trong suốt năm 2025, bao gồm AI21 với Jamba và Nvidia với Nemotron-H. Các chuyên gia trong ngành dự đoán các mô hình tiên tiến sẽ ngày càng áp dụng các thiết kế kết hợp này.",
+      "heading_fr": "L'émergence d'architectures hybrides",
+      "body_fr": "Puisque l'attention excelle dans le rappel d'informations tandis que les modèles d'espace d'états gèrent efficacement les flux continus, les développeurs les combinent. Les entreprises ont lancé des architectures hybrides tout au long de 2025, notamment AI21 avec Jamba et Nvidia avec Nemotron-H. Les experts de l'industrie prédisent que les modèles de pointe adopteront de plus en plus ces conceptions hybrides.",
+      "heading_de": "Hybride Architekturen entstehen",
+      "body_de": "Da Aufmerksamkeit hervorragend Informationen abruft, während Zustandsraummodelle kontinuierliche Ströme effizient verarbeiten, kombinieren Entwickler beide. Unternehmen veröffentlichten im Laufe des Jahres 2025 hybride Architekturen, darunter AI21 mit Jamba und Nvidia mit Nemotron-H. Branchenexperten prognostizieren, dass zukunftsweisende Modelle diese hybriden Designs verstärkt übernehmen werden.",
+      "heading_es": "Surgen arquitecturas híbridas",
+      "body_es": "Debido a que la atención destaca en la recuperación de información mientras que los modelos de espacio de estados manejan flujos continuos eficientemente, los desarrolladores las están combinando. Las empresas lanzaron arquitecturas híbridas a lo largo de 2025, incluyendo a AI21 con Jamba y a Nvidia con Nemotron-H. Los expertos de la industria predicen que los modelos de frontera adoptarán cada vez más estos diseños híbridos."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "IEEE Spectrum (2026)",
+      "url": "https://spectrum.ieee.org/recurrent-neural-network"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1693712001708-d6ac656ba468?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1693712001708-d6ac656ba468?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Josh Rich",
+    "authorUrl": "https://unsplash.com/@joshrich__?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/eIg3DtEwNAI",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/eIg3DtEwNAI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Matthew Hutson"
+    ],
+    "originalTitle": "Recurrent Neural Networks Are Making a Comeback",
+    "originalUrl": "https://spectrum.ieee.org/recurrent-neural-network",
+    "publisher": "IEEE Spectrum",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Identify tasks requiring long context windows.",
+      "Evaluate hybrid model options for efficiency.",
+      "Test specific workloads on recurrent architectures."
+    ],
+    "vi": [
+      "Xác định các tác vụ yêu cầu cửa sổ ngữ cảnh dài.",
+      "Đánh giá các tùy chọn mô hình kết hợp về hiệu quả.",
+      "Kiểm tra khối lượng công việc cụ thể trên các kiến trúc hồi quy."
+    ],
+    "fr": [
+      "Identifier les tâches nécessitant de longues fenêtres de contexte.",
+      "Évaluer les options de modèles hybrides pour l'efficience.",
+      "Tester des charges de travail spécifiques sur des architectures récurrentes."
+    ],
+    "de": [
+      "Identifiziere Aufgaben, die lange Kontextfenster erfordern.",
+      "Evaluiere hybride Modelloptionen im Hinblick auf Effizienz.",
+      "Teste spezifische Arbeitslasten auf rekurrenten Architekturen."
+    ],
+    "es": [
+      "Identificar tareas que requieran ventanas de contexto largas.",
+      "Evaluar opciones de modelos híbridos en busca de eficiencia.",
+      "Probar cargas de trabajo específicas en arquitecturas recurrentes."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1693712001708-d6ac656ba468?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1693712001708-d6ac656ba468?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Josh Rich",
+      "authorUrl": "https://unsplash.com/@joshrich__?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/eIg3DtEwNAI",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/eIg3DtEwNAI/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1658233427329-9d72b824e144?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFJlY3VycmVudCUyME1vZGVscyUyMFJldHVybiUyMHRvJTIwQ2hhbGxlbmdlJTIwVHJhbnNmb3JtZXJzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MzM5MzE2fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1658233427329-9d72b824e144?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFJlY3VycmVudCUyME1vZGVscyUyMFJldHVybiUyMHRvJTIwQ2hhbGxlbmdlJTIwVHJhbnNmb3JtZXJzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MzM5MzE2fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "John Carlo Tubelleza",
+      "authorUrl": "https://unsplash.com/@jctubelleza?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/YaNeisj21X0",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/YaNeisj21X0/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFJlY3VycmVudCUyME1vZGVscyUyMFJldHVybiUyMHRvJTIwQ2hhbGxlbmdlJTIwVHJhbnNmb3JtZXJzJTIwdGVjaG5vbG9neXxlbnwxfDF8fHwxNzk4MzM5MzE2fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1616397752794-349147c0365e?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1616397752794-349147c0365e?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Amr Taha™",
+      "authorUrl": "https://unsplash.com/@amr_taha?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/k-w-Q4RXO_k",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/k-w-Q4RXO_k/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1771775606199-17b97401dc49?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1771775606199-17b97401dc49?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Erik Mclean",
+      "authorUrl": "https://unsplash.com/@introspectivedsgn?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Oy0UflDX4vo",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Oy0UflDX4vo/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8UmVjdXJyZW50JTIwTW9kZWxzJTIwUmV0dXJuJTIwdG8lMjBDaGFsbGVuZ2UlMjBUcmFuc2Zvcm1lcnMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgzMzkzMTZ8MA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAQBQCdASoQABwAPu1yrU+pp6QiMAgBMB2JbACdMoAvQTQKP116imU+DpDHcJat1dGAAP7avAFaeiKs7wXJA/c/64lkQWiulRqTTvzOZKnVolBMk6QfilkMhAbE5VlXXhQJKz9pEX30lXrfFWDRWdOf52Uu/+b+cP/JO9ln7oXBVSCoFWa6t8WrV2T8zn3YTJ4lPGRSjZhCGs29kbItYDllVhh+1BhUlJAqCnOf/9qv8AAA",
+  "dominant": "#2a484c",
+  "glossary": {
+    "en": {
+      "transformers": "AI models that process information through intensive attention maps consuming vast resources.",
+      "recurrence": "A forgotten computing approach staging a comeback to process long data sequences efficiently.",
+      "recurrent neural networks": "Systems that digest data one step at a time while updating an internal state.",
+      "carnegie mellon university": "An academic institution employing computer scientist Albert Gu.",
+      "albert gu": "A computer scientist who compared recurrent data processing to human reading habits.",
+      "structured state-space models": "Early computational models that initially gave equal weight to each token.",
+      "tri dao": "A researcher who partnered in 2023 to introduce model adjustments for data retention.",
+      "mamba": "A model matching transformer quality while operating significantly faster over long contexts.",
+      "hybrid architectures": "Combined systems uniting attention and state-space models for efficient continuous streams.",
+      "ai21": "A company that released a hybrid architecture called Jamba.",
+      "jamba": "A hybrid architecture released by AI21 during 2025.",
+      "nvidia": "A company that released a hybrid architecture named Nemotron-H.",
+      "nemotron-h": "A hybrid model released by Nvidia throughout 2025."
+    },
+    "vi": {
+      "hồi quy": "Phương pháp xử lý dữ liệu từng bước một thay vì toàn bộ cùng lúc.",
+      "mô hình máy biến áp": "Kiến trúc trí tuệ nhân tạo dùng cơ chế chú ý để xử lý thông tin văn bản.",
+      "mạng thần kinh hồi quy": "Hệ thống tính toán xử lý thông tin tuần tự và cập nhật trạng thái nội bộ.",
+      "trạng thái bên trong": "Bộ nhớ lưu trữ thông tin tổng hợp của mô hình sau từng bước xử lý.",
+      "tăng tuyến tính": "Mức độ tài nguyên tăng theo tỷ lệ thuận thẳng với kích thước dữ liệu.",
+      "hàm mũ bình phương": "Mức độ tài nguyên tăng rất nhanh theo bình phương độ dài dữ liệu.",
+      "mô hình không gian trạng thái": "Hệ thống toán học mô tả động lực của chuỗi dữ liệu qua các trạng thái.",
+      "token": "Đơn vị dữ liệu nhỏ nhất như từ hoặc ký tự mà mô hình AI xử lý.",
+      "mamba": "Mô hình không gian trạng thái cải tiến do Albert Gu và Tri Dao tạo ra.",
+      "ngữ cảnh dài": "Khả năng xử lý lượng thông tin văn bản lớn trong một lần phân tích.",
+      "cơ chế chú ý": "Kỹ thuật giúp AI tập trung vào các phần quan trọng nhất của dữ liệu.",
+      "kiến trúc kết hợp": "Thiết kế hệ thống AI kết hợp nhiều phương pháp xử lý dữ liệu khác nhau."
+    },
+    "fr": {
+      "récurrence": "Approche informatique traitant les données de manière séquentielle, étape par étape, en maintenant un état interne.",
+      "réseaux de neurones": "Systèmes informatiques inspirés du cerveau biologique utilisés pour l'apprentissage automatique et l'intelligence artificielle.",
+      "état interne": "Mémoire dynamique d'un modèle qui résume l'information accumulée au fil des étapes de traitement.",
+      "jeton": "Unité de base de texte ou de données manipulée par les modèles de traitement du langage naturel.",
+      "mamba": "Modèle d'intelligence artificielle basé sur l'espace d'états développé par Albert Gu et Tri Dao.",
+      "architectures hybrides": "Systèmes combinant plusieurs types de mécanismes neuronaux, comme l'attention et la récurrence, pour optimiser les performances.",
+      "jamba": "Modèle hybride innovant publié par l'entreprise AI21 pour améliorer le traitement des données.",
+      "nemotron-h": "Architecture hybride développée par Nvidia pour répondre aux exigences des charges de travail modernes."
+    },
+    "de": {
+      "transformer": "Eine gängige KI-Architektur, die auf Aufmerksamkeit mechanisms basiert und sehr rechenintensiv ist.",
+      "rekurrenz": "Ein Ansatz in der Datenverarbeitung, bei dem Informationen nacheinander statt gleichzeitig analysiert werden.",
+      "neuronale netze": "Vom menschlichen Gehirn inspirierte Rechenmodelle für maschinelles Lernen.",
+      "zustandsraummodelle": "Mathematische Modelle zur Beschreibung dynamischer Systeme über interne Zustände.",
+      "token": "Ein kleiner Textabschnitt, etwa ein Wort oder ein Wortteil, den KI-Modelle verarbeiten.",
+      "mamba": "Ein 2023 eingeführtes Modell, das hohe Geschwindigkeit mit der Qualität von Transformern verbindet.",
+      "hybride architekturen": "Systeme, die verschiedene technologische Ansätze wie Aufmerksamkeit und Rekurrenz kombinieren.",
+      "kontextfenster": "Die Menge an Text, die ein KI-Modell gleichzeitig berücksichtigen kann."
+    },
+    "es": {
+      "inteligencia artificial": "Sistemas informáticos que simulan procesos cognitivos humanos.",
+      "mapas de atención": "Mecanismos que evalúan la importancia relativa de diferentes partes de los datos.",
+      "secuencias": "Conjuntos ordenados de datos procesados consecutivamente.",
+      "redes neuronales recurrentes": "Arquitecturas que procesan datos secuencialmente usando un estado interno.",
+      "estado interno": "Memoria acumulada que representa la información procesada previamente.",
+      "lineal": "Crecimiento proporcional y directo del costo computacional respecto a los datos.",
+      "cuadrática": "Crecimiento exponencial y pesado del cálculo según aumentan los datos.",
+      "espacio de estados estructurados": "Modelos matemáticos para representar sistemas dinámicos eficientemente.",
+      "token": "Fragmento básico de texto procesado por modelos de lenguaje.",
+      "transformadores": "Arquitectura de IA dominante basada en mecanismos de atención.",
+      "arquitecturas híbridas": "Sistemas que combinan atención y recurrencia."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-27T02:20:15.588Z"
+}

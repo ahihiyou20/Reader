@@ -1,0 +1,248 @@
+{
+  "slug": "brain-accurately-calculates-its-own-sensory-uncertainty",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=brain-accurately-calculates-its-own-sensory-uncertainty",
+  "category": "psychology",
+  "tags": [
+    "neuroscience",
+    "perception",
+    "mit",
+    "brain"
+  ],
+  "title": {
+    "en": "Brain Accurately Calculates Its Own Sensory Uncertainty",
+    "vi": "Bộ não tính toán chính xác mức độ bất định của cảm giác",
+    "fr": "Le cerveau calcule avec précision sa propre incertitude sensorielle",
+    "de": "Das Gehirn berechnet seine eigene sensorische Unsicherheit präzise",
+    "es": "El cerebro calcula con precisión su propia incertidumbre sensorial"
+  },
+  "hook": {
+    "en": "When sensory inputs are unclear, human brains accurately track their own level of doubt {source}. Researchers at the Massachusetts Institute of Technology built a computational model demonstrating that people evaluate perception confidence much like neural networks do.",
+    "vi": "Khi các thông tin giác quan không rõ ràng, bộ não con người vẫn đánh giá chính xác mức độ nghi ngờ của chính mình {source}. Các nhà nghiên cứu tại Viện Công nghệ Massachusetts đã xây dựng một mô hình tính toán cho thấy con người đánh giá độ tự tin trong nhận thức rất giống cách hoạt động của mạng lưới thần kinh.",
+    "fr": "Lorsque les entrées sensorielles sont floues, le cerveau humain évalue avec précision son propre niveau de doute {source}. Des chercheurs du Massachusetts Institute of Technology ont élaboré un modèle informatique démontrant que les gens évaluent la confiance dans leur perception tout comme le font les réseaux de neurones.",
+    "de": "Sind Sinneseindrücke unklar, erfasst das menschliche Gehirn das eigene Maß an Zweifel präzise {source}. Forschende am Massachusetts Institute of Technology entwickelten ein Computermodell, das zeigt, dass Menschen ihre Wahrnehmungssicherheit ganz ähnlich wie neuronale Netze bewerten.",
+    "es": "Cuando las entradas sensoriales no son claras, los cerebros humanos rastrean con precisión su propio nivel de duda {source}. Investigadores del Instituto Tecnológico de Massachusetts construyeron un modelo computacional que demuestra que las personas evalúan la confianza en la percepción de manera muy similar a como lo hacen las redes neuronales."
+  },
+  "sections": [
+    {
+      "heading_en": "Modeling Confidence",
+      "heading_vi": "Mô hình hóa độ tự tin",
+      "body_en": "Scientists trained neural networks to output a distribution of answers instead of a single guess. When tasks are difficult, these models generate a broad range of predictions. The team tested the models on sound localization and pitch perception tasks.",
+      "body_vi": "Các nhà khoa học huấn luyện mạng lưới thần kinh (*neural networks*) đưa ra một phân phối các câu trả lời thay vì một phỏng đoán đơn lẻ. Khi các nhiệm vụ trở nên khó khăn, những mô hình này tạo ra một dải dự đoán rộng. Nhóm nghiên cứu đã kiểm tra các mô hình trên các nhiệm vụ định vị âm thanh và nhận thức cao độ.",
+      "heading_fr": "Modélisation de la confiance",
+      "body_fr": "Des scientifiques ont entraîné des réseaux de neurones à produire une distribution de réponses au lieu d'une seule estimation. Lorsque les tâches sont difficiles, ces modèles génèrent un large éventail de prédictions. L'équipe a testé ces modèles sur des tâches de localisation sonore et de perception de la hauteur tonale.",
+      "heading_de": "Modellierung von Zuversicht",
+      "body_de": "Wissenschaftler trainierten neuronale Netze darauf, anstelle einer einzelnen Vermutung eine Verteilung von Antworten auszugeben. Bei schwierigen Aufgaben generieren diese Modelle ein breites Spektrum an Vorhersagen. Das Team testete die Modelle anhand von Aufgaben zur Schalllokalisation und Tonhöhenwahrnehmung.",
+      "heading_es": "Modelado de la confianza",
+      "body_es": "Los científicos entrenaron redes neuronales para generar una distribución de respuestas en lugar de una sola conjetura. Cuando las tareas son difíciles, estos modelos generan un amplio rango de predicciones. El equipo probó los modelos en tareas de localización de sonidos y percepción de tonos."
+    },
+    {
+      "heading_en": "Human Testing",
+      "heading_vi": "Thử nghiệm trên con người",
+      "body_en": "Human volunteers performed the same auditory tasks and placed financial bets to measure their confidence. Participants displayed high confidence when pitch and location were clear, while showing lower confidence during ambiguous conditions.",
+      "body_vi": "Các tình nguyện viên thực hiện các nhiệm vụ thính giác tương tự và đặt cược tiền để đo lường độ tự tin của họ. Những người tham gia thể hiện độ tự tin cao khi cao độ và vị trí rõ ràng, đồng thời cho thấy mức độ tự tin thấp hơn trong các điều kiện mơ hồ.",
+      "heading_fr": "Tests sur l'humain",
+      "body_fr": "Des volontaires humains ont réalisé les mêmes tâches auditives et ont placé des paris financiers pour mesurer leur degré de confiance. Les participants ont affiché une grande certitude lorsque la hauteur et l'emplacement étaient évidents, tout en manifestant une moindre assurance dans des conditions ambiguës.",
+      "heading_de": "Tests mit menschlichen Probanden",
+      "body_de": "Menschliche Freiwillige führten dieselben auditiven Aufgaben durch und schlossen finanzielle Wetten ab, um ihre Zuversicht zu messen. Die Teilnehmenden zeigten ein hohes Vertrauen in ihre Urteile, wenn Tonhöhe und Ort eindeutig waren, während sie unter mehrdeutigen Bedingungen eine geringere Zuversicht an den Tag legten.",
+      "heading_es": "Pruebas en humanos",
+      "body_es": "Voluntarios humanos realizaron las mismas tareas auditivas y realizaron apuestas financieras para medir su confianza. Los participantes mostraron una alta confianza cuando el tono y la ubicación eran claros, mientras que mostraron menor confianza durante condiciones ambiguas."
+    },
+    {
+      "heading_en": "Future Directions",
+      "heading_vi": "Hướng nghiên cứu tiếp theo",
+      "body_en": "The study indicates that human uncertainty estimates match the true ambiguity of sensory tasks. Researchers plan to investigate how the brain handles multiple simultaneous sounds and speech recognition in noisy environments.",
+      "body_vi": "Nghiên cứu chỉ ra rằng các ước tính bất định của con người khớp với mức độ mơ hồ thực tế của các nhiệm vụ giác quan. Các nhà nghiên cứu dự định tìm hiểu cách bộ não xử lý nhiều âm thanh đồng thời và nhận diện giọng nói trong môi trường ồn ào.",
+      "heading_fr": "Perspectives d'avenir",
+      "body_fr": "L'étude indique que les estimations d'incertitude humaine correspondent à la véritable ambiguïté des tâches sensorielles. Les chercheurs prévoient d'étudier comment le cerveau gère plusieurs sons simultanés ainsi que la reconnaissance vocale dans des environnements bruyants.",
+      "heading_de": "Zukünftige Forschungsrichtungen",
+      "body_de": "Die Studie deutet darauf hin, dass die menschliche Einschätzung von Unsicherheit mit der tatsächlichen Mehrdeutigkeit sensorischer Aufgaben übereinstimmt. Die Forschenden planen zu untersuchen, wie das Gehirn mehrere gleichzeitige Geräusche sowie die Spracherkennung in lauten Umgebungen bewältigt.",
+      "heading_es": "Direcciones futuras",
+      "body_es": "El estudio indica que las estimaciones de incertidumbre humana coinciden con la verdadera ambigüedad de las tareas sensoriales. Los investigadores planean investigar cómo el cerebro maneja múltiples sonidos simultáneos y el reconocimiento del habla en entornos ruidosos."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT News | Massachusetts Institute of Technology (2026)",
+      "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1635321856029-68a8cbae50fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1635321856029-68a8cbae50fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "OMK",
+    "authorUrl": "https://unsplash.com/@whyomywhy?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/YQkT1zNMSWw",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/YQkT1zNMSWw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Anne Trafton | MIT News"
+    ],
+    "originalTitle": "Study finds the brain knows when its sensory perceptions may be off",
+    "originalUrl": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+    "publisher": "MIT News | Massachusetts Institute of Technology",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "keyPoint": {
+    "en": "Think of the brain as an internal weather forecaster that not only predicts rain but also accurately states how sure it is about the forecast. Can you recall a time when you misjudged a sound in the dark and realized your mistake immediately?",
+    "vi": "Hãy hình dung bộ não giống như một dự báo viên thời tiết nội tâm, người không chỉ dự đoán mưa mà còn nêu chính xác mức độ chắc chắn của họ về dự báo đó. [p:Bạn có thể nhớ lại một lần nhầm lẫn âm thanh trong bóng tối và nhận ra sai lầm ngay lập tức không?]",
+    "fr": "Considérez le cerveau comme un météorologue interne qui ne se contente pas de prédire la pluie, mais indique aussi avec exactitude son degré de certitude face à cette prévision. Vous souvenez-vous d'un moment où vous avez mal interprété un son dans l'obscurité tout en réalisant votre erreur immédiatement ?",
+    "de": "Stell dir das Gehirn wie einen internen Wetterbericht vor, der nicht nur Regen voraussagt, sondern auch präzise angibt, wie sicher diese Vorhersage ist. Erinnerst du dich an eine Situation, in der du ein Geräusch im Dunkeln falsch eingeschätzt und deinen Irrtum sofort bemerkt hast?",
+    "es": "Piense en el cerebro como un pronosticador meteorológico interno que no solo predice la lluvia, sino que también afirma con precisión qué tan seguro está sobre el pronóstico. ¿Puede recordar un momento en el que juzgó mal un sonido en la oscuridad y se dio cuenta de su error de inmediato?"
+  },
+  "applySteps": {
+    "en": [
+      "Test your sound localization by identifying a beep in your home",
+      "Notice when environmental noise makes perception ambiguous",
+      "Assess your own confidence before acting on sensory guesses"
+    ],
+    "vi": [
+      "Kiểm tra khả năng định vị âm thanh bằng cách xác định tiếng bíp trong nhà",
+      "Lưu ý thời điểm tiếng ồn môi trường làm cho nhận thức trở nên mơ hồ",
+      "Đánh giá độ tự tin của chính bạn trước khi hành động dựa trên phỏng đoán giác quan"
+    ],
+    "fr": [
+      "Testez votre localisation sonore en identifiant un signal bip chez vous.",
+      "Observez le moment où le bruit environnemental rend la perception ambiguë.",
+      "Évaluez votre propre niveau de confiance avant d'agir sur la base de suppositions sensorielles."
+    ],
+    "de": [
+      "Teste deine Schalllokalisation, indem du einen Signalton in deinem Zuhause ortest",
+      "Achte darauf, wann Umgebungsgeräusche deine Wahrnehmung mehrdeutig machen",
+      "Schätze deine eigene Zuversicht ein, bevor du nach bloßen Sinneseindrücken handelst"
+    ],
+    "es": [
+      "Pruebe su localización de sonido identificando un pitido en su hogar",
+      "Observe cuándo el ruido ambiental hace que la percepción sea ambigua",
+      "Evalúe su propia confianza antes de actuar basándose en conjeturas sensoriales"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1635321856029-68a8cbae50fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1635321856029-68a8cbae50fe?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "OMK",
+      "authorUrl": "https://unsplash.com/@whyomywhy?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/YQkT1zNMSWw",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/YQkT1zNMSWw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1728675438151-40eda12b38f4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTR8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1728675438151-40eda12b38f4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTR8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Yuvraj Singh Parmar",
+      "authorUrl": "https://unsplash.com/@ysp_19?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/fNdg4FcdzLo",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/fNdg4FcdzLo/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTR8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1714925240595-2ca3bebf91cd?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1714925240595-2ca3bebf91cd?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Europeana",
+      "authorUrl": "https://unsplash.com/@europeana?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/WeQjaW1kkdU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/WeQjaW1kkdU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTN8fEJyYWluJTIwQWNjdXJhdGVseSUyMENhbGN1bGF0ZXMlMjBJdHMlMjBPd24lMjBTZW5zb3J5JTIwVW5jZXJ0YWludHklMjBwc3ljaG9sb2d5fGVufDF8MXx8fDE3OTg2MDE4Mjh8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1728675437273-d83d4cfaf938?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QnJhaW4lMjBBY2N1cmF0ZWx5JTIwQ2FsY3VsYXRlcyUyMEl0cyUyME93biUyMFNlbnNvcnklMjBVbmNlcnRhaW50eSUyMHBzeWNob2xvZ3l8ZW58MXwxfHx8MTc5ODYwMTgyOHww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1728675437273-d83d4cfaf938?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QnJhaW4lMjBBY2N1cmF0ZWx5JTIwQ2FsY3VsYXRlcyUyMEl0cyUyME93biUyMFNlbnNvcnklMjBVbmNlcnRhaW50eSUyMHBzeWNob2xvZ3l8ZW58MXwxfHx8MTc5ODYwMTgyOHww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Yuvraj Singh Parmar",
+      "authorUrl": "https://unsplash.com/@ysp_19?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/9GoOkNAEcCQ",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/9GoOkNAEcCQ/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8QnJhaW4lMjBBY2N1cmF0ZWx5JTIwQ2FsY3VsYXRlcyUyMEl0cyUyME93biUyMFNlbnNvcnklMjBVbmNlcnRhaW50eSUyMHBzeWNob2xvZ3l8ZW58MXwxfHx8MTc5ODYwMTgyOHww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JZQAAYcxIVVBMng033NIIAP7uouzr+EF7+ur8actImbBpsMsjtHQtyDFCar/jIf4OUVam/FeMaJvR5AvDMfm8KiG4pWyjRcUjrH1u0cn11ySpCkIAAA==",
+  "dominant": "#161414",
+  "glossary": {
+    "en": {
+      "sensory inputs": "Information received through the senses from the external environment.",
+      "computational model": "A mathematical representation used to simulate complex processes on a computer.",
+      "neural networks": "Computing systems inspired by biological neural networks that constitute animal brains.",
+      "perception": "The ability to see, hear, or become aware of something through the senses.",
+      "distribution": "A spread of various possible answers or outcomes generated by the model.",
+      "sound localization": "The process of determining the location of a sound source.",
+      "pitch perception": "The ability to interpret the frequency of sounds as high or low.",
+      "auditory tasks": "Activities related to hearing and processing sound.",
+      "ambiguous": "Open to more than one interpretation; unclear or doubtful.",
+      "speech recognition": "The technology or ability to identify and translate spoken words."
+    },
+    "vi": {
+      "thông tin giác quan": "Dữ liệu thu nhận từ các giác quan của cơ thể.",
+      "viện công nghệ massachusetts": "Một trường đại học nghiên cứu hàng đầu tại Hoa Kỳ.",
+      "mô hình tính toán": "Hệ thống giả lập bằng toán học để nghiên cứu hiện tượng.",
+      "mạng lưới thần kinh": "Hệ thống mô phỏng cách hoạt động của tế bào não.",
+      "phân phối": "Sự sắp xếp các kết quả theo xác suất xảy ra.",
+      "định vị âm thanh": "Khả năng xác định phương hướng phát ra của tiếng động.",
+      "nhận thức cao độ": "Khả năng cảm nhận tần số cao thấp của âm thanh.",
+      "tình nguyện viên": "Người tự nguyện tham gia vào các thí nghiệm khoa học.",
+      "nhiệm vụ thính giác": "Các bài kiểm tra liên quan đến khả năng nghe.",
+      "ước tính bất định": "Sự phỏng đoán mức độ không chắc chắn của sự việc."
+    },
+    "fr": {
+      "réseaux de neurones": "Systèmes informatiques inspirés du cerveau biologique et conçus pour analyser des données.",
+      "localisation sonore": "Capacité à déterminer la provenance spatiale d'un son dans l'environnement.",
+      "hauteur tonale": "Attribut de la perception auditive permettant de classer les sons du grave à l'aigu.",
+      "incertitude sensorielle": "Doute ou manque de précision lié aux informations perçues par nos sens.",
+      "modèle informatique": "Représentation mathématique et numérique conçue pour simuler un phénomène réel.",
+      "distribution de réponses": "Ensemble de plusieurs solutions possibles associées à des probabilités variées.",
+      "reconnaissance vocale": "Capacité technologique ou biologique à identifier et comprendre la parole humaine.",
+      "ambiguïté": "Caractère de ce qui peut être compris ou interprété de plusieurs manières."
+    },
+    "de": {
+      "sensorische unsicherheit": "Das Maß an Zweifel oder Ungenauigkeit bei der Verarbeitung von Sinnesreizen im Nervensystem.",
+      "computermodell": "Eine mathematische oder softwarebasierte Simulation zur Nachbildung biologischer oder kognitiver Prozesse.",
+      "neuronale netze": "Rechenmodelle, die von biologischen Nervensystemen inspiriert sind und Muster in Daten erkennen.",
+      "wahrnehmungssicherheit": "Der Grad des subjektiven Vertrauens einer Person in die Korrektheit ihrer Sinneseindrücke.",
+      "schalllokalisation": "Die Fähigkeit des Gehörs, die Richtung und Entfernung einer Schallquelle im Raum zu bestimmen.",
+      "tonhöhenwahrnehmung": "Die sensorische Fähigkeit, die Schwingungsfrequenz eines Tons wahrzunehmen und zuzuordnen.",
+      "mehrdeutigkeit": "Eine unklare sensorische Informationslage, die mehrere unterschiedliche Interpretationen zulässt.",
+      "spracherkennung": "Das Erkennen und Verstehen gesprochener Wörter trotz störender Hintergrundgeräusche."
+    },
+    "es": {
+      "incertidumbre sensorial": "Duda o falta de certeza en la información percibida por los sentidos.",
+      "redes neuronales": "Modelos computacionales inspirados en el sistema nervioso biológico.",
+      "distribución": "Conjunto de posibles resultados y sus probabilidades asociadas.",
+      "localización de sonidos": "Capacidad para determinar la dirección de origen de un sonido.",
+      "percepción de tonos": "Habilidad para identificar y diferenciar la altura de los sonidos.",
+      "condiciones ambiguas": "Situaciones confusas que permiten múltiples interpretaciones posibles.",
+      "tareas sensoriales": "Actividades que ponen a prueba el procesamiento de estímulos físicos.",
+      "reconocimiento del habla": "Capacidad de un sistema para identificar y comprender la voz humana."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "summary",
+      "keyPoint",
+      "applySteps",
+      "es"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-30T03:24:49.067Z"
+}

@@ -1,0 +1,248 @@
+{
+  "slug": "physicists-detect-atoms-remotely-using-hybrid-light-particle",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=physicists-detect-atoms-remotely-using-hybrid-light-particle",
+  "category": "science",
+  "tags": [
+    "quantum computing",
+    "physics",
+    "mit"
+  ],
+  "title": {
+    "en": "Physicists Detect Atoms Remotely Using Hybrid Light Particles",
+    "vi": "Các nhà vật lý phát hiện nguyên tử từ xa bằng hạt ánh sáng lai",
+    "fr": "Des physiciens détectent des atomes à distance grâce à des particules de lumière hybrides",
+    "de": "Physiker detektieren Atome berührungslos mit hybriden Lichtteilchen",
+    "es": "Físicos detectan átomos de forma remota usando partículas de luz híbridas"
+  },
+  "hook": {
+    "en": "Measuring quantum states usually destroys them, creating a major bottleneck for quantum processors. Researchers at the Massachusetts Institute of Technology recently found a way to inspect a single atom using light passing entirely outside of it {source}, potentially speeding up future device operations.",
+    "vi": "Việc đo trạng thái lượng tử thường phá hủy chúng, tạo ra điểm nghẽn lớn cho các bộ xử lý lượng tử. Các nhà nghiên cứu tại Viện Công nghệ Massachusetts gần đây tìm ra cách kiểm tra một nguyên tử đơn lẻ bằng ánh sáng đi hoàn toàn bên ngoài nó {source}, qua đó có thể đẩy nhanh hoạt động của thiết bị trong tương lai.",
+    "fr": "Mesurer des états quantiques les détruit généralement, ce qui crée un obstacle majeur pour les processeurs quantiques. Des chercheurs du Massachusetts Institute of Technology ont récemment trouvé un moyen d'inspecter un atome unique en utilisant de la lumière passant entièrement à l'extérieur de celui-ci {source}, ce qui pourrait accélérer les futures opérations des appareils.",
+    "de": "Das Messen von Quantenzuständen zerstört diese meist, was ein großes Nadelöhr für Quantenprozessoren darstellt. Forscher des Massachusetts Institute of Technology fanden kürzlich einen Weg, ein einzelnes Atom mithilfe von Licht zu inspizieren, das komplett außerhalb an ihm vorbeifliegt {source}, wodurch künftige Geräteoperationen möglicherweise beschleunigt werden.",
+    "es": "Medir estados cuánticos normalmente los destruye, lo que crea un gran cuello de botella para los procesadores cuánticos. Investigadores del Instituto de Tecnología de Massachusetts encontraron recientemente una manera de inspeccionar un solo átomo usando luz que pasa enteramente por fuera de él {source}, lo que podría acelerar las futuras operaciones de los dispositivos."
+  },
+  "sections": [
+    {
+      "heading_en": "Forming hybrid particles",
+      "heading_vi": "Tạo hạt lai",
+      "body_en": "Photons normally pass through each other without colliding. The team directed photons through a dense cloud of highly excited Rydberg atoms. This process turned the light into polaritons (*polaritons*), which are quasiparticles combining the speed of photons with the strong interactions characteristic of matter.",
+      "body_vi": "Photon thông thường xuyên qua nhau mà không va chạm. Nhóm nghiên cứu điều hướng photon qua đám mây dày đặc các nguyên tử kích thích cao (*Rydberg atoms*). Quá trình này biến ánh sáng thành polariton (*polaritons*), là những chuẩn hạt kết hợp tốc độ của photon với khả năng tương tác mạnh đặc trưng của vật chất.",
+      "heading_fr": "Formation de particules hybrides",
+      "body_fr": "Les photons traversent normalement les uns les autres sans entrer en collision. L'équipe a dirigé des photons à travers un nuage dense d'atomes de Rydberg hautement excités. Ce processus a transformé la lumière en polaritons (*polaritons*), qui sont des quasi-particules combinant la vitesse des photons avec les fortes interactions caractéristiques de la matière.",
+      "heading_de": "Hybride Teilchen erzeugen",
+      "body_de": "Photonen durchqueren einander normalerweise, ohne zu kollidieren. Das Team leitete Photonen durch eine dichte Wolke stark angeregter Rydberg-Atome. Dieser Prozess verwandelte das Licht in Polaritonen (*Polaritonen*), bei denen es sich um Quasienteilchen handelt, die die Geschwindigkeit von Photonen mit den für Materie charakteristischen starken Wechselwirkungen kombinieren.",
+      "heading_es": "Formación de partículas híbridas",
+      "body_es": "Los fotones normalmente se cruzan sin colisionar. El equipo dirigió fotones a través de una nube densa de átomos de Rydberg altamente excitados. Este proceso convirtió la luz en polaritons (*polaritons*), que son cuasipartículas que combinan la velocidad de los fotones con las fuertes interacciones características de la materia."
+    },
+    {
+      "heading_en": "Observing quantum transitions",
+      "heading_vi": "Quan sát chuyển đổi lượng tử",
+      "body_en": "When researchers placed a separate atom outside the beam, they observed three distinct interaction ranges. At moderate spacing, the atom began jumping fully toward the polaritons and back. This shift revealed the exact boundary where classical behavior transitions into quantum dynamics.",
+      "body_vi": "Khi đặt một nguyên tử riêng biệt bên ngoài luồng sáng, nhóm nghiên cứu quan sát thấy ba khoảng tương tác rõ rệt. Ở khoảng cách vừa phải, nguyên tử bắt đầu nhảy hoàn toàn về phía các polariton rồi quay lại. Sự thay đổi này cho thấy ranh giới chính xác nơi hành vi cổ điển chuyển thành động lực học lượng tử.",
+      "heading_fr": "Observation des transitions quantiques",
+      "body_fr": "Lorsque les chercheurs ont placé un autre atome en dehors du faisceau, ils ont observé trois plages d'interaction distinctes. À un espacement modéré, l'atome a commencé à sauter complètement vers les polaritons et à revenir. Ce changement a révélé la limite exacte où le comportement classique se transforme en dynamique quantique.",
+      "heading_de": "Quantenübergänge beobachten",
+      "body_de": "Als die Forscher ein separates Atom außerhalb des Strahls platzierten, beobachteten sie drei verschiedene Wechselwirkungsbereiche. Bei mittlerem Abstand sprang das Atom vollständig in Richtung der Polaritonen und wieder zurück. Diese Verschiebung offenbarte die exakte Grenze, an der klassisches Verhalten in die Quantendynamik übergeht.",
+      "heading_es": "Observación de transiciones cuánticas",
+      "body_es": "Cuando los investigadores colocaron un átomo separado fuera del haz, observaron tres rangos de interacción distintos. A una distancia moderada, el átomo comenzó a saltar completamente hacia los polaritons y de regreso. Este cambio reveló el límite exacto donde el comportamiento clásico transiciona hacia la dinámica cuántica."
+    },
+    {
+      "heading_en": "Preserving atomic states",
+      "heading_vi": "Bảo toàn trạng thái nguyên tử",
+      "body_en": "The polaritons eventually converted back into ordinary photons upon exiting the cloud. By measuring these emerging photons rather than the atom itself, the team determined the atomic state within tens of microseconds without triggering a collapse of the quantum information.",
+      "body_vi": "Các polariton cuối cùng chuyển hóa ngược lại thành photon thông thường khi rời khỏi đám mây. Bằng cách đo lường các photon thoát ra này thay vì chính nguyên tử, nhóm nghiên cứu xác định được trạng thái nguyên tử trong vòng vài chục micro giây mà không kích hoạt sự sụp đổ của thông tin lượng tử.",
+      "heading_fr": "Préservation des états atomiques",
+      "body_fr": "Les polaritons ont fini par se reconvertir en photons ordinaires en sortant du nuage. En mesurant ces photons émergeants plutôt que l'atome lui-même, l'équipe a déterminé l'état atomique en quelques dizaines de microsecondes sans déclencher d'effondrement de l'information quantique.",
+      "heading_de": "Atomare Zustände bewahren",
+      "body_de": "Beim Verlassen der Wolke wandelten sich die Polaritonen schließlich wieder in gewöhnliche Photonen um. Indem das Team diese austretenden Photonen anstelle des Atoms selbst maß, bestimmte es den atomaren Zustand innerhalb von Dutzenden Mikrosekunden, ohne einen Kollaps der Quanteninformation auszulösen.",
+      "heading_es": "Preservación de estados atómicos",
+      "body_es": "Los polaritons eventualmente se convirtieron de nuevo en fotones ordinarios al salir de la nube. Al medir estos fotones emergentes en lugar del átomo mismo, el equipo determinó el estado atómico en decenas de microsegundos sin provocar un colapso de la información cuántica."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "MIT News | Massachusetts Institute of Technology (2026)",
+      "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1673245886654-646a1bb454f0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFBoeXNpY2lzdHMlMjBEZXRlY3QlMjBBdG9tcyUyMFJlbW90ZWx5JTIwVXNpbmclMjBIeWJyaWQlMjBMaWdodCUyMFBhcnRpY2xlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODA4MjMxN3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1673245886654-646a1bb454f0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFBoeXNpY2lzdHMlMjBEZXRlY3QlMjBBdG9tcyUyMFJlbW90ZWx5JTIwVXNpbmclMjBIeWJyaWQlMjBMaWdodCUyMFBhcnRpY2xlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODA4MjMxN3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "TSD Studio",
+    "authorUrl": "https://unsplash.com/@tsd_studio?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/naZyoFoRkTU",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/naZyoFoRkTU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFBoeXNpY2lzdHMlMjBEZXRlY3QlMjBBdG9tcyUyMFJlbW90ZWx5JTIwVXNpbmclMjBIeWJyaWQlMjBMaWdodCUyMFBhcnRpY2xlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODA4MjMxN3ww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798082754/pagemoor/covers/physicists-detect-atoms-remotely-using-hybrid-light-particle-362312.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798082755/pagemoor/covers/physicists-detect-atoms-remotely-using-hybrid-light-particle-362312-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-362312/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Jennifer Chu | MIT News"
+    ],
+    "originalTitle": "Physicists use light to “see” an atom, without actually illuminating it",
+    "originalUrl": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+    "publisher": "MIT News | Massachusetts Institute of Technology",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review how qubits are read in current architectures",
+      "Identify bottlenecks in quantum error correction steps",
+      "Explore indirect measurement papers published in Physical Review X"
+    ],
+    "vi": [
+      "Xem xét cách các qubit được đọc trong kiến trúc hiện tại",
+      "Xác định điểm nghẽn trong các bước sửa lỗi lượng tử",
+      "Khám phá các tài liệu về đo lường gián tiếp đã công bố trên tạp chí Physical Review X"
+    ],
+    "fr": [
+      "Examiner la lecture des qubits dans les architectures actuelles",
+      "Identifier les goulets d'étranglement dans les étapes de correction d'erreurs quantiques",
+      "Explorer les articles sur la mesure indirecte publiés dans Physical Review X"
+    ],
+    "de": [
+      "Überprüfe, wie Qubits in aktuellen Architekturen ausgelesen werden",
+      "Identifiziere Engpässe bei Schritten zur Quantenfehlerkorrektur",
+      "Erkunde Arbeiten zu indirekten Messungen, die in Physical Review X veröffentlicht wurden"
+    ],
+    "es": [
+      "Revisar cómo se leen los cúbits en las arquitecturas actuales",
+      "Identificar cuellos de botella en los pasos de corrección de errores cuánticos",
+      "Explorar artículos de medición indirecta publicados en Physical Review X"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1673245886654-646a1bb454f0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFBoeXNpY2lzdHMlMjBEZXRlY3QlMjBBdG9tcyUyMFJlbW90ZWx5JTIwVXNpbmclMjBIeWJyaWQlMjBMaWdodCUyMFBhcnRpY2xlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODA4MjMxN3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1673245886654-646a1bb454f0?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFBoeXNpY2lzdHMlMjBEZXRlY3QlMjBBdG9tcyUyMFJlbW90ZWx5JTIwVXNpbmclMjBIeWJyaWQlMjBMaWdodCUyMFBhcnRpY2xlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODA4MjMxN3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "TSD Studio",
+      "authorUrl": "https://unsplash.com/@tsd_studio?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/naZyoFoRkTU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/naZyoFoRkTU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fFBoeXNpY2lzdHMlMjBEZXRlY3QlMjBBdG9tcyUyMFJlbW90ZWx5JTIwVXNpbmclMjBIeWJyaWQlMjBMaWdodCUyMFBhcnRpY2xlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODA4MjMxN3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1566219501562-6f2d95fca5ed?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fFBoeXNpY2lzdHMlMjBEZXRlY3QlMjBBdG9tcyUyMFJlbW90ZWx5JTIwVXNpbmclMjBIeWJyaWQlMjBMaWdodCUyMFBhcnRpY2xlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODA4MjMxN3ww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1566219501562-6f2d95fca5ed?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fFBoeXNpY2lzdHMlMjBEZXRlY3QlMjBBdG9tcyUyMFJlbW90ZWx5JTIwVXNpbmclMjBIeWJyaWQlMjBMaWdodCUyMFBhcnRpY2xlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODA4MjMxN3ww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Bit Cloud",
+      "authorUrl": "https://unsplash.com/@bitcloud90?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/iXXeSD5CYso",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/iXXeSD5CYso/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fFBoeXNpY2lzdHMlMjBEZXRlY3QlMjBBdG9tcyUyMFJlbW90ZWx5JTIwVXNpbmclMjBIeWJyaWQlMjBMaWdodCUyMFBhcnRpY2xlcyUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODA4MjMxN3ww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1781034379784-db048bb943b4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8UGh5c2ljaXN0cyUyMERldGVjdCUyMEF0b21zJTIwUmVtb3RlbHklMjBVc2luZyUyMEh5YnJpZCUyMExpZ2h0JTIwUGFydGljbGVzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4MDgyMzE3fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1781034379784-db048bb943b4?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8UGh5c2ljaXN0cyUyMERldGVjdCUyMEF0b21zJTIwUmVtb3RlbHklMjBVc2luZyUyMEh5YnJpZCUyMExpZ2h0JTIwUGFydGljbGVzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4MDgyMzE3fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Brecht Corbeel",
+      "authorUrl": "https://unsplash.com/@brechtcorbeel?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/AyEKQMlSFtg",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/AyEKQMlSFtg/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8N3x8UGh5c2ljaXN0cyUyMERldGVjdCUyMEF0b21zJTIwUmVtb3RlbHklMjBVc2luZyUyMEh5YnJpZCUyMExpZ2h0JTIwUGFydGljbGVzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4MDgyMzE3fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1781891008726-0547b5b2087f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMERldGVjdCUyMEF0b21zJTIwUmVtb3RlbHklMjBVc2luZyUyMEh5YnJpZCUyMExpZ2h0JTIwUGFydGljbGVzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4MDgyMzE3fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1781891008726-0547b5b2087f?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMERldGVjdCUyMEF0b21zJTIwUmVtb3RlbHklMjBVc2luZyUyMEh5YnJpZCUyMExpZ2h0JTIwUGFydGljbGVzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4MDgyMzE3fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Logan Voss",
+      "authorUrl": "https://unsplash.com/@loganvoss?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/9isXqMPY5-s",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/9isXqMPY5-s/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8UGh5c2ljaXN0cyUyMERldGVjdCUyMEF0b21zJTIwUmVtb3RlbHklMjBVc2luZyUyMEh5YnJpZCUyMExpZ2h0JTIwUGFydGljbGVzJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4MDgyMzE3fDA"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADQAwCdASoQABwAPu1iqk2ppaQiMAgBMB2JZwAD5RXW94fAG8553wAA/v5vH1ffPfLxH/ltLz8c+tXJBZ3m4M2dud+NhaFCy64xOqCUHikzxM9jY0PSwJABTQKnP7lG7O/gjEUJQ9IUAt4sEuKJ0UQ+nSsD5Of9/Dd+cGKcYJN5IQAAAAA=",
+  "dominant": "#0a0c0b",
+  "glossary": {
+    "en": {
+      "quantum states": "The specific condition or properties of a quantum system.",
+      "quantum processors": "Advanced computing devices that process information using quantum mechanics.",
+      "photons": "Elementary particles representing the basic unit of light.",
+      "rydberg atoms": "Atoms with one or more electrons in a very high energy state.",
+      "polaritons": "Quasiparticles resulting from strong coupling of light and matter.",
+      "quasiparticles": "Particle-like entities that emerge within complex material systems.",
+      "quantum transitions": "Changes of a quantum system from one state to another.",
+      "classical behavior": "Physical phenomena described by classical rather than quantum physics.",
+      "quantum dynamics": "The study of motion and changes in quantum systems over time.",
+      "atomic state": "The energy condition and configuration of an atom.",
+      "microseconds": "Units of time equal to one millionth of a second.",
+      "quantum information": "Information stored in the state of quantum-mechanical systems."
+    },
+    "vi": {
+      "trạng thái lượng tử": "Trạng thái vật lý của hệ thống lượng tử được mô tả bằng hàm sóng.",
+      "bộ xử lý lượng tử": "Thiết bị tính toán sử dụng cơ học lượng tử để xử lý dữ liệu.",
+      "rydberg atoms": "Các nguyên tử bị kích thích ở mức năng lượng rất cao.",
+      "polariton": "Chuẩn hạt kết hợp giữa photon và dao động vật chất.",
+      "polaritons": "Dạng số nhiều của chuẩn hạt polariton.",
+      "động lực học lượng tử": "Ngành nghiên cứu sự tiến hóa theo thời gian của hệ thống lượng tử.",
+      "photon": "Hạt cơ bản cấu thành nên ánh sáng và bức xạ điện từ.",
+      "micro giây": "Đơn vị thời gian bằng một phần triệu của giây.",
+      "qubit": "Đơn vị thông tin lượng tử cơ bản trong máy tính lượng tử.",
+      "physical review x": "Tạp chí khoa học chuyên ngành vật lý uy tín trên thế giới."
+    },
+    "fr": {
+      "polaritons": "Quasi-particules combinant la vitesse des photons et les fortes interactions de la matière.",
+      "atomes de rydberg": "Atomes hautement excités possédant un électron très éloigné du noyau.",
+      "quasi-particules": "Entités physiques se comportant comme des particules au sein d'un milieu complexe.",
+      "dynamique quantique": "Étude de l'évolution des systèmes régis par les lois de la physique quantique.",
+      "microsecondes": "Unité de temps équivalant à un millionième de seconde.",
+      "photons": "Particules élémentaires constituant la lumière et porteuses de l'énergie électromagnétique.",
+      "qubits": "Unités fondamentales d'information quantique.",
+      "physical review x": "Revue scientifique internationale spécialisée en physique."
+    },
+    "de": {
+      "photonen": "Lichtteilchen, die sich mit Lichtgeschwindigkeit bewegen und normalerweise nicht miteinander wechselwirken.",
+      "rydberg-atome": "Atome mit stark angeregten Elektronenzuständen und ungewöhnlich großen Radien.",
+      "polaritonen": "Quasienteilchen aus stark gekoppeltem Licht und Materie.",
+      "quasienteilchen": "Anregungen in Vielteilchensystemen, die sich wie eigenständige Teilchen verhalten.",
+      "quantendynamik": "Die physikalische Beschreibung von Prozessen auf der Skala von Atomen und subatomaren Teilchen.",
+      "mikrosekunden": "Millionstel Teile einer Sekunde.",
+      "qubits": "Die fundamentalen Einheiten der Information in Quantencomputern.",
+      "fehlerkorrektur": "Verfahren zum Erkennen und Ausgleichen von Fehlern in Rechenprozessen."
+    },
+    "es": {
+      "fotones": "Partículas elementales que constituyen la luz y otras formas de radiación electromagnética.",
+      "átomos de rydberg": "Átomos con un electrón de valencia en un estado de número cuántico principal muy alto.",
+      "polaritons": "Cuasipartículas resultantes del acoplamiento fuerte entre la luz y excitaciones en la materia.",
+      "cuasipartículas": "Entidades físicas que se comportan como partículas dentro de un sistema de muchos cuerpos.",
+      "haz": "Conjunto de rayos luminosos o partículas que se propagan en una misma dirección.",
+      "dinámica cuántica": "Estudio del movimiento y cambio de sistemas que obedecen a las leyes de la mecánica cuántica.",
+      "microsegundos": "Unidades de tiempo equivalentes a la millonésima parte de un segundo.",
+      "cúbits": "Unidades básicas de información en la computación cuántica, equivalentes al bit clásico."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-24T03:06:58.078Z"
+}

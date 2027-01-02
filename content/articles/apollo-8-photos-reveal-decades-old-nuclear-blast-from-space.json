@@ -1,0 +1,217 @@
+{
+  "slug": "apollo-8-photos-reveal-decades-old-nuclear-blast-from-space",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=apollo-8-photos-reveal-decades-old-nuclear-blast-from-space",
+  "category": "history",
+  "tags": [
+    "apollo 8",
+    "nuclear test",
+    "artificial intelligence",
+    "space history"
+  ],
+  "title": {
+    "en": "Apollo 8 Photos Reveal Decades-Old Nuclear Blast From Space",
+    "vi": "Ảnh từ sứ mệnh Apollo 8 ghi lại vụ nổ hạt nhân từ không gian",
+    "fr": "Des photos d'Apollo 8 révèlent une explosion nucléaire ancienne",
+    "de": "Apollo-8-Fotos enthüllen jahrzehntelange Nuklearexplosion aus dem All",
+    "es": "Fotos del Apolo 8 revelan explosión nuclear espacial de hace décadas"
+  },
+  "hook": {
+    "en": "An artificial intelligence model discovered three hidden images of a nuclear explosion captured by the Apollo 8 spacecraft during its return to Earth in 1968. This rare visual record of a thermonuclear test remained unnoticed in public archives for nearly six decades until advanced software matched spacecraft trajectories with historical events {source}.",
+    "vi": "Một mô hình trí tuệ nhân tạo (*artificial intelligence model*) đã phát hiện ba bức ảnh ẩn về một vụ nổ hạt nhân do tàu vũ trụ Apollo 8 ghi lại khi trở về Trái Đất vào năm 1968. Tư liệu trực quan hiếm hoi này về một vụ thử nhiệt hạch (*thermonuclear test*) đã nằm ẩn trong các kho lưu trữ công cộng suốt gần sáu thập kỷ cho đến khi phần mềm tiên tiến khớp quỹ đạo tàu vũ trụ với các sự kiện lịch sử {source}.",
+    "fr": "Un modèle d'intelligence artificielle a découvert trois images cachées d'une explosion nucléaire capturée par le vaisseau spatial Apollo 8 lors de son retour sur Terre en 1968. Cet enregistrement visuel rare d'un essai thermonucléaire est resté inaperçu dans les archives publiques pendant près de six décennies, jusqu'à ce qu'un logiciel avancé croise les trajectoires des vaisseaux spatiaux avec des événements historiques {source}.",
+    "de": "Ein Modell der künstlichen Intelligenz entdeckte drei versteckte Bilder einer nuklearen Explosion, die von der Raumfahrzeug Apollo 8 während ihrer Rückkehr zur Erde im Jahr 1968 aufgenommen wurden. Diese seltene visuelle Aufzeichnung eines thermonuklearen Tests blieb fast sechs Jahrzehnte lang in öffentlichen Archiven unbemerkt, bis fortschrittliche Software die Raumfahrzeugbahnen mit historischen Ereignissen abglich {source}.",
+    "es": "Un modelo de inteligencia artificial descubrió tres imágenes ocultas de una explosión nuclear capturadas por la nave Apolo 8 durante su regreso a la Tierra en 1968. Este raro registro visual de una prueba termonuclear pasó desapercibido en archivos públicos durante casi seis décadas hasta que un software avanzado relacionó las trayectorias de la nave con eventos históricos {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "The Accidental Capture",
+      "heading_vi": "Khoảnh khắc ghi lại tình cờ",
+      "body_en": "A camera affixed to the Apollo 8 spacecraft snapped a series of photos showing a flash of light over western China [y:as the crew returned to our planet]. Anthropic researcher Nitarshan Rajkumar used the Claude model Opus 5.6 to find the images after prompting the system for space photos of nuclear tests.",
+      "body_vi": "Một máy ảnh gắn trên tàu vũ trụ Apollo 8 đã chụp một loạt bức ảnh cho thấy tia sáng lóe lên trên miền tây Trung Quốc [y:khi phi hành đoàn trở về hành tinh của chúng ta]. Nhà nghiên cứu Nitarshan Rajkumar thuộc công ty Anthropic đã sử dụng mô hình Claude mang tên Opus 5.6 để tìm ra các bức ảnh sau khi yêu cầu hệ thống tìm ảnh không gian chụp các vụ thử hạt nhân.",
+      "heading_fr": "La capture accidentelle",
+      "body_fr": "Une caméra fixée sur le vaisseau spatial Apollo 8 a pris une série de photos montrant un éclair lumineux au-dessus de la Chine occidentale [y:lorsque l'équipage est retourné sur notre planète]. Le chercheur d'Anthropic Nitarshan Rajkumar a utilisé le modèle Claude Opus 5.6 pour trouver les images après avoir demandé au système des photos spatiales d'essais nucléaires.",
+      "heading_de": "Die zufällige Aufnahme",
+      "body_de": "Eine an der Raumsonde Apollo 8 angebrachte Kamera schoss eine Reihe von Fotos, die einen Lichtblitz über Westchina zeigten [y:als die Besatzung zu unserem Planeten zurückkehrte]. Der Anthropic-Forscher Nitarshan Rajkumar nutzte das Modell Claude Opus 5.6, um die Bilder zu finden, nachdem er das System dazu aufgefordert hatte, nach Weltraumfotos von Nukleartests zu suchen.",
+      "heading_es": "La captura accidental",
+      "body_es": "Una cámara fijada a la nave Apolo 8 tomó una serie de fotos que mostraban un destello de luz sobre el oeste de China [y:mientras la tripulación regresaba a nuestro planeta]. El investigador de Anthropic Nitarshan Rajkumar usó el modelo Opus 5.6 de Claude para encontrar las imágenes tras pedir al sistema fotos espaciales de pruebas nucleares."
+    },
+    {
+      "heading_en": "Matching the Timeline",
+      "heading_vi": "Khớp nối dòng thời gian",
+      "body_en": "Records show the Chinese government detonated a three-megaton hydrogen bomb above Lop Nur on the exact day the photos were taken. Nuclear strategist Ankit Panda tracked the trajectory using OpenAI's Codex, confirming the images were likely captured within seconds of the blast.",
+      "body_vi": "Hồ sơ cho thấy chính phủ Trung Quốc đã kích nổ một quả bom hydro (*hydrogen bomb*) ba megaton phía trên Lop Nur vào chính ngày các bức ảnh được chụp. Nhà chiến lược hạt nhân Ankit Panda đã theo dõi quỹ đạo bằng công cụ Codex của OpenAI, xác nhận các bức ảnh йhiều khả năng được ghi lại chỉ trong vài giây sau vụ nổ.",
+      "heading_fr": "La correspondance chronologique",
+      "body_fr": "Les dossiers montrent que le gouvernement chinois a fait détoner une bombe à hydrogène de trois mégatonnes au-dessus de Lop Nur le jour même où les photos ont été prises. Le stratège nucléaire Ankit Panda a retracé la trajectoire à l'aide de Codex d'OpenAI, confirmant que les images avaient probablement été capturées quelques secondes après l'explosion.",
+      "heading_de": "Abgleich der Zeitleiste",
+      "body_de": "Aufzeichnungen zeigen, dass die chinesische Regierung genau an dem Tag, an dem die Fotos aufgenommen wurden, eine Drei-Megatonnen-Wasserstoffbombe über Lop Nur zündete. Der Nuklearstratege Ankit Panda verfolgte die Flugbahn mit OpenAI Codex und bestätigte, dass die Bilder wahrscheinlich innerhalb von Sekunden nach der Detonation aufgenommen wurden.",
+      "heading_es": "La coincidencia cronológica",
+      "body_es": "Los registros muestran que el gobierno chino detonó una bomba de hidrógeno de tres megatones sobre Lop Nur el mismo día en que se tomaron las fotos. El estratega nuclear Ankit Panda rastreó la trayectoria utilizando el Codex de OpenAI, confirmando que las imágenes probablemente se capturaron a pocos segundos de la detonación."
+    },
+    {
+      "heading_en": "Why It Stayed Hidden",
+      "heading_vi": "Lý do bị che giấu suốt nhiều năm",
+      "body_en": "Erroneous data on the spacecraft trajectory and dense cloud cover precluded experts from previously spotting the flash. Startup co-founder Jimmy Carter notes that datasets were simply too massive for any human team to examine in a lifetime without software assistance.",
+      "body_vi": "Dữ liệu sai lệch về quỹ đạo tàu vũ trụ và mây dày đặc đã khiến các chuyên gia trước đây không thể nhận ra tia sáng. Người đồng sáng lập công ty khởi nghiệp Jimmy Carter lưu ý rằng các tập dữ liệu (*datasets*) quá lớn so với khả năng kiểm tra của bất kỳ nhóm con người nào trong suốt một đời người nếu không có phần mềm hỗ trợ.",
+      "heading_fr": "Pourquoi elle est restée cachée",
+      "body_fr": "Des données erronées sur la trajectoire du vaisseau spatial et une couverture nuageuse dense ont empêché les experts de repérer auparavant cet éclair. Le cofondateur de startup Jimmy Carter note que les ensembles de données étaient tout simplement trop massifs pour qu'une équipe humaine puisse les examiner en une vie sans l'aide d'un logiciel.",
+      "heading_de": "Warum sie verborgen blieb",
+      "body_de": "Fehlerhafte Daten zur Raumschiffbahn und eine dichte Wolkendecke hatten Experten bisher daran gehindert, den Blitz zu entdecken. Der Startup-Mitbegründer Jimmy Carter weist darauf hin, dass Datensätze einfach zu massiv waren, als dass ein menschliches Team sie jemals in einem Leben ohne Software-Unterstützung hätte untersuchen können.",
+      "heading_es": "Por qué permaneció oculto",
+      "body_es": "Datos erróneos sobre la trayectoria de la nave y una densa capa de nubes impidieron que los expertos detectaran antes el destello. El cofundador de la startup Jimmy Carter señala que los conjuntos de datos eran demasiado masivos para que cualquier equipo humano los examinara en toda su vida sin ayuda de software."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "Smithsonian Magazine (2026)",
+      "url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://picsum.photos/id/1040/1080/1920",
+    "provider": "unsplash",
+    "author": "Rachel Davis",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/tn2rBnvIl9I"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Gabby Shell"
+    ],
+    "originalTitle": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+    "originalUrl": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128",
+    "publisher": "Smithsonian Magazine",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Search open archives for unexamined historical images related to your personal research interests.",
+      "Compare the timestamps of visual records against official government logs and telemetry data.",
+      "Use pattern-matching software to identify anomalies within large digital datasets."
+    ],
+    "vi": [
+      "Tìm kiếm trong các kho lưu trữ mở những hình ảnh lịch sử chưa được kiểm tra liên quan đến sở thích nghiên cứu cá nhân.",
+      "So sánh dấu thời gian của các hồ sơ trực quan với nhật ký chính thức của chính phủ và dữ liệu từ xa.",
+      "Sử dụng phần mềm khớp mẫu để nhận diện các điểm bất thường trong các tập dữ liệu số lớn."
+    ],
+    "fr": [
+      "Recherchez dans les archives ouvertes des images historiques non examinées en lien avec vos intérêts de recherche personnels.",
+      "Comparez les horodatages des enregistrements visuels avec les registres gouvernementaux officiels et les données de télémétrie.",
+      "Utilisez un logiciel de correspondance de motifs pour identifier des anomalies au sein de grands ensembles de données numériques."
+    ],
+    "de": [
+      "Durchsuche offene Archive nach ungeprüften historischen Bildern zu deinen persönlichen Forschungsinteressen.",
+      "Vergleiche die Zeitstempel visueller Aufzeichnungen mit offiziellen Regierungsprotokollen und Telemetriedaten.",
+      "Verwende Mustererkennungssoftware, um Anomalien in großen digitalen Datensätzen zu identifizieren."
+    ],
+    "es": [
+      "Busca en archivos abiertos imágenes históricas no examinadas relacionadas con tus intereses de investigación personal.",
+      "Compara las marcas de tiempo de los registros visuales con los registros gubernamentales oficiales y los datos de telemetría.",
+      "Usa un software de coincidencia de patrones para identificar anomalías dentro de grandes conjuntos de datos digitales."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/1040/1080/1920",
+      "provider": "unsplash",
+      "author": "Rachel Davis",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/tn2rBnvIl9I"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/819/1080/1920",
+      "provider": "unsplash",
+      "author": "Verne Ho",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/tXICOsK8Duc"
+    },
+    {
+      "type": "image",
+      "url": "https://picsum.photos/id/442/1080/1920",
+      "provider": "unsplash",
+      "author": "Sylwia Bartyzel",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/D2K1UZr4vxk"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoQABwAPu1krU2ppaSiMAgBMB2JYwCdACDZ+7Neo9AHabdnp6AAAP7nH6A/mNxHYaoCssWV+fbtJtvfZcY4R2krgT+yBszQ6F6LRe+/NE5XuA9UjkhyQ/cS4xuOXXeyIDp96sWxtWAuoKZpC7r8XzN3BQHYNHNKNwB3bWakgqpYrVAA",
+  "dominant": "#505957",
+  "glossary": {
+    "en": {
+      "apollo 8": "The historic spacecraft that captured the hidden images.",
+      "thermonuclear test": "A powerful nuclear weapons explosion.",
+      "anthropic": "The research organization behind the AI model used.",
+      "claude model opus 5.6": "The specific artificial intelligence system used to find the images.",
+      "three-megaton hydrogen bomb": "The massive weapon detonated by the Chinese government.",
+      "lop nur": "The location where the hydrogen bomb was detonated.",
+      "openai's codex": "The coding software used to track spacecraft trajectories.",
+      "telemetry data": "Automatic measurements and transmission of data from space."
+    },
+    "vi": {
+      "trí tuệ nhân tạo": "Công nghệ máy tính mô phỏng khả năng tư duy của con người.",
+      "vụ nổ hạt nhân": "Sự giải phóng năng lượng cực lớn từ phản ứng hạt nhân.",
+      "tàu vũ trụ": "Phương tiện di chuyển ngoài không gian.",
+      "nhiệt hạch": "Phản ứng hạt nhân kết hợp các hạt nhân nhẹ thành hạt nhân nặng.",
+      "quỹ đạo": "Đường đi của một vật thể trong không gian dưới tác dụng của trọng lực.",
+      "máy ảnh": "Thiết bị dùng để ghi lại hình ảnh.",
+      "bom hydro": "Loại vũ khí hạt nhân có sức công phá cực lớn dựa trên phản ứng nhiệt hạch.",
+      "megaton": "Đơn vị đo sức công phá tương đương một triệu tấn thuốc nổ TNT.",
+      "dữ liệu": "Thông tin được thu thập để xử lý và phân tích.",
+      "phần mềm": "Tập hợp các câu lệnh hướng dẫn máy tính hoạt động."
+    },
+    "fr": {
+      "apollo 8": "Première mission spatiale habitée américaine à avoir quitté l'orbite terrestre et atteint la Lune.",
+      "essai thermonucléaire": "Test militaire d'une arme nucléaire utilisant la fusion de l'hydrogène.",
+      "anthropic": "Entreprise spécialisée dans la recherche et le développement en intelligence artificielle.",
+      "claude": "Modèle de langage avancé développé par la société Anthropic.",
+      "mégatonnes": "Unité de mesure de la puissance d'une explosion équivalant à un million de tonnes de TNT.",
+      "lop nur": "Région désertique de Chine occidentale utilisée autrefois pour des essais nucléaires.",
+      "openai": "Organisation de recherche en intelligence artificielle créatrice notamment de Codex.",
+      "codex": "Modèle d'intelligence artificielle développé par OpenAI pour analyser et générer du code.",
+      "télémétrie": "Technique permettant de mesurer à distance des grandeurs et de transmettre les données."
+    },
+    "de": {
+      "apollo 8": "Eine historische Raumsonde der NASA, die 1968 den Mond umkreiste.",
+      "thermonuklearen": "Auf Kernfusion beruhend, typisch für Wasserstoffbomben.",
+      "anthropic": "Ein bekanntes Unternehmen für künstliche Intelligenz.",
+      "lop nur": "Ein ehemaliger Salzsee in China, der als Kernwaffentestgelände diente.",
+      "openai codex": "Ein auf Programmierung spezialisiertes KI-Modell.",
+      "flugbahn": "Die exakte Bahn, die ein Raumfahrzeug im Weltraum zurücklegt.",
+      "telemetriedaten": "Automatisch übertragene Messwerte über den Zustand eines Raumschiffs.",
+      "datensätzen": "Sammlungen von elektronisch gespeicherten Daten."
+    },
+    "es": {
+      "apolo 8": "Misión espacial tripulada de la NASA que orbitó la Luna en diciembre de 1968.",
+      "termonuclear": "Relativo a las armas nucleares basadas en la fusión de hidrógeno.",
+      "megatones": "Unidad de medida de la potencia explosiva equivalente a un millón de toneladas de TNT.",
+      "lop nur": "Antiguo lago salado en China utilizado como sitio para pruebas nucleares.",
+      "codex": "Herramienta de inteligencia artificial desarrollada por OpenAI para procesar y escribir código.",
+      "telemetría": "Tecnología que permite medir magnitudes físicas y transmitir los datos a distancia.",
+      "claude": "Modelo de lenguaje avanzado desarrollado por la empresa Anthropic.",
+      "opus": "Versión específica dentro de la familia de modelos de inteligencia artificial de Claude."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2027-01-02T03:19:55.349Z"
+}

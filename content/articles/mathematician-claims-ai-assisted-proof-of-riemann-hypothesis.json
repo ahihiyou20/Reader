@@ -1,0 +1,244 @@
+{
+  "slug": "mathematician-claims-ai-assisted-proof-of-riemann-hypothesis",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=mathematician-claims-ai-assisted-proof-of-riemann-hypothesis",
+  "category": "science",
+  "tags": [
+    "mathematics",
+    "artificial intelligence",
+    "riemann hypothesis"
+  ],
+  "title": {
+    "en": "Mathematician claims AI-assisted proof of Riemann hypothesis",
+    "vi": "Nhà toán học công bố chứng minh cho giả thuyết Riemann nhờ trí tuệ nhân tạo",
+    "fr": "Un mathématicien revendique une preuve de l'hypothèse de Riemann assistée par IA",
+    "de": "Mathematiker behauptet KI-gestützten Beweis der Riemann-Hypothese",
+    "es": "Matemático afirma que la IA ayudó a demostrar la hipótesis de Riemann"
+  },
+  "hook": {
+    "en": "Artificial intelligence has helped produce a proof for one of mathematics' most famous unsolved problems. Yet the resulting computer code spans millions of lines, leaving human researchers with a correct mathematical argument that no person currently understands.",
+    "vi": "Trí tuệ nhân tạo đã giúp tạo ra lời giải cho một trong những bài toán nổi tiếng chưa có lời giải của toán học. Tuy nhiên, đoạn mã máy tính kết quả kéo dài hàng triệu dòng, khiến các nhà nghiên cứu đối mặt với một lập luận toán học chính xác mà chưa con người nào hiểu được.",
+    "fr": "L'intelligence artificielle a contribué à produire une preuve pour l'un des problèmes non résolus les plus célèbres des mathématiques. Pourtant, le code informatique résultant s'étend sur des millions de lignes, laissant les chercheurs humains avec un argument mathématique correct qu'aucun individu ne comprend actuellement.",
+    "de": "Künstliche Intelligenz hat geholfen, einen Beweis für eines der berühmtesten ungelösten Probleme der Mathematik zu erzeugen. Dennoch umfasst der resultierende Computercode Millionen von Zeilen, was menschliche Forscher vor ein korrektes mathematisches Argument stellt, das derzeit kein Mensch versteht.",
+    "es": "La inteligencia artificial ha ayudado a producir una demostración para uno de los problemas no resueltos más famosos de las matemáticas. Sin embargo, el código informático resultante abarca millones de líneas, lo que deja a los investigadores humanos con un argumento matemático correcto que ninguna persona comprende actualmente."
+  },
+  "sections": [
+    {
+      "heading_en": "The announcement",
+      "heading_vi": "Thông báo công bố",
+      "body_en": "On November 20, mathematician Levent Alpöge announced a proof for the generalized Riemann hypothesis with the aid of an artificial intelligence model {source}. He published a four-page statement on his website detailing the work. The announcement follows a series of recent artificial intelligence discoveries in mathematics as technology companies direct resources toward complex intellectual challenges.",
+      "body_vi": "Vào ngày 20 tháng 11, nhà toán học Levent Alpöge công bố lời giải cho giả thuyết Riemann tổng quát hóa với sự hỗ trợ từ một mô hình trí tuệ nhân tạo (*artificial intelligence*) {source}. Ông đăng tải một tuyên bố bốn trang trên trang web cá nhân để trình bày chi tiết công trình. Thông báo này tiếp nối chuỗi khám phá gần đây về toán học nhờ trí tuệ nhân tạo khi các công ty công nghệ hướng nguồn lực vào các thách thức trí tuệ phức tạp.",
+      "heading_fr": "L'annonce",
+      "body_fr": "Le 20 novembre, le mathématicien Levent Alpöge a annoncé une preuve pour l'hypothèse de Riemann généralisée à l'aide d'un modèle d'intelligence artificielle {source}. Il a publié une déclaration de quatre pages sur son site web détaillant ce travail. Cette annonce fait suite à une série de récentes découvertes en intelligence artificielle dans le domaine des mathématiques, alors que les entreprises technologiques consacrent des ressources à des défis intellectuels complexes.",
+      "heading_de": "Die Ankündigung",
+      "body_de": "Am 20. November gab der Mathematiker Levent Alpöge einen Beweis für die verallgemeinerte Riemann-Hypothese mit Hilfe eines Modells der künstlichen Intelligenz bekannt {source}. Er veröffentlichte eine vierseitige Erklärung auf seiner Website, die die Arbeit im Detail beschreibt. Die Ankündigung folgt auf eine Reihe jüngster Entdeckungen der künstlichen Intelligenz in der Mathematik, während Technologieunternehmen Ressourcen auf komplexe intellektuelle Herausforderungen lenken.",
+      "heading_es": "El anuncio",
+      "body_es": "El 20 de noviembre, el matemático Levent Alpöge anunció una demostración para la hipótesis de Riemann generalizada con la ayuda de un modelo de inteligencia artificial {source}. Publicó una declaración de cuatro páginas en su sitio web detallando el trabajo. El anuncio sigue a una serie de descubrimientos recientes de inteligencia artificial en matemáticas a medida que las empresas tecnológicas dirigen recursos hacia complejos desafíos intelectuales."
+    },
+    {
+      "heading_en": "The method",
+      "heading_vi": "Phương pháp thực hiện",
+      "body_en": "The Riemann hypothesis concerns the distribution of prime numbers through the Riemann zeta function. Alpöge released his proof as more than 17 million lines of code in the mathematical formalization software Lean. This software allows a computer to check each logical step and verify correctness. Alpöge avoided writing an English explanation because his attempts yielded over 250,000 pages of unreadable text.",
+      "body_vi": "Giả thuyết Riemann đề cập đến sự phân bố của các số nguyên tố thông qua hàm zeta Riemann (*Riemann zeta function*). Alpöge phát hành lời giải dưới dạng hơn 17 triệu dòng mã trong phần mềm hình thức hóa toán học Lean. Phần mềm này cho phép máy tính kiểm tra từng bước logic và xác thực tính đúng đắn. Alpöge tránh viết lời giải thích bằng tiếng Anh vì các nỗ lực của ông tạo ra hơn 250.000 trang văn bản không thể đọc nổi.",
+      "heading_fr": "La méthode",
+      "body_fr": "L'hypothèse de Riemann concerne la distribution des nombres premiers à travers la fonction zêta de Riemann. Alpöge a publié sa preuve sous la forme de plus de 17 millions de lignes de code dans le logiciel de formalisation mathématique Lean. Ce logiciel permet à un ordinateur de vérifier chaque étape logique et d'en attester l'exactitude. Alpöge a évité d'écrire une explication en anglais, car ses tentatives ont généré plus de 250 000 pages de texte illisible.",
+      "heading_de": "Die Methode",
+      "body_de": "Die Riemann-Hypothese betrifft die Verteilung von Primzahlen durch die Riemannsche Zeta-Funktion. Alpöge veröffentlichte seinen Beweis als mehr als 17 Millionen Zeilen Code in der mathematischen Formalisierungssoftware Lean. Diese Software ermöglicht es einem Computer, jeden logischen Schritt zu überprüfen und die Korrektheit zu verifizieren. Alpöge vermied es, eine englische Erklärung zu schreiben, da seine Versuche über 250.000 Seiten unlesbaren Textes ergaben.",
+      "heading_es": "El método",
+      "body_es": "La hipótesis de Riemann se refiere a la distribución de los números primos a través de la función zeta de Riemann. Alpöge publicó su demostración como más de 17 millones de líneas de código en el software de formalización matemática Lean. Este software permite que una computadora verifique cada paso lógico y compruebe su corrección. Alpöge evitó escribir una explicación en inglés porque sus intentos produjeron más de 250,000 páginas de texto ilegible."
+    },
+    {
+      "heading_en": "The verification",
+      "heading_vi": "Quá trình xác thực",
+      "body_en": "Mathematicians generally agree that formalization alone is not enough to confirm understanding. However, the Lean Focused Research Organization and the MathLib community released a joint statement expressing their belief in the correctness of the proof. Canadian mathematician Daniel Litt noted the unusual situation where the formalized proof is exceedingly likely to be correct, but no human understands it yet.",
+      "body_vi": "Các nhà toán học nhìn chung đồng ý rằng hình thức hóa chưa đủ để khẳng định sự thấu hiểu. Tuy nhiên, Tổ chức Nghiên cứu Tập trung Lean và cộng đồng MathLib đưa ra tuyên bố chung thể hiện niềm tin vào tính chính xác của lời giải. Nhà toán học người Canada Daniel Litt lưu ý tình huống bất thường khi lời giải hình thức có khả năng cao là chính xác, nhưng chưa có con người nào hiểu được.",
+      "heading_fr": "La vérification",
+      "body_fr": "Les mathématiciens s'accordent généralement à dire que la seule formalisation ne suffit pas à confirmer la compréhension. Cependant, l'organisation de recherche ciblée Lean et la communauté MathLib ont publié une déclaration conjointe exprimant leur conviction quant à l'exactitude de la preuve. Le mathématicien canadien Daniel Litt a souligné la situation inhabituelle où la preuve formalisée a de fortes chances d'être correcte, mais où aucun humain ne la comprend encore.",
+      "heading_de": "Die Verifizierung",
+      "body_de": "Mathematiker sind sich im Allgemeinen einig, dass die Formalisierung allein nicht ausreicht, um das Verständnis zu bestätigen. Dennoch veröffentlichten die Lean Focused Research Organization und die MathLib-Gemeinschaft eine gemeinsame Erklärung, in der sie ihre Überzeugung von der Korrektheit des Beweises zum Ausdruck brachten. Der kanadische Mathematiker Daniel Litt wies auf die ungewöhnliche Situation hin, in der der formalisierte Beweis äußerst wahrscheinlich korrekt ist, ihn aber noch kein Mensch versteht.",
+      "heading_es": "La verificación",
+      "body_es": "Los matemáticos generalmente coinciden en que la formalización por sí sola no es suficiente para confirmar la comprensión. Sin embargo, la organización de investigación enfocada en Lean y la comunidad de MathLib emitieron una declaración conjunta expresando su creencia en la corrección de la demostración. El matemático canadiense Daniel Litt señaló la situación inusual en la que es sumamente probable que la demostración formalizada sea correcta, pero ningún humano la comprende todavía."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1643306712510-816415dca672?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1643306712510-816415dca672?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Marta Rastovac",
+    "authorUrl": "https://unsplash.com/@martarastovac?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/2ADlx1RIT7o",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/2ADlx1RIT7o/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798520386/pagemoor/covers/mathematician-claims-ai-assisted-proof-of-riemann-hypothesis-200220.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798520387/pagemoor/covers/mathematician-claims-ai-assisted-proof-of-riemann-hypothesis-200220-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-200220/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Read the summary of the announcement on Levent Alpöge's website",
+      "Review the joint statement released by the Lean community regarding the proof",
+      "Examine the basic definition of the Riemann zeta function in mathematics"
+    ],
+    "vi": [
+      "Đọc bản tóm tắt thông báo trên trang web của Levent Alpöge",
+      "Xem xét tuyên bố chung do cộng đồng Lean phát hành liên quan đến lời giải",
+      "Tìm hiểu định nghĩa cơ bản về hàm zeta Riemann trong toán học"
+    ],
+    "fr": [
+      "Lire le résumé de l'annonce sur le site web de Levent Alpöge",
+      "Examiner la déclaration conjointe publiée par la communauté Lean concernant la preuve",
+      "Étudier la définition fondamentale de la fonction zêta de Riemann en mathématiques"
+    ],
+    "de": [
+      "Lies die Zusammenfassung der Ankündigung auf der Website von Levent Alpöge",
+      "Überprüfe die von der Lean-Gemeinschaft veröffentlichte gemeinsame Erklärung bezüglich des Beweises",
+      "Untersuche die grundlegende Definition der Riemannschen Zeta-Funktion in der Mathematik"
+    ],
+    "es": [
+      "Lea el resumen del anuncio en el sitio web de Levent Alpöge",
+      "Revise la declaración conjunta emitida por la comunidad de Lean sobre la demostración",
+      "Examine la definición básica de la función zeta de Riemann en las matemáticas"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1643306712510-816415dca672?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1643306712510-816415dca672?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Marta Rastovac",
+      "authorUrl": "https://unsplash.com/@martarastovac?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/2ADlx1RIT7o",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/2ADlx1RIT7o/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OHx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1601586051939-2c21fb9c2216?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1601586051939-2c21fb9c2216?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Jayson Hinrichsen",
+      "authorUrl": "https://unsplash.com/@jayson_hinrichsen?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/yEWFIgAal58",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/yEWFIgAal58/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1676302447092-14a103558511?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1676302447092-14a103558511?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Antony Hyson Seltran",
+      "authorUrl": "https://unsplash.com/@hyson?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/7RgWuLlea24",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/7RgWuLlea24/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Nnx8TWF0aGVtYXRpY2lhbiUyMGNsYWltcyUyMEFJJTIwc2NpZW5jZXxlbnwxfDF8fHwxNzk4NTE5NDk2fDA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1676302440263-c6b4cea29567?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE1hdGhlbWF0aWNpYW4lMjBjbGFpbXMlMjBBSSUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODUxOTQ5Nnww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1676302440263-c6b4cea29567?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE1hdGhlbWF0aWNpYW4lMjBjbGFpbXMlMjBBSSUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODUxOTQ5Nnww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Antony Hyson Seltran",
+      "authorUrl": "https://unsplash.com/@hyson?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/bsqy5VKBHkc",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/bsqy5VKBHkc/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTB8fE1hdGhlbWF0aWNpYW4lMjBjbGFpbXMlMjBBSSUyMHNjaWVuY2V8ZW58MXwxfHx8MTc5ODUxOTQ5Nnww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdMoR3ACoTj5wo/olA9JXuJMAA/ujQshwYUIfBFKuJ2KCerVJhOnrxLvhPvxWRtPIrEfrSub+KjTleBvtq39vFj8dDj0cqTNDLGqmJaZmPkZsLyJNAHXxAQk4pt3v7E/7nLuv/D8/mAAA=",
+  "dominant": "#032a2f",
+  "publishAt": "2026-12-29T04:36:13.242Z",
+  "ai": {
+    "fields": [
+      "summary",
+      "vi",
+      "keyPoint",
+      "applySteps",
+      "en",
+      "fr",
+      "de",
+      "es"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "glossary": {
+    "en": {
+      "riemann hypothesis": "A famous unsolved problem in mathematics concerning prime numbers and the Riemann zeta function.",
+      "levent alpöge": "The mathematician who announced an AI-assisted proof for the generalized Riemann hypothesis.",
+      "artificial intelligence": "Technology used to help produce the proof through advanced computational models.",
+      "prime numbers": "Numbers greater than one that cannot be formed by multiplying two smaller positive integers.",
+      "riemann zeta function": "A mathematical function associated with the distribution of prime numbers.",
+      "lean": "Mathematical formalization software used by the computer to check and verify logical steps.",
+      "formalization": "The process of translating mathematical arguments into strict computer-checkable code.",
+      "lean focused research organization": "A group that released a joint statement expressing belief in the proof's correctness.",
+      "mathlib community": "A community of mathematicians involved in the Lean software ecosystem.",
+      "daniel litt": "A Canadian mathematician who commented on the unusual nature of the proof."
+    },
+    "vi": {
+      "levent alpöge": "Nhà toán học công bố lời giải cho giả thuyết Riemann.",
+      "giả thuyết riemann": "Bài toán nổi tiếng về sự phân bố của các số nguyên tố.",
+      "trí tuệ nhân tạo": "Công nghệ hỗ trợ tạo ra lời giải toán học phức tạp.",
+      "hàm zeta riemann": "Hàm toán học liên quan đến sự phân bố số nguyên tố.",
+      "lean": "Phần mềm dùng để hình thức hóa và kiểm tra toán học.",
+      "tổ chức nghiên cứu tập trung lean": "Tổ chức thể hiện niềm tin vào tính chính xác của lời giải.",
+      "mathlib": "Cộng đồng đưa ra tuyên bố chung về lời giải.",
+      "daniel litt": "Nhà toán học lưu ý về tình huống bất thường của lời giải."
+    },
+    "fr": {
+      "hypothèse de riemann": "Célèbre problème mathématique non résolu concernant la distribution des zéros non triviaux de la fonction zêta de Riemann.",
+      "intelligence artificielle": "Technologie permettant aux ordinateurs de simuler l'intelligence humaine pour accomplir des tâches complexes.",
+      "levent alpöge": "Mathématicien à l'origine de l'annonce de la preuve de l'hypothèse généralisée de Riemann.",
+      "nombres premiers": "Nombres entiers supérieurs à 1 qui ne sont divisibles que par 1 et par eux-mêmes.",
+      "fonction zêta de riemann": "Fonction mathématique dont les propriétés sont intimement liées à la répartition des nombres premiers.",
+      "lean": "Logiciel de formalisation mathématique permettant à un ordinateur de vérifier rigoureusement la logique d'une preuve.",
+      "mathlib": "Communauté et bibliothèque mathématique associée au logiciel de formalisation Lean.",
+      "daniel litt": "Mathématicien canadien ayant commenté le caractère insolite de cette preuve générée par IA."
+    },
+    "de": {
+      "riemann-hypothese": "Berühmtes ungelöstes Problem der Mathematik über die Verteilung von Primzahlen.",
+      "künstliche intelligenz": "Von Maschinen simulierte menschliche Intelligenz zur Lösung komplexer Aufgaben.",
+      "primzahlen": "Natürliche Zahlen größer als eins, die nur durch eins und sich selbst teilbar sind.",
+      "riemannsche zeta-funktion": "Eine mathematische Funktion von großer Bedeutung in der Zahlentheorie.",
+      "lean": "Eine Software zur mathematischen Formalisierung und computergestützten Beweisprüfung.",
+      "formalisierung": "Überführung von mathematischen Aussagen in eine strenge, maschinell prüfbare Form.",
+      "mathlib": "Eine umfangreiche mathematische Programmbibliothek für das Lean-System.",
+      "verifizierung": "Die formale Überprüfung der Richtigkeit eines Beweises oder Programms."
+    },
+    "es": {
+      "hipótesis de riemann": "Famoso problema matemático sin resolver sobre la distribución de los números primos.",
+      "levent alpöge": "Matemático que anunció una demostración para la hipótesis generalizada de Riemann.",
+      "función zeta de riemann": "Función matemática clave que se relaciona con la distribución de los números primos.",
+      "lean": "Software de formalización matemática que permite verificar lógicamente el código.",
+      "mathlib": "Comunidad asociada al software de formalización matemática Lean.",
+      "daniel litt": "Matemático canadiense que comentó sobre la inusual situación de la demostración.",
+      "formalización": "Proceso de expresar argumentos matemáticos en un formato que una computadora pueda verificar.",
+      "inteligencia artificial": "Tecnología de modelos computacionales utilizada para ayudar a resolver problemas complejos."
+    }
+  }
+}

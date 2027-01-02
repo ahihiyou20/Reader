@@ -1,0 +1,255 @@
+{
+  "slug": "real-time-3d-holographic-calls-move-closer-to-reality",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=real-time-3d-holographic-calls-move-closer-to-reality",
+  "category": "technology",
+  "tags": [
+    "holography",
+    "optics",
+    "technology",
+    "communication"
+  ],
+  "title": {
+    "en": "Real-time 3D Holographic Calls Move Closer to Reality",
+    "vi": "Cuộc gọi ba chiều thời gian thực tiến gần hơn đến thực tế",
+    "fr": "Les appels holographiques 3D en temps réel se concrétisent",
+    "de": "Echtzeit-3D-Hologrammanrufe rücken näher",
+    "es": "Las llamadas holográficas 3D en tiempo real se acercan a la realidad"
+  },
+  "hook": {
+    "en": "Researchers at the Korea Advanced Institute of Science and Technology have developed a system that captures light wavefronts directly, bypassing computer-generated models to stream moving three-dimensional scenes at twenty-eight frames per second. This advance may soon transform standard video calls into lifelike holographic communications.",
+    "vi": "Các nhà nghiên cứu tại Viện Khoa học và Công nghệ Tiên tiến Hàn Quốc đã phát triển một hệ thống nắm bắt trực tiếp các mặt sóng ánh sáng, bỏ qua các mô hình do máy tính tạo ra để truyền các cảnh ba chiều chuyển động ở tốc độ hai mươi tám khung hình mỗi giây. Tiến bộ này có thể sớm biến các cuộc gọi video thông thường thành liên lạc ảnh ba chiều sống động như thật.",
+    "fr": "Des chercheurs du Korea Advanced Institute of Science and Technology ont mis au point un système qui capture directement les fronts d'onde lumineux, contournant les modèles générés par ordinateur pour diffuser des scènes tridimensionnelles en mouvement à vingt-huit images par seconde. Cette avancée pourrait bientôt transformer les appels vidéo standard en communications holographiques réalistes.",
+    "de": "Forscher des Korea Advanced Institute of Science and Technology haben ein System entwickelt, das Lichtwellenfronten direkt erfasst und computergenerierte Modelle umgeht, um bewegte dreidimensionale Szenen mit achtundzwanzig Bildern pro Sekunde zu übertragen. Dieser Fortschritt könnte Standard-Videoanrufe bald in lebensnahe holografische Kommunikation verwandeln.",
+    "es": "Investigadores del Instituto Avanzado de Ciencia y Tecnología de Corea han desarrollado un sistema que captura frentes de onda de luz directamente, evitando los modelos generados por computadora para transmitir escenas tridimensionales en movimiento a veintiocho cuadros por segundo. Este avance pronto podría transformar las videollamadas estándar en comunicaciones holográficas realistas."
+  },
+  "sections": [
+    {
+      "heading_en": "Capturing Light Information",
+      "heading_vi": "Nắm bắt thông tin ánh sáng",
+      "body_en": "A research team led by Professor YongKeun Park at the Korea Advanced Institute of Science and Technology {source} has developed a method to record both the amplitude and phase of light without complex optical setups. Conventional cameras measure only light intensity, losing phase data crucial for true depth. The team introduced a geometric phase diffuser that scatters light into a pattern of speckles. Combining this physical component with algorithms allows the system to extract optical wavefront data from a single image.",
+      "body_vi": "Một nhóm nghiên cứu do Giáo sư YongKeun Park dẫn dắt tại Viện Khoa học và Công nghệ Tiên tiến Hàn Quốc {source} đã phát triển một phương pháp ghi lại cả biên độ và pha của ánh sáng mà không cần các thiết lập quang học phức tạp. Máy ảnh thông thường chỉ đo cường độ ánh sáng, làm mất dữ liệu pha quan trọng đối với chiều sâu thực sự. Nhóm nghiên cứu đã giới thiệu một bộ khuếch tán pha hình học (*geometric phase diffuser*) làm tán xạ ánh sáng thành một kiểu mẫu các đốm sáng tối. Kết hợp thành phần vật lý này với các thuật toán cho phép hệ thống trích xuất dữ liệu mặt sóng quang học từ một hình ảnh duy nhất.",
+      "heading_fr": "Capturer l'information lumineuse",
+      "body_fr": "Une équipe de recherche dirigée par le professeur YongKeun Park au Korea Advanced Institute of Science and Technology {source} a mis au point une méthode pour enregistrer à la fois l'amplitude et la phase de la lumière sans configurations optiques complexes. Les caméras conventionnelles mesurent uniquement l'intensité lumineuse, perdant les données de phase cruciales pour une véritable profondeur. L'équipe a introduit un diffuseur de phase géométrique qui disperse la lumière en un motif de tavelures. La combinaison de ce composant physique et d'algorithmes permet au système d'extraire les données de front d'onde optique à partir d'une seule image.",
+      "heading_de": "Erfassung von Lichtinformationen",
+      "body_de": "Ein Forschungsteam unter der Leitung von Professor YongKeun Park am Korea Advanced Institute of Science and Technology {source} hat eine Methode entwickelt, um sowohl Amplitude als auch Phase von Licht ohne komplexe optische Aufbauten aufzuzeichnen. Herkömmliche Kameras messen nur die Lichtintensität und verlieren dabei Phasendaten, die für echte Tiefe entscheidend sind. Das Team führte einen Diffusor für geometrische Phasen ein, der Licht in ein Specklemuster streut. Die Kombination dieser physischen Komponente mit Algorithmen ermöglicht es dem System, optische Wellenfrontdaten aus einem einzigen Bild zu extrahieren.",
+      "heading_es": "Captura de información lumínica",
+      "body_es": "Un equipo de investigación dirigido por el profesor YongKeun Park en el Instituto Avanzado de Ciencia y Tecnología de Corea {source} ha desarrollado un método para registrar tanto la amplitud como la fase de la luz sin configuraciones ópticas complejas. Las cámaras convencionales miden únicamente la intensidad de la luz, perdiendo los datos de fase cruciales para la profundidad real. El equipo introdujo un difusor de fase geométrica que dispersa la luz en un patrón de motas. Combinar este componente físico con algoritmos permite que el sistema extraiga datos de frentes de onda ópticos a partir de una sola imagen."
+    },
+    {
+      "heading_en": "Real-Time Video Speed",
+      "heading_vi": "Tốc độ video thời gian thực",
+      "body_en": "The prototype operates at twenty-eight frames per second with a median delay of fifty milliseconds from capture to reproduction. A spatial light modulator then recreates the original three-dimensional optical field, allowing viewers to refocus at different depths within a reconstructed volume. This performance demonstrates that direct wavefront recording can function in real time for moving subjects, overcoming previous limitations in speed and alignment stability.",
+      "body_vi": "Mẫu thử nghiệm hoạt động ở tốc độ hai mươi tám khung hình mỗi giây với độ trễ trung bình năm mươi mili giây từ khi ghi hình đến khi tái tạo. Một thiết bị điều biến ánh sáng không gian (*spatial light modulator*) sau đó tái tạo lại trường quang học ba chiều ban đầu, cho phép người xem lấy nét lại ở các độ sâu khác nhau trong một thể tích được tái dựng. Hiệu suất này chứng minh rằng việc ghi mặt sóng trực tiếp có thể hoạt động trong thời gian thực cho các đối tượng chuyển động, vượt qua các hạn chế trước đây về tốc độ và độ ổn định căn chỉnh.",
+      "heading_fr": "Vitesse vidéo en temps réel",
+      "body_fr": "Le prototype fonctionne à vingt-huit images par seconde avec un délai médian de cinquante millisecondes entre la capture et la reproduction. Un modulateur de lumière spatial recrée ensuite le champ optique tridimensionnel d'origine, permettant aux spectateurs de refaire la mise au point à différentes profondeurs dans un volume reconstruit. Cette performance démontre que l'enregistrement direct de front d'onde peut fonctionner en temps réel pour des sujets en mouvement, surmontant les limitations précédentes de vitesse et de stabilité d'alignement.",
+      "heading_de": "Echtzeit-Videogeschwindigkeit",
+      "body_de": "Der Prototyp arbeitet mit achtundzwanzig Bildern pro Sekunde und einer mittleren Verzögerung von fünfzig Millisekunden von der Erfassung bis zur Wiedergabe. Ein spatialer Lichtmodulator rekonstruiert daraufhin das ursprüngliche dreidimensionale optische Feld, sodass Betrachter innerhalb eines rekonstruierten Volumens auf verschiedene Tiefen fokussieren können. Diese Leistung zeigt, dass die direkte Wellenfrontaufzeichnung für bewegte Subjekte in Echtzeit funktionieren kann, wodurch frühere Einschränkungen bei Geschwindigkeit und Ausrichtungsstabilität überwunden werden.",
+      "heading_es": "Velocidad de video en tiempo real",
+      "body_es": "El prototipo opera a veintiocho cuadros por segundo con un retraso medio de cincuenta milisegundos desde la captura hasta la reproducción. Un modulador espacial de luz recrea entonces el campo óptico tridimensional original, permitiendo a los espectadores reenfocar a diferentes profundidades dentro de un volumen reconstruido. Este rendimiento demuestra que el registro directo de frentes de onda puede funcionar en tiempo real para sujetos en movimiento, superando limitaciones previas en velocidad y estabilidad de alineación."
+    },
+    {
+      "heading_en": "Current Technical Hurdles",
+      "heading_vi": "Rào cản kỹ thuật hiện tại",
+      "body_en": "Despite these gains, the current setup relies on single-color green laser light and suffers from visual interference known as speckle noise. Researchers must still improve image clarity, add accurate color reproduction, and reduce equipment size. However, these obstacles stem from current hardware rather than the core method, leaving room for future improvements through better sensors and broader wavelength ranges.",
+      "body_vi": "Bất chấp những thành tựu này, thiết lập hiện tại dựa trên ánh sáng laser màu xanh lá cây đơn sắc và gặp phải tình trạng nhiễu thị giác được gọi là tiếng ồn đốm (*speckle noise*). Các nhà nghiên cứu vẫn phải cải thiện độ rõ nét của hình ảnh, bổ sung khả năng tái tạo màu sắc chính xác và giảm kích thước thiết bị. Tuy nhiên, những trở ngại này xuất phát từ phần cứng hiện tại chứ không phải phương pháp cốt lõi, để ngỏ dư địa cho những cải tiến trong tương lai thông qua các cảm biến tốt hơn và dải bước sóng rộng hơn.",
+      "heading_fr": "Obstacles techniques actuels",
+      "body_fr": "Malgré ces progrès, la configuration actuelle repose sur un laser vert monocolore et souffre d'interférences visuelles appelées bruit de speckle. Les chercheurs doivent encore améliorer la clarté de l'image, ajouter une reproduction fidèle des couleurs et réduire la taille de l'équipement. Cependant, ces obstacles proviennent du matériel actuel plutôt que de la méthode de base, laissant place à de futures améliorations grâce à de meilleurs capteurs et des plages de longueurs d'onde plus larges.",
+      "heading_de": "Aktuelle technische Hürden",
+      "body_de": "Trotz dieser Fortschritte basiert der aktuelle Aufbau auf einfarbigem grünem Laserlicht und leidet unter optischen Interferenzen, die als Specklenauschen bekannt sind. Forscher müssen nach wie vor die Bildschärfe verbessern, eine präzise Farbwiedergabe hinzufügen und die Gerätegröße reduzieren. Diese Hindernisse rühren jedoch von der aktuellen Hardware her und nicht von der Kernmethode, was Raum für zukünftige Verbesserungen durch bessere Sensoren und breitere Wellenlängenbereiche lässt.",
+      "heading_es": "Obstáculos técnicos actuales",
+      "body_es": "A pesar de estos avances, la configuración actual depende de luz láser verde de un solo color y sufre de interferencia visual conocida como ruido de moteado. Los investigadores aún deben mejorar la claridad de imagen, añadir una reproducción de color precisa y reducir el tamaño del equipo. Sin embargo, estos obstáculos provienen del hardware actual en lugar del método central, dejando espacio para futuras mejoras mediante mejores sensores y rangos de longitud de onda más amplios."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "ScienceDaily (2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1593687395549-400945fed803?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1593687395549-400945fed803?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "Dhruvansh Soni",
+    "authorUrl": "https://unsplash.com/@dhruvansh98?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/Mo7RooYGXi4",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/Mo7RooYGXi4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww"
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "ScienceDaily"
+    ],
+    "originalTitle": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm",
+    "publisher": "ScienceDaily",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Review current video conferencing equipment limits",
+      "Monitor progress on multi-color laser holographic displays",
+      "Assess bandwidth needs for upcoming 3D data streams"
+    ],
+    "vi": [
+      "Đánh giá các giới hạn thiết bị hội nghị truyền hình hiện tại",
+      "Theo dõi tiến độ về màn hình ảnh ba chiều laser nhiều màu",
+      "Đánh giá nhu cầu băng thông cho các luồng dữ liệu ba chiều sắp tới"
+    ],
+    "fr": [
+      "Examiner les limites des équipements de visioconférence actuels",
+      "Surveiller les progrès des affichages holographiques laser multicolores",
+      "Évaluer les besoins en bande passante pour les futurs flux de données 3D"
+    ],
+    "de": [
+      "Grenzen der aktuellen Videokonferenzhardware prüfen",
+      "Fortschritte bei mehrfarbigen Laser-Hologrammdisplays beobachten",
+      "Bandbreitenbedarf für kommende 3D-Datenströme bewerten"
+    ],
+    "es": [
+      "Revisar los límites del equipo de videoconferencia actual",
+      "Monitorear el progreso en pantallas holográficas láser multicolor",
+      "Evaluar las necesidades de ancho de banda para las próximas transmisiones de datos 3D"
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1593687395549-400945fed803?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1593687395549-400945fed803?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Dhruvansh Soni",
+      "authorUrl": "https://unsplash.com/@dhruvansh98?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Mo7RooYGXi4",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Mo7RooYGXi4/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MXx8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1671418285899-58fb1471c038?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFJlYWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgxNjgxNDl8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1671418285899-58fb1471c038?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFJlYWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgxNjgxNDl8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "Josh Withers",
+      "authorUrl": "https://unsplash.com/@joshwithers?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/k0ECW8A4wVU",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/k0ECW8A4wVU/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTF8fFJlYWwlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTgxNjgxNDl8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1772442088712-df1780cbb709?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1772442088712-df1780cbb709?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "GN Group",
+      "authorUrl": "https://unsplash.com/@gnhearingglobal?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/1FvgDPKNOUw",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/1FvgDPKNOUw/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8OXx8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1758159234917-0c76ccd29051?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1758159234917-0c76ccd29051?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "KC Shum",
+      "authorUrl": "https://unsplash.com/@kcshum?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/c4APKapfE1I",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/c4APKapfE1I/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8UmVhbCUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODE2ODE0OXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images-assets.nasa.gov/image/AFRC2024-0075-87/AFRC2024-0075-87~medium.jpg",
+      "provider": "nasa",
+      "author": "NASA/Genaro Vavuris",
+      "license": "Public domain (NASA)",
+      "sourceUrl": "https://images.nasa.gov/details/AFRC2024-0075-87"
+    },
+    {
+      "type": "image",
+      "url": "https://images-assets.nasa.gov/image/AFRC2024-0075-71/AFRC2024-0075-71~medium.jpg",
+      "provider": "nasa",
+      "author": "NASA/Jim Ross",
+      "license": "Public domain (NASA)",
+      "sourceUrl": "https://images.nasa.gov/details/AFRC2024-0075-71"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAADQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbABTAUwEysbXSvqtC60vK3Q98jdaIAD+waRLbfge0wD9UAAOSNHRooB2UqdbAfqxjOnGgwUkA3cMe1mvRy5b1V/Bm3nbGDYDGsVY0n5+qWZP+ceKonhtf8Q4hqB3HHfG8esNsEAcVTFLBK8B1NhZ8G136htQgGJxX7KPw8FsCZK8JszHNyr2p/kIUsK4inXnB5piaiPY+fTeiddZbt7kaLg2/g6HztRgo83LqosW+PvOwUu0pvTqnTAMA+KPUFW8XULOdPY+gAAA",
+  "dominant": "#563943",
+  "glossary": {
+    "en": {
+      "wavefronts": "Surfaces connecting points of identical wave phase.",
+      "amplitude": "The maximum extent of a wave's oscillation.",
+      "phase": "The position of a wave point in its cycle.",
+      "geometric phase diffuser": "A physical component that scatters light into speckle patterns.",
+      "spatial light modulator": "A device used to recreate the original optical field.",
+      "optical field": "The spatial distribution of light energy.",
+      "speckle noise": "Visual interference affecting image clarity.",
+      "wavelength ranges": "The span of distances between wave crests."
+    },
+    "vi": {
+      "mặt sóng ánh sáng": "Bề mặt của tất cả các điểm có cùng pha dao động trong một sóng ánh sáng lan truyền.",
+      "biên độ": "Độ lớn của dao động sóng tại một thời điểm nhất định.",
+      "pha": "Đại lượng biểu thị trạng thái dao động của sóng tại một thời điểm và vị trí.",
+      "cường độ ánh sáng": "Lượng năng lượng ánh sáng phát ra từ một nguồn theo một hướng nhất định.",
+      "bộ khuếch tán pha hình học": "Linh kiện quang học làm tán xạ ánh sáng để hỗ trợ ghi lại dữ liệu chiều sâu.",
+      "thiết bị điều biến ánh sáng không gian": "Thiết bị dùng để kiểm soát biên độ hoặc pha của chùm sáng trong không gian.",
+      "trường quang học": "Không gian chứa thông tin về hướng đi và cường độ của các tia sáng.",
+      "ánh sáng laser": "Chùm ánh sáng đơn sắc có độ định hướng cao và cường độ mạnh.",
+      "đơn sắc": "Chỉ có một màu duy nhất tương ứng với một bước sóng ánh sáng.",
+      "tiếng ồn đốm": "Hiện tượng nhiễu hạt ngẫu nhiên xuất hiện khi chiếu ánh sáng kết hợp lên bề mặt."
+    },
+    "fr": {
+      "fronts d'onde": "Surfaces joignant tous les points d'une onde ayant la même phase.",
+      "amplitude": "Valeur maximale d'une grandeur oscillante par rapport à sa moyenne.",
+      "phase": "État d'une onde à un instant et un endroit donnés.",
+      "tavelures": "Motif de grains lumineux issu de l'interférence d'ondes cohérentes.",
+      "modulateur de lumière": "Dispositif permettant de modifier les propriétés d'un faisceau lumineux.",
+      "bruit de speckle": "Interférence aléatoire altérant la clarté visuelle d'une image laser.",
+      "capteurs": "Dispositifs convertissant une grandeur physique en signal mesurable.",
+      "longueurs d'onde": "Distance séparant deux crestes successives d'une onde."
+    },
+    "de": {
+      "amplitude": "Die maximale Auslenkung einer Welle, die bei Licht der Helligkeit entspricht.",
+      "phase": "Der Zustand einer Lichtwelle an einem bestimmten Ort und Zeitpunkt.",
+      "diffusor": "Ein optisches Bauelement, das Licht streut und gleichmäßig verteilt.",
+      "specklemuster": "Ein körniges Interferenzmuster, das bei Streuung von kohärentem Licht entsteht.",
+      "wellenfront": "Die geometrische Hüllfläche aller Punkte gleicher Phase einer Welle.",
+      "spatialer lichtmodulator": "Ein Gerät zur räumlichen Steuerung von Lichtwellen in Amplitude oder Phase.",
+      "interferenzen": "Die Überlagerung von zwei oder mehr Lichtwellen zu einem neuen Muster.",
+      "specklenauschen": "Störendes körniges Rauschen in Bildern durch Lichtinterferenzen."
+    },
+    "es": {
+      "holográficas": "Técnica de fotografía tridimensional basada en el empleo de la luz.",
+      "frentes de onda": "Superficie geométrica que reúne los puntos con la misma fase de onda.",
+      "amplitud": "Medida de la altura o intensidad máxima de una onda lumínica.",
+      "fase": "Situación de una onda respecto a otra o a un punto de referencia.",
+      "difusor": "Componente óptico diseñado para dispersar la luz de forma uniforme.",
+      "modulador": "Dispositivo capaz de alterar las propiedades de la luz espacialmente.",
+      "moteado": "Patrón de interferencia granulado que afecta la claridad de las imágenes láser.",
+      "hardware": "Conjunto de elementos físicos o materiales que constituyen una computadora."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2026-12-25T03:00:08.521Z"
+}
