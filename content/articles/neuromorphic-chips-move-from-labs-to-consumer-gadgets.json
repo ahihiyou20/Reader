@@ -1,0 +1,259 @@
+{
+  "slug": "neuromorphic-chips-move-from-labs-to-consumer-gadgets",
+  "status": "published",
+  "previewUrl": "https://reader-xtm.pages.dev/preview?slug=neuromorphic-chips-move-from-labs-to-consumer-gadgets",
+  "category": "technology",
+  "tags": [
+    "neuromorphic chips",
+    "edge ai",
+    "microcontrollers",
+    "consumer hardware"
+  ],
+  "title": {
+    "en": "Neuromorphic Chips Move From Labs to Consumer Gadgets",
+    "vi": "Chip thần kinh sinh học tiến từ phòng thí nghiệm ra thiết bị tiêu dùng",
+    "fr": "Les puces neuromorphiques quittent les laboratoires pour les gadgets grand public",
+    "de": "Neuromorphe Chips von Laboren zu Verbrauchergeräten",
+    "es": "Los chips neuromórficos pasan de los laboratorios a los dispositivos"
+  },
+  "hook": {
+    "en": "Brain-inspired computer chips that run on minimal power are stepping out of research labs and into everyday consumer gadgets. Several startups are building these processors into products ranging from smart baby monitors to seizure-detecting glasses {source}.",
+    "vi": "Các dòng chip máy tính mô phỏng bộ não với mức tiêu thụ điện năng cực kỳ tối thiểu đang bước ra khỏi phòng thí nghiệm để tiến vào các thiết bị tiêu dùng thường ngày. Nhiều công ty khởi nghiệp đang tích hợp các bộ xử lý này vào các sản phẩm đa dạng từ màn hình thông minh theo dõi trẻ em đến kính dự báo cơn động kinh {source}.",
+    "fr": "Des puces informatiques inspirées du cerveau qui fonctionnent avec une énergie minimale sortent des laboratoires de recherche pour intégrer les gadgets du quotidien. Plusieurs jeunes entreprises intègrent ces processeurs dans des produits allant des moniteurs intelligents pour bébés aux lunettes de détection de crises {source}.",
+    "de": "Gehirn-inspirierte Computerchips mit minimalem Stromverbrauch verlassen die Forschungslabore und halten Einzug in alltägliche Verbrauchergeräte. Mehrere Start-ups integrieren diese Prozessoren in Produkte, die von intelligenten Babyphone bis hin zu brillen zur Anfallserkennung reichen {source}.",
+    "es": "Los microprocesadores inspirados en el cerebro que funcionan con energía mínima están saliendo de los laboratorios de investigación hacia los dispositivos de consumo cotidianos. Varias empresas emergentes están integrando estos procesadores en productos que van desde monitores de bebés inteligentes hasta gafas detectoras de epilepsia {source}."
+  },
+  "sections": [
+    {
+      "heading_en": "Early Commercial Products",
+      "heading_vi": "Các sản phẩm thương mại đầu tiên",
+      "body_en": "Joya Design in Xiamen plans to release a smart baby monitor named BabyCry in 2027. The device will identify why an infant is crying in real time. It uses a microcontroller made by Innatera, a startup based in Rijswijk. This chip processes data through short spikes moving between artificial synapses, mimicking biological brain networks.",
+      "body_vi": "Công ty Joya Design tại Hạ Môn dự định phát hành thiết bị theo dõi trẻ sơ sinh thông minh mang tên BabyCry vào năm 2027. Thiết bị này sẽ xác định nguyên nhân khiến trẻ khóc theo thời gian thực. Nó sử dụng bộ vi điều khiển do công ty khởi nghiệp Innatera ở Rijswijk sản xuất. Con chip này xử lý dữ liệu thông qua các xung ngắn di chuyển giữa các khớp thần kinh nhân tạo (*artificial synapses*), bắt chước mạng lưới não bộ sinh học.",
+      "heading_fr": "Premiers produits commerciaux",
+      "body_fr": "Joya Design, à Xiamen, prévoit de lancer un moniteur intelligent pour bébé nommé BabyCry en 2027. L'appareil identifiera pourquoi un nourrisson pleure en temps réel. Il utilise un microcontrôleur fabriqué par Innatera, une jeune entreprise basée à Rijswijk. Cette puce traite les données par de brèves impulsions se déplaçant entre des synapses artificielles, imitant les réseaux cérébraux biologiques.",
+      "heading_de": "Frühe kommerzielle Produkte",
+      "body_de": "Joya Design in Xiamen plant für 2027 die Veröffentlichung eines intelligenten Babyphones namens BabyCry. Das Gerät erkennt in Echtzeit, warum ein Säugling weint. Es nutzt einen Mikrocontroller von Innatera, einem Start-up mit Sitz in Rijswijk. Dieser Chip verarbeitet Daten durch kurze Impulse zwischen künstlichen Synapsen und ahmt so biologische Gehirnnetzwerke nach.",
+      "heading_es": "Primeros productos comerciales",
+      "body_es": "Joya Design en Xiamen planea lanzar un monitor de bebés inteligente llamado BabyCry en 2027. El dispositivo identificará por qué llora un infante en tiempo real. Utiliza un microcontrolador fabricado por Innatera, una empresa emergente con sede en Rijswijk. Este chip procesa datos mediante breves impulsos que se desplazan entre sinapsis artificiales, imitando las redes cerebrales biológicas."
+    },
+    {
+      "heading_en": "Safety and Health Devices",
+      "heading_vi": "Thiết bị y tế và an toàn",
+      "body_en": "Aaroh Labs in Hinjawadi is developing a smart smoke detector that uses radar to locate people during fires. The low power draw from its Innatera chip allows a five-year battery life. Meanwhile, Onsor Technologies in Oman is working on health care smart glasses called Nexa. These glasses use a neuromorphic chip from BrainChip in Sydney to predict epileptic seizures through electroencephalogram monitoring.",
+      "body_vi": "Aaroh Labs tại Hinjawadi đang phát triển một thiết bị báo khói thông minh sử dụng radar để định vị con người trong các vụ hỏa hoạn. Mức tiêu thụ điện năng thấp từ con chip Innatera giúp thiết bị đạt thời lượng pin năm năm. Trong khi đó, Onsor Technologies ở Oman đang chế tạo dòng kính thông minh y tế mang tên Nexa. Những chiếc kính này sử dụng chip thần kinh sinh học (*neuromorphic chip*) từ BrainChip ở Sydney để dự báo các cơn động kinh thông qua hoạt động theo dõi điện não đồ (*electroencephalogram*).",
+      "heading_fr": "Dispositifs de sécurité et de santé",
+      "body_fr": "Aaroh Labs, à Hinjawadi, développe un détecteur de fumée intelligent qui utilise le radar pour localiser les personnes pendant les incendies. La faible consommation d'énergie de sa puce Innatera permet une autonomie de batterie de cinq ans. Parallèlement, Onsor Technologies, en Oman, travaille sur des lunettes intelligentes de santé appelées Nexa. Ces lunettes utilisent une puce neuromorphique de BrainChip, à Sydney, pour prédire les crises d'épilepsie grâce à la surveillance électro-encéphalographique.",
+      "heading_de": "Sicherheits- und Gesundheitsgeräte",
+      "body_de": "Aaroh Labs in Hinjawadi entwickelt einen intelligenten Rauchmelder, der Radar nutzt, um Personen bei Bränden zu lokalisieren. Die geringe Stromaufnahme seines Innatera-Chips ermöglicht eine Batterielebensdauer von fünf Jahren. Unterdessen arbeitet Onsor Technologies im Oman an intelligenten Gesundheitsbrillen namens Nexa. Diese Brillen verwenden einen neuromorphen Chip von BrainChip aus Sydney, um epileptische Anfälle durch Elektroenzephalographie-Überwachung vorherzusagen.",
+      "heading_es": "Dispositivos de seguridad y salud",
+      "body_es": "Aaroh Labs en Hinjawadi está desarrollando un detector de humo inteligente que utiliza radar para ubicar a las personas durante los incendios. El bajo consumo energético de su chip Innatera permite una duración de batería de cinco años. Mientras tanto, Onsor Technologies en Omán trabaja en unas gafas inteligentes de salud llamadas Nexa. Estas gafas utilizan un chip neuromorfo de BrainChip en Sídney para predecir ataques epilépticos mediante monitorización por electroencefalograma."
+    },
+    {
+      "heading_en": "Energy and Efficiency",
+      "heading_vi": "Năng lượng và hiệu suất",
+      "body_en": "Neuromorphic hardware saves power because computation occurs exclusively during sensor events. If nothing changes in the environment, the system remains idle and saves energy. Vendors claim power reductions between a factor of 100 and 500 compared to standard processors. Spiking neural networks can also be much smaller than traditional artificial intelligence algorithms.",
+      "body_vi": "Phần cứng thần kinh sinh học tiết kiệm điện năng nhờ việc tính toán chỉ diễn ra trong các sự kiện cảm biến. Nếu không có gì thay đổi trong môi trường xung quanh, hệ thống sẽ ở trạng thái nghỉ và bảo tồn năng lượng. Các nhà cung cấp tuyên bố mức giảm tiêu thụ điện năng nằm trong khoảng từ 100 đến 500 lần so với các bộ xử lý tiêu chuẩn. Hơn nữa, mạng lưới thần kinh xung động (*spiking neural networks*) có thể nhỏ hơn rất nhiều so với các thuật toán trí tuệ nhân tạo truyền thống.",
+      "heading_fr": "Énergie et efficacité",
+      "body_fr": "Le matériel neuromorphique économise l'énergie car le calcul a lieu exclusivement lors d'événements de capteurs. Si rien ne change dans l'environnement, le système reste inactif et économise de l'énergie. Les fournisseurs revendiquent des réductions de puissance d'un facteur 100 à 500 par rapport aux processeurs standard. De plus, les réseaux de neurones à impulsions peuvent être beaucoup plus petits que les algorithmes d'intelligence artificielle traditionnels.",
+      "heading_de": "Energie und Effizienz",
+      "body_de": "Neuromorphe Hardware spart Strom, da Berechnungen ausschließlich bei Sensoreignissen stattfinden. Ändert sich nichts in der Umgebung, bleibt das System inaktiv und spart Energie. Anbieter geben Stromeinsparungen um den Faktor 100 bis 500 im Vergleich zu Standardprozessoren an. Zudem können spiking neural networks viel kleiner sein als herkömmliche Algorithmen der künstlichen Intelligenz.",
+      "heading_es": "Energía y eficiencia",
+      "body_es": "El hardware neuromórfico ahorra energía porque el cálculo ocurre exclusivamente durante los eventos de los sensores. Si nada cambia en el entorno, el sistema permanece inactivo y ahorra energía. Los proveedores afirman que hay reducciones de potencia de entre 100 y 500 veces en comparación con los procesadores estándar. Además, las redes neuronales de picos pueden ser mucho más pequeñas que los algoritmos tradicionales de inteligencia artificial."
+    },
+    {
+      "heading_en": "Overcoming Software Hurdles",
+      "heading_vi": "Vượt qua rào cản phần mềm",
+      "body_en": "Chip companies spent recent years simplifying hardware integration. BrainChip released a development card fitting standard desktop slots and supports standard software like TensorFlow and PyTorch. Similarly, Innatera partnered with Byte Lab and created an online platform named Synfire. Innatera aims to power one billion devices by 2030.",
+      "body_vi": "Các công ty sản xuất chip đã dành vài năm gần đây để đơn giản hóa quá trình tích hợp phần cứng. BrainChip đã phát hành một thẻ phát triển phù hợp với các khe cắm máy tính để bàn tiêu chuẩn và hỗ trợ các phần mềm phổ biến như TensorFlow cùng PyTorch. Tương tự, Innatera đã hợp tác với Byte Lab và tạo ra một nền tảng trực tuyến mang tên Synfire. Innatera đặt mục tiêu cung cấp năng lượng cho một tỷ thiết bị vào năm 2030.",
+      "heading_fr": "Surmonter les obstacles logiciels",
+      "body_fr": "Les fabricants de puces ont passé ces dernières années à simplifier l'intégration matérielle. BrainChip a publié une carte de développement s'adaptant aux emplacements de bureau standard et prend en charge des logiciels standard comme TensorFlow et PyTorch. De même, Innatera s'est associé à Byte Lab et a créé une plateforme en ligne nommée Synfire. Innatera vise à alimenter un milliard d'appareils d'ici 2030.",
+      "heading_de": "Überwindung von Software-Hürden",
+      "body_de": "Chip-Unternehmen verbrachten die letzten Jahre damit, die Hardware-Integration zu vereinfachen. BrainChip hat eine Entwicklungskarte herausgebracht, die in Standard-Desktop-Steckplätze passt und Standardsoftware wie TensorFlow und PyTorch unterstützt. Ähnlich ging Innatera eine Partnerschaft mit Byte Lab ein und schuf eine Online-Plattform namens Synfire. Innatera strebt an, bis 2030 eine Milliarde Geräte mit Strom zu versorgen.",
+      "heading_es": "Superación de obstáculos de software",
+      "body_es": "Las empresas de chips pasaron años simplificando la integración de hardware. BrainChip lanzó una tarjeta de desarrollo compatible con las ranuras de escritorio estándar y es compatible con programas habituales como TensorFlow y PyTorch. De igual modo, Innatera se asoció con Byte Lab y creó una plataforma en línea llamada Synfire. Innatera aspira a alimentar mil millones de dispositivos para 2030."
+    }
+  ],
+  "references": [
+    {
+      "id": "source",
+      "label": "IEEE Spectrum (2026)",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+    }
+  ],
+  "cover": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1581093586267-784d0a92223d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+    "wide": "https://images.unsplash.com/photo-1581093586267-784d0a92223d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+    "provider": "unsplash",
+    "author": "ThisisEngineering",
+    "authorUrl": "https://unsplash.com/@thisisengineering?utm_source=pagemoor&utm_medium=referral",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/Kgn6Oh6_pnY",
+    "unsplashDownloadLocation": "https://api.unsplash.com/photos/Kgn6Oh6_pnY/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww",
+    "video": {
+      "url": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798861121/pagemoor/covers/neuromorphic-chips-move-from-labs-to-consumer-gadgets-185631.mp4",
+      "wide": "https://res.cloudinary.com/qra2rnyh/video/upload/v1798861122/pagemoor/covers/neuromorphic-chips-move-from-labs-to-consumer-gadgets-185631-wide.mp4",
+      "credit": "Pixabay",
+      "source": "https://pixabay.com/videos/id-185631/"
+    }
+  },
+  "origin": {
+    "group": 5,
+    "license": "Copyright",
+    "authors": [
+      "Dina Genkina"
+    ],
+    "originalTitle": "Tiny Neuromorphic Gadgets Unlock Long-Lasting Edge AI",
+    "originalUrl": "https://spectrum.ieee.org/neuromorphic-gadgets",
+    "publisher": "IEEE Spectrum",
+    "changes": [
+      "summarised by Reader"
+    ]
+  },
+  "applySteps": {
+    "en": [
+      "Identify a battery-powered device in your home that runs continuous monitoring tasks.",
+      "Research how edge computing reduces reliance on cloud data centers.",
+      "Track upcoming releases of neuromorphic consumer products scheduled for 2027."
+    ],
+    "vi": [
+      "Xác định một thiết bị dùng pin trong nhà bạn đang thực hiện các tác vụ theo dõi liên tục.",
+      "Nghiên cứu cách điện toán biên giảm bớt sự phụ thuộc vào trung tâm dữ liệu đám mây.",
+      "Theo dõi các sản phẩm tiêu dùng thần kinh sinh học sắp ra mắt vào năm 2027."
+    ],
+    "fr": [
+      "Identifiez un appareil alimenté par batterie chez vous qui effectue des tâches de surveillance continue.",
+      "Recherchez comment l'informatique en périphérie réduit la dépendance envers les centres de données cloud.",
+      "Suivez les prochaines sorties de produits grand public neuromorphiques prévues pour 2027."
+    ],
+    "de": [
+      "Identifiziere ein batteriebetriebenes Gerät in deinem Zuhause, das kontinuierliche Überwachungsaufgaben ausführt.",
+      "Erforsche, wie Edge Computing die Abhängigkeit von Cloud-Rechenzentren verringert.",
+      "Verfolge kommende Veröffentlichungen neuromorpher Verbraucherprodukte, die für 2027 geplant sind."
+    ],
+    "es": [
+      "Identifica un dispositivo que funcione con batería en tu hogar y realice tareas de monitorización continua.",
+      "Investiga cómo la computación en el borde reduce la dependencia de los centros de datos en la nube.",
+      "Sigue los próximos lanzamientos de productos de consumo neuromórficos programados para 2027."
+    ]
+  },
+  "coverCandidates": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1581093586267-784d0a92223d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1581093586267-784d0a92223d?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "ThisisEngineering",
+      "authorUrl": "https://unsplash.com/@thisisengineering?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/Kgn6Oh6_pnY",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/Kgn6Oh6_pnY/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8Mnx8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1579154392013-64f6ab5c2aa3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1579154392013-64f6ab5c2aa3?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "National Cancer Institute",
+      "authorUrl": "https://unsplash.com/@nci?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/JaoGCqzPgI0",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/JaoGCqzPgI0/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8M3x8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1576765608741-911f44c98546?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fE5ldXJvbW9ycGhpYyUyMENoaXBzJTIwTW92ZSUyMEZyb20lMjBMYWJzJTIwdG8lMjBDb25zdW1lciUyMEdhZGdldHMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg4NjA5MDF8MA&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1576765608741-911f44c98546?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fE5ldXJvbW9ycGhpYyUyMENoaXBzJTIwTW92ZSUyMEZyb20lMjBMYWJzJTIwdG8lMjBDb25zdW1lciUyMEdhZGdldHMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg4NjA5MDF8MA&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "CDC",
+      "authorUrl": "https://unsplash.com/@cdc?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/J8fXxhqTJ0U",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/J8fXxhqTJ0U/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8MTJ8fE5ldXJvbW9ycGhpYyUyMENoaXBzJTIwTW92ZSUyMEZyb20lMjBMYWJzJTIwdG8lMjBDb25zdW1lciUyMEdhZGdldHMlMjB0ZWNobm9sb2d5fGVufDF8MXx8fDE3OTg4NjA5MDF8MA"
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1581093449818-2655b2467fd6?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww&ixlib=rb-4.1.0&w=1080&h=1920&fit=crop&crop=entropy&q=74&fm=webp",
+      "wide": "https://images.unsplash.com/photo-1581093449818-2655b2467fd6?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww&ixlib=rb-4.1.0&w=2560&h=1440&fit=crop&crop=entropy&q=80&fm=webp",
+      "provider": "unsplash",
+      "author": "ThisisEngineering",
+      "authorUrl": "https://unsplash.com/@thisisengineering?utm_source=pagemoor&utm_medium=referral",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/xNT8lMad0YA",
+      "unsplashDownloadLocation": "https://api.unsplash.com/photos/xNT8lMad0YA/download?ixid=M3wxMTM0MzIzfDB8MXxzZWFyY2h8NHx8TmV1cm9tb3JwaGljJTIwQ2hpcHMlMjBNb3ZlJTIwRnJvbSUyMExhYnMlMjB0byUyMENvbnN1bWVyJTIwR2FkZ2V0cyUyMHRlY2hub2xvZ3l8ZW58MXwxfHx8MTc5ODg2MDkwMXww"
+    }
+  ],
+  "blurDataURL": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JYwCdB2uW6CcyDR5NYyQB4kPg2ta/SAD5P2pjEut1uAkgcy9y+LrtgZbm0JY9U9Mgk7qvtjwJasooV72InmmXbjvJvg69+ovay+zJkbXlnsZK5T3snLNa7zyG1t2VxDQElrJxp1yAxwq50EkYYoj2m9rxht3mUjbbfI33j7oemCatExSzU+xYab36ua0uABzcDzCnENno/QAA",
+  "dominant": "#667276",
+  "glossary": {
+    "en": {
+      "neuromorphic chips": "Computer processors designed to mimic biological brain networks and functions.",
+      "microcontroller": "A compact integrated circuit designed to govern a specific operation in an embedded system.",
+      "synapses": "Structures permitting a neuron to pass an electrical or chemical signal to another cell.",
+      "innatera": "A startup based in Rijswijk that makes microcontrollers for smart devices.",
+      "radar": "A system for detecting the presence and location of objects using radio waves.",
+      "brainchip": "A company in Sydney that provides neuromorphic chips for health care smart glasses.",
+      "epileptic seizures": "Sudden, unprovoked surges of electrical activity in the brain causing various symptoms.",
+      "electroencephalogram": "A test used to evaluate the electrical activity in the brain.",
+      "spiking neural networks": "Artificial networks that use discrete spikes to process information like biological brains.",
+      "tensorflow": "An open-source software library for machine learning and artificial intelligence applications.",
+      "pytorch": "An open-source machine learning framework based on the Torch library.",
+      "synfire": "An online development platform created by Innatera and Byte Lab."
+    },
+    "vi": {
+      "khớp thần kinh nhân tạo": "Cấu trúc mô phỏng synapse sinh học trong chip để xử lý dữ liệu.",
+      "chip thần kinh sinh học": "Bộ xử lý máy tính thiết kế bắt chước cấu trúc mạng lưới não bộ.",
+      "điện não đồ": "Phương pháp ghi lại hoạt động điện của não để chẩn đoán y tế.",
+      "mạng lưới thần kinh xung động": "Thuật toán AI mô phỏng xung điện sinh học hiệu quả và nhỏ gọn.",
+      "tensorflow": "Phần mềm học máy phổ biến hỗ trợ tích hợp phần cứng mới.",
+      "pytorch": "Thư viện phần mềm trí tuệ nhân tạo được hỗ trợ bởi chip mới.",
+      "synfire": "Nền tảng trực tuyến hỗ trợ tích hợp bộ xử lý của Innatera.",
+      "bộ vi điều khiển": "Mạch tích hợp dùng để điều khiển một hệ thống điện tử."
+    },
+    "fr": {
+      "puces neuromorphiques": "Circuits intégrés imitant l'architecture et le fonctionnement biologique du cerveau humain pour traiter l'information.",
+      "synapses artificielles": "Composants électroniques simulant les connexions neuronales biologiques pour transmettre des signaux.",
+      "microcontrôleur": "Petit ordinateur sur un seul circuit intégré destiné à commander un système embarqué.",
+      "réseaux de neurones à impulsions": "Modèles de calcul imitant les neurones biologiques en communiquant par de brefs signaux électriques.",
+      "intelligence artificielle": "Ensemble de techniques permettant à des machines d'imiter des capacités cognitives humaines.",
+      "tensorflow": "Bibliothèque logicielle open source dédiée à l'apprentissage automatique et profond.",
+      "pytorch": "Cadre de travail logiciel open source populaire pour le développement d'applications d'apprentissage profond.",
+      "électro-encéphalographique": "Relatif à l'enregistrement de l'activité électrique du cerveau."
+    },
+    "de": {
+      "neuromorphe": "Dem biologischen Gehirn nachempfunden.",
+      "mikrocontroller": "Ein kleiner Computer auf einem einzigen integrierten Schaltkreis.",
+      "synapsen": "Kontaktstellen zur Signalübertragung zwischen Nervenzellen.",
+      "elektroenzephalographie": "Ableitung der elektrischen Hirnströme zur medizinischen Überwachung.",
+      "algorithmen": "Eindeutige Handlungsvorschriften zur Lösung von Problemen.",
+      "tensorflow": "Eine weit verbreitete Software-Bibliothek für maschinelles Lernen.",
+      "pytorch": "Ein populäres Open-Source-Framework für künstliche Intelligenz.",
+      "hardware-integration": "Das Einbinden physischer Komponenten in ein Gesamtsystem."
+    },
+    "es": {
+      "chips neuromórficos": "Microprocesadores diseñados para imitar la arquitectura neuronal y las sinapsis del cerebro biológico humano.",
+      "microcontrolador": "Circuito integrado compacto que contiene una unidad central y componentes de memoria para gobernar tareas específicas.",
+      "sinapsis artificiales": "Conexiones sintéticas en hardware que simulan la transmisión de señales químicas y eléctricas entre neuronas.",
+      "electroencefalograma": "Prueba médica que mide y registra la actividad eléctrica del cerebro mediante electrodos colocados en el cuero cabelludo.",
+      "hardware neuromórfico": "Componentes físicos y circuitos electrónicos construidos bajo principios de computación inspirados en la neurobiología.",
+      "redes neuronales de picos": "Modelos computacionales que procesan información mediante eventos de impulsos discretos en momentos específicos.",
+      "tensorflow": "Biblioteca de software de código abierto especializada en aprendizaje automático y algoritmos de inteligencia artificial.",
+      "pytorch": "Entorno de desarrollo de código abierto muy utilizado para crear modelos de aprendizaje profundo e inteligencia artificial."
+    }
+  },
+  "ai": {
+    "fields": [
+      "en",
+      "vi",
+      "fr",
+      "de",
+      "es",
+      "summary",
+      "keyPoint",
+      "applySteps"
+    ],
+    "reviewed": true,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "publishAt": "2027-01-02T03:17:55.349Z"
+}
